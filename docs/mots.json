@@ -3596,7 +3596,8 @@
   "ref": "Luc 5:5",
   "statut": "confirmé",
   "verbe": "dà",
-  "nom": "èɖɔ"
+  "nom": "èɖɔ",
+  "litt": "jeter/filet"
  },
  {
   "mot": "dè",
@@ -8397,8 +8398,8 @@
   "mot": "èkpo",
   "cat": "nom",
   "sens": "colline, butte",
-  "exemple": "gba̰ èto sia èto ku èkpo sia èkpo",
-  "trad": "abattra chaque montagne et chaque colline",
+  "exemple": "gba̰ èto sia èto ku èkpo sia èkpo …",
+  "trad": "abattra chaque montagne et chaque colline …",
   "ref": "Luc 3:5",
   "statut": "attesté"
  },
@@ -8406,8 +8407,8 @@
   "mot": "èkpòdɔ",
   "cat": "nom",
   "sens": "lèpre",
-  "exemple": "ŋusù ɖe kè èkpòdɔ xɔ̀ ŋuti na",
-  "trad": "un homme dont la lèpre couvrait le corps",
+  "exemple": "ŋusù ɖe kè èkpòdɔ xɔ̀ ŋuti na …",
+  "trad": "un homme dont la lèpre couvrait le corps …",
   "ref": "Luc 5:12",
   "statut": "attesté"
  },
@@ -10468,8 +10469,8 @@
   "mot": "fòflo",
   "cat": "nom",
   "sens": "paille, balle (du grain)",
-  "exemple": "la lɔ fòfloawo kɔ̀ ɖo èzò",
-  "trad": "ramassera la paille et la jettera au feu",
+  "exemple": "la lɔ fòfloawo kɔ̀ ɖo èzò …",
+  "trad": "ramassera la paille et la jettera au feu …",
   "ref": "Luc 3:17",
   "statut": "attesté"
  },
@@ -10842,7 +10843,24 @@
   "exemple": "Mùzɔ̰̀ gàpòpǒ ɖèká.",
   "trad": "J'ai marché une heure.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "heure (durée)",
+    "exemples": [
+     {
+      "mina": "Mùzɔ̰̀ gàpòpǒ ɖèká.",
+      "trad": "J'ai marché une heure.",
+      "ref": ""
+     },
+     {
+      "mina": "E va woa gbɔ lè gàpòpo ŋua mè",
+      "trad": "elle vint vers eux à cette heure-là",
+      "ref": "Luc 2:38"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gàpòpǒ fá̰",
@@ -11163,8 +11181,8 @@
   "mot": "gba̰kpe",
   "cat": "verbe",
   "sens": "se répandre",
-  "exemple": "gba̰kpe Yudeà",
-  "trad": "se répandit en Judée",
+  "exemple": "gba̰kpe Yudeà …",
+  "trad": "se répandit en Judée …",
   "ref": "Luc 7:17",
   "statut": "confirmé"
  },
@@ -11609,7 +11627,8 @@
   "ref": "Luc 8:55",
   "statut": "confirmé",
   "verbe": "gbɔ̀",
-  "nom": "àgbè"
+  "nom": "àgbè",
+  "litt": "revenir/vie"
  },
  {
   "mot": "gbɔ̰ djɛ̰",
@@ -13022,8 +13041,8 @@
   "mot": "klɛ̰",
   "cat": "verbe",
   "sens": "briller, éclairer",
-  "exemple": "ne bèa klɛ̰ na àmè kèwo la va",
-  "trad": "pour qu'elle éclaire ceux qui viendront",
+  "exemple": "ne bèa klɛ̰ na àmè kèwo la va …",
+  "trad": "pour qu'elle éclaire ceux qui viendront …",
   "ref": "Luc 8:16",
   "statut": "attesté"
  },
@@ -13858,12 +13877,15 @@
  },
  {
   "mot": "kpà àtsɛ̀ na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "avoir autorité sur",
   "exemple": "kpà àtsɛ̀ na djɛ̰gbɔ̰za̰a",
   "trad": "a autorité sur le sabbat",
   "ref": "Luc 6:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "verbe": "kpà",
+  "nom": "àtsɛ̀",
+  "suite": "na"
  },
  {
   "mot": "kpe",
@@ -14328,7 +14350,8 @@
   "ref": "Luc 1:30",
   "statut": "attesté",
   "verbe": "kpɔ",
-  "nom": "màdje"
+  "nom": "màdje",
+  "litt": "trouver/grâce"
  },
  {
   "mot": "kpɔ sìtu",
@@ -15990,7 +16013,8 @@
   "ref": "Luc 2:20",
   "statut": "confirmé",
   "verbe": "na",
-  "nom": "gogo"
+  "nom": "gogo",
+  "litt": "donner/gloire"
  },
  {
   "mot": "na ne",
@@ -16010,7 +16034,8 @@
   "ref": "Luc 2:3",
   "statut": "attesté",
   "verbe": "na",
-  "nom": "nyikɔ"
+  "nom": "nyikɔ",
+  "litt": "donner/nom"
  },
  {
   "mot": "na vɛ̰ … nù",
@@ -16670,8 +16695,8 @@
   "mot": "nyànyra̰",
   "cat": "adjectif",
   "sens": "mauvais, laid",
-  "exemple": "e be ɖènà ènu nyànyra̰ to lè",
-  "trad": "il en fait sortir le mal",
+  "exemple": "ye be ɖènà ènu nyànyra̰ to lè",
+  "trad": "c'est de là qu'il fait sortir le mal",
   "ref": "Luc 6:45",
   "statut": "confirmé"
  },
@@ -17994,12 +18019,15 @@
  },
  {
   "mot": "sè ètonu na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "obéir à",
   "exemple": "E sènà ètonu na wo",
   "trad": "il leur obéissait",
   "ref": "Luc 2:51",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "verbe": "sè",
+  "nom": "ètonu",
+  "suite": "na"
  },
  {
   "mot": "sè gɔ̰mè",
@@ -18539,12 +18567,15 @@
  },
  {
   "mot": "sɔ àgɔ̀ na",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "fiancer à",
-  "exemple": "wo sɔ àgɔ̀ na ŋusù",
-  "trad": "on l'avait fiancée à un homme",
+  "exemple": "wo sɔ àgɔ̀ na ŋusù …",
+  "trad": "on l'avait fiancée à un homme …",
   "ref": "Luc 1:27",
-  "statut": "attesté"
+  "statut": "attesté",
+  "verbe": "sɔ",
+  "nom": "àgɔ̀",
+  "suite": "na"
  },
  {
   "mot": "sɔ ɖo ɖokoe dji",
@@ -18644,8 +18675,8 @@
     "sens": "sauf, excepté",
     "exemples": [
      {
-      "mina": "sɔ wu Petrò, Yòhanɛ̀s, Yakobò",
-      "trad": "sauf Pierre, Jean et Jacques",
+      "mina": "sɔ wu Petrò, Yòhanɛ̀s, Yakobò …",
+      "trad": "sauf Pierre, Jean et Jacques …",
       "ref": "Luc 8:51"
      }
     ]
@@ -20146,7 +20177,8 @@
   "ref": "Luc 6:48",
   "statut": "confirmé",
   "verbe": "tù",
-  "nom": "èxɔ̀"
+  "nom": "èxɔ̀",
+  "litt": "construire/maison"
  },
  {
   "mot": "tu èkà",
@@ -20611,7 +20643,24 @@
   "exemple": "Désìà víví.",
   "trad": "La sauce est douce.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être doux, sucré",
+    "exemples": [
+     {
+      "mina": "Désìà víví.",
+      "trad": "La sauce est douce.",
+      "ref": ""
+     },
+     {
+      "mina": "E la vivi na wò",
+      "trad": "cela te sera doux",
+      "ref": "Luc 1:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "vìvìti",
@@ -21286,7 +21335,8 @@
   "statut": "attesté",
   "verbe": "wɔ̀",
   "nom": "àlɔ̀",
-  "suite": "na"
+  "suite": "na",
+  "litt": "faire/main"
  },
  {
   "mot": "wɔ̀ àmè",
