@@ -296,10 +296,10 @@
   "mot": "àdɔ̀ wù",
   "cat": "expression",
   "sens": "avoir faim",
-  "exemple": "Àdɔ̀ lè wùm.",
-  "trad": "J'ai faim.",
-  "ref": "",
-  "statut": "grammaire"
+  "exemple": "àdɔ̀ wù Yesù",
+  "trad": "Jésus eut faim",
+  "ref": "Marc 11:12",
+  "statut": "confirmé"
  },
  {
   "mot": "adrɛ̰",
@@ -444,6 +444,15 @@
   "trad": "ta récompense sera très grande",
   "ref": "Genèse 15:1",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àdjɔ̀nu",
+  "cat": "nom",
+  "sens": "marchandise, objet",
+  "exemple": "be ne dro àdjɔ̀nu ɖe",
+  "trad": "de porter une marchandise",
+  "ref": "Marc 11:16",
+  "statut": "attesté"
  },
  {
   "mot": "àdjɔ̀gbè",
@@ -1591,10 +1600,10 @@
   "mot": "àmàkpa",
   "cat": "nom",
   "sens": "feuille",
-  "exemple": "Ègbemè be àmàkpawo",
-  "trad": "les plantes des champs",
-  "ref": "Genèse 3:18",
-  "statut": "attesté"
+  "exemple": "Wo sɔ figìti be àmàkpawo",
+  "trad": "ils prirent des feuilles de figuier",
+  "ref": "Genèse 3:7",
+  "statut": "confirmé"
  },
  {
   "mot": "àma-àma",
@@ -2847,16 +2856,25 @@
   "exemple": "wo sɔ woabe àwùga̰wo ɖo èsɔ-àkɛtɛvia dji",
   "trad": "ils posèrent leurs manteaux sur l'ânon",
   "ref": "Marc 11:7",
-  "statut": "confirmé"
- },
- {
-  "mot": "àwù ga̰",
-  "cat": "expression",
-  "sens": "manteau",
-  "exemple": "e ɖè yebe àwù ga̰a da̰ŋùgbe",
-  "trad": "il enleva son grand vêtement et le jeta",
-  "ref": "Marc 10:50",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "manteau",
+    "var": "àwù ga̰",
+    "exemples": [
+     {
+      "mina": "wo sɔ woabe àwùga̰wo ɖo èsɔ-àkɛtɛvia dji",
+      "trad": "ils posèrent leurs manteaux sur l'ânon",
+      "ref": "Marc 11:7"
+     },
+     {
+      "mina": "e ɖè yebe àwù ga̰a da̰ŋùgbe",
+      "trad": "il enleva son grand vêtement et le jeta",
+      "ref": "Marc 10:50"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àya",
@@ -3104,11 +3122,11 @@
  {
   "mot": "be so",
   "cat": "expression",
-  "sens": "qui vient de",
+  "sens": "venir de",
   "exemple": "djiŋùkusi be soa",
   "trad": "venait-il du ciel",
   "ref": "Marc 11:30",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "be wɔ̀",
@@ -4861,7 +4879,7 @@
   "exemple": "Kpɔ èdù kèa ɖa",
   "trad": "regarde cette ville là-bas",
   "ref": "Genèse 19:20",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖase",
@@ -6237,11 +6255,11 @@
  {
   "mot": "ɖo … ɖo … dji",
   "cat": "expression",
-  "sens": "poser sur",
+  "sens": "étendre sur, poser sur",
   "exemple": "Àmè sùgbɔ ɖo woabe àwùga̰wo ɖo èmɔa dji",
   "trad": "beaucoup de gens étendirent leurs manteaux sur le chemin",
   "ref": "Marc 11:8",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖo … ɖo … ŋuti",
@@ -7019,11 +7037,43 @@
  {
   "mot": "djè … mè",
   "cat": "expression",
-  "sens": "s'apaiser, diminuer, se calmer, tomber dans",
+  "sens": "tomber dans, se calmer, baisser",
   "exemple": "yì djè àpù mèa",
   "trad": "et va tomber dans la mer",
   "ref": "Marc 11:23",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tomber dans",
+    "exemples": [
+     {
+      "mina": "yì djè àpù mèa",
+      "trad": "et va tomber dans la mer",
+      "ref": "Marc 11:23"
+     }
+    ]
+   },
+   {
+    "sens": "se calmer",
+    "exemples": [
+     {
+      "mina": "Djè e mè !",
+      "trad": "calme-toi !",
+      "ref": "Marc 4:39"
+     }
+    ]
+   },
+   {
+    "sens": "baisser, diminuer",
+    "exemples": [
+     {
+      "mina": "Èsìa le djè e mè",
+      "trad": "l'eau baissait",
+      "ref": "Genèse 8:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè … yomè",
@@ -8234,6 +8284,15 @@
   "trad": "le garde alla à la prison",
   "ref": "Marc 6:27",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ègà ɖɔ̀lìtɔ",
+  "cat": "expression",
+  "sens": "changeur d'argent",
+  "exemple": "ègà ɖɔ̀lìtɔwo be èkplɔ̰wo",
+  "trad": "les tables des changeurs d'argent",
+  "ref": "Marc 11:15",
+  "statut": "attesté"
  },
  {
   "mot": "èga",
@@ -9676,7 +9735,7 @@
   "exemple": "ènu ɖekpekpe ènu kè mì la biɔ Mawu",
   "trad": "toute chose que vous demanderez à Dieu",
   "ref": "Marc 11:24",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ènu ɖùɖu",
@@ -9834,7 +9893,7 @@
  {
   "mot": "èŋù kè",
   "cat": "expression",
-  "sens": "le jour se lève, le jour poindre",
+  "sens": "le jour se lève",
   "exemple": "Kè èŋù kè",
   "trad": "quand le jour se leva",
   "ref": "Marc 11:20",
@@ -9973,7 +10032,7 @@
   "exemple": "èsɔ-àkɛtɛwo",
   "trad": "des ânes",
   "ref": "Genèse 12:16",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èsɔ kpovè",
@@ -11038,7 +11097,7 @@
   "exemple": "sò àti be àlɔ̀zɛ̰ fɛ̰fɛ̰wo",
   "trad": "coupèrent des jeunes branches d'arbres",
   "ref": "Marc 11:8",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "fɛ̰tu",
@@ -12652,6 +12711,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "hee",
+  "cat": "interjection",
+  "sens": "hé !",
+  "exemple": "Hee ! Nukɛ mì le wɔ̀ ò ?",
+  "trad": "hé ! que faites-vous ?",
+  "ref": "Marc 11:5",
+  "statut": "attesté"
+ },
+ {
   "mot": "hàɖé … ò",
   "cat": "expression",
   "sens": "pas encore",
@@ -13436,15 +13504,6 @@
   "trad": "ils ne la crurent pas",
   "ref": "Marc 16:11",
   "statut": "confirmé"
- },
- {
-  "mot": "xɔ̀ … vɔ̀",
-  "cat": "expression",
-  "sens": "avoir reçu",
-  "exemple": "… ɖo e dji be mì xɔ̀ ɛ̀ vɔ̀",
-  "trad": "… soyez sûrs que vous l'avez déjà reçu",
-  "ref": "Marc 11:24",
-  "statut": "attesté"
  },
  {
   "mot": "X ŋuti ye … ɖo",
@@ -14706,6 +14765,15 @@
   "trad": "maison de prière pour toutes les nations",
   "ref": "Marc 11:17",
   "statut": "confirmé"
+ },
+ {
+  "mot": "kuefa̰-pe",
+  "cat": "nom",
+  "sens": "lieu de prière",
+  "exemple": "kuefa̰-pe na dùkɔ̰wo kpata",
+  "trad": "maison de prière pour toutes les nations",
+  "ref": "Marc 11:17",
+  "statut": "attesté"
  },
  {
   "mot": "kúgbè",
@@ -16003,15 +16071,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "li … dji",
-  "cat": "expression",
-  "sens": "monter sur",
-  "exemple": "kè dji àmè ɖe mu lia kpɔ òa",
-  "trad": "sur lequel personne n'est encore monté",
-  "ref": "Marc 11:2",
-  "statut": "attesté"
- },
- {
   "mot": "lɔ̰̀",
   "cat": "verbe",
   "sens": "aimer, préférer, consentir",
@@ -16174,7 +16233,7 @@
   "exemple": "Mi mu la lɔ̰ na mì",
   "trad": "nous ne serons pas d'accord avec vous",
   "ref": "Genèse 34:15",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ma̰",
@@ -17006,9 +17065,9 @@
   "mot": "mu … hàɖe ò",
   "cat": "expression",
   "sens": "pas encore",
-  "exemple": "mu kpɔ sù hàɖe ò",
-  "trad": "n'était pas encore arrivé",
-  "ref": "Marc 11:13",
+  "exemple": "mu na èdji djà ɖo ànyigba̰ dji hàɖe ò",
+  "trad": "n'avait pas encore fait tomber la pluie sur la terre",
+  "ref": "Genèse 2:5",
   "statut": "confirmé"
  },
  {
@@ -17866,11 +17925,43 @@
  {
   "mot": "nyàwo",
   "cat": "nom",
-  "sens": "vérité, la vérité, vraie, vraiment, en vérité",
+  "sens": "vérité, vrai, vraiment",
   "exemple": "gblɔ̰ɖɛtɔ nyàwo",
   "trad": "un vrai prophète",
   "ref": "Marc 11:32",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vérité",
+    "exemples": [
+     {
+      "mina": "to nyàwo na ɛ̀",
+      "trad": "et lui dit la vérité",
+      "ref": "Marc 5:33"
+     }
+    ]
+   },
+   {
+    "sens": "vrai",
+    "exemples": [
+     {
+      "mina": "gblɔ̰ɖɛtɔ nyàwo",
+      "trad": "un vrai prophète",
+      "ref": "Marc 11:32"
+     }
+    ]
+   },
+   {
+    "sens": "vraiment",
+    "exemples": [
+     {
+      "mina": "la gbà lè mawusi kè mù la lèa nyàwo",
+      "trad": "et vous recevrez vraiment le baptême que je vais recevoir",
+      "ref": "Marc 10:39"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nya kpɔ",
@@ -18835,6 +18926,18 @@
   "statut": "confirmé"
  },
  {
+  "mot": "plè ènu",
+  "cat": "syntagme verbal",
+  "sens": "acheter, faire des achats",
+  "exemple": "wo le plè ènu, le sà ènu, le do ènu",
+  "trad": "ils achetaient, vendaient, plantaient",
+  "ref": "Luc 17:28",
+  "statut": "confirmé",
+  "verbe": "plè",
+  "nom": "ènu",
+  "litt": "acheter/chose"
+ },
+ {
   "mot": "pò",
   "cat": "verbe",
   "sens": "souffler, parler, battre, jouer, frapper",
@@ -19031,7 +19134,7 @@
  {
   "mot": "pu ànyi",
   "cat": "expression",
-  "sens": "à terre",
+  "sens": "à terre, par terre",
   "exemple": "E mù … pu ànyi",
   "trad": "il renversa par terre",
   "ref": "Marc 11:15",
@@ -19281,15 +19384,6 @@
   "trad": "portèrent de bons fruits",
   "ref": "Marc 4:8",
   "statut": "confirmé"
- },
- {
-  "mot": "sɛ̰kpɛ̰",
-  "cat": "verbe",
-  "sens": "maudire",
-  "exemple": "Kpɛ̰sɛ̰ na àmè kè la sɛ̰kpɛ̰ na wòa",
-  "trad": "malédiction à qui te maudira",
-  "ref": "Genèse 27:29",
-  "statut": "attesté"
  },
  {
   "mot": "sɛ̰kpɛ̰ na",
@@ -21579,7 +21673,7 @@
  {
   "mot": "tu èkà",
   "cat": "expression",
-  "sens": "délier la corde",
+  "sens": "détacher (litt. défaire la corde)",
   "exemple": "Mì tu èkà na ɛ̀",
   "trad": "détachez-le",
   "ref": "Marc 11:2",
@@ -23359,6 +23453,28 @@
   "statut": "confirmé"
  },
  {
+  "mot": "yebe èŋù kè gbè",
+  "cat": "expression",
+  "sens": "le lendemain",
+  "exemple": "Yebe èŋù kè gbèa, e djè èmɔ ku wo",
+  "trad": "le lendemain, il se mit en route avec eux",
+  "ref": "Actes 10:23",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le lendemain",
+    "var": "yebe ŋùkè gbè",
+    "exemples": [
+     {
+      "mina": "Yebe èŋù kè gbèa, e djè èmɔ ku wo",
+      "trad": "le lendemain, il se mit en route avec eux",
+      "ref": "Actes 10:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "ye ŋutia",
   "cat": "expression",
   "sens": "c'est pourquoi",
@@ -23893,7 +24009,7 @@
   "exemple": "… fiɔna lekè Mawu dji be mia zɔ̰ ɖoa",
   "trad": "… tu enseignes comment Dieu veut que nous vivions",
   "ref": "Marc 12:14",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "zɔ̰ ɖo … dji",
@@ -27569,7 +27685,7 @@
   "exemple": "mì la kpɔ èsɔ-àkɛtɛvi … lè èkà mè",
   "trad": "vous trouverez un petit âne attaché",
   "ref": "Luc 19:30",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "lì lihṵi",
@@ -28900,7 +29016,7 @@
   "exemple": "Wàlɛbɛ kè be le gogo àmìti-to be àbù a",
   "trad": "comme il approchait de la descente du mont des Oliviers",
   "ref": "Luc 19:37",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ànyinɔ̀pe",
@@ -29377,7 +29493,7 @@
   "exemple": "mì la kpɔ èsɔ-àkɛtɛvi …",
   "trad": "vous trouverez un petit âne …",
   "ref": "Luc 19:30",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ète",
@@ -29748,11 +29864,11 @@
  {
   "mot": "mù",
   "cat": "verbe",
-  "sens": "démolir, faire tomber",
+  "sens": "renverser, faire tomber, démolir",
   "exemple": "Mù la mù àvà nyèawo",
   "trad": "je vais démolir mes greniers",
   "ref": "Luc 12:18",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sa̰",
