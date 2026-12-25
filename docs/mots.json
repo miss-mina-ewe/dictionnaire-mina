@@ -16540,11 +16540,29 @@
  {
   "mot": "kpɔ … djèsi",
   "cat": "expression",
-  "sens": "reconnaître, constater",
+  "sens": "reconnaître, constater, remarquer",
   "exemple": "… be: Mi kpɔ ɛ̀ djèsi be Tɔhonɔ̀ lè …",
   "trad": "… nous avons bien vu que le Seigneur est …",
   "ref": "Genèse 26:28",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "reconnaître, constater, remarquer",
+    "var": "kpɔ djèsi",
+    "exemples": [
+     {
+      "mina": "… be: Mi kpɔ ɛ̀ djèsi be Tɔhonɔ̀ lè …",
+      "trad": "… nous avons bien vu que le Seigneur est …",
+      "ref": "Genèse 26:28"
+     },
+     {
+      "mina": "Ekè Yesù kpɔ djèsi be …",
+      "trad": "quand Jésus s'aperçut que …",
+      "ref": "Luc 5:22"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpɔ … dji",
@@ -16553,15 +16571,6 @@
   "exemple": "gbà kpɔ e dji",
   "trad": "et le garde aussi",
   "ref": "Genèse 2:15",
-  "statut": "confirmé"
- },
- {
-  "mot": "kpɔ djèsi",
-  "cat": "expression",
-  "sens": "remarquer, reconnaître",
-  "exemple": "Ekè Yesù kpɔ djèsi be …",
-  "trad": "quand Jésus s'aperçut que …",
-  "ref": "Luc 5:22",
   "statut": "confirmé"
  },
  {
@@ -25318,15 +25327,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "yì … gbe",
-  "cat": "expression",
-  "sens": "aller pour faire",
-  "exemple": "Ènukuwutɔ ɖe to yì ènuku wu gbe",
-  "trad": "un semeur sortit pour aller semer",
-  "ref": "Luc 8:5",
-  "statut": "confirmé"
- },
- {
   "mot": "yì to",
   "cat": "expression",
   "sens": "aller en passant par",
@@ -27634,15 +27634,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "dɔ̰ va",
-  "cat": "expression",
-  "sens": "s'avancer",
-  "exemple": "àmèdɔ̰dɔ̰ woèvèawo dɔ̰ va Yesù gbɔ",
-  "trad": "les douze apôtres s'avancèrent vers Jésus",
-  "ref": "Luc 9:12",
-  "statut": "confirmé"
- },
- {
   "mot": "àdɔ̀kù",
   "cat": "nom",
   "sens": "richesse, trésor",
@@ -27849,7 +27840,25 @@
   "exemple": "Eye wo dɔ̰va e gbɔ",
   "trad": "et ils s'avancèrent vers lui",
   "ref": "Genèse 45:4",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'avancer, s'approcher",
+    "var": "dɔ̰ va",
+    "exemples": [
+     {
+      "mina": "Eye wo dɔ̰va e gbɔ",
+      "trad": "et ils s'avancèrent vers lui",
+      "ref": "Genèse 45:4"
+     },
+     {
+      "mina": "àmèdɔ̰dɔ̰ woèvèawo dɔ̰ va Yesù gbɔ",
+      "trad": "les douze apôtres s'avancèrent vers Jésus",
+      "ref": "Luc 9:12"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ku ɖì",
@@ -30548,11 +30557,29 @@
  {
   "mot": "yì gbe",
   "cat": "expression",
-  "sens": "aller faire",
+  "sens": "aller faire, aller pour faire",
   "exemple": "Ekè èza̰ yì dodo gbea",
   "trad": "comme la nuit allait tomber",
   "ref": "Luc 9:12",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "aller faire, aller pour faire",
+    "var": "yì … gbe",
+    "exemples": [
+     {
+      "mina": "Ekè èza̰ yì dodo gbea",
+      "trad": "comme la nuit allait tomber",
+      "ref": "Luc 9:12"
+     },
+     {
+      "mina": "Ènukuwutɔ ɖe to yì ènuku wu gbe",
+      "trad": "un semeur sortit pour aller semer",
+      "ref": "Luc 8:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "yì kòdjo mè",
