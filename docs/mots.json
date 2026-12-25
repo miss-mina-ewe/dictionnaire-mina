@@ -212,6 +212,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "le … ɖo àdɔ̀mè",
+  "cat": "expression",
+  "sens": "garder rancune à, en vouloir à",
+  "exemple": "Herodia le Yòhanɛ̀s ɖo àdɔ̀mè",
+  "trad": "Hérodiade gardait de la rancune contre Jean",
+  "ref": "Marc 6:19",
+  "statut": "attesté"
+ },
+ {
   "mot": "àdɔ̀kùnɔ̀",
   "cat": "nom",
   "sens": "riche, riche : « qui a des richesses »",
@@ -1827,15 +1836,6 @@
   "exemple": "Yesù dɔ̰ gogo àmèkukusɔnua",
   "trad": "Jésus s'avança vers la civière",
   "ref": "Luc 7:14",
-  "statut": "attesté"
- },
- {
-  "mot": "àmèkpòti",
-  "cat": "nom",
-  "sens": "corps mort",
-  "exemple": "wo sɔ yebe àmèkpòtia",
-  "trad": "ils prirent son cadavre",
-  "ref": "Marc 6:29",
   "statut": "attesté"
  },
  {
@@ -4151,6 +4151,15 @@
   "nom": "àpa"
  },
  {
+  "mot": "àpadodo",
+  "cat": "nom",
+  "sens": "cri, cris",
+  "exemple": "wo tɔ àpadodo",
+  "trad": "ils se mirent à crier",
+  "ref": "Marc 6:49",
+  "statut": "confirmé"
+ },
+ {
   "mot": "do àsi na",
   "cat": "syntagme verbal",
   "sens": "confier, remettre, mettre dans la main de",
@@ -4801,19 +4810,39 @@
  {
   "mot": "ɖè",
   "cat": "verbe",
-  "sens": "enlever, retirer, extraire, prendre, épouser ; atteindre, survenir, choisir, désigner",
-  "exemple": "sɔ ɖè",
-  "trad": "pour l'épouser",
-  "ref": "Marc 6:17",
+  "sens": "enlever, retirer, extraire, prendre, épouser, atteindre, survenir, choisir, désigner",
+  "exemple": "e ɖè yebe àwù ga̰a",
+  "trad": "il enleva son grand vêtement",
+  "ref": "Marc 10:50",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "enlever, retirer, extraire, prendre, épouser ; atteindre, survenir",
+    "sens": "enlever, retirer, extraire, prendre",
     "exemples": [
      {
-      "mina": "sɔ ɖè",
-      "trad": "pour l'épouser",
-      "ref": "Marc 6:17"
+      "mina": "e ɖè yebe àwù ga̰a",
+      "trad": "il enleva son grand vêtement",
+      "ref": "Marc 10:50"
+     }
+    ]
+   },
+   {
+    "sens": "épouser",
+    "exemples": [
+     {
+      "mina": "Abràham gbà ɖè nyɔ̰nù bu",
+      "trad": "Abraham épousa encore une autre femme",
+      "ref": "Genèse 25:1"
+     }
+    ]
+   },
+   {
+    "sens": "atteindre, survenir",
+    "exemples": [
+     {
+      "mina": "ɖè ànyigba̰ kpataa",
+      "trad": "survint sur toute la terre",
+      "ref": "Genèse 7:6"
      }
     ]
    },
@@ -6522,7 +6551,7 @@
   "exemple": "tɔ èwè ɖùɖu",
   "trad": "se mit à danser",
   "ref": "Marc 6:22",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "ɖù",
   "nom": "èwè"
  },
@@ -6538,7 +6567,7 @@
  {
   "mot": "ɖù kpɔ̀tɔ̀",
   "cat": "expression",
-  "sens": "restes du repas",
+  "sens": "laisser après avoir mangé",
   "exemple": "kpɔ̰nɔ ku tɔ̀mèla̰ kèwo àmèawo ɖù kpɔ̀tɔ̀a",
   "trad": "les pains et les poissons que les gens avaient laissés",
   "ref": "Marc 6:43",
@@ -7307,7 +7336,7 @@
   "exemple": "Yebe ènu djɔ̀djì na …",
   "trad": "elle plut à …",
   "ref": "Marc 6:22",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "djɔ̀djɔ",
@@ -8348,10 +8377,10 @@
  {
   "mot": "èha",
   "cat": "nom",
-  "sens": "groupe",
-  "exemple": "lè èhasòso vòvò mè",
-  "trad": "par groupes séparés",
-  "ref": "Marc 6:39",
+  "sens": "groupe, troupeau",
+  "exemple": "Èha̰wo be èha ga̰ ɖe",
+  "trad": "un grand troupeau de porcs",
+  "ref": "Marc 5:11",
   "statut": "confirmé"
  },
  {
@@ -8546,11 +8575,20 @@
  {
   "mot": "èkà àtɔ̰",
   "cat": "numéral",
-  "sens": "200, Marc 6:37, 5 × 40 = 200",
+  "sens": "deux cents (5 × 40)",
   "exemple": "Ègbɔnɔ èkà àtɔ̰",
   "trad": "deux cents chèvres",
   "ref": "Genèse 32:15",
   "statut": "attesté"
+ },
+ {
+  "mot": "èkà èwì vɔ àtɔ̰",
+  "cat": "numéral",
+  "sens": "mille (40 × 25)",
+  "exemple": "klòsalò-ga èkà èwì vɔ àtɔ̰",
+  "trad": "mille pièces d'argent",
+  "ref": "Genèse 20:16",
+  "statut": "confirmé"
  },
  {
   "mot": "èkà àtɔ̰ tsi woèvè",
@@ -8717,7 +8755,7 @@
  {
   "mot": "èkà tsi èwo",
   "cat": "numéral",
-  "sens": "40, 50",
+  "sens": "cinquante (40 + 10)",
   "exemple": "àmè djɔ̀djɔɛ èkà tsi èwo lè èdùa mè",
   "trad": "cinquante justes sont dans la ville",
   "ref": "Genèse 18:24",
@@ -8996,10 +9034,19 @@
  {
   "mot": "èkpò",
   "cat": "nom",
-  "sens": "bâton, lèpre, canne",
+  "sens": "bâton, canne",
   "exemple": "ku àpe èkpòa",
   "trad": "avec mon bâton",
   "ref": "Genèse 32:11",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èkpò",
+  "cat": "nom",
+  "sens": "lèpre",
+  "exemple": "Èkpònɔ̀ ɖe",
+  "trad": "un lépreux",
+  "ref": "Marc 1:40",
   "statut": "confirmé"
  },
  {
@@ -10102,6 +10149,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "tɔ̀mèla̰",
+  "cat": "nom",
+  "sens": "poisson",
+  "exemple": "tɔ̀mèla̰ èvè",
+  "trad": "deux poissons",
+  "ref": "Marc 6:38",
+  "statut": "confirmé"
+ },
+ {
   "mot": "ètɔ́",
   "cat": "nom",
   "sens": "père, ancêtre",
@@ -10233,11 +10289,11 @@
  {
   "mot": "èvè",
   "cat": "numéral",
-  "sens": "deux, 80, 2",
-  "exemple": "àmè hotu èvè",
-  "trad": "4 000 personnes",
-  "ref": "Marc 6:44",
-  "statut": "attesté"
+  "sens": "deux",
+  "exemple": "tɔ̀mèla̰ èvè",
+  "trad": "deux poissons",
+  "ref": "Marc 6:38",
+  "statut": "confirmé"
  },
  {
   "mot": "èvègo",
@@ -10971,6 +11027,24 @@
   "exemple": "fifì djɛ̰",
   "trad": "tout de suite",
   "ref": "Marc 6:25",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "fifì djɛ̰",
+  "cat": "expression",
+  "sens": "tout de suite, sans tarder",
+  "exemple": "fifì djɛ̰",
+  "trad": "tout de suite",
+  "ref": "Marc 6:25",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àgbɔ̰ … djèpò na",
+  "cat": "expression",
+  "sens": "prendre courage",
+  "exemple": "Àgbɔ̰ ne djèpò na mì",
+  "trad": "courage ! prenez courage",
+  "ref": "Marc 6:50",
   "statut": "confirmé"
  },
  {
@@ -12837,8 +12911,8 @@
  },
  {
   "mot": "hṵhṵ",
-  "cat": "nom",
-  "sens": "poussière, trembler, secouer",
+  "cat": "verbe",
+  "sens": "trembler, secouer, hocher",
   "exemple": "hṵhṵna èta",
   "trad": "hochaient la tête",
   "ref": "Marc 15:29",
@@ -13907,22 +13981,31 @@
   "statut": "confirmé"
  },
  {
-  "mot": "klòsalò gà",
-  "cat": "expression",
-  "sens": "pièce d'argent",
-  "exemple": "Mì sɔ klòsalò gà ɖèka va na mù",
-  "trad": "apportez-moi une pièce d'argent",
-  "ref": "Marc 12:15",
-  "statut": "attesté"
- },
- {
   "mot": "klòsalò-ga",
   "cat": "nom",
   "sens": "pièce d'argent",
   "exemple": "… mù sɔ klòsalò-ga èkà èwì vɔ àtɔ̰ na …",
   "trad": "… je donne mille pièces d'argent à …",
   "ref": "Genèse 20:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pièce d'argent",
+    "exemples": [
+     {
+      "mina": "… mù sɔ klòsalò-ga èkà èwì vɔ àtɔ̰ na …",
+      "trad": "… je donne mille pièces d'argent à …",
+      "ref": "Genèse 20:16"
+     },
+     {
+      "mina": "Mì sɔ klòsalò gà ɖèka va na mù",
+      "trad": "apportez-moi une pièce d'argent",
+      "ref": "Marc 12:15"
+     }
+    ],
+    "var": "klòsalò gà"
+   }
+  ]
  },
  {
   "mot": "klɔ",
@@ -15877,11 +15960,20 @@
  {
   "mot": "lɔ̰",
   "cat": "verbe",
-  "sens": "accepter, vouloir, aimer, permettre, tresser",
+  "sens": "accepter, vouloir, aimer, permettre",
   "exemple": "e lɔ̰nà ɖona èto è",
   "trad": "il aimait l'écouter",
   "ref": "Marc 6:20",
   "statut": "confirmé"
+ },
+ {
+  "mot": "lɔ̰",
+  "cat": "verbe",
+  "sens": "tresser",
+  "exemple": "wo sɔ àŋùdja lɔ̰ fìɔkuku ɖe",
+  "trad": "ils tressèrent une couronne d'épines",
+  "ref": "Marc 15:17",
+  "statut": "attesté"
  },
  {
   "mot": "lɔ̀gàvi",
@@ -16025,7 +16117,7 @@
   "exemple": "fìɔdu nyèa be màma mè",
   "trad": "la moitié de mon royaume",
   "ref": "Marc 6:23",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "moitié",
@@ -16239,6 +16331,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "màxɔ̀sè",
+  "cat": "nom",
+  "sens": "manque de foi, incrédulité",
+  "exemple": "Nazarɛttɔwo be màxɔ̀sè",
+  "trad": "le manque de foi des Nazaréens",
+  "ref": "Marc 6:6",
+  "statut": "confirmé"
+ },
+ {
   "mot": "mà a",
   "cat": "expression",
   "sens": "particule interrogative indirecte, « si … »",
@@ -16443,7 +16544,7 @@
   "exemple": "èkɔ kè lè mìabe àfɔ̀ gɔ̰mèa",
   "trad": "la poussière qui est sous vos pieds",
   "ref": "Marc 6:11",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "mìawo",
@@ -16516,15 +16617,6 @@
   "trad": "Le chien est à gauche.",
   "ref": "",
   "statut": "grammaire"
- },
- {
-  "mot": "mi yì",
-  "cat": "expression",
-  "sens": "allons",
-  "exemple": "Mì va mi yì",
-  "trad": "venez, allons",
-  "ref": "Marc 6:31",
-  "statut": "attesté"
  },
  {
   "mot": "mla̰ … be nyikɔ",
@@ -16913,7 +17005,7 @@
  {
   "mot": "na èmɔ",
   "cat": "expression",
-  "sens": "donner le chemin, donner le chemin = permettre, permettre",
+  "sens": "permettre, autoriser (litt. « donner le chemin »)",
   "exemple": "be bèa na èmɔ",
   "trad": "qu'il permette",
   "ref": "Marc 6:56",
@@ -17022,7 +17114,7 @@
   "exemple": "Kpɔ̰nɔ nenè ye lè mìa si ò ?",
   "trad": "combien de pains avez-vous ?",
   "ref": "Marc 6:38",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "nènea",
@@ -19304,7 +19396,7 @@
   "exemple": "Wo sì àmì na èdɔ̀nɔ̀ sùgbɔ",
   "trad": "ils oignirent d'huile beaucoup de malades",
   "ref": "Marc 6:13",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "sì",
   "nom": "àmì",
   "suite": "na"
@@ -19426,15 +19518,6 @@
   "trad": "qu'il juge avec droiture entre nous",
   "ref": "Genèse 31:53",
   "statut": "confirmé"
- },
- {
-  "mot": "so èku",
-  "cat": "expression",
-  "sens": "de la mort",
-  "exemple": "fɔ̰ so èku",
-  "trad": "s'est réveillé de la mort",
-  "ref": "Marc 6:14",
-  "statut": "attesté"
  },
  {
   "mot": "sò ènyà",
@@ -19984,7 +20067,7 @@
   "exemple": "E sɔ ɛ̀ yì na tùgbɛ̀djɛvia",
   "trad": "il la porta à la jeune fille",
   "ref": "Marc 6:28",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "srà",
@@ -20654,7 +20737,7 @@
   "exemple": "E dji la to woa ŋuti va yì",
   "trad": "il voulait passer à côté d'eux",
   "ref": "Marc 6:48",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "to … to",
@@ -22020,9 +22103,9 @@
   "mot": "vòvò",
   "cat": "adjectif",
   "sens": "séparé, différent",
-  "exemple": "lè èhasòso vòvò mè",
-  "trad": "par groupes séparés",
-  "ref": "Marc 6:39",
+  "exemple": "èdɔ̀-lele vòvòwo",
+  "trad": "diverses maladies",
+  "ref": "Luc 7:21",
   "statut": "confirmé"
  },
  {
@@ -22993,7 +23076,7 @@
  {
   "mot": "yèbe",
   "cat": "pronom logophorique",
-  "sens": "ses, logophorique, sa, son",
+  "sens": "son, sa, ses (à celui ou celle qui parle ou pense)",
   "exemple": "le sɛ̰ŋu na yèbe nukplaviawo",
   "trad": "était difficile pour ses disciples",
   "ref": "Marc 6:48",
@@ -23168,7 +23251,7 @@
   "exemple": "ekè e kɔ ŋùmè yìdji",
   "trad": "levant les yeux vers le ciel",
   "ref": "Marc 6:41",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "yìyi",
@@ -23252,15 +23335,6 @@
   "exemple": "yì to Sidɔ̀n",
   "trad": "passa par Sidon",
   "ref": "Marc 7:31",
-  "statut": "attesté"
- },
- {
-  "mot": "yì vɔ̀",
-  "cat": "expression",
-  "sens": "est passée",
-  "exemple": "Gàmèa yì vɔ̀",
-  "trad": "l'heure est passée",
-  "ref": "Marc 6:35",
   "statut": "attesté"
  },
  {
@@ -29270,7 +29344,7 @@
   "exemple": "mù wɔ̀ ŋùda̰nu kèwo djɔ̀ lè mìa dòmè …",
   "trad": "les miracles que j'ai faits parmi vous …",
   "ref": "Luc 10:13",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ŋùkèkè",
