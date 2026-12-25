@@ -1059,7 +1059,7 @@
   "exemple": "peplelu èvè àlo àhɔ̰nevi èvè",
   "trad": "deux tourterelles ou deux jeunes pigeons",
   "ref": "Luc 2:24",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àhùa",
@@ -4397,6 +4397,33 @@
   "nom": "àpa"
  },
  {
+  "mot": "dokpò",
+  "cat": "verbe",
+  "sens": "manquer de, cesser de",
+  "exemple": "Ɖèkadjɛvia mu dokpò ènu kè wo gblɔ̰a wɔ̀wɔ ò",
+  "trad": "le jeune homme ne tarda pas à faire ce qu'ils avaient dit",
+  "ref": "Genèse 34:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "manquer de, cesser de",
+    "var": "do kpò",
+    "exemples": [
+     {
+      "mina": "Ɖèkadjɛvia mu dokpò ènu kè wo gblɔ̰a wɔ̀wɔ ò",
+      "trad": "le jeune homme ne tarda pas à faire ce qu'ils avaient dit",
+      "ref": "Genèse 34:19"
+     },
+     {
+      "mina": "Mu dona kpò mawuxɔa mè nɔ̀nɔ ò",
+      "trad": "elle ne manquait pas d'être au temple",
+      "ref": "Luc 2:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "àpadodo",
   "cat": "nom",
   "sens": "cri, cris",
@@ -6539,7 +6566,7 @@
   "exemple": "Nyɔ̰nùa ɖo e ŋuti na èda̰ be",
   "trad": "la femme répondit au serpent",
   "ref": "Genèse 3:2",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖo … ta",
@@ -7184,7 +7211,25 @@
   "statut": "confirmé",
   "verbe": "djè",
   "nom": "ŋùmè",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "plaire à, trouver grâce auprès de",
+    "var": "djè … ŋùmè",
+    "exemples": [
+     {
+      "mina": "djè ŋùmè na Tɔhonɔ̀",
+      "trad": "plurent au Seigneur",
+      "ref": "Genèse 4:4"
+     },
+     {
+      "mina": "Ne mù teŋu djè mìabe ŋùmèa",
+      "trad": "si je peux vous plaire",
+      "ref": "Genèse 50:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè yo … mè",
@@ -7360,6 +7405,15 @@
   "exemple": "ɖo yebe djìdji ŋuti",
   "trad": "à cause de sa naissance",
   "ref": "Luc 1:14",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "djidji",
+  "cat": "nom",
+  "sens": "le fait de chercher, recherche",
+  "exemple": "va tɔ ɛ̀ djidji",
+  "trad": "se mettre à le chercher",
+  "ref": "Luc 2:44",
   "statut": "confirmé"
  },
  {
@@ -7583,6 +7637,15 @@
   "trad": "Joseph aussi quitta Nazareth",
   "ref": "Luc 2:4",
   "statut": "confirmé"
+ },
+ {
+  "mot": "djo … na",
+  "cat": "expression",
+  "sens": "offrir à, céder à",
+  "exemple": "ne woa djo è na Tɔhonɔ̀",
+  "trad": "pour l'offrir au Seigneur",
+  "ref": "Luc 2:22",
+  "statut": "attesté"
  },
  {
   "mot": "djo yì",
@@ -8291,7 +8354,7 @@
   "exemple": "ɖo èdjro nyuɛ̰",
   "trad": "aie la bonté",
   "ref": "Genèse 20:13",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èfá̰",
@@ -13063,6 +13126,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "hɛ̰ … va na",
+  "cat": "expression",
+  "sens": "apporter à",
+  "exemple": "eye be hɛ̰ ègàa va na àmèdɔ̰dɔ̰awo",
+  "trad": "et apporta l'argent aux apôtres",
+  "ref": "Actes 4:37",
+  "statut": "confirmé"
+ },
+ {
   "mot": "hɛ̰nu",
   "cat": "nom",
   "sens": "clan",
@@ -13441,15 +13513,6 @@
   "trad": "Ne te donne pas la peine de parler.",
   "ref": "",
   "statut": "grammaire"
- },
- {
-  "mot": "xasa … ɖo … ŋuti",
-  "cat": "expression",
-  "sens": "enrouler autour de, envelopper",
-  "exemple": "E xasa àvɔ ɖo e ŋuti",
-  "trad": "elle l'enveloppa d'un tissu",
-  "ref": "Luc 2:7",
-  "statut": "confirmé"
  },
  {
   "mot": "xè",
@@ -16330,6 +16393,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "le … ɖo èta mè",
+  "cat": "expression",
+  "sens": "retenir, garder en tête",
+  "exemple": "Mì le ènyà kèa ɖo èta mè nyuɛ̰ ɖe",
+  "trad": "gardez bien cette parole en tête",
+  "ref": "Luc 9:44",
+  "statut": "confirmé"
+ },
+ {
   "mot": "lè … dji",
   "cat": "expression",
   "sens": "de sur",
@@ -17650,6 +17722,24 @@
   "statut": "confirmé"
  },
  {
+  "mot": "na … nya",
+  "cat": "expression",
+  "sens": "faire savoir à",
+  "exemple": "Yakɔb na Raxɛ̀l nya be …",
+  "trad": "Jacob fit savoir à Rachel que …",
+  "ref": "Genèse 29:12",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "na … djèsi",
+  "cat": "expression",
+  "sens": "faire connaître à",
+  "exemple": "Èwò ye na mù djèsi àgbè-mɔwo",
+  "trad": "c'est toi qui m'as fait connaître les chemins de la vie",
+  "ref": "Actes 2:28",
+  "statut": "confirmé"
+ },
+ {
   "mot": "na … djɔ̀",
   "cat": "expression",
   "sens": "faire naître, faire apparaître",
@@ -17715,14 +17805,36 @@
  {
   "mot": "na nyikɔ",
   "cat": "syntagme verbal",
-  "sens": "donner son nom, se faire inscrire",
+  "sens": "donner son nom, se faire inscrire, donner un nom à",
   "exemple": "Àmè sia àmè le yì na nyikɔ",
   "trad": "chacun allait donner son nom",
   "ref": "Luc 2:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "na",
   "nom": "nyikɔ",
-  "litt": "donner/nom"
+  "litt": "donner/nom",
+  "acceptions": [
+   {
+    "sens": "donner son nom, se faire inscrire",
+    "exemples": [
+     {
+      "mina": "Àmè sia àmè le yì na nyikɔ",
+      "trad": "chacun allait donner son nom",
+      "ref": "Luc 2:3"
+     }
+    ]
+   },
+   {
+    "sens": "donner un nom à",
+    "exemples": [
+     {
+      "mina": "ekè be na nyikɔ be Petrò a",
+      "trad": "à qui il donna le nom de Pierre",
+      "ref": "Luc 6:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "na vɛ̰ … nù",
@@ -19733,8 +19845,8 @@
  },
  {
   "mot": "savɔ",
-  "cat": "verbe ?",
-  "sens": "offrir en sacrifice, sacrifice",
+  "cat": "verbe",
+  "sens": "offrir en sacrifice, faire un sacrifice",
   "exemple": "yì savɔ na Mawu",
   "trad": "et alla les offrir en sacrifice à Dieu",
   "ref": "Genèse 4:3",
@@ -21854,7 +21966,25 @@
   "exemple": "àlɛ̰kplɔ̀tɔawo trɔdjo",
   "trad": "les bergers repartirent",
   "ref": "Luc 2:20",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "repartir",
+    "var": "trɔ djo",
+    "exemples": [
+     {
+      "mina": "àlɛ̰kplɔ̀tɔawo trɔdjo",
+      "trad": "les bergers repartirent",
+      "ref": "Luc 2:20"
+     },
+     {
+      "mina": "Yesù ɖo ètɔ̀djihṵa mè, trɔ djo",
+      "trad": "Jésus monta dans la barque et repartit",
+      "ref": "Luc 8:37"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "trɔva",
@@ -24374,6 +24504,15 @@
   "trad": "car c'est là que Dieu lui était apparu",
   "ref": "Genèse 35:7",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ze do",
+  "cat": "expression",
+  "sens": "apparaître à",
+  "exemple": "Mawu be àtikplɔtɔ ɖe ze do wo",
+  "trad": "un ange de Dieu leur apparut",
+  "ref": "Luc 2:9",
+  "statut": "attesté"
  },
  {
   "mot": "zè ètɔ̰",
@@ -27208,15 +27347,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "djè … ŋùmè",
-  "cat": "expression",
-  "sens": "plaire à, trouver grâce devant",
-  "exemple": "Ne mù teŋu djè mìabe ŋùmèa",
-  "trad": "si je peux vous plaire",
-  "ref": "Genèse 50:4",
-  "statut": "attesté"
- },
- {
   "mot": "tso",
   "cat": "conjonction",
   "sens": "et pourtant",
@@ -29379,7 +29509,7 @@
  {
   "mot": "àfɔ̀klɛ̰",
   "cat": "nom",
-  "sens": "cause de chute",
+  "sens": "cause de chute, obstacle",
   "exemple": "bèa nyi àfɔ̀klɛ̰ na ɖèvi kèawo dòmètɔ ɖèka",
   "trad": "être une cause de chute pour un de ces enfants",
   "ref": "Luc 17:2",
@@ -30562,6 +30692,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kplɔ̀ … ɖo àsi",
+  "cat": "expression",
+  "sens": "emmener avec soi",
+  "exemple": "E kplɔ̀ nɔ̀viawo ɖo àsi",
+  "trad": "il prit ses frères avec lui",
+  "ref": "Genèse 31:23",
+  "statut": "confirmé"
+ },
+ {
   "mot": "ka̰ka̰",
   "cat": "nom",
   "sens": "morceau",
@@ -31188,7 +31327,25 @@
   "exemple": "sɔ àvɔ xasa ɖo yebe àmèti kukua ŋuti",
   "trad": "enveloppèrent son cadavre d'un tissu",
   "ref": "Actes 5:6",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "enrouler, envelopper",
+    "var": "xasa … ɖo … ŋuti",
+    "exemples": [
+     {
+      "mina": "sɔ àvɔ xasa ɖo yebe àmèti kukua ŋuti",
+      "trad": "enveloppèrent son cadavre d'un tissu",
+      "ref": "Actes 5:6"
+     },
+     {
+      "mina": "E xasa àvɔ ɖo e ŋuti",
+      "trad": "elle l'enveloppa d'un tissu",
+      "ref": "Luc 2:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "xà",
