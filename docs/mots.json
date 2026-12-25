@@ -4362,7 +4362,25 @@
   "exemple": "… àmèa mu do àɖìka lè yebe èdjì mè …",
   "trad": "… cette personne ne doute pas dans son cœur …",
   "ref": "Marc 11:23",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "douter",
+    "var": "do àɖìkà",
+    "exemples": [
+     {
+      "mina": "… àmèa mu do àɖìka lè yebe èdjì mè …",
+      "trad": "… cette personne ne doute pas dans son cœur …",
+      "ref": "Marc 11:23"
+     },
+     {
+      "mina": "Nukɛ ŋuti ye mì le do àɖìkà ɖo ò?",
+      "trad": "pourquoi doutez-vous ?",
+      "ref": "Luc 24:38"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do àkpe na",
@@ -5612,7 +5630,25 @@
   "ref": "Genèse 29:26",
   "statut": "confirmé",
   "verbe": "ɖè",
-  "nom": "èmɔ̰"
+  "nom": "èmɔ̰",
+  "acceptions": [
+   {
+    "sens": "ouvrir le chemin, permettre, laisser un passage, un intervalle",
+    "var": "ɖè èmɔ",
+    "exemples": [
+     {
+      "mina": "Miabe kɔ̀dowo mu ɖè èmɔ̰ be …",
+      "trad": "nos coutumes ne permettent pas que …",
+      "ref": "Genèse 29:26"
+     },
+     {
+      "mina": "wo ɖè èmɔ to èkpe kè …",
+      "trad": "ils ouvrirent un passage entre les pierres …",
+      "ref": "Luc 5:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖè ènyà na",
@@ -6630,6 +6666,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ɖo ŋùmè na",
+  "cat": "expression",
+  "sens": "placer devant",
+  "exemple": "ne yèwoa sɔ àmèa ɖo ŋùmè na ɛ̀",
+  "trad": "pour le placer devant lui",
+  "ref": "Luc 5:18",
+  "statut": "attesté"
+ },
+ {
   "mot": "ɖo … nu",
   "cat": "expression",
   "sens": "en échange de, selon",
@@ -6754,15 +6799,6 @@
   "trad": "il a changé mon salaire dix fois",
   "ref": "Genèse 31:7",
   "statut": "confirmé"
- },
- {
-  "mot": "ɖɔ̀lìdɛ̰",
-  "cat": "verbe",
-  "sens": "changer de conduite",
-  "exemple": "ne woa ɖɔ̀lìdɛ̰",
-  "trad": "pour qu'ils changent de conduite",
-  "ref": "Luc 5:32",
-  "statut": "attesté"
  },
  {
   "mot": "ɖɔpò",
@@ -7781,6 +7817,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "djo lè … ŋuti",
+  "cat": "expression",
+  "sens": "s'écarter de",
+  "exemple": "Eŋua̰ kla̰ djo lè ŋuti nyè",
+  "trad": "sépare-toi donc de moi",
+  "ref": "Genèse 13:9",
+  "statut": "confirmé"
+ },
+ {
   "mot": "djo … na",
   "cat": "expression",
   "sens": "offrir à, céder à",
@@ -8391,7 +8436,8 @@
       "trad": "jeûnent souvent",
       "ref": "Luc 5:33"
      }
-    ]
+    ],
+    "var": "edji-edji"
    }
   ]
  },
@@ -10699,15 +10745,6 @@
   "trad": "vous, génération sans foi",
   "ref": "Marc 9:19",
   "statut": "attesté"
- },
- {
-  "mot": "edji-edji",
-  "cat": "adverbe",
-  "sens": "souvent",
-  "exemple": "Yòhanɛ̀s be nukplaviwo blana ènu edji-edji",
-  "trad": "les disciples de Jean jeûnent souvent",
-  "ref": "Luc 5:33",
-  "statut": "confirmé"
  },
  {
   "mot": "ètómè",
@@ -14652,6 +14689,33 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ekɛ",
+  "cat": "pronom interrogatif",
+  "sens": "lequel, laquelle",
+  "exemple": "ekɛ ye sɔ̀gbè lè Mawu be ŋùmè …",
+  "trad": "lequel est juste aux yeux de Dieu …",
+  "ref": "Actes 4:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lequel, laquelle",
+    "var": "e kɛ",
+    "exemples": [
+     {
+      "mina": "ekɛ ye sɔ̀gbè lè Mawu be ŋùmè …",
+      "trad": "lequel est juste aux yeux de Dieu …",
+      "ref": "Actes 4:19"
+     },
+     {
+      "mina": "e kɛ be gbɔ̰gblɔ̰ ye lè bɔ̀bɔɛ ɖe wu ò?",
+      "trad": "lequel est le plus facile à dire ?",
+      "ref": "Luc 5:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "kɛ̰klɛ̰",
   "cat": "nom",
   "sens": "lumière, clarté",
@@ -15183,6 +15247,15 @@
   "trad": "qui est tombée par terre",
   "ref": "Marc 7:28",
   "statut": "confirmé"
+ },
+ {
+  "mot": "kɔ̀ŋùgbe",
+  "cat": "verbe",
+  "sens": "se répandre au-dehors",
+  "exemple": "vɛ̰a ŋutɔ la kɔ̀ŋùgbe",
+  "trad": "le vin lui-même se répandra",
+  "ref": "Luc 5:37",
+  "statut": "attesté"
  },
  {
   "mot": "kɔ̀ ɖo … dji",
@@ -16200,6 +16273,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kpɔ djèsi",
+  "cat": "expression",
+  "sens": "remarquer, reconnaître",
+  "exemple": "Ekè Yesù kpɔ djèsi be …",
+  "trad": "quand Jésus s'aperçut que …",
+  "ref": "Luc 5:22",
+  "statut": "confirmé"
+ },
+ {
   "mot": "kpɔ tèpe",
   "cat": "expression",
   "sens": "être témoin (litt. voir sur place)",
@@ -16270,6 +16352,15 @@
   "trad": "la terre était informe",
   "ref": "Genèse 1:2",
   "statut": "confirmé"
+ },
+ {
+  "mot": "lè sɛ̰sɛ̰ ɖe",
+  "cat": "expression",
+  "sens": "être en bonne santé, être fort",
+  "exemple": "àmè kèwo lè sɛ̰sɛ̰ ɖe",
+  "trad": "ceux qui sont en bonne santé",
+  "ref": "Marc 2:17",
+  "statut": "attesté"
  },
  {
   "mot": "lè",
@@ -16719,6 +16810,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "lia … ta",
+  "cat": "expression",
+  "sens": "monter sur",
+  "exemple": "ekèa na be wo lia èxɔ̀a ta",
+  "trad": "alors ils montèrent sur le toit de la maison",
+  "ref": "Luc 5:19",
+  "statut": "confirmé"
+ },
+ {
   "mot": "lia … dji",
   "cat": "expression",
   "sens": "monter sur",
@@ -17039,6 +17139,15 @@
   "trad": "qui était plein de la grâce de Dieu",
   "ref": "Actes 6:8",
   "statut": "confirmé"
+ },
+ {
+  "mot": "màdjɔ̀ gbèɖe",
+  "cat": "expression",
+  "sens": "qui n'arrive jamais, extraordinaire",
+  "exemple": "Mi kpɔ ènu màdjɔ̀ gbèɖe egbè",
+  "trad": "nous avons vu aujourd'hui une chose jamais vue",
+  "ref": "Luc 5:26",
+  "statut": "attesté"
  },
  {
   "mot": "màkɔ̀màkɔ",
@@ -17954,6 +18063,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "na … kɔ̀",
+  "cat": "expression",
+  "sens": "rendre pur",
+  "exemple": "wò la teŋu na ŋuti nyè la kɔ̀",
+  "trad": "tu peux rendre mon corps pur",
+  "ref": "Luc 5:12",
+  "statut": "attesté"
+ },
+ {
   "mot": "na … nya",
   "cat": "expression",
   "sens": "faire savoir à",
@@ -18120,6 +18238,15 @@
   "exemple": "ne va e mè",
   "trad": "qu'elle soit",
   "ref": "Genèse 1:3",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ne mu nyi … ò",
+  "cat": "expression",
+  "sens": "sauf, sinon",
+  "exemple": "ne mu nyi Mawu ɖèɖe kpò ò?",
+  "trad": "sinon Dieu seul ?",
+  "ref": "Luc 5:21",
   "statut": "confirmé"
  },
  {
@@ -18415,6 +18542,15 @@
   "verbe": "nɔ̀",
   "nom": "ànyi",
   "litt": "rester/sol"
+ },
+ {
+  "mot": "nɔ̀ èkplɔ̰ ŋuti",
+  "cat": "expression",
+  "sens": "être à table",
+  "exemple": "la na wo la nɔ̀ èkplɔ̰ ŋuti",
+  "trad": "les fera asseoir à table",
+  "ref": "Luc 12:37",
+  "statut": "confirmé"
  },
  {
   "mot": "nɔ̀ èdu ku",
@@ -19589,6 +19725,15 @@
   "exemple": "yebe ŋuti",
   "trad": "son corps",
   "ref": "Marc 1:42",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "… ŋuti … ɖo",
+  "cat": "expression",
+  "sens": "à cause de, pour",
+  "exemple": "vɔ̀ èvuɛ̰wɔ̀tɔwo ŋuti mù va ɖo",
+  "trad": "c'est pour les pécheurs que je suis venu",
+  "ref": "Luc 5:32",
   "statut": "confirmé"
  },
  {
@@ -21084,6 +21229,15 @@
   ]
  },
  {
+  "mot": "sɔ … djo lè … gbɔ",
+  "cat": "expression",
+  "sens": "enlever à",
+  "exemple": "kè wo la sɔ nyɔ̰nùkpetɔa djo lè woa gbɔ",
+  "trad": "où on leur enlèvera le marié",
+  "ref": "Luc 5:35",
+  "statut": "attesté"
+ },
+ {
   "mot": "sɔ … fiɔ",
   "cat": "expression",
   "sens": "montrer",
@@ -22326,6 +22480,15 @@
   ]
  },
  {
+  "mot": "trɛ̰",
+  "cat": "verbe",
+  "sens": "déchirer",
+  "exemple": "Bɛnyamìn nyi gbète trɛ̰ ènu",
+  "trad": "Benjamin est un loup qui déchire sa proie",
+  "ref": "Genèse 49:27",
+  "statut": "confirmé"
+ },
+ {
   "mot": "trɔ lè … yomè",
   "cat": "expression",
   "sens": "se détourner de",
@@ -23439,6 +23602,15 @@
   "trad": "qu'elle finisse",
   "ref": "Marc 1:41",
   "statut": "confirmé"
+ },
+ {
+  "mot": "vɔ̀ lè … ŋuti",
+  "cat": "expression",
+  "sens": "quitter (en parlant d'une maladie)",
+  "exemple": "èdɔ̀a vɔ̀ lè e ŋuti",
+  "trad": "la maladie le quitta",
+  "ref": "Luc 5:13",
+  "statut": "attesté"
  },
  {
   "mot": "vɔ̰",
@@ -31001,7 +31173,25 @@
   "ref": "Luc 10:13",
   "statut": "confirmé",
   "verbe": "ɖɔ̀lì",
-  "nom": "èdɛ̰"
+  "nom": "èdɛ̰",
+  "acceptions": [
+   {
+    "sens": "se convertir, changer de conduite",
+    "var": "ɖɔ̀lìdɛ̰",
+    "exemples": [
+     {
+      "mina": "la sɔ fiɔ be yèwo ɖɔ̀lì èdɛ̰",
+      "trad": "pour montrer qu'ils changeaient de conduite",
+      "ref": "Luc 10:13"
+     },
+     {
+      "mina": "ne woa ɖɔ̀lìdɛ̰",
+      "trad": "pour qu'ils changent de conduite",
+      "ref": "Luc 5:32"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gbà kpɔ",

@@ -47,4 +47,4 @@ La Bible Gɛ̃gbe ne met aucun accent sur les voyelles nasales : une nasale sans
 
 Alignements versés : Marc 1-16, Genèse 1-50, Luc 1-24, Actes 1-10 et passages isolés. Prochaine mise à jour : à partir d'Actes 11.
 
-Chapitres vérifiés (fiches du dictionnaire relues une à une contre l'alignement) : Marc 1-16 (évangile complet), Luc 1-4. Prochain : Luc 5.
+Chapitres vérifiés (fiches du dictionnaire relues une à une contre l'alignement) : Marc 1-16 (évangile complet), Luc 1-5. Prochain : Luc 6.
