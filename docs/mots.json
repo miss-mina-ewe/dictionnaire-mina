@@ -223,7 +223,7 @@
  {
   "mot": "àdɔ̀kùnɔ̀",
   "cat": "nom",
-  "sens": "riche, riche : « qui a des richesses »",
+  "sens": "riche (litt. qui a des richesses)",
   "exemple": "la sɛ̰ŋu na àdɔ̀kùnɔ̀wo",
   "trad": "sera difficile pour les riches",
   "ref": "Marc 10:23",
@@ -416,7 +416,7 @@
   "exemple": "ɖù àdjè ɖase so Yesù ŋuti",
   "trad": "portèrent de faux témoignages contre Jésus",
   "ref": "Marc 14:56",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àdjè-gblɔ̰ɖɛtɔ",
@@ -1523,11 +1523,33 @@
  {
   "mot": "àlɔ̀ mè",
   "cat": "expression",
-  "sens": "dans les bras",
+  "sens": "dans les bras, dans la main",
   "exemple": "e xɔ̀ ɖèviawo ɖo àlɔ̀ mè",
   "trad": "il reçut les enfants dans ses bras",
   "ref": "Marc 10:16",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dans les bras",
+    "exemples": [
+     {
+      "mina": "e xɔ̀ ɖèviawo ɖo àlɔ̀ mè",
+      "trad": "il reçut les enfants dans ses bras",
+      "ref": "Marc 10:16"
+     }
+    ]
+   },
+   {
+    "sens": "dans la main",
+    "exemples": [
+     {
+      "mina": "sɔ sìka-ga ɖèka ɖo àlɔ̀ mè na …",
+      "trad": "mit une pièce d'or dans la main de …",
+      "ref": "Luc 19:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àlùbatrò",
@@ -2834,7 +2856,7 @@
   "exemple": "e ɖè yebe àwù ga̰a da̰ŋùgbe",
   "trad": "il enleva son grand vêtement et le jeta",
   "ref": "Marc 10:50",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àya",
@@ -3098,15 +3120,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "bi",
-  "cat": "verbe",
-  "sens": "brûler, cuire",
-  "exemple": "e bidjì do yebe nukplaviawo",
-  "trad": "il s'indigna contre ses disciples",
-  "ref": "Marc 10:14",
-  "statut": "attesté"
- },
- {
   "mot": "bìa",
   "cat": "verbe",
   "sens": "être rouge",
@@ -3149,7 +3162,7 @@
   "exemple": "wo bidjì do wo",
   "trad": "ils s'indignèrent contre eux",
   "ref": "Marc 10:41",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "biɔ",
@@ -4830,7 +4843,7 @@
   "exemple": "e le ŋùkuvi ɖo e ŋuti dṵu",
   "trad": "elle le fixa du regard",
   "ref": "Marc 14:67",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖà",
@@ -5473,7 +5486,7 @@
   "exemple": "la ɖè è do àsi na àgbàlèwo",
   "trad": "et le livreront aux païens",
   "ref": "Marc 10:33",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖè … ɖovò",
@@ -6045,6 +6058,15 @@
   "exemple": "Mù ɖo la trɔ va",
   "trad": "je dois revenir",
   "ref": "Genèse 18:10",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖota",
+  "cat": "verbe",
+  "sens": "se tourner vers, se diriger vers",
+  "exemple": "ɖo e ɖota Yèruzàlɛm",
+  "trad": "car il se dirigeait vers Jérusalem",
+  "ref": "Luc 9:53",
   "statut": "confirmé"
  },
  {
@@ -8031,7 +8053,7 @@
   "exemple": "so woabe mà xɔ̀sè ku èdjì tìtri ŋuti",
   "trad": "à cause de leur manque de foi et de la dureté de leur cœur",
   "ref": "Marc 16:14",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èdjro",
@@ -8751,7 +8773,7 @@
   "exemple": "Abràham xɔ̀ èpè èkà èvè takpo",
   "trad": "Abraham avait cent ans",
   "ref": "Genèse 21:5",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èkà èvè tsi àdɛ̰",
@@ -9340,7 +9362,7 @@
   "exemple": "… la gbà ɖè zɔ̰do yì ɖùsimè àlo èmìɔ̰mè",
   "trad": "… je prendrai la route à droite ou à gauche",
   "ref": "Genèse 24:49",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èmɔ́",
@@ -11955,7 +11977,25 @@
   "exemple": "So gɔ̰mèdjèdje a",
   "trad": "dès le commencement",
   "ref": "Genèse 1:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "commencement",
+    "var": "gɔ̰mè djèdje",
+    "exemples": [
+     {
+      "mina": "So gɔ̰mèdjèdje a",
+      "trad": "dès le commencement",
+      "ref": "Genèse 1:1"
+     },
+     {
+      "mina": "vɔ̀a, ekèawo ye la nyi vevesèsewo be gɔ̰mè djèdje",
+      "trad": "mais ce ne sera que le commencement des souffrances",
+      "ref": "Marc 13:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gɔ̰mèdjèdje be",
@@ -11964,15 +12004,6 @@
   "exemple": "gɔ̰mèdjèdje be àpù gbàdjàa",
   "trad": "la vaste mer des origines",
   "ref": "Genèse 1:2",
-  "statut": "attesté"
- },
- {
-  "mot": "gɔ̰mè djèdje",
-  "cat": "expression",
-  "sens": "commencement",
-  "exemple": "vɔ̀a, ekèawo ye la nyi vevesèsewo be gɔ̰mè djèdje",
-  "trad": "mais ce ne sera que le commencement des souffrances",
-  "ref": "Marc 13:8",
   "statut": "attesté"
  },
  {
@@ -12153,6 +12184,15 @@
   "trad": "mais Jésus refusa",
   "ref": "Marc 5:19",
   "statut": "confirmé"
+ },
+ {
+  "mot": "gbegbe xoma",
+  "cat": "expression",
+  "sens": "acte de divorce",
+  "exemple": "woa na ɛ̀ gbegbe xoma",
+  "trad": "qu'on lui donne un acte de divorce",
+  "ref": "Marc 10:4",
+  "statut": "attesté"
  },
  {
   "mot": "gbèdódóɖá",
@@ -13088,7 +13128,7 @@
   "exemple": "mì mu gbà xe èmɔ na wo ò",
   "trad": "ne leur barrez pas le chemin",
   "ref": "Marc 10:14",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "xixe",
@@ -14785,7 +14825,7 @@
   "exemple": "za̰na woabe àtsɛ̀a ku ŋusɛ̰",
   "trad": "utilisent leur autorité avec force",
   "ref": "Marc 10:42",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ku ŋuzḭzḭ na",
@@ -16936,6 +16976,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "mu nyi … ye … ò",
+  "cat": "expression",
+  "sens": "ce n'est pas … qui",
+  "exemple": "mu nyi mìawo ye sɔ mù ɖoɖa fikèa ò",
+  "trad": "ce n'est pas vous qui m'avez envoyé ici",
+  "ref": "Genèse 45:8",
+  "statut": "confirmé"
+ },
+ {
   "mot": "mu … ɖekpekpe … ò",
   "cat": "expression",
   "sens": "aucun",
@@ -17424,7 +17473,7 @@
  {
   "mot": "nɔ̀vi ŋusù",
   "cat": "expression",
-  "sens": "frère : « enfant de la mère, mâle »",
+  "sens": "frère (litt. enfant de la mère, mâle)",
   "exemple": "àlo nɔ̀via ŋusùwo ɖɛ",
   "trad": "ou ses frères",
   "ref": "Marc 10:29",
@@ -18303,10 +18352,10 @@
  {
   "mot": "ŋùda̰",
   "cat": "nom",
-  "sens": "étonnement ; ŋùda̰tɔ̀ : ô surprise",
-  "exemple": "Eye kè èŋù kèa, ŋùda̰tɔ̀ a, Leà ye",
-  "trad": "et quand le jour se leva",
-  "ref": "Genèse 29:25",
+  "sens": "étonnement",
+  "exemple": "e gbà wɔ̀ ŋùda̰ do wo",
+  "trad": "ils furent encore plus étonnés",
+  "ref": "Marc 10:26",
   "statut": "confirmé"
  },
  {
@@ -20099,8 +20148,8 @@
   "mot": "sɔ … sɔ",
   "cat": "expression",
   "sens": "prendre … pour",
-  "exemple": "eye bèa sɔ yebe àgbè",
-  "trad": "et pour donner sa vie",
+  "exemple": "eye bèa sɔ yebe àgbè sɔ hlùɛ̰ àmè sùgbɔ ga̰",
+  "trad": "et donner sa vie pour sauver beaucoup de gens",
   "ref": "Marc 10:45",
   "statut": "attesté"
  },
@@ -20358,7 +20407,7 @@
   "exemple": "mù gbà tafu àmè ò",
   "trad": "ne trompe personne",
   "ref": "Marc 10:19",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "tromper, escroquer",
@@ -21147,7 +21196,8 @@
       "trad": "et se lèvera aussitôt après",
       "ref": "Marc 9:39"
      }
-    ]
+    ],
+    "var": "troloa"
    },
    {
     "sens": "soudain",
@@ -21160,15 +21210,6 @@
     ]
    }
   ]
- },
- {
-  "mot": "troloa",
-  "cat": "adverbe",
-  "sens": "aussitôt",
-  "exemple": "Kè … troloa …",
-  "trad": "dès que …",
-  "ref": "Marc 1:30",
-  "statut": "confirmé"
  },
  {
   "mot": "trɔ̌",
@@ -21442,24 +21483,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "tusì",
-  "cat": "verbe",
-  "sens": "bénir",
-  "exemple": "tusì na wo",
-  "trad": "les bénit",
-  "ref": "Marc 10:16",
-  "statut": "attesté"
- },
- {
-  "mot": "tusì na",
-  "cat": "expression",
-  "sens": "bénir",
-  "exemple": "Mawu tusì na àmè kè gba̰nà",
-  "trad": "que Dieu bénisse celui qui vient",
-  "ref": "Marc 11:9",
-  "statut": "confirmé"
- },
- {
   "mot": "tùtà",
   "cat": "verbe",
   "sens": "se diriger vers",
@@ -21590,7 +21613,25 @@
   "exemple": "Mawu tu sì na wo",
   "trad": "Dieu les bénit",
   "ref": "Genèse 1:22",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bénir",
+    "var": "tusì na",
+    "exemples": [
+     {
+      "mina": "Mawu tu sì na wo",
+      "trad": "Dieu les bénit",
+      "ref": "Genèse 1:22"
+     },
+     {
+      "mina": "Mawu tusì na àmè kè gba̰nà",
+      "trad": "que Dieu bénisse celui qui vient",
+      "ref": "Marc 11:9"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tu tatsi",
@@ -21608,15 +21649,6 @@
   "exemple": "sɔ tu èyɔ̀doa nu",
   "trad": "pour fermer l'entrée du tombeau",
   "ref": "Marc 15:46",
-  "statut": "attesté"
- },
- {
-  "mot": "tsa",
-  "cat": "verbe",
-  "sens": "lier, unir",
-  "exemple": "ènu kè Mawu tsaa",
-  "trad": "ce que Dieu a uni",
-  "ref": "Marc 10:9",
   "statut": "attesté"
  },
  {
@@ -22761,15 +22793,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "wɔ̀nà",
-  "cat": "verbe",
-  "sens": "faire habituellement",
-  "exemple": "eye be wɔ̀nà ɛ̀a nène",
-  "trad": "et comme il le faisait toujours",
-  "ref": "Marc 10:1",
-  "statut": "attesté"
- },
- {
   "mot": "wɔ̀nu",
   "cat": "nom",
   "sens": "manière d'agir",
@@ -23185,11 +23208,11 @@
  {
   "mot": "yèa",
   "cat": "pronom logophorique",
-  "sens": "logophorique « qu'il »",
+  "sens": "qu'il, qu'elle (celui ou celle qui parle ou qui veut)",
   "exemple": "… lè mìa dòmè dji be yèa nyi àmèga̰a",
   "trad": "… si quelqu'un parmi vous veut être grand",
   "ref": "Marc 10:43",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "yèbe",
@@ -23329,10 +23352,19 @@
  {
   "mot": "ye tsa̰",
   "cat": "expression",
-  "sens": "elle aussi",
+  "sens": "lui aussi, elle aussi",
   "exemple": "ye tsa̰ wɔ̀ àhasì",
   "trad": "elle aussi commet l'adultère",
   "ref": "Marc 10:12",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ye ŋutia",
+  "cat": "expression",
+  "sens": "c'est pourquoi",
+  "exemple": "ye ŋutia, nyè mu la teŋu va ò",
+  "trad": "c'est pourquoi je ne pourrai pas venir",
+  "ref": "Luc 14:20",
   "statut": "confirmé"
  },
  {
@@ -23575,7 +23607,7 @@
  {
   "mot": "yɔ … va na",
   "cat": "expression",
-  "sens": "appeler vers",
+  "sens": "appeler, faire venir",
   "exemple": "Mì yɔ ɛ̀ va na mù",
   "trad": "appelez-le pour moi",
   "ref": "Marc 10:49",
@@ -29336,7 +29368,7 @@
   "exemple": "èsɔ-kponɔ̀ ne bèa to àbùi be èdo mè",
   "trad": "un chameau, passer par le trou d'une aiguille",
   "ref": "Luc 18:25",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èsɔ-àkɛtɛvi",
