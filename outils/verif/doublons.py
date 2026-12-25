@@ -8,7 +8,8 @@ def k(s):
     s=U.normalize('NFD',s.lower()); s=''.join(c for c in s if not U.combining(c)); return re.sub(r'[^\w]','',s)
 d=defaultdict(list)
 for e in L: d[k(e['mot'])].append(e)
-def w(s): return set(re.findall(r'\w{4,}',s.lower()))
+VIDES={'une','les','des','pour','que','qui','litt','dans','sur','par','avec','être','faire','pas'}
+def w(s): return set(re.findall(r'\w{3,}',s.lower()))-VIDES
 for a,v in d.items():
     keep=[x for x in v if any(y is not x and w(x['sens'])&w(y['sens']) for y in v)]
     if keep:

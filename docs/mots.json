@@ -914,6 +914,18 @@
   "statut": "confirmé"
  },
  {
+  "mot": "dà àgblè",
+  "cat": "syntagme verbal",
+  "sens": "cultiver un champ",
+  "exemple": "Àgblè ye mù la yì dà a?",
+  "trad": "irai-je cultiver la terre ?",
+  "ref": "Luc 16:3",
+  "statut": "attesté",
+  "verbe": "dà",
+  "nom": "àgblè",
+  "litt": "cultiver/champ"
+ },
+ {
   "mot": "àgblè-djikpɔxɔ",
   "cat": "nom",
   "sens": "tour de garde d'un champ",
@@ -2057,7 +2069,25 @@
   "exemple": "tsi sìgbè àmèkuku nène",
   "trad": "resta comme un cadavre",
   "ref": "Marc 9:26",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mort, défunt",
+    "exemples": [
+     {
+      "mina": "tsi sìgbè àmèkuku nène",
+      "trad": "resta comme un cadavre",
+      "ref": "Marc 9:26"
+     },
+     {
+      "mina": "ne àmè ɖe mu so àmè kukuwo dòmè …",
+      "trad": "si quelqu'un ne vient pas de chez les morts …",
+      "ref": "Luc 16:30"
+     }
+    ],
+    "var": "àmè kuku"
+   }
+  ]
  },
  {
   "mot": "àmè veve na",
@@ -3249,6 +3279,15 @@
   "trad": "vous, hypocrites !",
   "ref": "Marc 7:6",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àyèdjètɔ",
+  "cat": "nom",
+  "sens": "personne habile, rusée",
+  "exemple": "Ènudjikpɔtɔ àyèdjètɔa",
+  "trad": "l'intendant habile",
+  "ref": "Luc 16:1-13 (titre)",
+  "statut": "attesté"
  },
  {
   "mot": "àyè sɔ̀gbè",
@@ -6031,6 +6070,18 @@
   "litt": "prendre/conjoint"
  },
  {
+  "mot": "ɖè nyɔ̰nù",
+  "cat": "syntagme verbal",
+  "sens": "épouser une femme",
+  "exemple": "eye be ɖè nyɔ̰nù bua …",
+  "trad": "et qui épouse une autre femme …",
+  "ref": "Luc 16:18",
+  "statut": "confirmé",
+  "verbe": "ɖè",
+  "nom": "nyɔ̰nù",
+  "litt": "prendre/femme"
+ },
+ {
   "mot": "ɖè ŋùkpɛ̰",
   "cat": "syntagme verbal",
   "sens": "ôter la honte",
@@ -7732,13 +7783,35 @@
  {
   "mot": "djè àyè",
   "cat": "syntagme verbal",
-  "sens": "être avisé, se méfier",
+  "sens": "être avisé, se méfier, être habile, rusé",
   "exemple": "Ye ŋutia, mì djè àyè",
   "trad": "c'est pourquoi, soyez sur vos gardes",
   "ref": "Marc 13:23",
   "statut": "confirmé",
   "verbe": "djè",
-  "nom": "àyè"
+  "nom": "àyè",
+  "acceptions": [
+   {
+    "sens": "être avisé, se méfier",
+    "exemples": [
+     {
+      "mina": "Ye ŋutia, mì djè àyè",
+      "trad": "c'est pourquoi, soyez sur vos gardes",
+      "ref": "Marc 13:23"
+     }
+    ]
+   },
+   {
+    "sens": "être habile, rusé",
+    "exemples": [
+     {
+      "mina": "ɖo e djè àyè ŋutɔ",
+      "trad": "car il avait été très habile",
+      "ref": "Luc 16:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè àyè na",
@@ -7796,11 +7869,29 @@
  {
   "mot": "djè èxlɔ̰ ku",
   "cat": "expression",
-  "sens": "se faire amie de",
+  "sens": "devenir l'ami de",
   "exemple": "yì djè èxlɔ̰ ku èdùa mè be nyɔ̰nùviwo",
   "trad": "alla se lier d'amitié avec les jeunes filles de la ville",
   "ref": "Genèse 34:1",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "devenir l'ami de",
+    "exemples": [
+     {
+      "mina": "yì djè èxlɔ̰ ku èdùa mè be nyɔ̰nùviwo",
+      "trad": "alla se lier d'amitié avec les jeunes filles de la ville",
+      "ref": "Genèse 34:1"
+     },
+     {
+      "mina": "mì sɔ ègà … djè èxlɔ̰ àmèwo",
+      "trad": "servez-vous de l'argent … pour vous faire des amis",
+      "ref": "Luc 16:9"
+     }
+    ],
+    "var": "djè èxlɔ̰"
+   }
+  ]
  },
  {
   "mot": "djè èklò",
@@ -9869,16 +9960,25 @@
   "exemple": "Kofí nyí èxlɔ̰̂nyè.",
   "trad": "Kofi est mon ami.",
   "ref": "",
-  "statut": "confirmé"
- },
- {
-  "mot": "èxlɔ̰",
-  "cat": "nom",
-  "sens": "ami",
-  "exemple": "yì djè èxlɔ̰ ku èdùa mè be nyɔ̰nùviwo",
-  "trad": "alla se lier d'amitié avec les jeunes filles de la ville",
-  "ref": "Genèse 34:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ami",
+    "var": "èxlɔ̰",
+    "exemples": [
+     {
+      "mina": "Kofí nyí èxlɔ̰̂nyè.",
+      "trad": "Kofi est mon ami.",
+      "ref": ""
+     },
+     {
+      "mina": "yì djè èxlɔ̰ ku èdùa mè be nyɔ̰nùviwo",
+      "trad": "alla se lier d'amitié avec les jeunes filles de la ville",
+      "ref": "Genèse 34:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èxɔ̀",
@@ -10036,10 +10136,10 @@
  {
   "mot": "èkà èvè",
   "cat": "numéral",
-  "sens": "80, 2 × 40 = 80",
-  "exemple": "èkà èvè takpo",
-  "trad": "cent",
-  "ref": "Marc 4:8",
+  "sens": "80, quatre-vingts (2 × 40)",
+  "exemple": "èlù kòtòku èkà èvè",
+  "trad": "quatre-vingts sacs de blé",
+  "ref": "Luc 16:7",
   "statut": "confirmé"
  },
  {
@@ -10928,6 +11028,24 @@
   "exemple": "Yesù fiɔ ènu sùgbɔ àmèha a",
   "trad": "Jésus enseigna beaucoup de choses à la foule",
   "ref": "Marc 4:2",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ènu vi",
+  "cat": "expression",
+  "sens": "petite chose",
+  "exemple": "Àmè kè wɔ̀nà ànùkua lè ènu viwo mèa …",
+  "trad": "celui qui est fidèle dans les petites choses …",
+  "ref": "Luc 16:10",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ènu ga̰",
+  "cat": "expression",
+  "sens": "grande chose",
+  "exemple": "ènu kè nyi ènu ga̰ lè àmèwo be ŋùmè a",
+  "trad": "ce qui est une grande chose aux yeux des gens",
+  "ref": "Luc 16:15",
   "statut": "confirmé"
  },
  {
@@ -12649,11 +12767,33 @@
  {
   "mot": "fa",
   "cat": "verbe",
-  "sens": "être frais",
+  "sens": "être frais, se rafraîchir, s'apaiser",
   "exemple": "Àmè kèa la fa àkɔ na mi",
   "trad": "celui-ci nous consolera",
   "ref": "Genèse 5:29",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être frais",
+    "exemples": [
+     {
+      "mina": "Àmè kèa la fa àkɔ na mi",
+      "trad": "celui-ci nous consolera",
+      "ref": "Genèse 5:29"
+     }
+    ]
+   },
+   {
+    "sens": "se rafraîchir, s'apaiser",
+    "exemples": [
+     {
+      "mina": "ne èdjì nyè ne fa",
+      "trad": "pour que mon cœur se rafraîchisse",
+      "ref": "Luc 16:24"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fa̰",
@@ -13896,6 +14036,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gbà wua",
+  "cat": "expression",
+  "sens": "de plus",
+  "exemple": "Gbà wua, mu nyi ènu kèa ŋuti kpò ye ò",
+  "trad": "de plus, ce n'est pas seulement à cause de cela",
+  "ref": "Luc 16:26",
+  "statut": "confirmé"
+ },
+ {
   "mot": "gba̰",
   "cat": "verbe",
   "sens": "casser, détruire, cueillir",
@@ -14033,6 +14182,18 @@
   "trad": "mais Jésus refusa",
   "ref": "Marc 5:19",
   "statut": "confirmé"
+ },
+ {
+  "mot": "gbe èsrɔ̰",
+  "cat": "syntagme verbal",
+  "sens": "répudier son conjoint",
+  "exemple": "Àmè ɖekpekpe kè gbe èsrɔ̰a …",
+  "trad": "quiconque répudie sa femme …",
+  "ref": "Luc 16:18",
+  "statut": "confirmé",
+  "verbe": "gbe",
+  "nom": "èsrɔ̰̀",
+  "litt": "rejeter/conjoint"
  },
  {
   "mot": "gbegbe xoma",
@@ -15375,6 +15536,15 @@
   ]
  },
  {
+  "mot": "xɔ̀ ŋuti",
+  "cat": "expression",
+  "sens": "couvrir le corps",
+  "exemple": "Àbì xɔ̀ yebe ŋuti fuu",
+  "trad": "son corps était tout couvert de plaies",
+  "ref": "Luc 16:20",
+  "statut": "confirmé"
+ },
+ {
   "mot": "xɔ̀ … ɖo … mè",
   "cat": "expression",
   "sens": "recevoir dans",
@@ -16198,6 +16368,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kɛwo",
+  "cat": "déterminant interrogatif",
+  "sens": "quels, quelles",
+  "exemple": "Ènyà kɛwo ye mù le sè so ŋuti wò ò?",
+  "trad": "quelles choses est-ce que j'entends à ton sujet ?",
+  "ref": "Luc 16:2",
+  "statut": "confirmé"
+ },
+ {
   "mot": "ekɛ",
   "cat": "pronom interrogatif",
   "sens": "lequel, laquelle",
@@ -16528,20 +16707,29 @@
  {
   "mot": "kòklôsú",
   "cat": "nom",
-  "sens": "coq",
+  "sens": "coq (litt. poule mâle)",
   "exemple": "Kòklôsúɖé lè fíè.",
   "trad": "Il y a un coq ici.",
   "ref": "",
-  "statut": "grammaire"
- },
- {
-  "mot": "kòklo-su",
-  "cat": "nom",
-  "sens": "coq (litt. poule mâle)",
-  "exemple": "kòklo-su ɖe ku àtɔ zè èvègɔ̰a",
-  "trad": "un coq chanta pour la deuxième fois",
-  "ref": "Marc 14:72",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "coq (litt. poule mâle)",
+    "var": "kòklo-su",
+    "exemples": [
+     {
+      "mina": "Kòklôsúɖé lè fíè.",
+      "trad": "Il y a un coq ici.",
+      "ref": ""
+     },
+     {
+      "mina": "kòklo-su ɖe ku àtɔ zè èvègɔ̰a",
+      "trad": "un coq chanta pour la deuxième fois",
+      "ref": "Marc 14:72"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kòkòɖàbì",
@@ -16841,20 +17029,29 @@
  {
   "mot": "kɔ ŋùmè yì dji",
   "cat": "expression",
-  "sens": "lever le visage",
+  "sens": "lever le visage, lever les yeux",
   "exemple": "Yakɔb kɔ ŋùmè yì dji",
   "trad": "Jacob leva les yeux",
   "ref": "Genèse 33:1",
-  "statut": "confirmé"
- },
- {
-  "mot": "kɔ ŋùmè yì èdji",
-  "cat": "expression",
-  "sens": "lever la tête, lever les yeux",
-  "exemple": "Vɔ̀a, ekè wo kɔ ŋùmè yì èdjia",
-  "trad": "mais quand elles levèrent les yeux",
-  "ref": "Marc 16:4",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lever le visage, lever les yeux",
+    "var": "kɔ ŋùmè yì èdji",
+    "exemples": [
+     {
+      "mina": "Yakɔb kɔ ŋùmè yì dji",
+      "trad": "Jacob leva les yeux",
+      "ref": "Genèse 33:1"
+     },
+     {
+      "mina": "Vɔ̀a, ekè wo kɔ ŋùmè yì èdjia",
+      "trad": "mais quand elles levèrent les yeux",
+      "ref": "Marc 16:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kɔ … yì èdji",
@@ -17532,6 +17729,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kplikpa̰",
+  "cat": "nom",
+  "sens": "tonneau, récipient",
+  "exemple": "Àmì kplikpa̰ èkà èvè takpo",
+  "trad": "cent tonneaux d'huile",
+  "ref": "Luc 16:6",
+  "statut": "attesté"
+ },
+ {
   "mot": "kplɔ̀ … do",
   "cat": "expression",
   "sens": "suivre, accompagner",
@@ -17934,6 +18140,15 @@
   "exemple": "gbà kpɔ e dji",
   "trad": "et le garde aussi",
   "ref": "Genèse 2:15",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "dji kpɔkpɔ",
+  "cat": "expression",
+  "sens": "surveillance, gestion",
+  "exemple": "lè xixe kèa be àdɔ̀kùnuwo dji kpɔkpɔ mè",
+  "trad": "dans la gestion des richesses de ce monde",
+  "ref": "Luc 16:11",
   "statut": "confirmé"
  },
  {
@@ -19536,6 +19751,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "mìa tɔ̀",
+  "cat": "expression",
+  "sens": "le vôtre",
+  "exemple": "àdɔ̀kùnu kèwo mu nyi mìa tɔ̀ òa",
+  "trad": "des richesses qui ne sont pas à vous",
+  "ref": "Luc 16:12",
+  "statut": "confirmé"
+ },
+ {
   "mot": "mimi",
   "cat": "verbe",
   "sens": "presser, serrer",
@@ -20198,6 +20422,15 @@
   "trad": "ça suffit !",
   "ref": "Marc 14:41",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ne nène ye",
+  "cat": "expression",
+  "sens": "s'il en est ainsi",
+  "exemple": "ne nène ye à, mù ɖèkuku na wò",
+  "trad": "s'il en est ainsi, je t'en supplie",
+  "ref": "Luc 16:27",
+  "statut": "attesté"
  },
  {
   "mot": "nenè",
@@ -20874,6 +21107,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "nyà … lè èdɔ mè",
+  "cat": "expression",
+  "sens": "renvoyer du travail",
+  "exemple": "Ɖo àpetɔ nyè le nyà mù lè èdɔ mè",
+  "trad": "car mon maître me chasse de mon travail",
+  "ref": "Luc 16:3",
+  "statut": "attesté"
+ },
+ {
   "mot": "nyágá̰",
   "cat": "nom",
   "sens": "vieille femme",
@@ -21385,11 +21627,29 @@
  {
   "mot": "ŋɔ̰̀tí",
   "cat": "nom",
-  "sens": "nez",
+  "sens": "nez, narines",
   "exemple": "Kofí bé ŋɔ̰̀tí lòlò.",
   "trad": "Le nez de Kofi est grand.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nez, narines",
+    "var": "ŋɔ̀ti",
+    "exemples": [
+     {
+      "mina": "Kofí bé ŋɔ̰̀tí lòlò.",
+      "trad": "Le nez de Kofi est grand.",
+      "ref": ""
+     },
+     {
+      "mina": "ɖo yebe ŋɔ̀tiwo mè",
+      "trad": "dans ses narines",
+      "ref": "Genèse 2:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ŋɔdjè … mè",
@@ -21408,15 +21668,6 @@
   "trad": "pour que les Écritures s'accomplissent",
   "ref": "Marc 14:49",
   "statut": "confirmé"
- },
- {
-  "mot": "ŋɔ̀ti",
-  "cat": "nom",
-  "sens": "nez, narines",
-  "exemple": "ɖo yebe ŋɔ̀tiwo mè",
-  "trad": "dans ses narines",
-  "ref": "Genèse 2:7",
-  "statut": "attesté"
  },
  {
   "mot": "ŋ́tí",
@@ -25436,11 +25687,29 @@
  {
   "mot": "tsutsugba̰tɔ̀",
   "cat": "nom",
-  "sens": "la première",
+  "sens": "le premier, la première",
   "exemple": "… tovò na tsutsugba̰tɔ̀ kè djɔ̀ lè Abràham be …",
   "trad": "… différente de la première arrivée au temps d'Abraham …",
   "ref": "Genèse 26:1",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le premier, la première",
+    "exemples": [
+     {
+      "mina": "… tovò na tsutsugba̰tɔ̀ kè djɔ̀ lè Abràham be …",
+      "trad": "… différente de la première arrivée au temps d'Abraham …",
+      "ref": "Genèse 26:1"
+     },
+     {
+      "mina": "biɔ àmè tsutsugba̰ tɔ̀a be",
+      "trad": "et demanda au premier",
+      "ref": "Luc 16:5"
+     }
+    ],
+    "var": "tsutsugba̰ tɔ̀"
+   }
+  ]
  },
  {
   "mot": "va",
@@ -25735,13 +26004,40 @@
   "statut": "confirmé"
  },
  {
+  "mot": "vi tukui",
+  "cat": "expression",
+  "sens": "tout petit",
+  "exemple": "ŋɔ̀ŋlɔ̰djèsì vi tukui ɖèka",
+  "trad": "un seul tout petit signe d'écriture",
+  "ref": "Luc 16:17",
+  "statut": "attesté"
+ },
+ {
   "mot": "víɖé",
   "cat": "adverbe",
   "sens": "un peu",
   "exemple": "Wo ne kù èsì viɖe va na mì",
   "trad": "qu'on vous apporte un peu d'eau",
   "ref": "Genèse 18:4",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "un peu",
+    "var": "vi ɖe",
+    "exemples": [
+     {
+      "mina": "Wo ne kù èsì viɖe va na mì",
+      "trad": "qu'on vous apporte un peu d'eau",
+      "ref": "Genèse 18:4"
+     },
+     {
+      "mina": "àza̰ vi ɖe kpò",
+      "trad": "quelques jours seulement",
+      "ref": "Marc 4:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "vifɛ̰",
@@ -25825,15 +26121,6 @@
   "exemple": "vìvìti tsitsri",
   "trad": "une obscurité épaisse",
   "ref": "Genèse 1:2",
-  "statut": "confirmé"
- },
- {
-  "mot": "vi ɖe",
-  "cat": "expression",
-  "sens": "un peu",
-  "exemple": "àza̰ vi ɖe kpò",
-  "trad": "quelques jours seulement",
-  "ref": "Marc 4:17",
   "statut": "confirmé"
  },
  {
@@ -28914,6 +29201,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "tɔ … mè",
+  "cat": "expression",
+  "sens": "tremper dans",
+  "exemple": "ne bèa sɔ yebe àlɔ̀vi tɔ èsì mè …",
+  "trad": "qu'il trempe son doigt dans l'eau …",
+  "ref": "Luc 16:24",
+  "statut": "attesté"
+ },
+ {
   "mot": "zɛ̰ àwù lè èkɔ̀",
   "cat": "expression",
   "sens": "déchirer son vêtement",
@@ -31427,7 +31723,7 @@
   "exemple": "djiŋùkusi ku ànyigba̰a, woa klo va yì",
   "trad": "que le ciel et la terre disparaissent",
   "ref": "Luc 16:17",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "klɔ àsi",
@@ -31868,7 +32164,25 @@
   "exemple": "nyi fìa̰fìwo, àmè màdjɔ̀ màdjɔwo, gbòlòwɔ̀tɔwo",
   "trad": "qui sont voleurs, injustes, débauchés",
   "ref": "Luc 18:11",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "injuste",
+    "exemples": [
+     {
+      "mina": "nyi fìa̰fìwo, àmè màdjɔ̀ màdjɔwo, gbòlòwɔ̀tɔwo",
+      "trad": "qui sont voleurs, injustes, débauchés",
+      "ref": "Luc 18:11"
+     },
+     {
+      "mina": "mì sɔ ègà màdjɔ̀ màdjɔ̀ djè èxlɔ̰ àmèwo",
+      "trad": "servez-vous de l'argent injuste pour vous faire des amis",
+      "ref": "Luc 16:9"
+     }
+    ],
+    "var": "màdjɔ̀ màdjɔ̀"
+   }
+  ]
  },
  {
   "mot": "màma èwogɔ̰",
@@ -31931,7 +32245,7 @@
   "exemple": "Va na mù àkɔ̰ŋùta",
   "trad": "viens me rendre des comptes",
   "ref": "Luc 16:2",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "na",
   "nom": "àkɔ̰ŋùta"
  },
@@ -32946,6 +33260,15 @@
   "trad": "pour avoir la vie éternelle ?",
   "ref": "Luc 10:25",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àgbè hùenu",
+  "cat": "expression",
+  "sens": "temps de la vie",
+  "exemple": "wò ɖù àgbè lè àpo àgbè hùenu",
+  "trad": "tu as joui de la vie de ton vivant",
+  "ref": "Luc 16:25",
+  "statut": "attesté"
  },
  {
   "mot": "àhasìwɔ̀tɔ",
