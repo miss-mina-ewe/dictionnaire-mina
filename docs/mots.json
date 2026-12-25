@@ -1671,11 +1671,11 @@
  {
   "mot": "àmèfùflu",
   "cat": "nom",
-  "sens": "tromper les gens",
+  "sens": "tromperie",
   "exemple": "àdɔ̀kùnuwo be àmèfùflu",
   "trad": "la tromperie des richesses",
   "ref": "Marc 4:18-19",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àmègá̰",
@@ -2097,7 +2097,7 @@
   "exemple": "djè àŋùdjawo mè",
   "trad": "tombèrent parmi les épines",
   "ref": "Marc 4:7",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àŋùdjati",
@@ -2485,9 +2485,9 @@
   "mot": "àtí",
   "cat": "nom",
   "sens": "arbre, bois",
-  "exemple": "àtize",
-  "trad": "un récipient",
-  "ref": "Marc 4:21",
+  "exemple": "àtia yìnà èdji",
+  "trad": "l'arbre grandit",
+  "ref": "Marc 4:32",
   "statut": "confirmé"
  },
  {
@@ -3382,7 +3382,7 @@
   "exemple": "bɔ̀bɔ̀ nɔ̀ ànyi",
   "trad": "se baissa et s'assit",
   "ref": "Marc 4:1",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "bɔ̀bɔ̌",
@@ -4823,12 +4823,21 @@
  },
  {
   "mot": "ɖèɖe",
-  "cat": "nom",
-  "sens": "le fait d'épouser, seuls",
+  "cat": "adjectif",
+  "sens": "seul",
   "exemple": "ne ye ku yebe nukplaviwo ɖèɖe kpɔ̀tɔ̀a",
   "trad": "quand lui et ses disciples restaient seuls",
   "ref": "Marc 4:34",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ɖèɖe",
+  "cat": "nom",
+  "sens": "le fait d'épouser",
+  "exemple": "na Raxɛ̀l be ɖèɖe",
+  "trad": "pour épouser Rachel",
+  "ref": "Genèse 29:20",
+  "statut": "attesté"
  },
  {
   "mot": "ɖèɖě",
@@ -5207,7 +5216,24 @@
   "statut": "confirmé",
   "verbe": "ɖè",
   "nom": "gɔ̰mè",
-  "litt": "extraire/fond"
+  "litt": "extraire/fond",
+  "acceptions": [
+   {
+    "sens": "expliquer",
+    "exemples": [
+     {
+      "mina": "ne ɖè … gɔ̰mè na yèwo …",
+      "trad": "de leur expliquer le sens de …",
+      "ref": "Marc 4:10"
+     },
+     {
+      "mina": "e ɖènà ènuwo keŋu gɔ̰mè na wo",
+      "trad": "il leur expliquait tout",
+      "ref": "Marc 4:34"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖè kuku na",
@@ -5367,15 +5393,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖè … gɔ̰mè",
-  "cat": "expression",
-  "sens": "expliquer",
-  "exemple": "e ɖènà ènuwo keŋu gɔ̰mè na wo",
-  "trad": "il leur expliquait tout",
-  "ref": "Marc 4:34",
-  "statut": "confirmé"
- },
- {
   "mot": "ɖè … kpɔ̀tɔ̀",
   "cat": "expression",
   "sens": "diminuer, réduire",
@@ -5418,7 +5435,7 @@
   "exemple": "wo la ɖè è sia",
   "trad": "on la fera connaître",
   "ref": "Marc 4:22",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖè … to",
@@ -5746,7 +5763,7 @@
   "exemple": "xèviwo ɖona àtɔ̰",
   "trad": "les oiseaux font leur nid",
   "ref": "Marc 4:32",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖo àwàda",
@@ -6942,7 +6959,7 @@
  {
   "mot": "djidje",
   "cat": "verbe",
-  "sens": "mesure, mesurer",
+  "sens": "mesurer",
   "exemple": "djidjenu kè mì sɔ djidjena ènu na àmèa",
   "trad": "la mesure avec laquelle vous mesurez pour les autres",
   "ref": "Marc 4:24",
@@ -7446,6 +7463,24 @@
   "statut": "attesté"
  },
  {
+  "mot": "èbliti",
+  "cat": "nom",
+  "sens": "tige de maïs",
+  "exemple": "Tsutsugba̰a, èblitia tona",
+  "trad": "d'abord la tige sort",
+  "ref": "Marc 4:28",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èbliku",
+  "cat": "nom",
+  "sens": "grain de maïs",
+  "exemple": "sɔ wu e nua, èblikuawo",
+  "trad": "enfin, les grains",
+  "ref": "Marc 4:28",
+  "statut": "attesté"
+ },
+ {
   "mot": "èbǔ",
   "cat": "pronom",
   "sens": "un autre",
@@ -7645,7 +7680,7 @@
   "exemple": "èɖewo",
   "trad": "certains",
   "ref": "Marc 4:4",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èɖéwó",
@@ -8359,10 +8394,19 @@
  {
   "mot": "èhṵ",
   "cat": "nom",
-  "sens": "sang, barque",
-  "exemple": "èhṵ kùkua",
-  "trad": "ramer",
-  "ref": "Marc 6:48",
+  "sens": "sang",
+  "exemple": "Ekèa ye nyi àpe èhṵ",
+  "trad": "ceci est mon sang",
+  "ref": "Marc 14:24",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èhṵ",
+  "cat": "nom",
+  "sens": "barque, embarcation",
+  "exemple": "àsrɔ̀kewo le ŋɛ̰ kɔ̀ ɖo èhṵa mè",
+  "trad": "les vagues se déversaient dans la barque",
+  "ref": "Marc 4:37",
   "statut": "confirmé"
  },
  {
@@ -8570,7 +8614,7 @@
   "exemple": "èkà èvè takpo",
   "trad": "cent",
   "ref": "Marc 4:8",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èkà èvè takpo",
@@ -8807,6 +8851,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "èkɔ̀ɖonu",
+  "cat": "nom",
+  "sens": "coussin, oreiller",
+  "exemple": "sɔ èta ɖo èkɔ̀ɖonu ɖe dji",
+  "trad": "avait posé la tête sur un coussin",
+  "ref": "Marc 4:38",
+  "statut": "attesté"
+ },
+ {
   "mot": "èkɔ̀do",
   "cat": "nom",
   "sens": "coutume établie",
@@ -8885,6 +8938,15 @@
   "exemple": "djè èkpe nyigba̰ dji",
   "trad": "tombèrent sur un sol rocheux",
   "ref": "Marc 4:5",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èkpe-nyigba̰",
+  "cat": "nom",
+  "sens": "sol rocheux",
+  "exemple": "ènuku kèwo hlɛ̰ djè èkpe-nyigba̰ djia",
+  "trad": "les graines tombées sur le sol rocheux",
+  "ref": "Marc 4:16",
   "statut": "confirmé"
  },
  {
@@ -9069,7 +9131,7 @@
   "exemple": "èlo kèa",
   "trad": "cette parabole-ci",
   "ref": "Marc 4:13",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èlododo",
@@ -9316,7 +9378,7 @@
   "exemple": "ènuku buwo",
   "trad": "d'autres graines",
   "ref": "Marc 4:8",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ènukuwutɔ",
@@ -9330,7 +9392,7 @@
  {
   "mot": "ènuku yàya",
   "cat": "expression",
-  "sens": "cueillette des graines",
+  "sens": "récolte, moisson",
   "exemple": "ènuku yàya hùenu",
   "trad": "le temps de la récolte",
   "ref": "Marc 4:29",
@@ -12599,14 +12661,14 @@
  {
   "mot": "hṵ",
   "cat": "verbe",
-  "sens": "ouvrir, embarcation, s'ouvrir, lever (pâte)",
+  "sens": "ouvrir, s'ouvrir, lever (pâte)",
   "exemple": "eye djiŋùkusi hṵ",
   "trad": "et le ciel s'ouvrit",
   "ref": "Genèse 7:11",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "ouvrir, embarcation, s'ouvrir",
+    "sens": "ouvrir, s'ouvrir",
     "exemples": [
      {
       "mina": "eye djiŋùkusi hṵ",
@@ -12666,11 +12728,33 @@
  {
   "mot": "hùe",
   "cat": "verbe",
-  "sens": "manquer, être insuffisant",
+  "sens": "manquer, être insuffisant, être petit",
   "exemple": "mù hùe ŋutɔ ne …",
   "trad": "je suis bien trop petit pour …",
   "ref": "Genèse 32:11",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "manquer, être insuffisant",
+    "exemples": [
+     {
+      "mina": "mù hùe ŋutɔ ne …",
+      "trad": "je suis bien trop petit pour …",
+      "ref": "Genèse 32:11"
+     }
+    ]
+   },
+   {
+    "sens": "être petit",
+    "exemples": [
+     {
+      "mina": "e hùe wu ènuku kèwo keŋu",
+      "trad": "elle est plus petite que toutes les graines",
+      "ref": "Marc 4:31"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "hùenu",
@@ -13373,7 +13457,7 @@
   "exemple": "wo mu ka̰ma … òa ?",
   "trad": "ne te soucies-tu pas ? cela t'est égal ? ça ne te fait rien ?",
   "ref": "Marc 4:38",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ka̰màka̰ma",
@@ -13486,7 +13570,7 @@
   "exemple": "Ne èŋù kèa",
   "trad": "quand le jour se lève",
   "ref": "Marc 4:27",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ke",
@@ -14025,7 +14109,16 @@
  {
   "mot": "kɔ̀kɔ̀ɛ",
   "cat": "adjectif",
-  "sens": "saint, pur, clarté",
+  "sens": "saint, pur",
+  "exemple": "Mawu be àmè Kɔ̀kɔ̀ɛ a",
+  "trad": "le Saint de Dieu",
+  "ref": "Marc 1:24",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "kɔ̀kɔ̀ɛ",
+  "cat": "nom",
+  "sens": "lumière, clarté",
   "exemple": "kɔ̀kɔ̀ɛ nu",
   "trad": "à la lumière",
   "ref": "Marc 4:22",
@@ -15850,20 +15943,11 @@
   "statut": "confirmé"
  },
  {
-  "mot": "mà",
-  "cat": "particule de négation",
-  "sens": "sans, pas",
-  "exemple": "èku mà sɛ̰",
-  "trad": "sans porter de fruit",
-  "ref": "Marc 4:18-19",
-  "statut": "attesté"
- },
- {
   "mot": "ma",
   "cat": "verbe",
   "sens": "partager, répartir",
   "exemple": "E ma àmè kèwo … ɖo àkpa èvè",
-  "trad": "… si Élie va venir le détacher de la croix",
+  "trad": "il partagea les gens … en deux groupes",
   "ref": "Genèse 32:8",
   "statut": "confirmé"
  },
@@ -15872,7 +15956,7 @@
   "cat": "particule interrogative",
   "sens": "particule interrogative",
   "exemple": "… la va ɖè è lè àtisògaa ŋuti màa",
-  "trad": "il partagea les gens … en deux groupes",
+  "trad": "… s'il va venir le détacher de la croix",
   "ref": "Marc 15:36",
   "statut": "confirmé"
  },
@@ -16113,7 +16197,24 @@
   "exemple": "vɔ̀a èvo mà-sòtɔa",
   "trad": "mais l'incirconcis",
   "ref": "Genèse 17:14",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sans, ne pas",
+    "exemples": [
+     {
+      "mina": "vɔ̀a èvo mà-sòtɔa",
+      "trad": "mais l'incirconcis",
+      "ref": "Genèse 17:14"
+     },
+     {
+      "mina": "èku mà sɛ̰",
+      "trad": "sans porter de fruit",
+      "ref": "Marc 4:18-19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "mà a",
@@ -16262,10 +16363,19 @@
  {
   "mot": "mì",
   "cat": "pronom personnel",
-  "sens": "vous, avaler",
-  "exemple": "va fɔ̀ wo mì",
-  "trad": "vinrent les picorer et les avaler",
-  "ref": "Marc 4:4",
+  "sens": "vous",
+  "exemple": "Mì ɖo èto mù",
+  "trad": "écoutez-moi",
+  "ref": "Marc 4:3",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "mì",
+  "cat": "verbe",
+  "sens": "avaler",
+  "exemple": "fɔ̀ èlùtikpe lòlòawo sɔ mì",
+  "trad": "ramassèrent les gros épis et les avalèrent",
+  "ref": "Genèse 41:7",
   "statut": "confirmé"
  },
  {
@@ -16320,7 +16430,7 @@
   "exemple": "mìawo ya",
   "trad": "à vous",
   "ref": "Marc 4:11",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "mia de",
@@ -18783,15 +18893,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "see",
-  "cat": "idéophone",
-  "sens": "idéophone du silence",
-  "exemple": "eye èɖa ɖo see",
-  "trad": "et un calme complet se fit",
-  "ref": "Marc 4:39",
-  "statut": "attesté"
- },
- {
   "mot": "sḛ́sḛ́",
   "cat": "verbe",
   "sens": "être fort, être dur, être difficile",
@@ -18844,7 +18945,24 @@
   "statut": "confirmé",
   "verbe": "sè",
   "nom": "gɔ̰mè",
-  "litt": "entendre/sens"
+  "litt": "entendre/sens",
+  "acceptions": [
+   {
+    "sens": "comprendre",
+    "exemples": [
+     {
+      "mina": "wo teŋu sè e gɔ̰mè",
+      "trad": "ils pouvaient la comprendre",
+      "ref": "Marc 4:33"
+     },
+     {
+      "mina": "… mu gbà sè nɔ̀via be ènyà gɔ̰mè ò",
+      "trad": "… plus personne ne comprenne la parole de son prochain",
+      "ref": "Genèse 11:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sè veve",
@@ -18874,15 +18992,6 @@
   "exemple": "Eye Yakɔb sè ètɔa ku ènɔa be ègbè",
   "trad": "et que Jacob avait écouté la voix de son père et de sa mère",
   "ref": "Genèse 28:7",
-  "statut": "attesté"
- },
- {
-  "mot": "sè … gɔ̰mè",
-  "cat": "expression",
-  "sens": "comprendre, « entendre le sens »",
-  "exemple": "… mu gbà sè nɔ̀via be ènyà gɔ̰mè ò",
-  "trad": "… plus personne ne comprenne la parole de son prochain",
-  "ref": "Genèse 11:7",
   "statut": "confirmé"
  },
  {
@@ -19385,6 +19494,33 @@
   "statut": "confirmé"
  },
  {
+  "mot": "sɔ … sɔ ku",
+  "cat": "expression",
+  "sens": "comparer à",
+  "exemple": "Nukɛ ye mi la sɔ Mawu be fìɔdua sɔ ku ò ?",
+  "trad": "à quoi comparerons-nous le Royaume de Dieu ?",
+  "ref": "Marc 4:30",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "comparer à",
+    "var": "sɔ … sɔ̀ kudo",
+    "exemples": [
+     {
+      "mina": "Nukɛ ye mi la sɔ Mawu be fìɔdua sɔ ku ò ?",
+      "trad": "à quoi comparerons-nous le Royaume de Dieu ?",
+      "ref": "Marc 4:30"
+     },
+     {
+      "mina": "Nukɛ ye mù la sɔ ɛ̀ sɔ̀ kudo ò?",
+      "trad": "à quoi le comparerai-je ?",
+      "ref": "Luc 13:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "sɔ̀gbè",
   "cat": "verbe",
   "sens": "être convenable, en ordre, être en ordre, convenable, être juste, correct, être prêt",
@@ -19644,7 +19780,7 @@
   "exemple": "sɔ ɖona … gɔ̰mè",
   "trad": "pour la mettre sous",
   "ref": "Marc 4:21",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sɔ … ɖo èdɔ",
@@ -19761,7 +19897,7 @@
   "exemple": "wo la sɔ ɛ̀ va",
   "trad": "on l'apportera",
   "ref": "Marc 4:22",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sɔ … va na",
@@ -21291,11 +21427,42 @@
  },
  {
   "mot": "tsi",
-  "cat": "verbe ?",
-  "sens": "plus, rester, se retrouver, devenir",
+  "cat": "verbe",
+  "sens": "rester, se retrouver, devenir, s'éteindre",
   "exemple": "eye be tsina",
   "trad": "et elle reste",
   "ref": "Marc 4:18-19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rester, se retrouver, devenir",
+    "exemples": [
+     {
+      "mina": "eye be tsina",
+      "trad": "et elle reste",
+      "ref": "Marc 4:18-19"
+     }
+    ]
+   },
+   {
+    "sens": "s'éteindre",
+    "exemples": [
+     {
+      "mina": "èzò kè mu tsina gbèɖe òa",
+      "trad": "un feu qui ne s'éteint jamais",
+      "ref": "Luc 3:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsi",
+  "cat": "conjonction",
+  "sens": "plus, et (dans les nombres)",
+  "exemple": "èpè èkà èvè takpo tsi àtɔ̰a",
+  "trad": "cent cinq ans",
+  "ref": "Genèse 5:6",
   "statut": "confirmé"
  },
  {
@@ -21335,7 +21502,7 @@
   "exemple": "ne tsɔ̰ ànyigba̰",
   "trad": "qu'elles couvrent la terre",
   "ref": "Genèse 1:11",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "tsɔ̰ ànyi",
@@ -22371,7 +22538,7 @@
  {
   "mot": "wɔ̀ àda̰ do",
   "cat": "expression",
-  "sens": "faire la colère contre, se fâcher contre",
+  "sens": "se fâcher contre",
   "exemple": "e wɔ̀ àda̰ do àyaa",
   "trad": "il se fâcha contre le vent",
   "ref": "Marc 4:39",
@@ -22685,11 +22852,11 @@
  {
   "mot": "yà",
   "cat": "verbe",
-  "sens": "cueillir, exclamation, récolter",
+  "sens": "cueillir, récolter",
   "exemple": "ènuku yàya hùenu",
   "trad": "le temps de la récolte",
   "ref": "Marc 4:29",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "yaa",
@@ -22973,7 +23140,7 @@
  {
   "mot": "yì èdji",
   "cat": "syntagme verbal",
-  "sens": "aller en haut",
+  "sens": "monter, grandir",
   "exemple": "àtia yìnà èdji",
   "trad": "l'arbre grandit",
   "ref": "Marc 4:32",
