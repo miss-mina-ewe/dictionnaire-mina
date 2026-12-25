@@ -1089,15 +1089,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "àhùa be ènyà",
-  "cat": "expression",
-  "sens": "nouvelle de guerre",
-  "exemple": "wo le gblɔ̰ àhùa be ènyà lè àfi ɖe",
-  "trad": "on parle de guerre quelque part",
-  "ref": "Marc 13:7",
-  "statut": "attesté"
- },
- {
   "mot": "àxo",
   "cat": "nom",
   "sens": "maison",
@@ -1482,7 +1473,7 @@
   "exemple": "E kpɔ ènu ɖe lè àlɔ̰ mè",
   "trad": "il vit quelque chose dans son sommeil",
   "ref": "Genèse 28:12",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àlɔ̀",
@@ -2069,7 +2060,7 @@
   "exemple": "… la nɔ na ànɔ èvi gà ŋua mèawo",
   "trad": "… celles qui allaiteront en ce temps-là",
   "ref": "Marc 13:17",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ànyi",
@@ -2789,6 +2780,15 @@
   "trad": "et le froid me tourmentait la nuit",
   "ref": "Genèse 31:40",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àvìvɔ hùenu",
+  "cat": "expression",
+  "sens": "saison froide",
+  "exemple": "lè àvìvɔ hùenu",
+  "trad": "à la saison froide",
+  "ref": "Marc 13:18",
+  "statut": "attesté"
  },
  {
   "mot": "àvi ha",
@@ -4454,7 +4454,7 @@
   "exemple": "vɔ̀a àmè kè la do èdjì",
   "trad": "mais celui qui tiendra bon",
   "ref": "Marc 13:13",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "do",
   "nom": "èdjì"
  },
@@ -6125,6 +6125,15 @@
   "exemple": "Mù ɖo la trɔ va",
   "trad": "je dois revenir",
   "ref": "Genèse 18:10",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖo àfɔ̀ àfɔ̀ dji na",
+  "cat": "expression",
+  "sens": "avertir, prévenir",
+  "exemple": "mù ɖo àfɔ̀ àfɔ̀ dji na mì vɔ̀",
+  "trad": "je vous ai déjà avertis",
+  "ref": "Marc 13:23",
   "statut": "confirmé"
  },
  {
@@ -7952,11 +7961,11 @@
  {
   "mot": "èɖe dji",
   "cat": "expression",
-  "sens": "sur une autre",
+  "sens": "l'un sur l'autre, sur une autre",
   "exemple": "èkpe ɖèka ŋutɔ mu la kpɔ̀tɔ̀ lè èɖe dji",
   "trad": "pas une seule pierre ne restera sur une autre",
   "ref": "Marc 13:2",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èɖe … èɖe",
@@ -8648,6 +8657,15 @@
   "trad": "il ordonne au portier",
   "ref": "Marc 13:34",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èhɔ̰dji-nɔ̀tɔ",
+  "cat": "nom",
+  "sens": "portier",
+  "exemple": "E do ègbè àsi na èhɔ̰dji-nɔ̀tɔa",
+  "trad": "il ordonne au portier",
+  "ref": "Marc 13:34",
+  "statut": "attesté"
  },
  {
   "mot": "èhṵ",
@@ -11668,11 +11686,11 @@
  {
   "mot": "fùtùu",
   "cat": "idéophone",
-  "sens": "idéophone, très tôt",
+  "sens": "très tôt",
   "exemple": "ŋùdekɛ̰nyɛ fùtùu",
   "trad": "de très bon matin",
   "ref": "Marc 16:2",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "fuu",
@@ -11848,14 +11866,14 @@
  {
   "mot": "gàpòpǒ",
   "cat": "nom",
-  "sens": "heure (durée)",
+  "sens": "heure",
   "exemple": "Mùzɔ̰̀ gàpòpǒ ɖèká.",
   "trad": "J'ai marché une heure.",
   "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "heure (durée)",
+    "sens": "heure",
     "exemples": [
      {
       "mina": "Mùzɔ̰̀ gàpòpǒ ɖèká.",
@@ -11866,8 +11884,14 @@
       "mina": "E va woa gbɔ lè gàpòpo ŋua mè",
       "trad": "elle vint vers eux à cette heure-là",
       "ref": "Luc 2:38"
+     },
+     {
+      "mina": "gà pòpo kèa ne to ye ŋuti va yì",
+      "trad": "que cette heure passe à côté de lui",
+      "ref": "Marc 14:35"
      }
-    ]
+    ],
+    "var": "gàpòpo, gà pòpo"
    }
   ]
  },
@@ -11935,15 +11959,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "gà pòpo",
-  "cat": "expression",
-  "sens": "heure",
-  "exemple": "gà pòpo kèa ne to ye ŋuti va yì",
-  "trad": "que cette heure passe à côté de lui",
-  "ref": "Marc 14:35",
-  "statut": "attesté"
- },
- {
   "mot": "gḛ̌",
   "cat": "verbe",
   "sens": "tomber",
@@ -11959,7 +11974,7 @@
   "exemple": "Wètriviwo la gɛ̰ so djiŋùkusi",
   "trad": "les étoiles tomberont du ciel",
   "ref": "Marc 13:25",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "gìdìgìdì",
@@ -13710,11 +13725,43 @@
  {
   "mot": "ka̰ka̰",
   "cat": "verbe",
-  "sens": "fouiller ; disperser",
+  "sens": "fouiller, disperser, démolir",
   "exemple": "eye Labàn ka̰ka̰ gòxɔa kpata mè",
   "trad": "et Laban fouilla toute la tente",
   "ref": "Genèse 31:34",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fouiller",
+    "exemples": [
+     {
+      "mina": "eye Labàn ka̰ka̰ gòxɔa kpata mè",
+      "trad": "et Laban fouilla toute la tente",
+      "ref": "Genèse 31:34"
+     }
+    ]
+   },
+   {
+    "sens": "disperser",
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ ka̰ka̰ wo ɖo ànyigba̰ kpata dji",
+      "trad": "le Seigneur les dispersa sur toute la terre",
+      "ref": "Genèse 11:8"
+     }
+    ]
+   },
+   {
+    "sens": "démolir",
+    "exemples": [
+     {
+      "mina": "kè wo mu la ka̰ka̰ ò",
+      "trad": "qu'on ne démolira pas",
+      "ref": "Marc 13:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kàkà",
@@ -13768,7 +13815,7 @@
   "exemple": "eye mù tsi funua kaka va na fifì",
   "trad": "et j'y suis resté jusqu'à maintenant",
   "ref": "Genèse 32:5",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kaka yì",
@@ -14231,11 +14278,33 @@
  {
   "mot": "klo",
   "cat": "verbe",
-  "sens": "ôter, enlever",
-  "exemple": "Djiŋùkusi ku ànyigba̰ la klo va yì",
-  "trad": "le ciel et la terre passeront",
-  "ref": "Marc 13:31",
-  "statut": "confirmé"
+  "sens": "ôter, enlever, passer",
+  "exemple": "wo la klo ènu lè e dji",
+  "trad": "on le découvrira (on ôtera ce qui le couvre)",
+  "ref": "Luc 12:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ôter, enlever",
+    "exemples": [
+     {
+      "mina": "wo la klo ènu lè e dji",
+      "trad": "on le découvrira (on ôtera ce qui le couvre)",
+      "ref": "Luc 12:2"
+     }
+    ]
+   },
+   {
+    "sens": "passer, disparaître (avec va yì)",
+    "exemples": [
+     {
+      "mina": "Djiŋùkusi ku ànyigba̰ la klo va yì",
+      "trad": "le ciel et la terre passeront",
+      "ref": "Marc 13:31"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "klóé",
@@ -14424,7 +14493,7 @@
   "exemple": "so ànyigba̰a be koŋù ènèawo",
   "trad": "depuis les quatre coins de la terre",
   "ref": "Marc 13:27",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kɔ",
@@ -15602,6 +15671,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kpɔ nyuɛ̰ ɖe",
+  "cat": "expression",
+  "sens": "faire bien attention",
+  "exemple": "Mì kpɔ nyuɛ̰ ɖe",
+  "trad": "faites bien attention",
+  "ref": "Marc 13:5",
+  "statut": "confirmé"
+ },
+ {
   "mot": "kpɔ … gbèɖe",
   "cat": "expression",
   "sens": "jamais",
@@ -15812,7 +15890,7 @@
   "exemple": "ne bèa va kpɔ mì lè àlɔ̰ mè",
   "trad": "qu'il vous trouve endormis",
   "ref": "Marc 13:36",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "le àlɔ̀ na",
@@ -17820,15 +17898,6 @@
   "exemple": "nukua djì ɖo e dji tèpe kàvè takpo sɔ̰ŋu",
   "trad": "la récolte se multiplia cent fois",
   "ref": "Genèse 26:12",
-  "statut": "attesté"
- },
- {
-  "mot": "nùkunu",
-  "cat": "nom",
-  "sens": "prodige, chose étonnante",
-  "exemple": "Wo la nɔ wɔ̀ ŋùda̰dɔwo ku nùkunuwo",
-  "trad": "ils feront des miracles et des prodiges",
-  "ref": "Marc 13:22",
   "statut": "attesté"
  },
  {
@@ -23009,7 +23078,7 @@
   "exemple": "àlo wo le wɔ̀ àhùa lè àfi ɖe a",
   "trad": "ou qu'on fait la guerre quelque part",
   "ref": "Marc 13:7",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "wɔ̀",
   "nom": "àhùa",
   "litt": "faire/guerre"
@@ -23526,7 +23595,7 @@
  {
   "mot": "yè tɔ̀",
   "cat": "expression",
-  "sens": "les siens, logophorique",
+  "sens": "le sien, les siens (de celui qui parle ou pense)",
   "exemple": "… be tsa̰ be woa nyi yè tɔ̀awo ŋuti",
   "trad": "… à cause de ceux qu'il a choisis pour être les siens",
   "ref": "Marc 13:20",
@@ -23659,7 +23728,7 @@
  {
   "mot": "yì èmɔ dji",
   "cat": "expression",
-  "sens": "partir en route",
+  "sens": "partir en voyage",
   "exemple": "… sìgbè ŋusù ɖe kè yì èmɔ djia nène",
   "trad": "… comme un homme parti en voyage",
   "ref": "Marc 13:34",
@@ -28327,7 +28396,7 @@
   "exemple": "ne wo le to àmàkpaa",
   "trad": "quand ils poussent des feuilles",
   "ref": "Luc 21:30",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "to",
   "nom": "àmàkpa",
   "litt": "sortir/feuille"
@@ -29654,7 +29723,7 @@
   "exemple": "yì èxlɔ̰a gbɔ, lè èza̰ dòmè",
   "trad": "va chez son ami au milieu de la nuit",
   "ref": "Luc 11:5",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èzòkpe",
@@ -30061,11 +30130,33 @@
  {
   "mot": "kɔ̀",
   "cat": "verbe",
-  "sens": "être clair, être pur",
+  "sens": "être clair, être pur, briller",
   "exemple": "àpo àmèti bliboa mè la kɔ̀",
   "trad": "tout ton corps sera clair",
   "ref": "Luc 11:34",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être clair, être pur",
+    "exemples": [
+     {
+      "mina": "àpo àmèti bliboa mè la kɔ̀",
+      "trad": "tout ton corps sera clair",
+      "ref": "Luc 11:34"
+     }
+    ]
+   },
+   {
+    "sens": "briller",
+    "exemples": [
+     {
+      "mina": "wètri mu la gbà kɔ̀ ò",
+      "trad": "la lune ne brillera plus",
+      "ref": "Marc 13:24"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "zɛ̰",
