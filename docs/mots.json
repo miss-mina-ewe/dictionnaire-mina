@@ -810,22 +810,36 @@
   "statut": "attesté"
  },
  {
-  "mot": "àgbèagbè",
-  "cat": "adjectif",
-  "sens": "vivant",
-  "exemple": "àmè àgbèagbèwo kpata be ènɔ̀",
-  "trad": "la mère de tous les vivants",
-  "ref": "Genèse 3:20",
-  "statut": "attesté"
- },
- {
   "mot": "àgbènɔ̀za̰",
   "cat": "nom",
-  "sens": "jours de vie",
+  "sens": "jours de vie (litt. jours où l'on reste en vie)",
   "exemple": "Izàk be àgbènɔ̀za̰a kpata nyi èpè èkà ènè …",
   "trad": "toute la vie d'Isaac fut de cent quatre-vingts ans …",
   "ref": "Genèse 35:28",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jours de vie (litt. jours où l'on reste en vie)",
+    "var": "àgbè nɔ̀za̰, àgbè nɔ̀ za̰",
+    "exemples": [
+     {
+      "mina": "Izàk be àgbènɔ̀za̰a kpata nyi èpè èkà ènè …",
+      "trad": "toute la vie d'Isaac fut de cent quatre-vingts ans …",
+      "ref": "Genèse 35:28"
+     },
+     {
+      "mina": "Vɔ̀a, lè yebe àgbè nɔ̀za̰wo mèa",
+      "trad": "mais de son vivant",
+      "ref": "Genèse 25:6"
+     },
+     {
+      "mina": "Adàm be àgbè nɔ̀ za̰ kpata",
+      "trad": "tous les jours de la vie d'Adam",
+      "ref": "Genèse 5:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àgbètɔ",
@@ -843,7 +857,25 @@
   "exemple": "ku èla̰ àgbè-àgbè kèwo kpata",
   "trad": "et tous les animaux vivants",
   "ref": "Genèse 1:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vivant",
+    "var": "àgbèagbè",
+    "exemples": [
+     {
+      "mina": "ku èla̰ àgbè-àgbè kèwo kpata",
+      "trad": "et tous les animaux vivants",
+      "ref": "Genèse 1:21"
+     },
+     {
+      "mina": "àmè àgbèagbèwo kpata be ènɔ̀",
+      "trad": "la mère de tous les vivants",
+      "ref": "Genèse 3:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àgbè gbɔ̰gbɔ̰",
@@ -861,24 +893,6 @@
   "exemple": "ne bèa tsrɔ̰ ènu ɖekpekpe kè mè àgbè lè",
   "trad": "pour qu'elle détruise tout être qui a la vie en lui",
   "ref": "Genèse 6:17",
-  "statut": "attesté"
- },
- {
-  "mot": "àgbè nɔ̀za̰",
-  "cat": "expression",
-  "sens": "jours de vie, « jours où l'on reste en vie »",
-  "exemple": "Vɔ̀a, lè yebe àgbè nɔ̀za̰wo mèa",
-  "trad": "mais de son vivant",
-  "ref": "Genèse 25:6",
-  "statut": "attesté"
- },
- {
-  "mot": "àgbè nɔ̀ za̰",
-  "cat": "expression",
-  "sens": "jours de vie",
-  "exemple": "Adàm be àgbè nɔ̀ za̰ kpata",
-  "trad": "tous les jours de la vie d'Adam",
-  "ref": "Genèse 5:5",
   "statut": "attesté"
  },
  {
@@ -1141,15 +1155,6 @@
   "trad": "et de la maison de ton père",
   "ref": "Genèse 12:1",
   "statut": "confirmé"
- },
- {
-  "mot": "àxomè tɔ",
-  "cat": "expression",
-  "sens": "membre de la maison",
-  "exemple": "eye àpe àxomè tɔ ɖèka ɖo la ɖù …",
-  "trad": "et quelqu'un de ma maison héritera …",
-  "ref": "Genèse 15:3",
-  "statut": "attesté"
  },
  {
   "mot": "àxɔmè",
@@ -1643,7 +1648,24 @@
   "exemple": "Eye wo àmè èvèa lè àma-àma",
   "trad": "et tous les deux étaient nus",
   "ref": "Genèse 2:25",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tout nu",
+    "exemples": [
+     {
+      "mina": "Eye wo àmè èvèa lè àma-àma",
+      "trad": "et tous les deux étaient nus",
+      "ref": "Genèse 2:25"
+     },
+     {
+      "mina": "eye e tsi àma-àma",
+      "trad": "et il se retrouva tout nu",
+      "ref": "Genèse 9:21"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àmà",
@@ -1673,30 +1695,12 @@
   "statut": "confirmé"
  },
  {
-  "mot": "àma-àma",
-  "cat": "adjectif",
-  "sens": "tout nu",
-  "exemple": "eye e tsi àma-àma",
-  "trad": "et il se retrouva tout nu",
-  "ref": "Genèse 9:21",
-  "statut": "attesté"
- },
- {
   "mot": "àmè",
   "cat": "nom",
   "sens": "personne, homme, être humain, parent, « personne de »",
   "exemple": "àmèha a",
   "trad": "la foule",
   "ref": "Marc 2:4",
-  "statut": "confirmé"
- },
- {
-  "mot": "àmè wùwu",
-  "cat": "expression",
-  "sens": "meurtre",
-  "exemple": "ɖo èzḭ tɔ̀tɔ kudo àmè wùwu ŋutia",
-  "trad": "à cause d'une révolte et d'un meurtre",
-  "ref": "Luc 23:19",
   "statut": "confirmé"
  },
  {
@@ -2283,15 +2287,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "àpa dodo",
-  "cat": "expression",
-  "sens": "pousser des cris, se mettre à crier",
-  "exemple": "E tɔ àpa dodo",
-  "trad": "il se mit à crier",
-  "ref": "Marc 1:23",
-  "statut": "confirmé"
- },
- {
   "mot": "àpe",
   "cat": "pronom possessif",
   "sens": "mon, ma, maison",
@@ -2541,11 +2536,29 @@
  {
   "mot": "àsìxɔ̀xɔ",
   "cat": "nom",
-  "sens": "valeur, prix, faveur",
+  "sens": "valeur, prix, prestige, faveur",
   "exemple": "ɖo àsìxɔ̀xɔ ga̰ ɖe",
   "trad": "a une grande valeur",
   "ref": "Genèse 2:12",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "valeur, prix, prestige, faveur",
+    "var": "àsì xɔ̀xɔ",
+    "exemples": [
+     {
+      "mina": "ɖo àsìxɔ̀xɔ ga̰ ɖe",
+      "trad": "a une grande valeur",
+      "ref": "Genèse 2:12"
+     },
+     {
+      "mina": "Mì yì gblɔ̰ àsì xɔ̀xɔ kè mù ɖo",
+      "trad": "allez dire l'honneur que j'ai",
+      "ref": "Genèse 45:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àsike",
@@ -2653,16 +2666,25 @@
   "exemple": "Wo le Lɔt, Abràm be àtàviyɔvia",
   "trad": "ils prirent Loth, le neveu d'Abram",
   "ref": "Genèse 14:11-12",
-  "statut": "confirmé"
- },
- {
-  "mot": "àtàvi yɔvi",
-  "cat": "expression",
-  "sens": "neveu",
-  "exemple": "ku àtàvi yɔvia Lɔt ɖo ŋuti",
-  "trad": "et son neveu Loth avec lui",
-  "ref": "Genèse 12:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "neveu, petit-neveu, petite-nièce",
+    "var": "àtàvi yɔvi",
+    "exemples": [
+     {
+      "mina": "Wo le Lɔt, Abràm be àtàviyɔvia",
+      "trad": "ils prirent Loth, le neveu d'Abram",
+      "ref": "Genèse 14:11-12"
+     },
+     {
+      "mina": "ku àtàvi yɔvia Lɔt ɖo ŋuti",
+      "trad": "et son neveu Loth avec lui",
+      "ref": "Genèse 12:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àtí",
@@ -2888,6 +2910,11 @@
       "mina": "Pilatò be èfìɔsaa be àwamè",
       "trad": "dans la cour du palais de Pilate",
       "ref": "Marc 15:16"
+     },
+     {
+      "mina": "lè Salomɔ̀n be àwa mè",
+      "trad": "dans la galerie de Salomon",
+      "ref": "Actes 5:12"
      }
     ]
    }
@@ -4288,15 +4315,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "dɔ̰̌",
-  "cat": "verbe",
-  "sens": "dormir",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 99",
-  "statut": "grammaire"
- },
- {
   "mot": "doàmì",
   "cat": "adjectif",
   "sens": "gras",
@@ -4538,11 +4556,29 @@
  {
   "mot": "àpadodo",
   "cat": "nom",
-  "sens": "cri, cris",
+  "sens": "cri, le fait de crier (tɔ àpa dodo : se mettre à crier)",
   "exemple": "wo tɔ àpadodo",
   "trad": "ils se mirent à crier",
   "ref": "Marc 6:49",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cri, le fait de crier (tɔ àpa dodo : se mettre à crier)",
+    "var": "àpa dodo",
+    "exemples": [
+     {
+      "mina": "wo tɔ àpadodo",
+      "trad": "ils se mirent à crier",
+      "ref": "Marc 6:49"
+     },
+     {
+      "mina": "E tɔ àpa dodo",
+      "trad": "il se mit à crier",
+      "ref": "Marc 1:23"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do àsi na",
@@ -4935,6 +4971,7 @@
   "acceptions": [
    {
     "sens": "dormir, coucher",
+    "var": "dɔ̰̌",
     "exemples": [
      {
       "mina": "mìa dɔ̰ funu ne èŋù kèa",
@@ -5328,15 +5365,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ɖèfiɔ",
-  "cat": "verbe",
-  "sens": "montrer",
-  "exemple": "la ɖèfiɔ be …",
-  "trad": "montrera que …",
-  "ref": "Genèse 17:7",
-  "statut": "confirmé"
- },
- {
   "mot": "ɖèka",
   "cat": "numéral",
   "sens": "un, une quarantaine, seul",
@@ -5474,11 +5502,34 @@
  {
   "mot": "ɖésìàɖè",
   "cat": "déterminant",
-  "sens": "chaque",
+  "sens": "chaque, chacun",
   "exemple": "Ɖèví ɖésìàɖè vá.",
   "trad": "Chaque enfant est venu.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chaque, chacun",
+    "var": "ɖe sia ɖe, ɖè sia ɖè",
+    "exemples": [
+     {
+      "mina": "Ɖèví ɖésìàɖè vá.",
+      "trad": "Chaque enfant est venu.",
+      "ref": ""
+     },
+     {
+      "mina": "E ɖo ɖe sia ɖe ɖo woabe nɔ̀nɔmè mè",
+      "trad": "il créa chacun selon son espèce",
+      "ref": "Genèse 1:21"
+     },
+     {
+      "mina": "… woa dòmètɔ ɖè sia ɖè biɔ ɛ̀ sè …",
+      "trad": "… chacun d'eux lui demanda …",
+      "ref": "Marc 14:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖètí",
@@ -5523,16 +5574,25 @@
   "exemple": "Lè ɖèvímè, mùnɔ̀nà Ánexɔ.",
   "trad": "Dans mon enfance, j'habitais à Aného.",
   "ref": "",
-  "statut": "grammaire"
- },
- {
-  "mot": "ɖèvi mè",
-  "cat": "expression",
-  "sens": "enfance",
-  "exemple": "So yebe ɖèvi mè ke",
-  "trad": "depuis son enfance même",
-  "ref": "Marc 9:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "enfance",
+    "var": "ɖèvi mè",
+    "exemples": [
+     {
+      "mina": "Lè ɖèvímè, mùnɔ̀nà Ánexɔ.",
+      "trad": "Dans mon enfance, j'habitais à Aného.",
+      "ref": ""
+     },
+     {
+      "mina": "So yebe ɖèvi mè ke",
+      "trad": "depuis son enfance même",
+      "ref": "Marc 9:21"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖewo",
@@ -5827,24 +5887,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖe sia ɖe",
-  "cat": "expression",
-  "sens": "chacun, chaque",
-  "exemple": "E ɖo ɖe sia ɖe ɖo woabe nɔ̀nɔmè mè",
-  "trad": "il créa chacun selon son espèce",
-  "ref": "Genèse 1:21",
-  "statut": "confirmé"
- },
- {
-  "mot": "ɖè sia ɖè",
-  "cat": "expression",
-  "sens": "chacun, « un ce un »",
-  "exemple": "… woa dòmètɔ ɖè sia ɖè biɔ ɛ̀ sè …",
-  "trad": "… chacun d'eux lui demanda …",
-  "ref": "Marc 14:19",
-  "statut": "confirmé"
- },
- {
   "mot": "ɖè vudo",
   "cat": "syntagme verbal",
   "sens": "creuser un puits",
@@ -5856,22 +5898,31 @@
   "nom": "vudo"
  },
  {
-  "mot": "ɖè yeɖokoe fiɔ",
-  "cat": "expression",
-  "sens": "se montrer",
-  "exemple": "wàlɛbɛ kè Tɔhonɔ̀ ɖè yeɖokoe fiɔ Abràm",
-  "trad": "quand le Seigneur se montra à Abram",
-  "ref": "Genèse 17:1",
-  "statut": "attesté"
- },
- {
   "mot": "ɖè ye ɖokoe fiɔ",
   "cat": "expression",
   "sens": "se montrer",
   "exemple": "Tɔhonɔ̀ ɖè ye ɖokoe fiɔ Abràham",
   "trad": "le Seigneur se montra à Abraham",
   "ref": "Genèse 18:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se montrer",
+    "var": "ɖè yeɖokoe fiɔ",
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ ɖè ye ɖokoe fiɔ Abràham",
+      "trad": "le Seigneur se montra à Abraham",
+      "ref": "Genèse 18:1"
+     },
+     {
+      "mina": "wàlɛbɛ kè Tɔhonɔ̀ ɖè yeɖokoe fiɔ Abràm",
+      "trad": "quand le Seigneur se montra à Abram",
+      "ref": "Genèse 17:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖè zɔ̰",
@@ -5934,7 +5985,25 @@
   "exemple": "wò la ɖè è fiɔ",
   "trad": "tu le montreras",
   "ref": "Marc 1:44",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "montrer, révéler",
+    "var": "ɖèfiɔ",
+    "exemples": [
+     {
+      "mina": "wò la ɖè è fiɔ",
+      "trad": "tu le montreras",
+      "ref": "Marc 1:44"
+     },
+     {
+      "mina": "la ɖèfiɔ be …",
+      "trad": "montrera que …",
+      "ref": "Genèse 17:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖè … fìɔ",
@@ -6269,30 +6338,12 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ɖoŋùku … dji",
-  "cat": "expression",
-  "sens": "se souvenir de",
-  "exemple": "e ɖoŋùku Abràham dji",
-  "trad": "il se souvint d'Abraham",
-  "ref": "Genèse 19:29",
-  "statut": "attesté"
- },
- {
   "mot": "fɔ̰ … ɖotè",
   "cat": "expression",
   "sens": "remettre debout, relever",
   "exemple": "e la fɔ̰ àmè sùgbɔ ɖotè",
   "trad": "il relèvera beaucoup de gens",
   "ref": "Luc 2:34",
-  "statut": "attesté"
- },
- {
-  "mot": "ɖoto",
-  "cat": "verbe",
-  "sens": "écouter",
-  "exemple": "Abràm ɖoto Saraì be ètopòɖoa",
-  "trad": "Abram écouta la proposition de Saraï",
-  "ref": "Genèse 16:2",
   "statut": "attesté"
  },
  {
@@ -6464,7 +6515,35 @@
   "statut": "confirmé",
   "verbe": "ɖo",
   "nom": "èto",
-  "litt": "poser/oreille"
+  "litt": "poser/oreille",
+  "acceptions": [
+   {
+    "sens": "prêter l'oreille, écouter, être attentif, entendre",
+    "var": "ɖǒ tó, ɖo (è)to, ɖoto",
+    "exemples": [
+     {
+      "mina": "mì ɖo èto è",
+      "trad": "écoutez-le",
+      "ref": "Marc 9:7"
+     },
+     {
+      "mina": "Ɖǒ tó dàdàwò !",
+      "trad": "Écoute ta mère !",
+      "ref": ""
+     },
+     {
+      "mina": "Mì Lemèk be èsrɔ̰wo mì ɖoto mù",
+      "trad": "femmes de Lémek, écoutez-moi",
+      "ref": "Genèse 4:23"
+     },
+     {
+      "mina": "Abràm ɖoto Saraì be ètopòɖoa",
+      "trad": "Abram écouta la proposition de Saraï",
+      "ref": "Genèse 16:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖo èto … ŋuti",
@@ -6601,11 +6680,29 @@
  {
   "mot": "ɖo ŋùku … dji",
   "cat": "expression",
-  "sens": "« poser l'œil sur », se souvenir, se souvenir de, rappeler",
+  "sens": "se souvenir de, rappeler (litt. poser l'œil sur)",
   "exemple": "Mawu ɖo ŋùkuvi Raxɛ̀l dji",
   "trad": "Dieu se souvint de Rachel",
   "ref": "Genèse 30:22",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se souvenir de, rappeler (litt. poser l'œil sur)",
+    "var": "ɖoŋùku … dji",
+    "exemples": [
+     {
+      "mina": "Mawu ɖo ŋùkuvi Raxɛ̀l dji",
+      "trad": "Dieu se souvint de Rachel",
+      "ref": "Genèse 30:22"
+     },
+     {
+      "mina": "e ɖoŋùku Abràham dji",
+      "trad": "il se souvint d'Abraham",
+      "ref": "Genèse 19:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖo ŋùku … ŋuti",
@@ -6648,15 +6745,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ɖǒ tó",
-  "cat": "expression",
-  "sens": "écouter, prêter l'oreille",
-  "exemple": "Ɖǒ tó dàdàwò !",
-  "trad": "Écoute ta mère !",
-  "ref": "",
-  "statut": "grammaire"
- },
- {
   "mot": "ɖo vò",
   "cat": "expression",
   "sens": "mettre à part",
@@ -6675,15 +6763,6 @@
   "statut": "attesté",
   "verbe": "ɖo",
   "nom": "vɔ̰vɔ̰"
- },
- {
-  "mot": "ɖo (è)to",
-  "cat": "expression",
-  "sens": "prêter l'oreille",
-  "exemple": "Mì Lemèk be èsrɔ̰wo mì ɖoto mù",
-  "trad": "femmes de Lémek, écoutez-moi",
-  "ref": "Genèse 4:23",
-  "statut": "attesté"
  },
  {
   "mot": "ɖo … ànyi",
@@ -6989,15 +7068,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ɖùdji",
-  "cat": "verbe",
-  "sens": "vaincre",
-  "exemple": "eye wò ɖùdji",
-  "trad": "et tu as vaincu",
-  "ref": "Genèse 32:29",
-  "statut": "attesté"
- },
- {
   "mot": "ɖùgbe",
   "cat": "verbe",
   "sens": "paître, « manger l'herbe »",
@@ -7162,7 +7232,25 @@
   "exemple": "Kofí ɖù fìɔ̀ lè Ánexɔ.",
   "trad": "Kofi est roi à Aného.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "régner",
+    "var": "ɖùfìɔ",
+    "exemples": [
+     {
+      "mina": "Kofí ɖù fìɔ̀ lè Ánexɔ.",
+      "trad": "Kofi est roi à Aného.",
+      "ref": ""
+     },
+     {
+      "mina": "ɖùfìɔ lè Edɔ̀m be ànyigba̰ dji",
+      "trad": "régna au pays d'Édom",
+      "ref": "Genèse 36:32"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖù kpɔ̀tɔ̀",
@@ -7176,11 +7264,29 @@
  {
   "mot": "ɖù … dji",
   "cat": "expression",
-  "sens": "dominer, « manger sur », vaincre, l'emporter sur, « manger sur » = dominer",
+  "sens": "dominer, vaincre, l'emporter sur (litt. manger sur)",
   "exemple": "Mì ɖù … dji …",
   "trad": "dominez, soyez les maîtres de …",
   "ref": "Genèse 1:28",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dominer, vaincre, l'emporter sur (litt. manger sur)",
+    "var": "ɖùdji",
+    "exemples": [
+     {
+      "mina": "Mì ɖù … dji …",
+      "trad": "dominez, soyez les maîtres de …",
+      "ref": "Genèse 1:28"
+     },
+     {
+      "mina": "eye wò ɖùdji",
+      "trad": "et tu as vaincu",
+      "ref": "Genèse 32:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djà",
@@ -7265,15 +7371,6 @@
   "exemple": "Abràm djèklò",
   "trad": "Abram tomba à genoux",
   "ref": "Genèse 17:3",
-  "statut": "confirmé"
- },
- {
-  "mot": "djèŋùkɔ̀",
-  "cat": "verbe",
-  "sens": "devancer, faire d'avance",
-  "exemple": "E djèŋùkɔ̀ sì àmì na ŋutila̰ nyè",
-  "trad": "elle a d'avance parfumé mon corps",
-  "ref": "Marc 14:8",
   "statut": "confirmé"
  },
  {
@@ -7483,11 +7580,34 @@
  {
   "mot": "djè ŋùkɔ̀",
   "cat": "expression",
-  "sens": "passer devant, être en face de, faire face",
-  "exemple": "djè ŋùkɔ̀ Mamrè",
-  "trad": "en face de Mamré",
-  "ref": "Genèse 23:17-18",
-  "statut": "confirmé"
+  "sens": "passer devant, devancer, faire d'avance, être en face de, faire face",
+  "exemple": "E djèŋùkɔ̀ sì àmì na ŋutila̰ nyè",
+  "trad": "elle a d'avance parfumé mon corps",
+  "ref": "Marc 14:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "passer devant, devancer, faire d'avance",
+    "var": "djèŋùkɔ̀",
+    "exemples": [
+     {
+      "mina": "E djèŋùkɔ̀ sì àmì na ŋutila̰ nyè",
+      "trad": "elle a d'avance parfumé mon corps",
+      "ref": "Marc 14:8"
+     }
+    ]
+   },
+   {
+    "sens": "être en face de, faire face",
+    "exemples": [
+     {
+      "mina": "djè ŋùkɔ̀ Mamrè",
+      "trad": "en face de Mamré",
+      "ref": "Genèse 23:17-18"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè ŋùkɔ̀ na",
@@ -7527,15 +7647,6 @@
     ]
    }
   ]
- },
- {
-  "mot": "djè yo … mè",
-  "cat": "expression",
-  "sens": "venir après, suivre",
-  "exemple": "djè yo nyè mèa",
-  "trad": "entrer à ma suite",
-  "ref": "Marc 8:34",
-  "statut": "confirmé"
  },
  {
   "mot": "djè … dòmè",
@@ -7599,11 +7710,29 @@
  {
   "mot": "djikpɔtɔ",
   "cat": "nom",
-  "sens": "gardien, surveillant",
+  "sens": "gardien, surveillant (litt. celui qui veille sur)",
   "exemple": "Àgbògbòa-djikpɔtɔ ga̰",
   "trad": "le chef des gardiens de la forteresse",
   "ref": "Genèse 40:4",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "gardien, surveillant (litt. celui qui veille sur)",
+    "var": "dji-kpɔtɔ",
+    "exemples": [
+     {
+      "mina": "Àgbògbòa-djikpɔtɔ ga̰",
+      "trad": "le chef des gardiens de la forteresse",
+      "ref": "Genèse 40:4"
+     },
+     {
+      "mina": "Abràm be èla̰ha dji-kpɔtɔwo",
+      "trad": "les bergers d'Abram",
+      "ref": "Genèse 13:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè … yomè",
@@ -7612,7 +7741,25 @@
   "exemple": "djè Yakɔb yomè",
   "trad": "et se lança à la poursuite de Jacob",
   "ref": "Genèse 31:23",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "poursuivre, suivre, venir après",
+    "var": "djè yo … mè",
+    "exemples": [
+     {
+      "mina": "djè Yakɔb yomè",
+      "trad": "et se lança à la poursuite de Jacob",
+      "ref": "Genèse 31:23"
+     },
+     {
+      "mina": "djè yo nyè mèa",
+      "trad": "entrer à ma suite",
+      "ref": "Marc 8:34"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djɛ̰",
@@ -7795,22 +7942,31 @@
   "statut": "attesté"
  },
  {
-  "mot": "djì ɖo dji",
-  "cat": "expression",
-  "sens": "s'accroître",
-  "exemple": "àpo àdjɔ̀a la djì ɖo dji kpe è",
-  "trad": "ta récompense sera très grande",
-  "ref": "Genèse 15:1",
-  "statut": "attesté"
- },
- {
   "mot": "dji ɖo dji",
   "cat": "expression",
   "sens": "s'accroître, se multiplier",
   "exemple": "Mù la na àpo djìdjimè la dji ɖo dji",
   "trad": "je multiplierai ta descendance",
   "ref": "Genèse 16:10",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'accroître, se multiplier",
+    "var": "djì ɖo dji",
+    "exemples": [
+     {
+      "mina": "Mù la na àpo djìdjimè la dji ɖo dji",
+      "trad": "je multiplierai ta descendance",
+      "ref": "Genèse 16:10"
+     },
+     {
+      "mina": "àpo àdjɔ̀a la djì ɖo dji kpe è",
+      "trad": "ta récompense sera très grande",
+      "ref": "Genèse 15:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djì ɖo edji",
@@ -7853,15 +8009,6 @@
   "nom": "èvi",
   "suite": "na",
   "litt": "enfanter/enfant"
- },
- {
-  "mot": "dji-kpɔtɔ",
-  "cat": "nom",
-  "sens": "gardien, « celui qui veille sur »",
-  "exemple": "Abràm be èla̰ha dji-kpɔtɔwo",
-  "trad": "les bergers d'Abram",
-  "ref": "Genèse 13:7",
-  "statut": "confirmé"
  },
  {
   "mot": "dji tsɔ̰",
@@ -8038,7 +8185,25 @@
   "exemple": "Yebe ènu djɔ̀djì na …",
   "trad": "elle plut à …",
   "ref": "Marc 6:22",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "plaire à, être aimé de",
+    "var": "djɔ̀ dji na",
+    "exemples": [
+     {
+      "mina": "Yebe ènu djɔ̀djì na …",
+      "trad": "elle plut à …",
+      "ref": "Marc 6:22"
+     },
+     {
+      "mina": "Esaò be nu djɔ̀nàdjì na Izàk",
+      "trad": "les choses d'Ésaü plaisaient à Isaac",
+      "ref": "Genèse 25:28"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djɔ̀djɔ",
@@ -8077,15 +8242,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "djɔ̀ dji na",
-  "cat": "expression",
-  "sens": "plaire à",
-  "exemple": "Esaò be nu djɔ̀nàdjì na Izàk",
-  "trad": "les choses d'Ésaü plaisaient à Isaac",
-  "ref": "Genèse 25:28",
-  "statut": "confirmé"
- },
- {
   "mot": "djɔ̀ so",
   "cat": "expression",
   "sens": "venir de, provenir de",
@@ -8095,30 +8251,27 @@
   "statut": "attesté"
  },
  {
-  "mot": "djràɖo",
-  "cat": "verbe",
-  "sens": "préparer",
-  "exemple": "mia yì djràɖo na Toŋutivayì be ènu ɖùɖua …",
-  "trad": "que nous allions préparer le repas de la Pâque …",
-  "ref": "Marc 14:12",
-  "statut": "confirmé"
- },
- {
   "mot": "djrà … ɖo",
   "cat": "expression",
-  "sens": "préparer, arranger, d'où « ensevelir », ranger, mettre en réserve",
+  "sens": "préparer, arranger, ensevelir, ranger, mettre en réserve",
   "exemple": "bèa djrà èmɔ ɖo na wò",
   "trad": "qu'il te prépare le chemin",
   "ref": "Marc 1:2",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "préparer, arranger, d'où « ensevelir »",
+    "sens": "préparer, arranger, ensevelir",
+    "var": "djràɖo",
     "exemples": [
      {
       "mina": "bèa djrà èmɔ ɖo na wò",
       "trad": "qu'il te prépare le chemin",
       "ref": "Marc 1:2"
+     },
+     {
+      "mina": "mia yì djràɖo na Toŋutivayì be ènu ɖùɖua …",
+      "trad": "que nous allions préparer le repas de la Pâque …",
+      "ref": "Marc 14:12"
      }
     ]
    },
@@ -10016,20 +10169,29 @@
  {
   "mot": "èmɔ́",
   "cat": "nom",
-  "sens": "chemin, manière",
+  "sens": "chemin, manière, possibilité, place",
   "exemple": "wo sɔna èdɔ̀nɔ̀wo ɖo èmɔwo to",
   "trad": "on mettait les malades au bord des chemins",
   "ref": "Marc 6:56",
-  "statut": "confirmé"
- },
- {
-  "mot": "èmɔ̰́",
-  "cat": "nom",
-  "sens": "chemin, possibilité, place",
-  "exemple": "gbɔ̰djɛ̰ lè èmɔ̰a dji",
-  "trad": "en faisant des haltes en chemin",
-  "ref": "Genèse 13:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chemin, manière, possibilité, place",
+    "var": "èmɔ̰́",
+    "exemples": [
+     {
+      "mina": "wo sɔna èdɔ̀nɔ̀wo ɖo èmɔwo to",
+      "trad": "on mettait les malades au bord des chemins",
+      "ref": "Marc 6:56"
+     },
+     {
+      "mina": "gbɔ̰djɛ̰ lè èmɔ̰a dji",
+      "trad": "en faisant des haltes en chemin",
+      "ref": "Genèse 13:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èmɔ̰nu",
@@ -10151,22 +10313,28 @@
  {
   "mot": "ènuɖùɖu",
   "cat": "nom",
-  "sens": "nourriture",
+  "sens": "nourriture, repas",
   "exemple": "ekèawo ye la nyi mìabe ènuɖùɖu",
   "trad": "ce sont eux qui seront votre nourriture",
   "ref": "Genèse 1:29",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "nourriture",
+    "sens": "nourriture, repas",
+    "var": "ènu ɖùɖu",
+    "lome": "núɖùɖù",
     "exemples": [
      {
       "mina": "ekèawo ye la nyi mìabe ènuɖùɖu",
       "trad": "ce sont eux qui seront votre nourriture",
       "ref": "Genèse 1:29"
+     },
+     {
+      "mina": "ènu ɖùɖu",
+      "trad": "la nourriture",
+      "ref": "Marc 2:26"
      }
-    ],
-    "lome": "núɖùɖù"
+    ]
    }
   ]
  },
@@ -10249,15 +10417,6 @@
   "exemple": "sɔ wɔ̀ ènumème vɔsa ɖo èvia tèpe",
   "trad": "et en fit un holocauste à la place de son fils",
   "ref": "Genèse 22:13",
-  "statut": "attesté"
- },
- {
-  "mot": "ènunana",
-  "cat": "nom",
-  "sens": "cadeau",
-  "exemple": "wò la lɔ̰-xɔ̀ ènunana nyèwo",
-  "trad": "tu accepteras mes cadeaux",
-  "ref": "Genèse 33:10",
   "statut": "attesté"
  },
  {
@@ -10346,15 +10505,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ènu ɖùɖu",
-  "cat": "expression",
-  "sens": "nourriture, repas",
-  "exemple": "ènu ɖùɖu",
-  "trad": "la nourriture",
-  "ref": "Marc 2:26",
-  "statut": "confirmé"
- },
- {
   "mot": "ènu kèwo",
   "cat": "expression",
   "sens": "les choses que",
@@ -10370,7 +10520,25 @@
   "exemple": "ènu nana kè wo tsa̰ ɖɛ na Mawu a",
   "trad": "une offrande mise de côté pour Dieu",
   "ref": "Marc 7:11-12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cadeau, chose donnée",
+    "var": "ènunana",
+    "exemples": [
+     {
+      "mina": "ènu nana kè wo tsa̰ ɖɛ na Mawu a",
+      "trad": "une offrande mise de côté pour Dieu",
+      "ref": "Marc 7:11-12"
+     },
+     {
+      "mina": "wò la lɔ̰-xɔ̀ ènunana nyèwo",
+      "trad": "tu accepteras mes cadeaux",
+      "ref": "Genèse 33:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ènu nɔ̀ àmèsi",
@@ -10442,16 +10610,25 @@
   "exemple": "Ènyìsú lè Kofí sí.",
   "trad": "Kofi a un taureau.",
   "ref": "",
-  "statut": "grammaire"
- },
- {
-  "mot": "ènyì-su",
-  "cat": "nom",
-  "sens": "taureau",
-  "exemple": "ènyìnɔ èkà ku ènyì-su èwo",
-  "trad": "quarante vaches et dix taureaux",
-  "ref": "Genèse 32:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "taureau",
+    "var": "ènyì-su",
+    "exemples": [
+     {
+      "mina": "Ènyìsú lè Kofí sí.",
+      "trad": "Kofi a un taureau.",
+      "ref": ""
+     },
+     {
+      "mina": "ènyìnɔ èkà ku ènyì-su èwo",
+      "trad": "quarante vaches et dix taureaux",
+      "ref": "Genèse 32:16"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ènyuɛ̰",
@@ -10643,15 +10820,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "èsɔkpovènɔ̀",
-  "cat": "nom",
-  "sens": "chameau",
-  "exemple": "… kplɔ̀ èvia ku èsrɔ̰awo ɖo èsɔkpovènɔ̀wo dji djo",
-  "trad": "… emmena ses enfants et ses femmes sur des chameaux",
-  "ref": "Genèse 31:17",
-  "statut": "attesté"
- },
- {
   "mot": "èsɔ́sú",
   "cat": "nom",
   "sens": "étalon",
@@ -10681,20 +10849,56 @@
  {
   "mot": "èsɔ kpovènɔ̀",
   "cat": "expression",
-  "sens": "chameau, « cheval à bosse »",
+  "sens": "chameau (litt. cheval à bosse)",
   "exemple": "kudo èsɔ kpovènɔ̀wo",
   "trad": "et des chameaux",
   "ref": "Genèse 12:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chameau (litt. cheval à bosse)",
+    "var": "èsɔkpovènɔ̀",
+    "exemples": [
+     {
+      "mina": "kudo èsɔ kpovènɔ̀wo",
+      "trad": "et des chameaux",
+      "ref": "Genèse 12:16"
+     },
+     {
+      "mina": "… kplɔ̀ èvia ku èsrɔ̰awo ɖo èsɔkpovènɔ̀wo dji djo",
+      "trad": "… emmena ses enfants et ses femmes sur des chameaux",
+      "ref": "Genèse 31:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èsrɔ̰̀",
   "cat": "nom",
-  "sens": "époux, épouse",
+  "sens": "époux, épouse, conjoint",
   "exemple": "Kofí nyí èsrɔ̰̀ nyè.",
   "trad": "Kofi est mon époux.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "époux, épouse, conjoint",
+    "var": "èsrɔ̰",
+    "exemples": [
+     {
+      "mina": "Kofí nyí èsrɔ̰̀ nyè.",
+      "trad": "Kofi est mon époux.",
+      "ref": ""
+     },
+     {
+      "mina": "nɔ̀via Filipò be èsrɔ̰",
+      "trad": "la femme de son frère Philippe",
+      "ref": "Marc 6:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èsrɔ̰̀nyɔ́nù",
@@ -10713,15 +10917,6 @@
   "trad": "Ama a un mari.",
   "ref": "",
   "statut": "grammaire"
- },
- {
-  "mot": "èsrɔ̰",
-  "cat": "nom",
-  "sens": "épouse, époux, conjoint",
-  "exemple": "nɔ̀via Filipò be èsrɔ̰",
-  "trad": "la femme de son frère Philippe",
-  "ref": "Marc 6:17",
-  "statut": "confirmé"
  },
  {
   "mot": "èsrɔ̰ kpɔ̀tɛ",
@@ -11159,20 +11354,29 @@
  {
   "mot": "èvè-èvè",
   "cat": "numéral",
-  "sens": "deux par deux",
+  "sens": "deux par deux, deux à deux",
   "exemple": "Sɔ ènu àgbèagbèwo ku ŋutila̰wo kpata be èvè-èvè",
   "trad": "prends deux par deux de tous les êtres vivants et de toute chair",
   "ref": "Genèse 6:19",
-  "statut": "confirmé"
- },
- {
-  "mot": "èvè èvè",
-  "cat": "adverbe",
-  "sens": "deux à deux",
-  "exemple": "Mìnɔ̀ èvè èvè !",
-  "trad": "Mettez-vous deux à deux !",
-  "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "deux par deux, deux à deux",
+    "var": "èvè èvè",
+    "exemples": [
+     {
+      "mina": "Sɔ ènu àgbèagbèwo ku ŋutila̰wo kpata be èvè-èvè",
+      "trad": "prends deux par deux de tous les êtres vivants et de toute chair",
+      "ref": "Genèse 6:19"
+     },
+     {
+      "mina": "Mìnɔ̀ èvè èvè !",
+      "trad": "Mettez-vous deux à deux !",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èvè takpo",
@@ -11217,7 +11421,25 @@
   "exemple": "Àmà nyí èvǐnyɔ́nù nyè.",
   "trad": "Ama est ma fille.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fille",
+    "var": "èvi nyɔ̰nù",
+    "exemples": [
+     {
+      "mina": "Àmà nyí èvǐnyɔ́nù nyè.",
+      "trad": "Ama est ma fille.",
+      "ref": ""
+     },
+     {
+      "mina": "eye e gbà djì èvi ŋusùwo ku nyɔ̰nùwo",
+      "trad": "et il engendra encore des fils et des filles",
+      "ref": "Genèse 5:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èvǐŋúsù",
@@ -11226,7 +11448,25 @@
   "exemple": "Kofí nyí èvǐŋúsù nyè.",
   "trad": "Kofi est mon fils.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fils",
+    "var": "èvi ŋusù",
+    "exemples": [
+     {
+      "mina": "Kofí nyí èvǐŋúsù nyè.",
+      "trad": "Kofi est mon fils.",
+      "ref": ""
+     },
+     {
+      "mina": "eye e gbà djì èvi ŋusùwo ku nyɔ̰nùwo",
+      "trad": "et il engendra encore des fils et des filles",
+      "ref": "Genèse 5:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èvi djìdji",
@@ -11254,24 +11494,6 @@
   "trad": "et lui aussi mourut sans avoir d'enfant",
   "ref": "Marc 12:21",
   "statut": "attesté"
- },
- {
-  "mot": "èvi nyɔ̰nù",
-  "cat": "expression",
-  "sens": "fille",
-  "exemple": "eye e gbà djì èvi ŋusùwo ku nyɔ̰nùwo",
-  "trad": "et il engendra encore des fils et des filles",
-  "ref": "Genèse 5:4",
-  "statut": "confirmé"
- },
- {
-  "mot": "èvi ŋusù",
-  "cat": "expression",
-  "sens": "fils",
-  "exemple": "eye e gbà djì èvi ŋusùwo ku nyɔ̰nùwo",
-  "trad": "et il engendra encore des fils et des filles",
-  "ref": "Genèse 5:4",
-  "statut": "confirmé"
  },
  {
   "mot": "èvo",
@@ -11915,16 +12137,25 @@
   "exemple": "èfḭ fìfi",
   "trad": "le vol",
   "ref": "Marc 7:21-22",
-  "statut": "confirmé"
- },
- {
-  "mot": "fìfḭ",
-  "cat": "verbe",
-  "sens": "voler",
-  "exemple": "mù gbà fìfḭ ò",
-  "trad": "ne vole pas",
-  "ref": "Marc 10:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "voler",
+    "var": "fìfḭ",
+    "exemples": [
+     {
+      "mina": "èfḭ fìfi",
+      "trad": "le vol",
+      "ref": "Marc 7:21-22"
+     },
+     {
+      "mina": "mù gbà fìfḭ ò",
+      "trad": "ne vole pas",
+      "ref": "Marc 10:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fifìa",
@@ -12094,7 +12325,25 @@
   "exemple": "Kofí fɔ̰̌.",
   "trad": "Kofi s'est réveillé.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se lever, s'éveiller, se réveiller, réveiller, relever",
+    "var": "fɔ̰",
+    "exemples": [
+     {
+      "mina": "Kofí fɔ̰̌.",
+      "trad": "Kofi s'est réveillé.",
+      "ref": ""
+     },
+     {
+      "mina": "e fɔ̰na",
+      "trad": "il se réveille",
+      "ref": "Marc 4:27"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fòfo",
@@ -12112,15 +12361,6 @@
   "exemple": "Evà fɔfu",
   "trad": "Ève devint enceinte",
   "ref": "Genèse 4:1",
-  "statut": "confirmé"
- },
- {
-  "mot": "fɔ̰",
-  "cat": "verbe",
-  "sens": "se lever, s'éveiller, se réveiller, réveiller, relever",
-  "exemple": "e fɔ̰na",
-  "trad": "il se réveille",
-  "ref": "Marc 4:27",
   "statut": "confirmé"
  },
  {
@@ -12708,21 +12948,35 @@
  },
  {
   "mot": "gɔ̰̀mè",
-  "cat": "postposition",
-  "sens": "sous, dessous",
+  "cat": "nom",
+  "sens": "sous, dessous, fond, sens, base",
   "exemple": "Àséá lè àtíá gɔ̰̀mè.",
   "trad": "Le chat est sous l'arbre.",
   "ref": "",
-  "statut": "grammaire"
- },
- {
-  "mot": "gɔ̰mè",
-  "cat": "nom",
-  "sens": "dessous, fond, sens, sous, base",
-  "exemple": "e gɔ̰mè nyi be",
-  "trad": "dont le sens est",
-  "ref": "Genèse 4:25",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sous, dessous",
+    "var": "gɔ̰mè",
+    "exemples": [
+     {
+      "mina": "Àséá lè àtíá gɔ̰̀mè.",
+      "trad": "Le chat est sous l'arbre.",
+      "ref": ""
+     }
+    ]
+   },
+   {
+    "sens": "fond, base, sens",
+    "exemples": [
+     {
+      "mina": "e gɔ̰mè nyi be",
+      "trad": "dont le sens est",
+      "ref": "Genèse 4:25"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gɔ̰mè ye nyi",
@@ -13198,11 +13452,29 @@
  {
   "mot": "gbɔ̰̀",
   "cat": "verbe",
-  "sens": "respirer",
+  "sens": "souffler, respirer, soupirer",
   "exemple": "Kofí lè gbɔ̰̀ blèwù.",
   "trad": "Kofi respire lentement.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "souffler, respirer, soupirer",
+    "var": "gbɔ̰",
+    "exemples": [
+     {
+      "mina": "Kofí lè gbɔ̰̀ blèwù.",
+      "trad": "Kofi respire lentement.",
+      "ref": ""
+     },
+     {
+      "mina": "E gbɔ̰ fùu",
+      "trad": "il soupira profondément",
+      "ref": "Marc 7:34"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gbogbo",
@@ -13216,11 +13488,29 @@
  {
   "mot": "gbɔ̰̀gbɔ̰̌",
   "cat": "nom",
-  "sens": "souffle",
+  "sens": "souffle, esprit",
   "exemple": "Gbɔ̰̀gbɔ̰̌ nyí àgbè.",
   "trad": "Le souffle, c'est la vie.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "souffle, esprit",
+    "var": "gbɔ̰gbɔ̰",
+    "exemples": [
+     {
+      "mina": "Gbɔ̰̀gbɔ̰̌ nyí àgbè.",
+      "trad": "Le souffle, c'est la vie.",
+      "ref": ""
+     },
+     {
+      "mina": "Mawu be gbɔ̰gbɔ̰a",
+      "trad": "l'Esprit de Dieu",
+      "ref": "Genèse 1:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gbòlò",
@@ -13229,15 +13519,6 @@
   "exemple": "gbòlò wɔ̀wɔ",
   "trad": "la débauche",
   "ref": "Marc 7:21-22",
-  "statut": "confirmé"
- },
- {
-  "mot": "gbɔ̰",
-  "cat": "verbe",
-  "sens": "souffler, respirer, soupirer",
-  "exemple": "E gbɔ̰ fùu",
-  "trad": "il soupira profondément",
-  "ref": "Marc 7:34",
   "statut": "confirmé"
  },
  {
@@ -13328,15 +13609,6 @@
   "exemple": "bùsunya gbɔ̰gblɔ̰",
   "trad": "dire des paroles injurieuses",
   "ref": "Marc 7:21-22",
-  "statut": "confirmé"
- },
- {
-  "mot": "gbɔ̰gbɔ̰",
-  "cat": "nom",
-  "sens": "esprit, souffle",
-  "exemple": "Mawu be gbɔ̰gbɔ̰a",
-  "trad": "l'Esprit de Dieu",
-  "ref": "Genèse 1:2",
   "statut": "confirmé"
  },
  {
@@ -13493,7 +13765,24 @@
   "exemple": "hèlu na àmè kè la xɔ̀kpli na ɛ̀a",
   "trad": "malheur à celui qui le trahira",
   "ref": "Marc 14:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "malheur à",
+    "exemples": [
+     {
+      "mina": "hèlu na àmè kè la xɔ̀kpli na ɛ̀a",
+      "trad": "malheur à celui qui le trahira",
+      "ref": "Marc 14:21"
+     },
+     {
+      "mina": "Hèlu na nyɔ̰nù kèwo si èfu la nɔ̀awo",
+      "trad": "malheur aux femmes qui seront enceintes",
+      "ref": "Luc 21:23"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "Hebrùvi",
@@ -13694,7 +13983,25 @@
   "exemple": "Kofí lè hɔ̰̀trúá nù.",
   "trad": "Kofi est à la porte.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "porte",
+    "var": "hɔ̰tru",
+    "exemples": [
+     {
+      "mina": "Kofí lè hɔ̰̀trúá nù.",
+      "trad": "Kofi est à la porte.",
+      "ref": ""
+     },
+     {
+      "mina": "Eye Tɔhonɔ̀ tu hɔ̰tru a do è",
+      "trad": "et le Seigneur ferma la porte sur lui",
+      "ref": "Genèse 7:16"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "hotu",
@@ -13730,15 +14037,6 @@
   "exemple": "plè àmì hɔ̰hɔ̰ɛwo",
   "trad": "achetèrent des huiles parfumées",
   "ref": "Marc 16:1",
-  "statut": "attesté"
- },
- {
-  "mot": "hɔ̰tru",
-  "cat": "nom",
-  "sens": "porte",
-  "exemple": "Eye Tɔhonɔ̀ tu hɔ̰tru a do è",
-  "trad": "et le Seigneur ferma la porte sur lui",
-  "ref": "Genèse 7:16",
   "statut": "attesté"
  },
  {
@@ -13806,16 +14104,25 @@
   "exemple": "le hùa̰ ɖo dji",
   "trad": "augmentait",
   "ref": "Genèse 6:5",
-  "statut": "attesté"
- },
- {
-  "mot": "hùa̰ ɖo … dji",
-  "cat": "expression",
-  "sens": "se répandre",
-  "exemple": "mì hùa̰ ɖo e dji lè ànyigba̰ dji",
-  "trad": "répandez-vous en grand nombre sur la terre",
-  "ref": "Genèse 9:7",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se répandre, s'accroître",
+    "var": "hùa̰ ɖo … dji",
+    "exemples": [
+     {
+      "mina": "le hùa̰ ɖo dji",
+      "trad": "augmentait",
+      "ref": "Genèse 6:5"
+     },
+     {
+      "mina": "mì hùa̰ ɖo e dji lè ànyigba̰ dji",
+      "trad": "répandez-vous en grand nombre sur la terre",
+      "ref": "Genèse 9:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "hùe",
@@ -14494,15 +14801,6 @@
   ]
  },
  {
-  "mot": "ka̰ hlɛ̰",
-  "cat": "expression",
-  "sens": "se disperser",
-  "exemple": "eye àlɛ̰awo la ka̰ hlɛ̰",
-  "trad": "et les moutons se disperseront",
-  "ref": "Marc 14:27",
-  "statut": "attesté"
- },
- {
   "mot": "kàkà",
   "cat": "verbe",
   "sens": "répandre",
@@ -15053,20 +15351,29 @@
  {
   "mot": "klìko",
   "cat": "adjectif",
-  "sens": "énorme, gigantesque",
+  "sens": "énorme, gigantesque, épais",
   "exemple": "àpùmèla̰ klìkowo",
   "trad": "les énormes animaux marins",
   "ref": "Genèse 1:21",
-  "statut": "attesté"
- },
- {
-  "mot": "klìkò",
-  "cat": "adjectif",
-  "sens": "énorme, épais",
-  "exemple": "Kpɔɖa vɔ̰vɔ̰ ga̰ ku vìvìti klìkò ɖe ɖɔ ɛ̀",
-  "trad": "et voici, une grande peur et une épaisse obscurité le remplirent",
-  "ref": "Genèse 15:12",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "énorme, gigantesque, épais",
+    "var": "klìkò",
+    "exemples": [
+     {
+      "mina": "àpùmèla̰ klìkowo",
+      "trad": "les énormes animaux marins",
+      "ref": "Genèse 1:21"
+     },
+     {
+      "mina": "Kpɔɖa vɔ̰vɔ̰ ga̰ ku vìvìti klìkò ɖe ɖɔ ɛ̀",
+      "trad": "et voici, une grande peur et une épaisse obscurité le remplirent",
+      "ref": "Genèse 15:12"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "klìtsà",
@@ -15722,7 +16029,25 @@
   "exemple": "Sɛm, Tsam kudo Djafɛ̀t",
   "trad": "Sem, Cham et Japhet",
   "ref": "Genèse 6:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "et, avec",
+    "var": "ku do",
+    "exemples": [
+     {
+      "mina": "Sɛm, Tsam kudo Djafɛ̀t",
+      "trad": "Sem, Cham et Japhet",
+      "ref": "Genèse 6:10"
+     },
+     {
+      "mina": "Lɔt lè ku do è",
+      "trad": "Loth était avec lui",
+      "ref": "Genèse 13:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kúdógbè",
@@ -15840,15 +16165,6 @@
   "trad": "un coq chanta pour la deuxième fois",
   "ref": "Marc 14:72",
   "statut": "confirmé"
- },
- {
-  "mot": "ku do",
-  "cat": "expression",
-  "sens": "avec",
-  "exemple": "Lɔt lè ku do è",
-  "trad": "Loth était avec lui",
-  "ref": "Genèse 13:1",
-  "statut": "attesté"
  },
  {
   "mot": "kù èdo",
@@ -16401,11 +16717,29 @@
  {
   "mot": "kpɔ ɖo e mè na",
   "cat": "expression",
-  "sens": "avoir égard à, faire grâce à, faire grâce",
+  "sens": "avoir égard à, faire grâce à, épargner",
   "exemple": "Mì kpɔ ɖo e mè na mù",
   "trad": "soyez bienveillants envers moi",
   "ref": "Genèse 34:11",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "avoir égard à, faire grâce à, épargner",
+    "var": "kpɔ ɖo (e) mè na",
+    "exemples": [
+     {
+      "mina": "Mì kpɔ ɖo e mè na mù",
+      "trad": "soyez bienveillants envers moi",
+      "ref": "Genèse 34:11"
+     },
+     {
+      "mina": "ne bèa teŋu kpɔ ɖo e mè na mù",
+      "trad": "pour qu'il ait de la bienveillance pour moi",
+      "ref": "Genèse 32:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpɔ ɖo mè na",
@@ -16415,15 +16749,6 @@
   "trad": "tu ne l'épargneras pas",
   "ref": "Genèse 18:24",
   "statut": "attesté"
- },
- {
-  "mot": "kpɔ ɖo (e) mè na",
-  "cat": "expression",
-  "sens": "avoir égard à, faire grâce, épargner",
-  "exemple": "ne bèa teŋu kpɔ ɖo e mè na mù",
-  "trad": "pour qu'il ait de la bienveillance pour moi",
-  "ref": "Genèse 32:6",
-  "statut": "confirmé"
  },
  {
   "mot": "kpɔ̌ djìdjɔ̌",
@@ -16437,27 +16762,24 @@
  {
   "mot": "kpɔ èmɔ̰",
   "cat": "syntagme verbal",
-  "sens": "trouver le chemin, le moyen",
+  "sens": "trouver le chemin, le moyen, espérer, attendre",
   "exemple": "bèa kpɔ èmɔ̰ lè àgbètia ŋuti",
   "trad": "il trouve le chemin de l'arbre de vie",
   "ref": "Genèse 3:22",
   "statut": "confirmé",
   "verbe": "kpɔ",
   "nom": "èmɔ̰",
-  "litt": "trouver/chemin"
- },
- {
-  "mot": "kpɔ èmɔ",
-  "cat": "expression",
-  "sens": "trouver le chemin, le moyen, trouver le moyen, espérer, attendre",
-  "exemple": "ne woa teŋu kpɔ èmɔ",
-  "trad": "afin de pouvoir trouver une occasion",
-  "ref": "Marc 3:2",
-  "statut": "confirmé",
+  "litt": "trouver/chemin",
   "acceptions": [
    {
-    "sens": "trouver le chemin, le moyen, trouver le moyen",
+    "sens": "trouver le chemin, le moyen",
+    "var": "kpɔ èmɔ",
     "exemples": [
+     {
+      "mina": "bèa kpɔ èmɔ̰ lè àgbètia ŋuti",
+      "trad": "il trouve le chemin de l'arbre de vie",
+      "ref": "Genèse 3:22"
+     },
      {
       "mina": "ne woa teŋu kpɔ èmɔ",
       "trad": "afin de pouvoir trouver une occasion",
@@ -17234,11 +17556,29 @@
  {
   "mot": "lɔ̰̀",
   "cat": "verbe",
-  "sens": "aimer, préférer, consentir",
+  "sens": "aimer, préférer, accepter, consentir, vouloir, permettre",
   "exemple": "Mùlɔ̰̀ dàdà nyè.",
   "trad": "J'aime ma mère.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "aimer, préférer, accepter, consentir, vouloir, permettre",
+    "var": "lɔ̰",
+    "exemples": [
+     {
+      "mina": "Mùlɔ̰̀ dàdà nyè.",
+      "trad": "J'aime ma mère.",
+      "ref": ""
+     },
+     {
+      "mina": "e lɔ̰nà ɖona èto è",
+      "trad": "il aimait l'écouter",
+      "ref": "Marc 6:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lɔ̰̀hó",
@@ -17318,15 +17658,6 @@
  {
   "mot": "lɔ̰",
   "cat": "verbe",
-  "sens": "accepter, vouloir, aimer, permettre",
-  "exemple": "e lɔ̰nà ɖona èto è",
-  "trad": "il aimait l'écouter",
-  "ref": "Marc 6:20",
-  "statut": "confirmé"
- },
- {
-  "mot": "lɔ̰",
-  "cat": "verbe",
   "sens": "tresser",
   "exemple": "wo sɔ àŋùdja lɔ̰ fìɔkuku ɖe",
   "trad": "ils tressèrent une couronne d'épines",
@@ -17397,22 +17728,31 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ma̰",
-  "cat": "verbe",
-  "sens": "partager, diviser, répartir",
-  "exemple": "sɔ ma̰",
-  "trad": "et s'en servit pour séparer",
-  "ref": "Genèse 1:7",
-  "statut": "confirmé"
- },
- {
   "mot": "ma",
   "cat": "verbe",
-  "sens": "partager, répartir",
+  "sens": "partager, diviser, répartir",
   "exemple": "E ma àmè kèwo … ɖo àkpa èvè",
   "trad": "il partagea les gens … en deux groupes",
   "ref": "Genèse 32:8",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "partager, diviser, répartir",
+    "var": "ma̰",
+    "exemples": [
+     {
+      "mina": "E ma àmè kèwo … ɖo àkpa èvè",
+      "trad": "il partagea les gens … en deux groupes",
+      "ref": "Genèse 32:8"
+     },
+     {
+      "mina": "sɔ ma̰",
+      "trad": "et s'en servit pour séparer",
+      "ref": "Genèse 1:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ma … ku",
@@ -17475,7 +17815,25 @@
   "exemple": "gbɔ̰gbɔ̰ màkɔ̀màkɔwo",
   "trad": "les esprits impurs",
   "ref": "Luc 4:36",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "impur",
+    "var": "màkɔ̀ màkɔ",
+    "exemples": [
+     {
+      "mina": "gbɔ̰gbɔ̰ màkɔ̀màkɔwo",
+      "trad": "les esprits impurs",
+      "ref": "Luc 4:36"
+     },
+     {
+      "mina": "gbɔ̰gbɔ̰ màkɔ̀ màkɔ ɖe",
+      "trad": "un esprit impur",
+      "ref": "Marc 5:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "màlɔ̰̀ àmè",
@@ -17543,7 +17901,20 @@
   "exemple": "Màmá̰ nyè vá.",
   "trad": "Ma grand-mère est venue.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "grand-mère",
+    "var": "màmà",
+    "exemples": [
+     {
+      "mina": "Màmá̰ nyè vá.",
+      "trad": "Ma grand-mère est venue.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "màmá̰gá̰",
@@ -17714,15 +18085,6 @@
   "trad": "aucun bon arbre ne porte de mauvais fruits",
   "ref": "Luc 6:43",
   "statut": "attesté"
- },
- {
-  "mot": "màkɔ̀ màkɔ",
-  "cat": "adjectif",
-  "sens": "impur",
-  "exemple": "gbɔ̰gbɔ̰ màkɔ̀ màkɔ ɖe",
-  "trad": "un esprit impur",
-  "ref": "Marc 5:2",
-  "statut": "confirmé"
  },
  {
   "mot": "màxɔ̀sè",
@@ -18051,40 +18413,58 @@
  {
   "mot": "mlɔ̰̌",
   "cat": "verbe",
-  "sens": "être couché",
+  "sens": "être couché, se coucher, coucher",
   "exemple": "Kofí mlɔ̰̌ èxɔ̀ mè.",
   "trad": "Kofi est couché dans la chambre.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être couché, se coucher, coucher",
+    "var": "mlɔ̰",
+    "exemples": [
+     {
+      "mina": "Kofí mlɔ̰̌ èxɔ̀ mè.",
+      "trad": "Kofi est couché dans la chambre.",
+      "ref": ""
+     },
+     {
+      "mina": "eye be mlɔ̰ ànyi",
+      "trad": "et elle était couchée",
+      "ref": "Marc 1:30"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "mlɔ̰́ ànyí",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "se coucher, être couché",
   "exemple": "Kofí mlɔ̰́ ànyí.",
   "trad": "Kofi s'est couché.",
   "ref": "",
-  "statut": "grammaire"
- },
- {
-  "mot": "mlɔ̰",
-  "cat": "verbe",
-  "sens": "être couché, se coucher, coucher",
-  "exemple": "eye be mlɔ̰ ànyi",
-  "trad": "et elle était couchée",
-  "ref": "Marc 1:30",
-  "statut": "confirmé"
- },
- {
-  "mot": "mlɔ̰ ànyi",
-  "cat": "syntagme verbal",
-  "sens": "se coucher",
-  "exemple": "Wo mu kpɔ mlɔ̰ ànyi gbɔ̀xue … ò",
-  "trad": "ils ne s'étaient pas encore couchés quand…",
-  "ref": "Genèse 19:4",
   "statut": "confirmé",
-  "verbe": "mlɔ̰",
-  "nom": "ànyi",
+  "acceptions": [
+   {
+    "sens": "se coucher, être couché",
+    "var": "mlɔ̰ ànyi",
+    "exemples": [
+     {
+      "mina": "Kofí mlɔ̰́ ànyí.",
+      "trad": "Kofi s'est couché.",
+      "ref": ""
+     },
+     {
+      "mina": "Wo mu kpɔ mlɔ̰ ànyi gbɔ̀xue … ò",
+      "trad": "ils ne s'étaient pas encore couchés quand…",
+      "ref": "Genèse 19:4"
+     }
+    ]
+   }
+  ],
+  "verbe": "mlɔ̰́",
+  "nom": "ànyí",
   "litt": "se coucher/sol"
  },
  {
@@ -18632,22 +19012,31 @@
   "statut": "confirmé"
  },
  {
-  "mot": "nèneake",
-  "cat": "adverbe",
-  "sens": "de même",
-  "exemple": "nèneake e la nyi na àyamè xèviwo",
-  "trad": "il en sera de même pour les oiseaux du ciel",
-  "ref": "Genèse 7:3",
-  "statut": "attesté"
- },
- {
   "mot": "nènea ke",
   "cat": "expression",
   "sens": "de même",
   "exemple": "Eye nènea ke be nyi ne mìabe èhṵ",
   "trad": "et il en est de même pour votre sang",
   "ref": "Genèse 9:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "de même",
+    "var": "nèneake",
+    "exemples": [
+     {
+      "mina": "Eye nènea ke be nyi ne mìabe èhṵ",
+      "trad": "et il en est de même pour votre sang",
+      "ref": "Genèse 9:5"
+     },
+     {
+      "mina": "nèneake e la nyi na àyamè xèviwo",
+      "trad": "il en sera de même pour les oiseaux du ciel",
+      "ref": "Genèse 7:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nènea ke ye … yeŋu",
@@ -18827,16 +19216,52 @@
   "exemple": "Nɔ̀víányɔ́nù vá.",
   "trad": "Sa sœur est venue.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sœur",
+    "var": "nɔ̀vi nyɔ̰nù",
+    "exemples": [
+     {
+      "mina": "Nɔ̀víányɔ́nù vá.",
+      "trad": "Sa sœur est venue.",
+      "ref": ""
+     },
+     {
+      "mina": "gblɔ̰ be yè nyi nɔ̀vi nyè nyɔ̰nù",
+      "trad": "dis que tu es ma sœur",
+      "ref": "Genèse 12:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nɔ̀víŋúsù",
   "cat": "nom",
-  "sens": "frère",
+  "sens": "frère (litt. enfant de la mère, mâle)",
   "exemple": "Nɔ̀víwòŋúsù lè fíè.",
   "trad": "Ton frère est ici.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "frère (litt. enfant de la mère, mâle)",
+    "var": "nɔ̀vi ŋusù",
+    "exemples": [
+     {
+      "mina": "Nɔ̀víwòŋúsù lè fíè.",
+      "trad": "Ton frère est ici.",
+      "ref": ""
+     },
+     {
+      "mina": "àlo nɔ̀via ŋusùwo ɖɛ",
+      "trad": "ou ses frères",
+      "ref": "Marc 10:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nɔ̀vítɔ̀",
@@ -18846,24 +19271,6 @@
   "trad": "Nous nous aimons en frères.",
   "ref": "",
   "statut": "grammaire"
- },
- {
-  "mot": "nɔ̀vi nyɔ̰nù",
-  "cat": "expression",
-  "sens": "sœur",
-  "exemple": "gblɔ̰ be yè nyi nɔ̀vi nyè nyɔ̰nù",
-  "trad": "dis que tu es ma sœur",
-  "ref": "Genèse 12:13",
-  "statut": "confirmé"
- },
- {
-  "mot": "nɔ̀vi ŋusù",
-  "cat": "expression",
-  "sens": "frère (litt. enfant de la mère, mâle)",
-  "exemple": "àlo nɔ̀via ŋusùwo ɖɛ",
-  "trad": "ou ses frères",
-  "ref": "Marc 10:29",
-  "statut": "confirmé"
  },
  {
   "mot": "nɔ̀ àgbè",
@@ -19189,20 +19596,29 @@
  {
   "mot": "nu va yì",
   "cat": "expression",
-  "sens": "finir, passer",
+  "sens": "finir, cesser, passer",
   "exemple": "Ne fòfo wò be èdjì bibia nu va yìa",
   "trad": "quand la colère de ton frère sera passée",
   "ref": "Genèse 27:45",
-  "statut": "attesté"
- },
- {
-  "mot": "nu … va yì",
-  "cat": "expression",
-  "sens": "finir",
-  "exemple": "wo nu ma va yì gbèɖe ò",
-  "trad": "ne cesseront jamais",
-  "ref": "Genèse 8:22",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "finir, cesser, passer",
+    "var": "nu … va yì",
+    "exemples": [
+     {
+      "mina": "Ne fòfo wò be èdjì bibia nu va yìa",
+      "trad": "quand la colère de ton frère sera passée",
+      "ref": "Genèse 27:45"
+     },
+     {
+      "mina": "wo nu ma va yì gbèɖe ò",
+      "trad": "ne cesseront jamais",
+      "ref": "Genèse 8:22"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nya",
@@ -19239,15 +19655,6 @@
   "trad": "dans sa vieillesse",
   "ref": "Genèse 24:36",
   "statut": "confirmé"
- },
- {
-  "mot": "nyakpɔ",
-  "cat": "adjectif",
-  "sens": "beau à voir",
-  "exemple": "kpɔ be àgbètɔ be èvi nyɔ̰nùwo nyakpɔ",
-  "trad": "virent que les filles des hommes étaient belles",
-  "ref": "Genèse 6:2",
-  "statut": "attesté"
  },
  {
   "mot": "nyánú",
@@ -19333,7 +19740,25 @@
   "exemple": "àti kèwo nya kpɔ",
   "trad": "les arbres beaux à voir",
   "ref": "Genèse 2:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "beau à voir",
+    "var": "nyakpɔ",
+    "exemples": [
+     {
+      "mina": "àti kèwo nya kpɔ",
+      "trad": "les arbres beaux à voir",
+      "ref": "Genèse 2:9"
+     },
+     {
+      "mina": "kpɔ be àgbètɔ be èvi nyɔ̰nùwo nyakpɔ",
+      "trad": "virent que les filles des hommes étaient belles",
+      "ref": "Genèse 6:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nya ŋusù",
@@ -19846,7 +20271,25 @@
   "exemple": "… ku yebe nukplaviwo va le yì ŋùdekɛ̰nyɛ mèa",
   "trad": "… et ses disciples passaient au petit matin",
   "ref": "Marc 11:20",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "matin",
+    "var": "ŋùdekɛ̰nyɛ̰",
+    "exemples": [
+     {
+      "mina": "… ku yebe nukplaviwo va le yì ŋùdekɛ̰nyɛ mèa",
+      "trad": "… et ses disciples passaient au petit matin",
+      "ref": "Marc 11:20"
+     },
+     {
+      "mina": "ŋùdekɛ̰nyɛ̰a e gbà kpɔ̀tɔ̀ le ɖù ènu",
+      "trad": "le matin, il est encore en train de manger",
+      "ref": "Genèse 49:27"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ŋùdekɛ̰nyɛ fùtù",
@@ -20442,22 +20885,31 @@
   "statut": "attesté"
  },
  {
-  "mot": "pòxla",
-  "cat": "verbe",
-  "sens": "entourer",
-  "exemple": "pòxla do Yesù",
-  "trad": "autour de Jésus",
-  "ref": "Marc 3:32",
-  "statut": "confirmé"
- },
- {
   "mot": "pòmla̰",
   "cat": "verbe",
   "sens": "invoquer, proclamer",
   "exemple": "Izàk pòmla̰ Tɔhonɔ̀ na èsrɔ̰a",
   "trad": "Isaac invoqua le Seigneur pour sa femme",
   "ref": "Genèse 25:21",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "invoquer, proclamer",
+    "var": "pò mla̰",
+    "exemples": [
+     {
+      "mina": "Izàk pòmla̰ Tɔhonɔ̀ na èsrɔ̰a",
+      "trad": "Isaac invoqua le Seigneur pour sa femme",
+      "ref": "Genèse 25:21"
+     },
+     {
+      "mina": "Abràm pò mla̰ Tɔhonɔ̀ be nyikɔ",
+      "trad": "Abram invoqua le nom du Seigneur",
+      "ref": "Genèse 13:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "pòpo",
@@ -20484,16 +20936,25 @@
   "exemple": "Ɖèvíwó pò xlá núfíɔ́tɔ́á.",
   "trad": "Les enfants ont entouré le maître.",
   "ref": "",
-  "statut": "grammaire"
- },
- {
-  "mot": "pò mla̰",
-  "cat": "expression",
-  "sens": "invoquer",
-  "exemple": "Abràm pò mla̰ Tɔhonɔ̀ be nyikɔ",
-  "trad": "Abram invoqua le nom du Seigneur",
-  "ref": "Genèse 13:4",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "entourer",
+    "var": "pòxla",
+    "exemples": [
+     {
+      "mina": "Ɖèvíwó pò xlá núfíɔ́tɔ́á.",
+      "trad": "Les enfants ont entouré le maître.",
+      "ref": ""
+     },
+     {
+      "mina": "pòxla do Yesù",
+      "trad": "autour de Jésus",
+      "ref": "Marc 3:32"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "pò nupo",
@@ -20840,22 +21301,31 @@
   "statut": "attesté"
  },
  {
-  "mot": "sɛ̰sɛ̰ɖe",
-  "cat": "adverbe",
-  "sens": "fortement, solidement, sain et sauf, fermement",
-  "exemple": "… do àpa sɛ̰sɛ̰ɖe, lè veve sèse ga̰ ɖe …",
-  "trad": "… il poussa un cri très fort, dans une grande douleur …",
-  "ref": "Genèse 27:34",
-  "statut": "attesté"
- },
- {
   "mot": "sɛ̰sɛ̰ ɖe",
   "cat": "expression",
-  "sens": "fortement",
+  "sens": "fortement, solidement, fermement, sain et sauf",
   "exemple": "E djègo do Petrò sɛ̰sɛ̰ ɖe be",
   "trad": "il gronda Pierre sévèrement",
   "ref": "Marc 8:33",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fortement, solidement, fermement, sain et sauf",
+    "var": "sɛ̰sɛ̰ɖe",
+    "exemples": [
+     {
+      "mina": "E djègo do Petrò sɛ̰sɛ̰ ɖe be",
+      "trad": "il gronda Pierre sévèrement",
+      "ref": "Marc 8:33"
+     },
+     {
+      "mina": "… do àpa sɛ̰sɛ̰ɖe, lè veve sèse ga̰ ɖe …",
+      "trad": "… il poussa un cri très fort, dans une grande douleur …",
+      "ref": "Genèse 27:34"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sɛ̰ èku",
@@ -21364,15 +21834,6 @@
   ]
  },
  {
-  "mot": "sɔkè",
-  "cat": "verbe",
-  "sens": "pardonner",
-  "exemple": "mù la sɔkè èdùa kpata",
-  "trad": "je pardonnerai à toute la ville",
-  "ref": "Genèse 18:26",
-  "statut": "attesté"
- },
- {
   "mot": "sɔ̌sɔ́kè",
   "cat": "nom",
   "sens": "pardon",
@@ -21707,7 +22168,25 @@
   "exemple": "sɔ nuvuɛ̰ kè àmè",
   "trad": "pardonner les péchés à quelqu'un",
   "ref": "Marc 2:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pardonner",
+    "var": "sɔkè",
+    "exemples": [
+     {
+      "mina": "sɔ nuvuɛ̰ kè àmè",
+      "trad": "pardonner les péchés à quelqu'un",
+      "ref": "Marc 2:7"
+     },
+     {
+      "mina": "mù la sɔkè èdùa kpata",
+      "trad": "je pardonnerai à toute la ville",
+      "ref": "Genèse 18:26"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sɔ … kpe è",
@@ -22066,16 +22545,25 @@
   "exemple": "… Egbèa ke, tànu ɖo e dji na mù",
   "trad": "… aujourd'hui même, jure-le-moi",
   "ref": "Genèse 25:33",
-  "statut": "attesté"
- },
- {
-  "mot": "tanu",
-  "cat": "verbe",
-  "sens": "jurer",
-  "exemple": "Eŋua̰, tanu be yè mu la wɔ̀ ènu …",
-  "trad": "alors, jure que tu ne nous feras aucun …",
-  "ref": "Genèse 26:29",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jurer",
+    "var": "tanu",
+    "exemples": [
+     {
+      "mina": "… Egbèa ke, tànu ɖo e dji na mù",
+      "trad": "… aujourd'hui même, jure-le-moi",
+      "ref": "Genèse 25:33"
+     },
+     {
+      "mina": "Eŋua̰, tanu be yè mu la wɔ̀ ènu …",
+      "trad": "alors, jure que tu ne nous feras aucun …",
+      "ref": "Genèse 26:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tàsi",
@@ -22449,7 +22937,25 @@
   "exemple": "Mawu to na nyɔ̰nùa be",
   "trad": "Dieu dit à la femme",
   "ref": "Genèse 3:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dire à",
+    "var": "to … na",
+    "exemples": [
+     {
+      "mina": "Mawu to na nyɔ̰nùa be",
+      "trad": "Dieu dit à la femme",
+      "ref": "Genèse 3:16"
+     },
+     {
+      "mina": "eye e yì to è na nɔ̀viawo",
+      "trad": "et il alla le dire à ses frères",
+      "ref": "Genèse 9:22"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "to … dji",
@@ -22467,15 +22973,6 @@
   "exemple": "to èlododowo mè",
   "trad": "par des paraboles",
   "ref": "Marc 4:2",
-  "statut": "confirmé"
- },
- {
-  "mot": "to … na",
-  "cat": "expression",
-  "sens": "dire à",
-  "exemple": "eye e yì to è na nɔ̀viawo",
-  "trad": "et il alla le dire à ses frères",
-  "ref": "Genèse 9:22",
   "statut": "confirmé"
  },
  {
@@ -22575,7 +23072,25 @@
   "exemple": "E ku lè yebe tɔgbekuku nyuɛ̰ mè",
   "trad": "il mourut dans une bonne vieillesse",
   "ref": "Genèse 25:8",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vieillesse",
+    "var": "tɔgbe kuku",
+    "exemples": [
+     {
+      "mina": "E ku lè yebe tɔgbekuku nyuɛ̰ mè",
+      "trad": "il mourut dans une bonne vieillesse",
+      "ref": "Genèse 25:8"
+     },
+     {
+      "mina": "Yakɔb be tɔgbe kukua",
+      "trad": "la vieillesse de Jacob",
+      "ref": "Genèse 48:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tɔ́gbéví",
@@ -22949,7 +23464,25 @@
   "exemple": "trɔyì àxomè",
   "trad": "retourne à la maison",
   "ref": "Marc 7:29",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "retourner",
+    "var": "trɔ yì",
+    "exemples": [
+     {
+      "mina": "trɔyì àxomè",
+      "trad": "retourne à la maison",
+      "ref": "Marc 7:29"
+     },
+     {
+      "mina": "wò la gbìgbɔ̀ trɔ yì ànyigba̰ mè",
+      "trad": "tu retourneras à la terre",
+      "ref": "Genèse 3:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "trɔ do",
@@ -22995,15 +23528,6 @@
   "trad": "comme ils avaient tourné le visage vers ailleurs",
   "ref": "Genèse 9:23",
   "statut": "attesté"
- },
- {
-  "mot": "trɔ yì",
-  "cat": "expression",
-  "sens": "retourner",
-  "exemple": "wò la gbìgbɔ̀ trɔ yì ànyigba̰ mè",
-  "trad": "tu retourneras à la terre",
-  "ref": "Genèse 3:19",
-  "statut": "confirmé"
  },
  {
   "mot": "trɔ zṵ",
@@ -24286,22 +24810,36 @@
   "statut": "confirmé"
  },
  {
-  "mot": "wla do",
-  "cat": "expression",
-  "sens": "se cacher de",
-  "exemple": "mù la wla do wò",
-  "trad": "je me cacherai de toi",
-  "ref": "Genèse 4:14",
-  "statut": "confirmé"
- },
- {
   "mot": "wla … do",
   "cat": "expression",
-  "sens": "cacher à",
+  "sens": "cacher à, se cacher de",
   "exemple": "… la teŋu wla ènu kè mù la wɔ̀a do …",
   "trad": "… je ne pourrai pas cacher ce que je vais faire à …",
   "ref": "Genèse 18:17",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cacher à",
+    "var": "wla do",
+    "exemples": [
+     {
+      "mina": "… la teŋu wla ènu kè mù la wɔ̀a do …",
+      "trad": "… je ne pourrai pas cacher ce que je vais faire à …",
+      "ref": "Genèse 18:17"
+     }
+    ]
+   },
+   {
+    "sens": "se cacher de",
+    "exemples": [
+     {
+      "mina": "mù la wla do wò",
+      "trad": "je me cacherai de toi",
+      "ref": "Genèse 4:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wla … ɖokoe",
@@ -25041,22 +25579,31 @@
   "statut": "confirmé"
  },
  {
-  "mot": "yeɖokoe",
-  "cat": "pronom réfléchi",
-  "sens": "lui-même",
-  "exemple": "la ɖè yeɖokoe fiɔ",
-  "trad": "pour se montrer",
-  "ref": "Marc 1:45",
-  "statut": "confirmé"
- },
- {
   "mot": "yekè",
   "cat": "interjection",
   "sens": "voici, c'est ceci",
   "exemple": "kpɔɖa àpe zòɖùɖu ku wòa yekè",
   "trad": "voici mon alliance avec toi",
   "ref": "Genèse 17:4",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "voici, c'est ceci",
+    "var": "ye kè",
+    "exemples": [
+     {
+      "mina": "kpɔɖa àpe zòɖùɖu ku wòa yekè",
+      "trad": "voici mon alliance avec toi",
+      "ref": "Genèse 17:4"
+     },
+     {
+      "mina": "e ɖo e ŋuti be: Ènyè ye kè",
+      "trad": "il répondit : me voici",
+      "ref": "Genèse 22:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "yeŋu",
@@ -25096,21 +25643,30 @@
  },
  {
   "mot": "ye ɖokoe",
-  "cat": "expression",
-  "sens": "elle-même, lui-même, soi-même",
+  "cat": "pronom réfléchi",
+  "sens": "lui-même, elle-même, soi-même",
   "exemple": "àmèa ne gbe ye ɖokoe",
   "trad": "que cette personne se refuse elle-même",
   "ref": "Marc 8:34",
-  "statut": "confirmé"
- },
- {
-  "mot": "ye kè",
-  "cat": "expression",
-  "sens": "voici",
-  "exemple": "e ɖo e ŋuti be: Ènyè ye kè",
-  "trad": "il répondit : me voici",
-  "ref": "Genèse 22:1",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lui-même, elle-même, soi-même",
+    "var": "yeɖokoe",
+    "exemples": [
+     {
+      "mina": "àmèa ne gbe ye ɖokoe",
+      "trad": "que cette personne se refuse elle-même",
+      "ref": "Marc 8:34"
+     },
+     {
+      "mina": "la ɖè yeɖokoe fiɔ",
+      "trad": "pour se montrer",
+      "ref": "Marc 1:45"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ye ŋutɔ",
@@ -25360,7 +25916,25 @@
   "exemple": "Eŋua̰ yomè a",
   "trad": "après cela",
   "ref": "Marc 1:12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "après, derrière",
+    "var": "yo mè",
+    "exemples": [
+     {
+      "mina": "Eŋua̰ yomè a",
+      "trad": "après cela",
+      "ref": "Marc 1:12"
+     },
+     {
+      "mina": "Lè èpè èwo yo mè",
+      "trad": "au bout de dix ans",
+      "ref": "Genèse 16:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "yomètḭtḭ",
@@ -25388,15 +25962,6 @@
   "trad": "et quelques partisans d'Hérode",
   "ref": "Marc 12:13",
   "statut": "confirmé"
- },
- {
-  "mot": "yo mè",
-  "cat": "expression",
-  "sens": "après, derrière",
-  "exemple": "Lè èpè èwo yo mè",
-  "trad": "au bout de dix ans",
-  "ref": "Genèse 16:3",
-  "statut": "attesté"
  },
  {
   "mot": "yɔ",
@@ -25666,7 +26231,25 @@
   "exemple": "Ɖèvíá lè zɔ̰̀.",
   "trad": "L'enfant est en train de marcher.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "marcher",
+    "var": "zɔ̰",
+    "exemples": [
+     {
+      "mina": "Ɖèvíá lè zɔ̰̀.",
+      "trad": "L'enfant est en train de marcher.",
+      "ref": ""
+     },
+     {
+      "mina": "Yesù le zɔ̰",
+      "trad": "Jésus marchait",
+      "ref": "Marc 1:16"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "zòdópé",
@@ -25712,15 +26295,6 @@
   "trad": "les animaux qui volent et les animaux qui ont des ailes",
   "ref": "Genèse 7:14",
   "statut": "attesté"
- },
- {
-  "mot": "zɔ̰",
-  "cat": "verbe",
-  "sens": "marcher",
-  "exemple": "Yesù le zɔ̰",
-  "trad": "Jésus marchait",
-  "ref": "Marc 1:16",
-  "statut": "confirmé"
  },
  {
   "mot": "zɔ̰zɔ̰",
@@ -25942,15 +26516,6 @@
   "statut": "usage"
  },
  {
-  "mot": "màmà",
-  "cat": "nom",
-  "sens": "grand-mère",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
- },
- {
   "mot": "èfìɔ́srɔ̰̀",
   "cat": "nom",
   "sens": "reine",
@@ -26096,7 +26661,20 @@
   "exemple": "ɖo èzḭ tɔ̀tɔ kudo àmè wùwu ŋutia",
   "trad": "à cause d'une révolte et d'un meurtre",
   "ref": "Luc 23:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "meurtre",
+    "var": "àmè wùwu",
+    "exemples": [
+     {
+      "mina": "ɖo èzḭ tɔ̀tɔ kudo àmè wùwu ŋutia",
+      "trad": "à cause d'une révolte et d'un meurtre",
+      "ref": "Luc 23:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "bɔ́lù",
@@ -26757,15 +27335,6 @@
   "exemple": "lè woabe kɔ̀tawo mè",
   "trad": "selon leurs clans, dans leurs tribus",
   "ref": "Genèse 36:30",
-  "statut": "confirmé"
- },
- {
-  "mot": "ɖùfìɔ",
-  "cat": "verbe",
-  "sens": "régner",
-  "exemple": "ɖùfìɔ lè Edɔ̀m be ànyigba̰ dji",
-  "trad": "régna au pays d'Édom",
-  "ref": "Genèse 36:32",
   "statut": "confirmé"
  },
  {
@@ -27888,15 +28457,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "àsì xɔ̀xɔ",
-  "cat": "expression",
-  "sens": "valeur, prestige",
-  "exemple": "Mì yì gblɔ̰ àsì xɔ̀xɔ kè mù ɖo",
-  "trad": "allez dire l'honneur que j'ai",
-  "ref": "Genèse 45:13",
-  "statut": "attesté"
- },
- {
   "mot": "kù kpla",
   "cat": "expression",
   "sens": "enlacer",
@@ -28072,15 +28632,6 @@
   "trad": "et c'est dans la terre d'héritage de leurs aînés",
   "ref": "Genèse 48:6",
   "statut": "confirmé"
- },
- {
-  "mot": "tɔgbe kuku",
-  "cat": "expression",
-  "sens": "vieillesse",
-  "exemple": "Yakɔb be tɔgbe kukua",
-  "trad": "la vieillesse de Jacob",
-  "ref": "Genèse 48:10",
-  "statut": "attesté"
  },
  {
   "mot": "kpɔɖa",
@@ -28328,15 +28879,6 @@
   "sens": "loup",
   "exemple": "Bɛnyamìn nyi gbète trɛ̰ ènu",
   "trad": "Benjamin est un loup qui déchire sa proie",
-  "ref": "Genèse 49:27",
-  "statut": "confirmé"
- },
- {
-  "mot": "ŋùdekɛ̰nyɛ̰",
-  "cat": "nom",
-  "sens": "matin",
-  "exemple": "ŋùdekɛ̰nyɛ̰a e gbà kpɔ̀tɔ̀ le ɖù ènu",
-  "trad": "le matin, il est encore en train de manger",
   "ref": "Genèse 49:27",
   "statut": "confirmé"
  },
@@ -29171,15 +29713,6 @@
   "trad": "vous n'avez pas besoin de vous casser la tête …",
   "ref": "Luc 21:14",
   "statut": "attesté"
- },
- {
-  "mot": "hèlu na",
-  "cat": "expression",
-  "sens": "malheur à",
-  "exemple": "Hèlu na nyɔ̰nù kèwo si èfu la nɔ̀awo",
-  "trad": "malheur aux femmes qui seront enceintes",
-  "ref": "Luc 21:23",
-  "statut": "confirmé"
  },
  {
   "mot": "hɔ̰ so",
@@ -32314,15 +32847,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "àwa",
-  "cat": "nom",
-  "sens": "cour, galerie",
-  "exemple": "lè Salomɔ̀n be àwa mè",
-  "trad": "dans la galerie de Salomon",
-  "ref": "Actes 5:12",
-  "statut": "confirmé"
- },
- {
   "mot": "àɖèsa̰me",
   "cat": "nom",
   "sens": "homme saint",
@@ -32641,7 +33165,25 @@
   "exemple": "àmè ŋuawo keŋu ka̰hlɛ̰",
   "trad": "tous ces gens se sont dispersés",
   "ref": "Actes 5:36",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se disperser",
+    "var": "ka̰ hlɛ̰",
+    "exemples": [
+     {
+      "mina": "àmè ŋuawo keŋu ka̰hlɛ̰",
+      "trad": "tous ces gens se sont dispersés",
+      "ref": "Actes 5:36"
+     },
+     {
+      "mina": "eye àlɛ̰awo la ka̰ hlɛ̰",
+      "trad": "et les moutons se disperseront",
+      "ref": "Marc 14:27"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gba̰do",
@@ -33156,7 +33698,25 @@
   "exemple": "e yɔ yebe àxomètɔwo … bɔ̀",
   "trad": "il réunit les gens de sa maison",
   "ref": "Actes 10:24",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "membre de la maison, de la famille",
+    "var": "àxomè tɔ",
+    "exemples": [
+     {
+      "mina": "e yɔ yebe àxomètɔwo … bɔ̀",
+      "trad": "il réunit les gens de sa maison",
+      "ref": "Actes 10:24"
+     },
+     {
+      "mina": "eye àpe àxomè tɔ ɖèka ɖo la ɖù …",
+      "trad": "et quelqu'un de ma maison héritera …",
+      "ref": "Genèse 15:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èxlɔ̰ veve",
