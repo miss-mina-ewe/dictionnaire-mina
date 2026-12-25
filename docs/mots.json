@@ -1182,11 +1182,33 @@
  {
   "mot": "àxomè",
   "cat": "nom",
-  "sens": "maisonnée",
+  "sens": "maisonnée, maison, chez soi",
   "exemple": "ku lè ètɔ wò be àxomè",
   "trad": "et de la maison de ton père",
   "ref": "Genèse 12:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "maisonnée",
+    "exemples": [
+     {
+      "mina": "ku lè ètɔ wò be àxomè",
+      "trad": "et de la maison de ton père",
+      "ref": "Genèse 12:1"
+     }
+    ]
+   },
+   {
+    "sens": "maison, chez soi",
+    "exemples": [
+     {
+      "mina": "eye be ɖo è ɖoɖa àxomè",
+      "trad": "et il le renvoya chez lui",
+      "ref": "Luc 14:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àxɔmè",
@@ -1205,6 +1227,15 @@
   "trad": "dans la maison",
   "ref": "Marc 1:30",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àxue kɔ̀",
+  "cat": "expression",
+  "sens": "quartier, voisinage",
+  "exemple": "àdɔ̀kùnɔ̀ kèwo lè àpo àxue kɔ̀awo",
+  "trad": "les riches qui sont dans ton quartier",
+  "ref": "Luc 14:12",
+  "statut": "attesté"
  },
  {
   "mot": "àxuedo",
@@ -2521,11 +2552,33 @@
  {
   "mot": "àsa̰ŋu",
   "cat": "nom",
-  "sens": "étage, chambre haute",
+  "sens": "étage, chambre haute, maison à étages",
   "exemple": "lè àsa̰ŋu ɖe dji",
   "trad": "à l'étage",
   "ref": "Marc 14:15",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "étage, chambre haute",
+    "exemples": [
+     {
+      "mina": "lè àsa̰ŋu ɖe dji",
+      "trad": "à l'étage",
+      "ref": "Marc 14:15"
+     }
+    ]
+   },
+   {
+    "sens": "maison à étages",
+    "exemples": [
+     {
+      "mina": "Ne mìa dòmètɔ ɖe djro be yèa tù àsa̰ŋua …",
+      "trad": "si l'un de vous veut construire une maison à étages …",
+      "ref": "Luc 14:28"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àsé",
@@ -3339,6 +3392,15 @@
   "exemple": "yì àzɔ̀ge",
   "trad": "partirent à l'écart",
   "ref": "Marc 6:32",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àzɔ̀ge boo",
+  "cat": "expression",
+  "sens": "très loin",
+  "exemple": "wàlɛbɛ kè àmè ɖetɔa lè àzɔ̀ge boo ɖoɖaa",
+  "trad": "pendant que l'autre est encore très loin",
+  "ref": "Luc 14:32",
   "statut": "confirmé"
  },
  {
@@ -6721,7 +6783,25 @@
   "exemple": "wo la ɖo e tèpe na yèwo",
   "trad": "on le leur rendra",
   "ref": "Luc 6:35",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rendre la pareille à",
+    "var": "ɖo tèpe na",
+    "exemples": [
+     {
+      "mina": "wo la ɖo e tèpe na yèwo",
+      "trad": "on le leur rendra",
+      "ref": "Luc 6:35"
+     },
+     {
+      "mina": "Ne Yosɛ̀f be ye à ɖo e tèpe na mi … ɖe !",
+      "trad": "et si Joseph voulait nous le rendre !",
+      "ref": "Genèse 50:15"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖo X tèpe",
@@ -6914,6 +6994,17 @@
   "trad": "comme Dieu le lui avait ordonné",
   "ref": "Genèse 21:4",
   "statut": "attesté"
+ },
+ {
+  "mot": "ɖo ègbè",
+  "cat": "syntagme verbal",
+  "sens": "rapporter la parole, la réponse",
+  "exemple": "Dèvi a trɔva ɖo ègbè na yebe àpetɔa",
+  "trad": "le serviteur revint rapporter la réponse à son maître",
+  "ref": "Luc 14:21",
+  "statut": "confirmé",
+  "verbe": "ɖo",
+  "nom": "ègbè"
  },
  {
   "mot": "ɖo … ɖoɖa",
@@ -7138,7 +7229,25 @@
   "exemple": "Ɖɔ̌ désìà kpɔ̌ !",
   "trad": "Goûte la sauce !",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "goûter",
+    "exemples": [
+     {
+      "mina": "Ɖɔ̌ désìà kpɔ̌ !",
+      "trad": "Goûte la sauce !",
+      "ref": ""
+     },
+     {
+      "mina": "ɖekpe mu la ɖɔ ènu ɖùɖu nyèa kpɔ ò",
+      "trad": "aucun ne goûtera jamais à mon repas",
+      "ref": "Luc 14:24"
+     }
+    ],
+    "var": "ɖɔ … kpɔ"
+   }
+  ]
  },
  {
   "mot": "ɖù",
@@ -10653,7 +10762,24 @@
   "exemple": "Èmɔ ɖèɖe lè be mia tu tatsi …",
   "trad": "est-il permis que nous payions l'impôt …",
   "ref": "Marc 12:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "permission",
+    "exemples": [
+     {
+      "mina": "Èmɔ ɖèɖe lè be mia tu tatsi …",
+      "trad": "est-il permis que nous payions l'impôt …",
+      "ref": "Marc 12:14"
+     },
+     {
+      "mina": "Èmɔ ɖèɖe lè be, woa teŋu dà èdɔ̀ na àmè …",
+      "trad": "est-il permis de guérir quelqu'un …",
+      "ref": "Luc 14:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èmɔ̰ zɔ̰zɔ̰",
@@ -13787,6 +13913,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gba̰nà … gbe",
+  "cat": "expression",
+  "sens": "venir faire",
+  "exemple": "gba̰nà àhùa wɔ̀ gbe kudo yèa",
+  "trad": "qui vient lui faire la guerre",
+  "ref": "Luc 14:31",
+  "statut": "attesté"
+ },
+ {
   "mot": "gbàze",
   "cat": "nom",
   "sens": "peau",
@@ -14671,6 +14806,24 @@
   "trad": "quatre mille porcs",
   "ref": "Marc 5:13",
   "statut": "confirmé"
+ },
+ {
+  "mot": "hotu àtɔ̰",
+  "cat": "numéral",
+  "sens": "dix mille (5 × 2 000)",
+  "exemple": "be yè teŋu sɔ àmè hotu àtɔ̰ …",
+  "trad": "s'il peut, avec dix mille hommes …",
+  "ref": "Luc 14:31",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "hotu èwo",
+  "cat": "numéral",
+  "sens": "vingt mille (10 × 2 000)",
+  "exemple": "kè sɔ àmè hotu èwo gba̰nà …",
+  "trad": "qui vient avec vingt mille hommes …",
+  "ref": "Luc 14:31",
+  "statut": "attesté"
  },
  {
   "mot": "hɔ̰",
@@ -16233,6 +16386,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "tɔ … kòko",
+  "cat": "expression",
+  "sens": "se mettre à rire de",
+  "exemple": "àmè kèwo keŋu la kpɔ ɛ̀awo, la tɔ ɛ̀ kòko",
+  "trad": "tous ceux qui le verront se mettront à rire de lui",
+  "ref": "Luc 14:29",
+  "statut": "attesté"
+ },
+ {
   "mot": "kòdjoɖoɖo",
   "cat": "nom",
   "sens": "jugement",
@@ -16647,11 +16809,33 @@
  {
   "mot": "kɔ … yì dji",
   "cat": "expression",
-  "sens": "lever",
+  "sens": "lever, élever",
   "exemple": "e kɔ ŋùkumè yì dji",
   "trad": "il leva les yeux",
   "ref": "Genèse 22:4",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lever",
+    "exemples": [
+     {
+      "mina": "e kɔ ŋùkumè yì dji",
+      "trad": "il leva les yeux",
+      "ref": "Genèse 22:4"
+     }
+    ]
+   },
+   {
+    "sens": "élever",
+    "exemples": [
+     {
+      "mina": "àmè sia àmè kè kɔ ye ɖokoe yì djia …",
+      "trad": "quiconque s'élève …",
+      "ref": "Luc 14:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "krístòtɔ́",
@@ -17575,7 +17759,24 @@
   "exemple": "eye dùkɔ̰wo kpata la kpɔ sìtu so e mè",
   "trad": "et toutes les nations recevront la bénédiction par elle",
   "ref": "Genèse 26:4",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "recevoir la bénédiction",
+    "exemples": [
+     {
+      "mina": "eye dùkɔ̰wo kpata la kpɔ sìtu so e mè",
+      "trad": "et toutes les nations recevront la bénédiction par elle",
+      "ref": "Genèse 26:4"
+     },
+     {
+      "mina": "Wò la kpɔ sìtu …",
+      "trad": "tu recevras une bénédiction …",
+      "ref": "Luc 14:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpɔ tsɔ̰tsrɔ̰",
@@ -18343,6 +18544,15 @@
   ]
  },
  {
+  "mot": "lɔ̰ … wu",
+  "cat": "expression",
+  "sens": "aimer plus que",
+  "exemple": "eye mu lɔ̰ mù wu ètɔa, àlo ènɔa …",
+  "trad": "et ne m'aime pas plus que son père ou sa mère …",
+  "ref": "Luc 14:26",
+  "statut": "confirmé"
+ },
+ {
   "mot": "lɔ̰̀hó",
   "cat": "nom",
   "sens": "belle-mère",
@@ -18574,6 +18784,15 @@
   "trad": "qui était plein de la grâce de Dieu",
   "ref": "Actes 6:8",
   "statut": "confirmé"
+ },
+ {
+  "mot": "màdjè",
+  "cat": "adjectif",
+  "sens": "indigne, qui ne convient pas",
+  "exemple": "Lododo so àmèkpekpe màdjèwo ŋuti",
+  "trad": "la parabole des invités indignes",
+  "ref": "Luc 14:15-24 (titre)",
+  "statut": "attesté"
  },
  {
   "mot": "màdjɔ̀ gbèɖe",
@@ -23296,7 +23515,7 @@
   "exemple": "Wò la nyi ètɔ na dùkɔ̰ sùgbɔ fuu",
   "trad": "tu seras le père de très nombreuses nations",
   "ref": "Genèse 17:4",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sùkúlù",
@@ -25107,6 +25326,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "e va e mè be",
+  "cat": "expression",
+  "sens": "il arriva que",
+  "exemple": "E va e mè be, Yesù yì ènu ɖù gbe",
+  "trad": "il arriva que Jésus alla prendre un repas",
+  "ref": "Luc 14:1",
+  "statut": "attesté"
+ },
+ {
   "mot": "va kpɔ",
   "cat": "expression",
   "sens": "venir voir",
@@ -25235,6 +25463,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "do … veve",
+  "cat": "expression",
+  "sens": "redonner du goût à, saler",
+  "exemple": "nukɛ ye wo la sɔ do è veve ò?",
+  "trad": "avec quoi le salera-t-on ?",
+  "ref": "Luc 14:34",
+  "statut": "attesté"
  },
  {
   "mot": "veveɖe",
@@ -26205,7 +26442,25 @@
   "exemple": "wo wɔ̀ àhùa ku …",
   "trad": "firent la guerre contre …",
   "ref": "Genèse 14:1-2",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire la guerre à",
+    "var": "wɔ̀ àhùa kudo",
+    "exemples": [
+     {
+      "mina": "wo wɔ̀ àhùa ku …",
+      "trad": "firent la guerre contre …",
+      "ref": "Genèse 14:1-2"
+     },
+     {
+      "mina": "la wɔ̀ àhùa kudo èfìɔ bua",
+      "trad": "faire la guerre à l'autre roi",
+      "ref": "Luc 14:31"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wɔ̀ àlɔ̀ na",
@@ -26987,11 +27242,33 @@
  {
   "mot": "yɔ",
   "cat": "verbe",
-  "sens": "nommer, appeler",
+  "sens": "nommer, appeler, inviter",
   "exemple": "kè wo yɔna be",
   "trad": "qu'on appelle",
   "ref": "Marc 1:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nommer, appeler",
+    "exemples": [
+     {
+      "mina": "kè wo yɔna be",
+      "trad": "qu'on appelle",
+      "ref": "Marc 1:5"
+     }
+    ]
+   },
+   {
+    "sens": "inviter",
+    "exemples": [
+     {
+      "mina": "mù gbà yɔ èxlɔ̰ wòwo …",
+      "trad": "n'invite pas tes amis …",
+      "ref": "Luc 14:12"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "yɔ́ví",
@@ -30107,15 +30384,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖo tèpe na",
-  "cat": "expression",
-  "sens": "rendre la pareille à",
-  "exemple": "Ne Yosɛ̀f be ye à ɖo e tèpe na mi … ɖe !",
-  "trad": "et si Joseph voulait nous le rendre !",
-  "ref": "Genèse 50:15",
-  "statut": "attesté"
- },
- {
   "mot": "djè èklò na",
   "cat": "syntagme verbal",
   "sens": "s'agenouiller devant",
@@ -30376,6 +30644,15 @@
   "exemple": "ɖo Herod lè dji be yèa wù wò",
   "trad": "car Hérode veut te tuer",
   "ref": "Luc 13:31",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "dji la",
+  "cat": "expression",
+  "sens": "chercher à, vouloir",
+  "exemple": "Ne wò dji la yɔ àmèwo …",
+  "trad": "si tu veux inviter des gens …",
+  "ref": "Luc 14:12",
   "statut": "confirmé"
  },
  {
@@ -30706,7 +30983,7 @@
   "exemple": "Mù kplɔ̀ nyɔ̰nù, mu dìdì ò",
   "trad": "j'ai pris femme il n'y a pas longtemps",
   "ref": "Luc 14:20",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "fa̰ àvi ɖo … ta",
@@ -31189,6 +31466,15 @@
   "trad": "ni bâton, ni sac …",
   "ref": "Luc 9:3",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àlo mu lè ò",
+  "cat": "expression",
+  "sens": "ou non",
+  "exemple": "woa teŋu dà èdɔ̀ na àmè …, àlo mu lè ò?",
+  "trad": "peut-on guérir quelqu'un …, ou non ?",
+  "ref": "Luc 14:3",
+  "statut": "attesté"
  },
  {
   "mot": "lè … be ŋùmè",
@@ -31928,7 +32214,7 @@
   "exemple": "la nɔ̀ ànyi lè tèpe tsutsugba̰ tɔ̀awo",
   "trad": "s'asseoir aux premières places",
   "ref": "Luc 20:46",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "tètè gogo",
@@ -32127,15 +32413,6 @@
   "trad": "qu'à un riche d'entrer dans le royaume de Dieu",
   "ref": "Luc 18:25",
   "statut": "confirmé"
- },
- {
-  "mot": "wɔ̀ àhùa kudo",
-  "cat": "expression",
-  "sens": "faire la guerre à",
-  "exemple": "la wɔ̀ àhùa kudo èfìɔ bua",
-  "trad": "faire la guerre à l'autre roi",
-  "ref": "Luc 14:31",
-  "statut": "attesté"
  },
  {
   "mot": "wɔ̀ ànùkua",
@@ -32604,7 +32881,25 @@
   "exemple": "Yesù do èlo na àmè kpekpeawo",
   "trad": "Jésus dit une parabole aux invités",
   "ref": "Luc 14:7",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "invité",
+    "var": "àmèkpekpe",
+    "exemples": [
+     {
+      "mina": "Yesù do èlo na àmè kpekpeawo",
+      "trad": "Jésus dit une parabole aux invités",
+      "ref": "Luc 14:7"
+     },
+     {
+      "mina": "yì gblɔ̰ na àmèkpekpeawo be woa va",
+      "trad": "va dire aux invités de venir",
+      "ref": "Luc 14:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àmè tsa̰tsa̰",
