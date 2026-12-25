@@ -2171,15 +2171,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "àŋɛ̀ dodo",
-  "cat": "expression",
-  "sens": "annonce",
-  "exemple": "lè yebe àŋɛ̀ dodoa mè",
-  "trad": "dans son annonce",
-  "ref": "Luc 3:18",
-  "statut": "attesté"
- },
- {
   "mot": "àŋɔ̰̀",
   "cat": "nom",
   "sens": "peinture",
@@ -4696,14 +4687,36 @@
  {
   "mot": "do ŋusɛ̰",
   "cat": "syntagme verbal",
-  "sens": "fortifier, donner de la force, confirmer",
+  "sens": "fortifier, donner de la force, confirmer, encourager",
   "exemple": "le do ŋusɛ̰ ènyàa",
   "trad": "et confirmait la parole",
   "ref": "Marc 16:20",
   "statut": "confirmé",
   "verbe": "do",
   "nom": "ŋusɛ̰",
-  "litt": "mettre/force"
+  "litt": "mettre/force",
+  "acceptions": [
+   {
+    "sens": "fortifier, donner de la force, confirmer",
+    "exemples": [
+     {
+      "mina": "le do ŋusɛ̰ ènyàa",
+      "trad": "et confirmait la parole",
+      "ref": "Marc 16:20"
+     }
+    ]
+   },
+   {
+    "sens": "encourager",
+    "exemples": [
+     {
+      "mina": "sɔ do ŋusɛ̰ àmèwo",
+      "trad": "pour encourager les gens",
+      "ref": "Luc 3:18"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do vìvìti",
@@ -5904,6 +5917,24 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ɖì na",
+  "cat": "expression",
+  "sens": "descendre sur, venir à",
+  "exemple": "Tɔhonɔ̀ be ènyà ɖì na Abràm",
+  "trad": "la parole du Seigneur vint à Abram",
+  "ref": "Genèse 15:1",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖì ɖo … dji",
+  "cat": "expression",
+  "sens": "descendre sur",
+  "exemple": "eye Gbɔ̰gbɔ̰ Kɔ̀kɔ̀ɛ a ɖì ɖo e dji",
+  "trad": "et le Saint-Esprit descendit sur lui",
+  "ref": "Luc 3:22",
+  "statut": "confirmé"
+ },
+ {
   "mot": "ɖo",
   "cat": "verbe",
   "sens": "poser, établir, créer, envoyer, renvoyer",
@@ -6063,11 +6094,28 @@
  {
   "mot": "ɖo àfɔ̀ àfɔ̀ dji na",
   "cat": "expression",
-  "sens": "avertir",
+  "sens": "avertir, prévenir",
   "exemple": "àmè kɛ ye ɖo àfɔ̀ àfɔ̀ dji na mì",
   "trad": "qui vous a avertis",
   "ref": "Luc 3:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "avertir, prévenir",
+    "exemples": [
+     {
+      "mina": "àmè kɛ ye ɖo àfɔ̀ àfɔ̀ dji na mì",
+      "trad": "qui vous a avertis",
+      "ref": "Luc 3:7"
+     },
+     {
+      "mina": "mù ɖo àfɔ̀ àfɔ̀ dji na mì vɔ̀",
+      "trad": "je vous ai déjà avertis",
+      "ref": "Marc 13:23"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖo àgbè",
@@ -6266,15 +6314,6 @@
   "exemple": "Mù ɖo la trɔ va",
   "trad": "je dois revenir",
   "ref": "Genèse 18:10",
-  "statut": "confirmé"
- },
- {
-  "mot": "ɖo àfɔ̀ àfɔ̀ dji na",
-  "cat": "expression",
-  "sens": "avertir, prévenir",
-  "exemple": "mù ɖo àfɔ̀ àfɔ̀ dji na mì vɔ̀",
-  "trad": "je vous ai déjà avertis",
-  "ref": "Marc 13:23",
   "statut": "confirmé"
  },
  {
@@ -13623,6 +13662,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "xòmèvi",
+  "cat": "nom",
+  "sens": "enfant de la famille",
+  "exemple": "Mìa djàkpàtà be xòmèviwo",
+  "trad": "vous, famille de vipères",
+  "ref": "Luc 3:7",
+  "statut": "attesté"
+ },
+ {
   "mot": "xɔ̀",
   "cat": "verbe",
   "sens": "prendre, envahir, recevoir, saisir, valoir",
@@ -14351,7 +14399,7 @@
   "exemple": "na èvuɛ̰ be kèke",
   "trad": "pour le pardon des péchés",
   "ref": "Luc 3:3",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kḛ̀lélé",
@@ -16782,6 +16830,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ma … ku",
+  "cat": "expression",
+  "sens": "partager avec",
+  "exemple": "ne ma ɛ̀ ku àmè kè mu ɖo òa",
+  "trad": "qu'il le partage avec celui qui n'a rien",
+  "ref": "Luc 3:11",
+  "statut": "attesté"
+ },
+ {
   "mot": "màa",
   "cat": "particule interrogative",
   "sens": "particule interrogative",
@@ -18425,7 +18482,25 @@
   "exemple": "Àmè kè la dɔ̰ … ɖo nuvuɛ̰ mèa",
   "trad": "celui qui poussera … dans le péché",
   "ref": "Marc 9:42",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mal, péché",
+    "var": "ènuvuɛ̰",
+    "exemples": [
+     {
+      "mina": "Àmè kè la dɔ̰ … ɖo nuvuɛ̰ mèa",
+      "trad": "celui qui poussera … dans le péché",
+      "ref": "Marc 9:42"
+     },
+     {
+      "mina": "mì trɔ lè mìabe ènuvuɛ̰wo yomè",
+      "trad": "vous vous êtes détournés de vos péchés",
+      "ref": "Luc 3:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nu va yì",
@@ -20275,6 +20350,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "si lè … nu",
+  "cat": "expression",
+  "sens": "fuir devant",
+  "exemple": "mìa si lè Mawu be kòdjoɖoɖo be àza̰ … nu",
+  "trad": "fuir devant le jour du jugement de Dieu …",
+  "ref": "Luc 3:7",
+  "statut": "attesté"
+ },
+ {
   "mot": "si mè",
   "cat": "expression",
   "sens": "dans les mains de",
@@ -20628,11 +20712,33 @@
  {
   "mot": "sɔ kpe",
   "cat": "expression",
-  "sens": "ajouter",
-  "exemple": "Sɔ kpea, e gblɔ̰ be",
-  "trad": "en plus, il dit",
-  "ref": "Genèse 9:26",
-  "statut": "confirmé"
+  "sens": "ajouter, en plus de",
+  "exemple": "Yosɛ̀f gbà sɔ kpe è be",
+  "trad": "Joseph ajouta encore",
+  "ref": "Genèse 45:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ajouter",
+    "exemples": [
+     {
+      "mina": "Yosɛ̀f gbà sɔ kpe è be",
+      "trad": "Joseph ajouta encore",
+      "ref": "Genèse 45:12"
+     }
+    ]
+   },
+   {
+    "sens": "en plus de",
+    "exemples": [
+     {
+      "mina": "Sɔ kpe ekèawo kpataa",
+      "trad": "en plus de tout cela",
+      "ref": "Luc 3:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sɔ nyikɔ",
@@ -20716,11 +20822,33 @@
  {
   "mot": "sɔ … dà ɖo",
   "cat": "expression",
-  "sens": "placer, poster",
+  "sens": "placer, poster, jeter dans",
   "exemple": "E sɔ Kèrubimwo dà ɖo",
   "trad": "il plaça des chérubins",
   "ref": "Genèse 3:24",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "placer, poster",
+    "exemples": [
+     {
+      "mina": "E sɔ Kèrubimwo dà ɖo",
+      "trad": "il plaça des chérubins",
+      "ref": "Genèse 3:24"
+     }
+    ]
+   },
+   {
+    "sens": "jeter dans",
+    "exemples": [
+     {
+      "mina": "wo la sò è sɔ dà ɖo èzò mè",
+      "trad": "on le coupera et on le jettera au feu",
+      "ref": "Luc 3:9"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sɔ … do àsi na",
@@ -21958,6 +22086,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "trɔ lè … yomè",
+  "cat": "expression",
+  "sens": "se détourner de",
+  "exemple": "Mawu trɔ lè woa yomè",
+  "trad": "Dieu se détourna d'eux",
+  "ref": "Actes 7:42",
+  "statut": "confirmé"
  },
  {
   "mot": "trɔdjo",
@@ -23582,6 +23719,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "wɔ̀ ènu veve ku",
+  "cat": "expression",
+  "sens": "faire souffrir, faire du mal à",
+  "exemple": "Mì mu gbà wɔ̀ ènu veve ku àmè ɖe ò",
+  "trad": "ne faites de mal à personne",
+  "ref": "Luc 3:14",
+  "statut": "attesté"
+ },
+ {
   "mot": "wɔ̀nu",
   "cat": "nom",
   "sens": "manière d'agir",
@@ -23845,6 +23991,15 @@
   "exemple": "la nyra̰ wu …",
   "trad": "sera pire que …",
   "ref": "Marc 2:21",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "wu ga̰",
+  "cat": "expression",
+  "sens": "être plus grand que",
+  "exemple": "àmè kè wu ga̰ mùa lè yo nyè mè gba̰nà",
+  "trad": "celui qui est plus grand que moi vient après moi",
+  "ref": "Luc 3:16",
   "statut": "confirmé"
  },
  {
@@ -27604,7 +27759,25 @@
   "exemple": "E djè be, mìawo tsa̰, mìa nɔ̀ ŋùzɔ̰",
   "trad": "il faut que vous aussi, vous restiez éveillés",
   "ref": "Luc 12:40",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "il faut que",
+    "var": "djè be",
+    "exemples": [
+     {
+      "mina": "E djè be, mìawo tsa̰, mìa nɔ̀ ŋùzɔ̰",
+      "trad": "il faut que vous aussi, vous restiez éveillés",
+      "ref": "Luc 12:40"
+     },
+     {
+      "mina": "Nukɛ ye djè be mia wɔ̀ ò?",
+      "trad": "que faut-il que nous fassions ?",
+      "ref": "Luc 3:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè la",
@@ -31425,6 +31598,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gba̰ … va ànyi",
+  "cat": "expression",
+  "sens": "abattre, démolir jusqu'à terre",
+  "exemple": "wo la gba̰ èto sia èto … va ànyi",
+  "trad": "on abattra chaque montagne …",
+  "ref": "Luc 3:5",
+  "statut": "attesté"
+ },
+ {
   "mot": "Grikgbe",
   "cat": "nom",
   "sens": "langue grecque, grec",
@@ -31753,11 +31935,29 @@
  {
   "mot": "àŋɛ̀dodo",
   "cat": "nom",
-  "sens": "prédication",
+  "sens": "annonce, prédication",
   "exemple": "la gblɔ̰ so yebe àŋɛ̀dodoa ŋuti",
   "trad": "à dire contre sa prédication",
   "ref": "Actes 9:22",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "annonce, prédication",
+    "var": "àŋɛ̀ dodo",
+    "exemples": [
+     {
+      "mina": "la gblɔ̰ so yebe àŋɛ̀dodoa ŋuti",
+      "trad": "à dire contre sa prédication",
+      "ref": "Actes 9:22"
+     },
+     {
+      "mina": "lè yebe àŋɛ̀ dodoa mè",
+      "trad": "dans son annonce",
+      "ref": "Luc 3:18"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èglìkpa",
