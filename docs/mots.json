@@ -1517,6 +1517,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àlɔ̰ bla",
+  "cat": "expression",
+  "sens": "avoir sommeil (litt. le sommeil lie)",
+  "exemple": "Petrò ku ye tɔ̀wo yaa, àlɔ̰ bla wo",
+  "trad": "Pierre et les siens étaient pris de sommeil",
+  "ref": "Luc 9:32",
+  "statut": "attesté"
+ },
+ {
   "mot": "àlɔ̀",
   "cat": "nom",
   "sens": "main, bras",
@@ -4121,6 +4130,15 @@
   "trad": "et les posa devant eux",
   "ref": "Genèse 18:8",
   "statut": "confirmé"
+ },
+ {
+  "mot": "dà èta ɖo",
+  "cat": "expression",
+  "sens": "poser la tête",
+  "exemple": "mu ɖo tèpe kè be la dà èta ɖo ò",
+  "trad": "n'a pas d'endroit où poser la tête",
+  "ref": "Luc 9:58",
+  "statut": "attesté"
  },
  {
   "mot": "dà ɖo … dji",
@@ -9656,7 +9674,7 @@
   "exemple": "àmè djɔ̀djɔɛ èkà tsi èwo lè èdùa mè",
   "trad": "cinquante justes sont dans la ville",
   "ref": "Genèse 18:24",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èkà woeàsiɖèkɛ",
@@ -12911,6 +12929,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gogo … gbɔ",
+  "cat": "expression",
+  "sens": "être proche de, approcher de",
+  "exemple": "Ekè wo gogo àxuea gbɔa",
+  "trad": "quand ils approchèrent de la maison",
+  "ref": "Luc 7:6",
+  "statut": "confirmé"
+ },
+ {
   "mot": "gogo",
   "cat": "nom",
   "sens": "gloire",
@@ -15010,7 +15037,25 @@
   "statut": "confirmé",
   "verbe": "ka̰",
   "nom": "ŋùmè",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "reprocher",
+    "var": "ka̰ ŋùkumè na",
+    "exemples": [
+     {
+      "mina": "E ka̰ ŋùmè na wo",
+      "trad": "il leur fit des reproches",
+      "ref": "Marc 16:14"
+     },
+     {
+      "mina": "eye be ka̰ ŋùkumè na wo",
+      "trad": "et il les réprimanda",
+      "ref": "Luc 9:55"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ka̰ yàa",
@@ -15801,6 +15846,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kɔ̀ ɖɛ",
+  "cat": "expression",
+  "sens": "verser, répandre",
+  "exemple": "èhṵ kè wo kɔ̀ ɖɛ ɖo mìa taa",
+  "trad": "le sang qu'on a versé pour vous",
+  "ref": "Luc 22:20",
+  "statut": "confirmé"
+ },
+ {
   "mot": "kɔ̀ŋùgbe",
   "cat": "verbe",
   "sens": "se répandre au-dehors",
@@ -16454,6 +16508,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kpɛ̰ŋù ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "avoir honte de",
+  "exemple": "Àgbètɔ be Èvia tsa̰ la kpɛ̰ŋù ɖo e ŋuti",
+  "trad": "le Fils de l'homme aussi aura honte de lui",
+  "ref": "Luc 9:26",
+  "statut": "confirmé"
+ },
+ {
   "mot": "kpɛ̰sɛ̰",
   "cat": "nom",
   "sens": "malédiction, imprécation",
@@ -16622,7 +16685,25 @@
   "exemple": "Yesù be kpɔkpɔmè trɔ",
   "trad": "l'apparence de Jésus changea",
   "ref": "Marc 9:2",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "apparence, aspect",
+    "var": "kpɔkpɔ mè",
+    "exemples": [
+     {
+      "mina": "Yesù be kpɔkpɔmè trɔ",
+      "trad": "l'apparence de Jésus changea",
+      "ref": "Marc 9:2"
+     },
+     {
+      "mina": "yebe ŋùmè be kpɔkpɔ mè trɔ",
+      "trad": "l'aspect de son visage changea",
+      "ref": "Luc 9:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpɔkpɔ",
@@ -17350,11 +17431,33 @@
  {
   "mot": "lè … dji",
   "cat": "expression",
-  "sens": "de sur",
+  "sens": "de sur, être pour, être du côté de",
   "exemple": "djo lè e dji",
   "trad": "la quitta",
   "ref": "Marc 1:31",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "de sur",
+    "exemples": [
+     {
+      "mina": "djo lè e dji",
+      "trad": "la quitta",
+      "ref": "Marc 1:31"
+     }
+    ]
+   },
+   {
+    "sens": "être pour, être du côté de",
+    "exemples": [
+     {
+      "mina": "àmè kè mu sitè ɖo mìa ŋuti òa, lè mìa dji",
+      "trad": "celui qui ne se dresse pas contre vous est de votre côté",
+      "ref": "Luc 9:50"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lè … gomè",
@@ -18328,6 +18431,33 @@
   "trad": "à vous",
   "ref": "Marc 4:11",
   "statut": "confirmé"
+ },
+ {
+  "mot": "mìawo ŋutɔ",
+  "cat": "expression",
+  "sens": "vous-mêmes",
+  "exemple": "Mìawo ŋutɔ mì na wo ènu woa ɖù",
+  "trad": "donnez-leur vous-mêmes à manger",
+  "ref": "Luc 9:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vous-mêmes",
+    "var": "mìa ŋutɔwo",
+    "exemples": [
+     {
+      "mina": "Mìawo ŋutɔ mì na wo ènu woa ɖù",
+      "trad": "donnez-leur vous-mêmes à manger",
+      "ref": "Luc 9:13"
+     },
+     {
+      "mina": "eye mìa ŋutɔwo mì nya ènu kèawo nyuɛ̰ ɖe",
+      "trad": "et vous-mêmes, vous savez bien ces choses",
+      "ref": "Actes 2:22"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "mia de",
@@ -20316,7 +20446,7 @@
   "exemple": "wo zɔ̰ ŋùgbe-ŋùgbe",
   "trad": "ils marchèrent à reculons",
   "ref": "Genèse 9:23",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ŋùgbedòmè",
@@ -20972,7 +21102,25 @@
   "exemple": "Mawu pò nupo ku ì gblɔ̰ na ɛ̀ be",
   "trad": "Dieu lui parla et lui dit",
   "ref": "Genèse 17:3",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "parler avec",
+    "var": "pò nupo kudo",
+    "exemples": [
+     {
+      "mina": "Mawu pò nupo ku ì gblɔ̰ na ɛ̀ be",
+      "trad": "Dieu lui parla et lui dit",
+      "ref": "Genèse 17:3"
+     },
+     {
+      "mina": "àmè èvè le pò nupo kudo è",
+      "trad": "deux hommes parlaient avec lui",
+      "ref": "Luc 9:30"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "pò nupo na",
@@ -22620,6 +22768,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "tàsi lè … ŋuti",
+  "cat": "expression",
+  "sens": "laisser, ne pas s'occuper de",
+  "exemple": "Tàsi lè àmè kukuwo ŋuti",
+  "trad": "laisse les morts",
+  "ref": "Luc 9:60",
+  "statut": "attesté"
+ },
+ {
   "mot": "ta mu nyɔ òa",
   "cat": "expression",
   "sens": "peut-être",
@@ -23384,6 +23541,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "trɔ kpɔ ŋùgbe",
+  "cat": "expression",
+  "sens": "se retourner pour regarder derrière soi",
+  "exemple": "Yesù trɔ kpɔ ŋùgbe",
+  "trad": "Jésus se retourna pour regarder derrière",
+  "ref": "Marc 8:33",
+  "statut": "confirmé"
  },
  {
   "mot": "trɔ ɖoɖa … gbɔ",
@@ -28029,11 +28195,33 @@
  {
   "mot": "ka̰ ɖo … dji",
   "cat": "expression",
-  "sens": "se fier à, croire",
+  "sens": "se fier à, croire, assurer, jurer (à quelqu'un : na)",
   "exemple": "ka̰ ɖo mia dji",
   "trad": "fie-toi à nous, crois-nous",
   "ref": "Genèse 42:11",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se fier à, croire",
+    "exemples": [
+     {
+      "mina": "ka̰ ɖo mia dji",
+      "trad": "fie-toi à nous, crois-nous",
+      "ref": "Genèse 42:11"
+     }
+    ]
+   },
+   {
+    "sens": "assurer, jurer (à quelqu'un : na)",
+    "exemples": [
+     {
+      "mina": "mù le ka̰ ɖo e dji na mì be …",
+      "trad": "je vous l'assure …",
+      "ref": "Luc 9:27"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dɛ̰",
@@ -29290,6 +29478,15 @@
   ]
  },
  {
+  "mot": "e lè na … be ne",
+  "cat": "expression",
+  "sens": "il faut que (litt. il revient à)",
+  "exemple": "E lè na Àgbètɔ be Èvia be ne kpe èfṵ sùgbɔ",
+  "trad": "il faut que le Fils de l'homme souffre beaucoup",
+  "ref": "Luc 9:22",
+  "statut": "attesté"
+ },
+ {
   "mot": "djè la",
   "cat": "expression",
   "sens": "être digne de",
@@ -29739,7 +29936,7 @@
   "exemple": "kaka na gà kè mè mù la gbɔ̀a",
   "trad": "jusqu'au moment où je reviendrai",
   "ref": "Luc 19:13",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ka̰ kpɔ̰nɔ",
@@ -30990,7 +31187,7 @@
   "exemple": "Àmè sia àmè be ènu ku …",
   "trad": "chacun resta stupéfait …",
   "ref": "Luc 9:43",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "… be ènu wɔ̀ ŋuzḭzḭ na",
@@ -31916,7 +32113,7 @@
   "exemple": "sìgbè ŋùkèkè ènyi nène",
   "trad": "environ huit jours",
   "ref": "Luc 9:28",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ènyà-biɔ-sè",
@@ -32024,7 +32221,7 @@
   "exemple": "Ekè èza̰ yì dodo gbea",
   "trad": "comme la nuit allait tomber",
   "ref": "Luc 9:12",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èza̰ dòmè",
