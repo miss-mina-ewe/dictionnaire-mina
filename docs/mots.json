@@ -545,13 +545,22 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àfɔ̀nu",
+  "cat": "nom",
+  "sens": "aux pieds de, pied",
+  "exemple": "e djè èklò ɖo yebe àfɔ̀nu",
+  "trad": "il tomba à genoux à ses pieds",
+  "ref": "Marc 5:22",
+  "statut": "attesté"
+ },
+ {
   "mot": "àfɔ̀ga",
   "cat": "nom",
   "sens": "fer du pied",
   "exemple": "gbà ŋɛ̰na àfɔ̀gawo",
   "trad": "et brisait aussi les fers des pieds",
   "ref": "Marc 5:4",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àfɔ̀klɛ̰nu",
@@ -1249,10 +1258,19 @@
  {
   "mot": "àkpé",
   "cat": "numéral",
-  "sens": "mille, merci",
+  "sens": "mille",
   "exemple": "àkpe àkpe",
   "trad": "des milliers et des milliers",
   "ref": "Marc 5:9",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àkpé",
+  "cat": "nom",
+  "sens": "merci, remerciement",
+  "exemple": "do àkpe na Mawu",
+  "trad": "rendit grâce à Dieu",
+  "ref": "Marc 8:6",
   "statut": "confirmé"
  },
  {
@@ -2641,7 +2659,7 @@
   "exemple": "le fa̰ àvi",
   "trad": "pleuraient",
   "ref": "Marc 5:38",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àvìmè",
@@ -2776,15 +2794,6 @@
   "exemple": "e ɖè yebe àwù ga̰a da̰ŋùgbe",
   "trad": "il enleva son grand vêtement et le jeta",
   "ref": "Marc 10:50",
-  "statut": "attesté"
- },
- {
-  "mot": "àwù nyè",
-  "cat": "expression",
-  "sens": "mon vêtement",
-  "exemple": "… ye tɔ àsi àwù nyè ŋuti ò ?",
-  "trad": "… qui a touché mes vêtements ?",
-  "ref": "Marc 5:30",
   "statut": "attesté"
  },
  {
@@ -3156,11 +3165,28 @@
  {
   "mot": "biɔ sè",
   "cat": "expression",
-  "sens": "demander pour savoir",
+  "sens": "demander, s'informer",
   "exemple": "biɔ sè be",
   "trad": "et demanda",
   "ref": "Marc 5:30",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "demander, s'informer",
+    "exemples": [
+     {
+      "mina": "biɔ sè be",
+      "trad": "et demanda",
+      "ref": "Marc 5:30"
+     },
+     {
+      "mina": "biɔ ɛ̀ sè be",
+      "trad": "et lui demandèrent",
+      "ref": "Marc 11:28"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "biɔ ye ɖokoe sè",
@@ -3169,15 +3195,6 @@
   "exemple": "… ŋuti e le biɔ ye ɖokoe sè be …",
   "trad": "… pourquoi se demande-t-elle que …",
   "ref": "Genèse 18:13",
-  "statut": "confirmé"
- },
- {
-  "mot": "biɔ … sè",
-  "cat": "expression",
-  "sens": "demander, s'informer",
-  "exemple": "biɔ ɛ̀ sè be",
-  "trad": "et lui demandèrent",
-  "ref": "Marc 11:28",
   "statut": "confirmé"
  },
  {
@@ -4046,7 +4063,7 @@
   "exemple": "dona àbì ye ɖokoe ŋuti",
   "trad": "pour se blesser lui-même",
   "ref": "Marc 5:5",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "do",
   "nom": "àbì",
   "litt": "mettre/blessure"
@@ -4673,11 +4690,11 @@
  {
   "mot": "dù",
   "cat": "nom",
-  "sens": "course, ville, peuple",
+  "sens": "course",
   "exemple": "e pu dù",
   "trad": "il courut",
   "ref": "Marc 5:6",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "dùgadjɔ̀tɔ",
@@ -8880,10 +8897,19 @@
  {
   "mot": "èkú",
   "cat": "nom",
-  "sens": "fruit, grain, mort, graine",
-  "exemple": "lè èkudonu",
-  "trad": "est sur le point de mourir",
-  "ref": "Marc 5:23",
+  "sens": "fruit, grain, graine",
+  "exemple": "sɛ̰ èku nyuɛ̰ ɖe",
+  "trad": "portèrent de bons fruits",
+  "ref": "Marc 4:8",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èkú",
+  "cat": "nom",
+  "sens": "mort",
+  "exemple": "ye fɔ̰ so èku",
+  "trad": "il est ressuscité, il s'est relevé de la mort",
+  "ref": "Marc 6:16",
   "statut": "confirmé"
  },
  {
@@ -10064,7 +10090,7 @@
   "exemple": "Ekèa nyi ŋùkèkè ètɔ̰gɔ̰a",
   "trad": "ce fut le troisième jour",
   "ref": "Genèse 1:13",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ètɔ̀",
@@ -10079,19 +10105,27 @@
   "mot": "ètɔ́",
   "cat": "nom",
   "sens": "père, ancêtre",
-  "exemple": "àlo ètɔ̀ mè",
-  "trad": "ou dans l'eau",
-  "ref": "Marc 9:22",
-  "statut": "confirmé"
- },
- {
-  "mot": "Ètɔ",
-  "cat": "nom",
-  "sens": "père",
-  "exemple": "lè Ètɔa be gogo mè",
-  "trad": "dans la gloire de son Père",
-  "ref": "Marc 8:38",
-  "statut": "attesté"
+  "exemple": "ɖèvia be ètɔ ku ènɔa",
+  "trad": "le père et la mère de l'enfant",
+  "ref": "Marc 5:40",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "père, ancêtre",
+    "exemples": [
+     {
+      "mina": "ɖèvia be ètɔ ku ènɔa",
+      "trad": "le père et la mère de l'enfant",
+      "ref": "Marc 5:40"
+     },
+     {
+      "mina": "lè Ètɔa be gogo mè",
+      "trad": "dans la gloire de son Père",
+      "ref": "Marc 8:38"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ètɔ̰agbè",
@@ -11397,7 +11431,7 @@
   "exemple": "wuwlui ku ga̰ga̰wo",
   "trad": "petits et grands",
   "ref": "Genèse 6:7",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ga̰ke",
@@ -12618,7 +12652,7 @@
   "cat": "numéral",
   "sens": "deux mille",
   "exemple": "èha̰ hotu èvè",
-  "trad": "4 000 porcs ; la BFC et le grec disent 2 000 : écart du texte mina",
+  "trad": "quatre mille porcs",
   "ref": "Marc 5:13",
   "statut": "confirmé"
  },
@@ -14475,7 +14509,7 @@
   "exemple": "E tɔ kuku ɖèɖe",
   "trad": "il se mit à supplier",
   "ref": "Marc 5:10",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kusɛ̰sɛ̰",
@@ -14600,15 +14634,6 @@
   "exemple": "Abràham ku tɔgbe ɖo e sḭ xɔ̀ èpè fuu",
   "trad": "Abraham était vieux, avancé en âge",
   "ref": "Genèse 24:1",
-  "statut": "attesté"
- },
- {
-  "mot": "ku vɔ̀",
-  "cat": "expression",
-  "sens": "est déjà morte",
-  "exemple": "Èvi wò nyɔ̰nùa ku vɔ̀",
-  "trad": "ta fille est morte",
-  "ref": "Marc 5:35",
   "statut": "attesté"
  },
  {
@@ -14743,7 +14768,7 @@
   "exemple": "Mù la na wò la kpefṵ",
   "trad": "je ferai que tu souffres",
   "ref": "Genèse 3:16",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kpḛ̀kpḛ̌",
@@ -14766,10 +14791,10 @@
  {
   "mot": "kpe è",
   "cat": "expression",
-  "sens": "beaucoup, en plus, en rajouter, plus fort",
-  "exemple": "e djè àgla kpe è",
-  "trad": "elle s'était aggravée encore",
-  "ref": "Marc 5:26",
+  "sens": "en plus, encore, beaucoup, plus fort",
+  "exemple": "e gbà le do àpa kpe è",
+  "trad": "il criait encore plus fort",
+  "ref": "Marc 10:48",
   "statut": "confirmé"
  },
  {
@@ -14783,15 +14808,6 @@
   "verbe": "kpe",
   "nom": "èfṵ",
   "litt": "rencontrer/souffrance"
- },
- {
-  "mot": "kpe … dji",
-  "cat": "expression",
-  "sens": "l'emporter sur",
-  "exemple": "àmè ɖekpekpe mu teŋu kpena e dji ò",
-  "trad": "personne ne pouvait le maîtriser",
-  "ref": "Marc 5:4",
-  "statut": "attesté"
  },
  {
   "mot": "kpɛ̰",
@@ -14890,7 +14906,7 @@
   "exemple": "Yesù kplɔ̀ … ɖo ŋuti",
   "trad": "Jésus prit avec lui",
   "ref": "Marc 5:40",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kplɔ̀ … va na",
@@ -15362,21 +15378,30 @@
   "exemple": "ku lekè be ku ŋuzḭzḭ na wò ɖoa",
   "trad": "et comment il a eu pitié de toi",
   "ref": "Marc 5:19",
-  "statut": "confirmé"
- },
- {
-  "mot": "leke … ɖo",
-  "cat": "expression",
-  "sens": "comment",
-  "exemple": "… leke ye Kristò teŋu nyi David be èvi ɖo …",
-  "trad": "… comment le Christ peut-il être fils de David …",
-  "ref": "Marc 12:37",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "comment",
+    "exemples": [
+     {
+      "mina": "ku lekè be ku ŋuzḭzḭ na wò ɖoa",
+      "trad": "et comment il a eu pitié de toi",
+      "ref": "Marc 5:19"
+     },
+     {
+      "mina": "… leke ye Kristò teŋu nyi David be èvi ɖo …",
+      "trad": "… comment le Christ peut-il être fils de David …",
+      "ref": "Marc 12:37"
+     }
+    ],
+    "var": "leke … ɖo"
+   }
+  ]
  },
  {
   "mot": "lelele",
   "cat": "idéophone",
-  "sens": "idéophone d'intensité",
+  "sens": "très fort (en criant)",
   "exemple": "e do àpa lelele",
   "trad": "il cria très fort",
   "ref": "Marc 5:7",
@@ -15399,18 +15424,6 @@
   "trad": "voyez ! le soleil est encore haut",
   "ref": "Genèse 29:7",
   "statut": "attesté"
- },
- {
-  "mot": "le àfɔ̀",
-  "cat": "syntagme verbal",
-  "sens": "supplier",
-  "exemple": "Mù sɔ Mawu le àfɔ̀ na wò",
-  "trad": "je te supplie par Dieu",
-  "ref": "Marc 5:7",
-  "statut": "attesté",
-  "verbe": "le",
-  "nom": "àfɔ̀",
-  "litt": "saisir/pied"
  },
  {
   "mot": "lè àgbè",
@@ -16215,6 +16228,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "màkɔ̀ màkɔ",
+  "cat": "adjectif",
+  "sens": "impur",
+  "exemple": "gbɔ̰gbɔ̰ màkɔ̀ màkɔ ɖe",
+  "trad": "un esprit impur",
+  "ref": "Marc 5:2",
+  "statut": "confirmé"
  },
  {
   "mot": "mà a",
@@ -17636,7 +17658,7 @@
   "exemple": "nyà yèwo djo",
   "trad": "les chasser au loin",
   "ref": "Marc 5:10",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "nyà … to",
@@ -17676,8 +17698,8 @@
  },
  {
   "mot": "nyì",
-  "cat": "verbe ?",
-  "sens": "vache, élever, garder des animaux",
+  "cat": "verbe",
+  "sens": "élever, garder des animaux, nourrir",
   "exemple": "Àmè kèwo le nyì èha̰awoawo",
   "trad": "ceux qui gardaient les porcs",
   "ref": "Marc 5:14",
@@ -17915,6 +17937,15 @@
   "exemple": "tɔ … ŋɛ̰ŋɛ̰",
   "trad": "se mirent à cueillir",
   "ref": "Marc 2:23",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ŋɛ̰ŋɛ̰",
+  "cat": "nom",
+  "sens": "écoulement, perte (de sang)",
+  "exemple": "Nyɔ̰nùa be èhṵ ŋɛ̰ŋɛ̰a tɔtè",
+  "trad": "la perte de sang de la femme s'arrêta",
+  "ref": "Marc 5:29",
   "statut": "confirmé"
  },
  {
@@ -19086,8 +19117,8 @@
  },
  {
   "mot": "si",
-  "cat": "nom ?",
-  "sens": "eau, main, fuir",
+  "cat": "verbe",
+  "sens": "fuir, s'enfuir",
   "exemple": "si",
   "trad": "s'enfuirent",
   "ref": "Marc 5:14",
@@ -19303,7 +19334,7 @@
   "exemple": "lè àmàdàtɔ fuu si mè",
   "trad": "entre les mains de nombreux guérisseurs",
   "ref": "Marc 5:26",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "só",
@@ -19317,19 +19348,39 @@
  {
   "mot": "sò",
   "cat": "verbe",
-  "sens": "établir, aménager, bâtir, fonder, couper, suspendre, saisir (en parlant de la peur)",
-  "exemple": "sò ètɔ̀a",
-  "trad": "traversa le lac",
-  "ref": "Marc 5:21",
+  "sens": "couper, rompre, traverser, bâtir, fonder, aménager, suspendre, saisir (en parlant de la peur)",
+  "exemple": "mù na wo sò èta na a",
+  "trad": "à qui j'ai fait couper la tête",
+  "ref": "Marc 6:16",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "établir, aménager, bâtir, fonder, couper",
+    "sens": "couper, rompre",
+    "exemples": [
+     {
+      "mina": "mù na wo sò èta na a",
+      "trad": "à qui j'ai fait couper la tête",
+      "ref": "Marc 6:16"
+     }
+    ]
+   },
+   {
+    "sens": "traverser",
     "exemples": [
      {
       "mina": "sò ètɔ̀a",
       "trad": "traversa le lac",
       "ref": "Marc 5:21"
+     }
+    ]
+   },
+   {
+    "sens": "bâtir, fonder, aménager",
+    "exemples": [
+     {
+      "mina": "Kaɛ̰ sò èdù ɖe",
+      "trad": "Caïn bâtit une ville",
+      "ref": "Genèse 4:17"
      }
     ]
    },
@@ -19983,6 +20034,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "la sù",
+  "cat": "expression",
+  "sens": "environ, à peu près",
+  "exemple": "la sù èha̰ hotu èvè",
+  "trad": "étaient environ quatre mille porcs",
+  "ref": "Marc 5:13",
+  "statut": "confirmé"
  },
  {
   "mot": "sùgbɔ̌",
@@ -21169,7 +21229,7 @@
   "exemple": "Mù ɖo tùgbɛ̀djɛvi èvè",
   "trad": "j'ai deux jeunes filles",
   "ref": "Genèse 19:8",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "tukà",
@@ -21583,7 +21643,7 @@
  {
   "mot": "va",
   "cat": "verbe",
-  "sens": "venir, finir par, aller appeler pour qu'il vienne",
+  "sens": "venir, arriver, finir par",
   "exemple": "va djè",
   "trad": "arrivèrent",
   "ref": "Marc 5:1",
@@ -22969,7 +23029,7 @@
  {
   "mot": "yèwo",
   "cat": "pronom logophorique",
-  "sens": "eux-mêmes, logophorique, eux, logophorique « eux »",
+  "sens": "eux, elles (ceux qui parlent ou pensent)",
   "exemple": "nyà yèwo djo",
   "trad": "les chasser au loin",
   "ref": "Marc 5:10",
@@ -22978,7 +23038,7 @@
  {
   "mot": "yèwo be",
   "cat": "expression",
-  "sens": "leur, logophorique",
+  "sens": "leur, leurs (à ceux qui parlent ou pensent)",
   "exemple": "lè yèwo be èdùa mè",
   "trad": "de leur ville",
   "ref": "Marc 5:17",
@@ -23340,11 +23400,11 @@
  },
  {
   "mot": "za̰",
-  "cat": "nom",
-  "sens": "nuit, jour, jours, dépenser, utiliser",
-  "exemple": "àgbè yàkà yàkà za̰za̰",
-  "trad": "une vie de désordre",
-  "ref": "Marc 7:21-22",
+  "cat": "verbe",
+  "sens": "dépenser, utiliser",
+  "exemple": "e za̰ yebe ègà kpata",
+  "trad": "elle avait dépensé tout son argent",
+  "ref": "Marc 5:26",
   "statut": "confirmé"
  },
  {
@@ -23588,7 +23648,7 @@
   "exemple": "tɔ zɔ̰zɔ̰",
   "trad": "se mit à marcher",
   "ref": "Marc 5:42",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "zɔ̰ àzɔ̰lì",
@@ -29344,6 +29404,18 @@
   "statut": "attesté",
   "verbe": "ɖè",
   "nom": "èwui"
+ },
+ {
+  "mot": "ɖè èmɔ na",
+  "cat": "syntagme verbal",
+  "sens": "permettre à",
+  "exemple": "Ɖè èmɔ na mi",
+  "trad": "permets-nous",
+  "ref": "Marc 5:12",
+  "statut": "confirmé",
+  "verbe": "ɖè",
+  "nom": "èmɔ",
+  "litt": "ouvrir/chemin"
  },
  {
   "mot": "ɖè … ɖo àzɔ̀ge na",
