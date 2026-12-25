@@ -783,6 +783,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àgbè bàɖà nɔ̀tɔ",
+  "cat": "expression",
+  "sens": "personne de mauvaise vie",
+  "exemple": "Nyɔ̰nù àgbè bàɖà nɔ̀tɔ ɖe lè èdùa mè",
+  "trad": "il y avait dans la ville une femme de mauvaise vie",
+  "ref": "Luc 7:37",
+  "statut": "attesté"
+ },
+ {
   "mot": "àgbèagbè",
   "cat": "adjectif",
   "sens": "vivant",
@@ -1917,6 +1926,15 @@
   "trad": "resta comme un cadavre",
   "ref": "Marc 9:26",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àmè veve na",
+  "cat": "expression",
+  "sens": "personne chère à",
+  "exemple": "Yebe sumɔ̰vi kè nyi àmè veve na ɛ̀a",
+  "trad": "son serviteur, qui lui était cher",
+  "ref": "Luc 7:2",
+  "statut": "attesté"
  },
  {
   "mot": "àmèkukusɔnu",
@@ -4680,6 +4698,17 @@
   "nom": "èlo"
  },
  {
+  "mot": "do ha",
+  "cat": "syntagme verbal",
+  "sens": "chanter, entonner un chant",
+  "exemple": "Mi do àvi ha ɖoɖa",
+  "trad": "nous avons entonné un chant de deuil",
+  "ref": "Luc 7:32",
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "ha"
+ },
+ {
   "mot": "do ènu",
   "cat": "syntagme verbal",
   "sens": "semer",
@@ -6693,6 +6722,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ɖo èku donu",
+  "cat": "expression",
+  "sens": "être près de mourir (litt. être à la bouche de la mort)",
+  "exemple": "djè èdɔ̀, ɖo èku donu",
+  "trad": "tomba malade, il était près de mourir",
+  "ref": "Luc 7:2",
+  "statut": "attesté"
+ },
+ {
   "mot": "ɖo ŋùmè na",
   "cat": "expression",
   "sens": "placer devant",
@@ -7209,6 +7247,15 @@
   "exemple": "sɔ djèsi ènyuɛ̰ ku èvuɛ̰",
   "trad": "pour connaître le bien et le mal",
   "ref": "Genèse 3:5",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "do … djèsi",
+  "cat": "expression",
+  "sens": "reconnaître",
+  "exemple": "do djèsi ènu kè Mawu le biɔ woa",
+  "trad": "reconnut ce que Dieu leur demandait",
+  "ref": "Luc 7:29",
   "statut": "confirmé"
  },
  {
@@ -7929,6 +7976,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "djɔ̀ lè … àdɔ̀mè",
+  "cat": "expression",
+  "sens": "naître du ventre de",
+  "exemple": "àmè kèwo djɔ̀ lè nyɔ̰nù be àdɔ̀mèawo",
+  "trad": "ceux qui sont nés d'une femme",
+  "ref": "Luc 7:28",
+  "statut": "attesté"
  },
  {
   "mot": "djɔ̀djì",
@@ -13681,6 +13737,15 @@
   ]
  },
  {
+  "mot": "hṵ ŋùkuvi",
+  "cat": "expression",
+  "sens": "ouvrir les yeux",
+  "exemple": "e hṵ ŋùkuvi na ŋùvìnɔ̀ sùgbɔ",
+  "trad": "il ouvrit les yeux de beaucoup d'aveugles",
+  "ref": "Luc 7:21",
+  "statut": "confirmé"
+ },
+ {
   "mot": "hùa̰",
   "cat": "verbe",
   "sens": "ramper, se mouvoir, remuer, se répandre",
@@ -13746,6 +13811,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "hùe wu",
+  "cat": "expression",
+  "sens": "être le plus petit, être plus petit que",
+  "exemple": "Àmè kè hùe wu lè mìa keŋu dòmèa",
+  "trad": "celui qui est le plus petit parmi vous tous",
+  "ref": "Luc 9:48",
+  "statut": "confirmé"
  },
  {
   "mot": "hùenu",
@@ -14848,7 +14922,25 @@
   "exemple": "Àmè kɛ ŋùmè ye nyi",
   "trad": "quelle sorte de personne est",
   "ref": "Marc 4:41",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "de quelle sorte",
+    "var": "kè ŋùmè",
+    "exemples": [
+     {
+      "mina": "Àmè kɛ ŋùmè ye nyi",
+      "trad": "quelle sorte de personne est",
+      "ref": "Marc 4:41"
+     },
+     {
+      "mina": "nyɔ̰nù kè ŋùmè ye le tɔ yè àsia",
+      "trad": "quelle sorte de femme le touche",
+      "ref": "Luc 7:39"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "Kirenètɔ",
@@ -15158,6 +15250,15 @@
   "exemple": "so ànyigba̰a be koŋù ènèawo",
   "trad": "depuis les quatre coins de la terre",
   "ref": "Marc 13:27",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "koŋu",
+  "cat": "adverbe",
+  "sens": "donc, au juste (dans une question)",
+  "exemple": "Àmè kɛ koŋu ye nyi àmè kèa",
+  "trad": "qui est donc cet homme",
+  "ref": "Luc 7:49",
   "statut": "confirmé"
  },
  {
@@ -15532,6 +15633,17 @@
   ]
  },
  {
+  "mot": "kù èsì",
+  "cat": "syntagme verbal",
+  "sens": "puiser de l'eau",
+  "exemple": "wò mu kù èsì na mù",
+  "trad": "tu ne m'as pas puisé d'eau",
+  "ref": "Luc 7:44",
+  "statut": "confirmé",
+  "verbe": "kù",
+  "nom": "èsì"
+ },
+ {
   "mot": "kuasiɖa",
   "cat": "nom",
   "sens": "semaine",
@@ -15817,7 +15929,25 @@
   "statut": "confirmé",
   "verbe": "kpà",
   "nom": "àtsɛ̀",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "avoir autorité sur",
+    "var": "kpàtsɛ̀ na",
+    "exemples": [
+     {
+      "mina": "kpà àtsɛ̀ na djɛ̰gbɔ̰za̰a",
+      "trad": "a autorité sur le sabbat",
+      "ref": "Luc 6:5"
+     },
+     {
+      "mina": "mù kpàtsɛ̀ na gba̰da̰gba̰ ɖewo",
+      "trad": "j'ai autorité sur des soldats",
+      "ref": "Luc 7:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpe",
@@ -17449,6 +17579,15 @@
   "exemple": "be mawusilèle …",
   "trad": "le baptême de …",
   "ref": "Marc 1:4",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "Mawusilènamètɔ",
+  "cat": "nom",
+  "sens": "le Baptiste (litt. celui qui baptise)",
+  "exemple": "Yòhanɛ̀s Mawusilènamètɔa ye dɔ̰ mi ɖoɖa",
+  "trad": "c'est Jean le Baptiste qui nous a envoyés",
+  "ref": "Luc 7:20",
   "statut": "confirmé"
  },
  {
@@ -19930,6 +20069,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ŋutɔ gɔ̰",
+  "cat": "expression",
+  "sens": "donc (dans une question)",
+  "exemple": "Àmè kɛ ŋutɔ gɔ̰ ye nyi àmè kèa ò?",
+  "trad": "qui donc est cet homme ?",
+  "ref": "Luc 8:25",
+  "statut": "confirmé"
+ },
+ {
   "mot": "ŋutɔ ke",
   "cat": "expression",
   "sens": "soi-même",
@@ -20042,22 +20190,31 @@
   "statut": "attesté"
  },
  {
-  "mot": "pɛpɛ",
-  "cat": "adverbe",
-  "sens": "exactement",
-  "exemple": "Wò bù ì, be sɔ̀gbè pɛpɛ",
-  "trad": "tu as pensé tout à fait juste",
-  "ref": "Luc 7:43",
-  "statut": "attesté"
- },
- {
   "mot": "pɛpɛpɛ",
   "cat": "idéophone",
   "sens": "exactement, tout à fait",
   "exemple": "sɔ̀gbè pɛpɛpɛ",
   "trad": "est tout à fait juste",
   "ref": "Marc 7:6",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "exactement, tout à fait",
+    "var": "pɛpɛ",
+    "exemples": [
+     {
+      "mina": "sɔ̀gbè pɛpɛpɛ",
+      "trad": "est tout à fait juste",
+      "ref": "Marc 7:6"
+     },
+     {
+      "mina": "Wò bù ì, be sɔ̀gbè pɛpɛ",
+      "trad": "tu as pensé tout à fait juste",
+      "ref": "Luc 7:43"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "plè",
@@ -20617,6 +20774,15 @@
   "exemple": "Mia tɔa sḭ",
   "trad": "notre père est vieux",
   "ref": "Genèse 19:31",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "sḭ vɔ̀",
+  "cat": "expression",
+  "sens": "pourtant, alors que",
+  "exemple": "sḭ vɔ̀a mìa tɔgbewo ye wù wo",
+  "trad": "alors que ce sont vos ancêtres qui les ont tués",
+  "ref": "Luc 11:47",
   "statut": "confirmé"
  },
  {
@@ -22606,6 +22772,15 @@
   ]
  },
  {
+  "mot": "trɔ ɖoɖa … gbɔ",
+  "cat": "expression",
+  "sens": "se tourner vers",
+  "exemple": "Yesù trɔ ɖoɖa woa gbɔ",
+  "trad": "Jésus se tourna vers eux",
+  "ref": "Luc 9:55",
+  "statut": "confirmé"
+ },
+ {
   "mot": "trɔ … na",
   "cat": "expression",
   "sens": "rendre à",
@@ -23464,6 +23639,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "veve ɖe",
+  "cat": "expression",
+  "sens": "fortement, avec insistance",
+  "exemple": "wo ɖè kuku na ɛ̀ veve ɖe",
+  "trad": "ils le supplièrent instamment",
+  "ref": "Luc 7:4",
+  "statut": "confirmé"
  },
  {
   "mot": "veveɖe",
@@ -24500,6 +24684,15 @@
   "litt": "faire/étonnement"
  },
  {
+  "mot": "wɔ̀ ŋuzḭzḭ na",
+  "cat": "expression",
+  "sens": "faire pitié à",
+  "exemple": "yebe ènu wɔ̀ ŋuzḭzḭ na ɛ̀",
+  "trad": "elle lui fit pitié",
+  "ref": "Luc 7:13",
+  "statut": "confirmé"
+ },
+ {
   "mot": "wɔ̀ ŋúsù",
   "cat": "syntagme verbal",
   "sens": "être courageux",
@@ -25015,6 +25208,15 @@
   "trad": "il avançait en sagesse",
   "ref": "Luc 2:52",
   "statut": "confirmé"
+ },
+ {
+  "mot": "yì ɖìɖi gbe",
+  "cat": "expression",
+  "sens": "aller à l'enterrement",
+  "exemple": "àmèwo dro àmèkuku ɖe yì ɖìɖi gbe",
+  "trad": "des gens portaient un mort pour aller l'enterrer",
+  "ref": "Luc 7:12",
+  "statut": "attesté"
  },
  {
   "mot": "yì to",
@@ -25752,10 +25954,23 @@
   "mot": "èfɛ̰̀",
   "cat": "nom",
   "sens": "dette",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "èfɛ̰tɔa sɔ wo àmè èvèa kpata be èfɛ̰awo kè wo",
+  "trad": "le créancier leur remit leurs dettes à tous les deux",
+  "ref": "Luc 7:42",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dette",
+    "var": "èfɛ̰",
+    "exemples": [
+     {
+      "mina": "èfɛ̰tɔa sɔ wo àmè èvèa kpata be èfɛ̰awo kè wo",
+      "trad": "le créancier leur remit leurs dettes à tous les deux",
+      "ref": "Luc 7:42"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "srɔ̰̀ɖèɖè",
@@ -29879,7 +30094,25 @@
   "exemple": "Ekè gbɔ̰gbɔ̰ vuɛ̰ a toa, àmèa tɔ nupo pòpo",
   "trad": "quand l'esprit mauvais sortit, l'homme se mit à parler",
   "ref": "Luc 11:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se mettre à parler",
+    "var": "tɔ nupòpo",
+    "exemples": [
+     {
+      "mina": "Ekè gbɔ̰gbɔ̰ vuɛ̰ a toa, àmèa tɔ nupo pòpo",
+      "trad": "quand l'esprit mauvais sortit, l'homme se mit à parler",
+      "ref": "Luc 11:14"
+     },
+     {
+      "mina": "àmèkukua fɔ̰, nɔ̀ ànyi, tɔ nupòpo",
+      "trad": "le mort se releva, s'assit et se mit à parler",
+      "ref": "Luc 7:15"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tɔ àpa dodo",
@@ -30348,6 +30581,15 @@
   "exemple": "ènusuɖùɖu ku àhànùmu …",
   "trad": "la gloutonnerie et l'ivresse …",
   "ref": "Luc 21:34",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àhànùgugui",
+  "cat": "nom",
+  "sens": "ivrogne",
+  "exemple": "Mì kpɔ ènusuɖùtɔ, àhànùgugui kèa ɖa!",
+  "trad": "voyez ce glouton, cet ivrogne !",
+  "ref": "Luc 7:34",
   "statut": "attesté"
  },
  {
@@ -30916,6 +31158,15 @@
   "trad": "la gloutonnerie et l'ivresse …",
   "ref": "Luc 21:34",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ènusuɖùtɔ",
+  "cat": "nom",
+  "sens": "glouton",
+  "exemple": "Mì kpɔ ènusuɖùtɔ, àhànùgugui kèa ɖa!",
+  "trad": "voyez ce glouton, cet ivrogne !",
+  "ref": "Luc 7:34",
+  "statut": "attesté"
  },
  {
   "mot": "ènuveve",
