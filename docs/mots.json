@@ -2,11 +2,33 @@
  {
   "mot": "à",
   "cat": "particule",
-  "sens": "phrase laissée en suspens",
-  "exemple": "Àgbètɔwo gbɔ ye à…",
-  "trad": "c'est des hommes que…",
-  "ref": "Marc 11:32",
-  "statut": "confirmé"
+  "sens": "à la fin d'une question, après « ye » : est-ce … ? ; ferme un groupe commençant par « si » ou « quand » (ne se traduit pas)",
+  "exemple": "Ènyè ye à?",
+  "trad": "est-ce moi ?",
+  "ref": "Marc 14:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "à la fin d'une question, après « ye » : est-ce … ?",
+    "exemples": [
+     {
+      "mina": "Ènyè ye à?",
+      "trad": "est-ce moi ?",
+      "ref": "Marc 14:19"
+     }
+    ]
+   },
+   {
+    "sens": "ferme un groupe commençant par « si » ou « quand » (ne se traduit pas)",
+    "exemples": [
+     {
+      "mina": "Ne nènea ye à, àmè kɛ teŋu ga̰ ò?",
+      "trad": "s'il en est ainsi, qui peut être sauvé ?",
+      "ref": "Luc 18:26"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àba",
@@ -857,6 +879,15 @@
   "exemple": "àgbètɔ kplɔ̀tɔwo",
   "trad": "pêcheurs d'hommes",
   "ref": "Marc 1:17",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "Àgbètɔ be Èvi",
+  "cat": "expression",
+  "sens": "Fils de l'homme",
+  "exemple": "gà kè mè Àgbètɔ be Èvia la vaa",
+  "trad": "au moment où le Fils de l'homme viendra",
+  "ref": "Luc 18:8",
   "statut": "confirmé"
  },
  {
@@ -3265,7 +3296,7 @@
  {
   "mot": "àyàɖùɖu",
   "cat": "nom",
-  "sens": "détresse",
+  "sens": "souffrance, détresse",
   "exemple": "lè àyàɖùɖuwo nu",
   "trad": "dans les souffrances",
   "ref": "Marc 13:13",
@@ -8789,6 +8820,11 @@
       "mina": "Mù djro be ma …",
       "trad": "je veux …",
       "ref": "Genèse 33:15"
+     },
+     {
+      "mina": "eye wo djro la wù wo",
+      "trad": "et ils voulurent les tuer",
+      "ref": "Actes 5:33"
      }
     ]
    },
@@ -12650,7 +12686,7 @@
   "exemple": "kaka va ɖo wètri èwogɔ̰a dji",
   "trad": "jusqu'au dixième mois",
   "ref": "Genèse 8:5",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èwɔ",
@@ -12890,7 +12926,7 @@
   "exemple": "Eye e yomè a",
   "trad": "et après cela",
   "ref": "Genèse 1:6",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "fa",
@@ -12926,11 +12962,33 @@
  {
   "mot": "fa̰",
   "cat": "verbe",
-  "sens": "pleurer, embrasser, embrasser / pleurer",
+  "sens": "embrasser, pleurer",
   "exemple": "Yakɔb fa̰ Raxɛ̀l",
   "trad": "Jacob embrassa Rachel",
   "ref": "Genèse 29:11",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "embrasser",
+    "exemples": [
+     {
+      "mina": "Yakɔb fa̰ Raxɛ̀l",
+      "trad": "Jacob embrassa Rachel",
+      "ref": "Genèse 29:11"
+     }
+    ]
+   },
+   {
+    "sens": "pleurer",
+    "exemples": [
+     {
+      "mina": "eye be fa̰ ɛ̀",
+      "trad": "et la pleura",
+      "ref": "Genèse 23:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fà",
@@ -13033,6 +13091,15 @@
   "verbe": "fa̰",
   "nom": "àvi",
   "litt": "pleurer/pleurs"
+ },
+ {
+  "mot": "fa̰ yɔ",
+  "cat": "expression",
+  "sens": "appeler en criant, invoquer",
+  "exemple": "àmè kè la fa̰ yɔ Tɔhonɔ̀ be nyikɔa",
+  "trad": "celui qui criera le nom du Seigneur",
+  "ref": "Actes 2:21",
+  "statut": "confirmé"
  },
  {
   "mot": "fḛ̀tú",
@@ -14274,11 +14341,33 @@
  {
   "mot": "gba̰nà",
   "cat": "verbe",
-  "sens": "venir",
+  "sens": "venir, à venir, prochain",
   "exemple": "E kpɔ wo gba̰nà",
   "trad": "il les vit venir",
   "ref": "Genèse 19:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "venir",
+    "exemples": [
+     {
+      "mina": "E kpɔ wo gba̰nà",
+      "trad": "il les vit venir",
+      "ref": "Genèse 19:1"
+     }
+    ]
+   },
+   {
+    "sens": "à venir, prochain",
+    "exemples": [
+     {
+      "mina": "lè àgbè kè gba̰nà a mè",
+      "trad": "dans la vie à venir",
+      "ref": "Luc 18:30"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gba̰nà … gbe",
@@ -17873,6 +17962,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kplɔ̀ … bɔ̀ ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "prendre avec, emmener avec",
+  "exemple": "e kplɔ̀ àmè woèvèawo bɔ̀ ɖo ye ɖokoe ŋuti",
+  "trad": "il prit les douze avec lui",
+  "ref": "Luc 18:31",
+  "statut": "confirmé"
+ },
+ {
   "mot": "kplɔ̀tɔ",
   "cat": "nom",
   "sens": "celui qui tire, conduit, celui qui conduit, chef",
@@ -20222,6 +20320,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "mu … nyi ènu ɖe … ò",
+  "cat": "expression",
+  "sens": "n'être rien, ne rien valoir",
+  "exemple": "yebe sumɔ̰vi-nyɔ̰nù kè mu nyi ènu ɖe òa",
+  "trad": "sa servante qui n'est rien",
+  "ref": "Luc 1:48",
+  "statut": "confirmé"
+ },
+ {
   "mot": "mu … gbɔ̀xue … ò",
   "cat": "expression",
   "sens": "sans avoir d'abord, pas avant de",
@@ -20583,7 +20690,7 @@
   "exemple": "ne nène ye à, mù ɖèkuku na wò",
   "trad": "s'il en est ainsi, je t'en supplie",
   "ref": "Luc 16:27",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "nenè",
@@ -20709,6 +20816,15 @@
   "exemple": "Mu ɖe ye be la to … òa?",
   "trad": "ne dira-t-il pas … ?",
   "ref": "Luc 17:8",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ɖe ye … a",
+  "cat": "expression",
+  "sens": "est-ce que … ?",
+  "exemple": "ɖe ye be la gbà kpɔ xɔ̀sè … djia?",
+  "trad": "trouvera-t-il encore de la foi … ?",
+  "ref": "Luc 18:8",
   "statut": "attesté"
  },
  {
@@ -22991,7 +23107,7 @@
   "exemple": "ye wò ɖè mi àma … na èvuɛ̰ sɛ̰sɛ̰ kèa",
   "trad": "pour que tu nous exposes à ce grave péché",
   "ref": "Genèse 20:9",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sɛ̰sɛ̰ ɖe",
@@ -23376,6 +23492,15 @@
   "trad": "qu'il juge avec droiture entre nous",
   "ref": "Genèse 31:53",
   "statut": "confirmé"
+ },
+ {
+  "mot": "màsò djɔ̀djɔɛ",
+  "cat": "adjectif",
+  "sens": "injuste (en parlant d'un juge)",
+  "exemple": "ènu kè kòdjoɖotɔ màsò djɔ̀djɔɛ ŋua gblɔ̰a",
+  "trad": "ce qu'a dit ce juge injuste",
+  "ref": "Luc 18:6",
+  "statut": "attesté"
  },
  {
   "mot": "sò ènyà",
@@ -23821,11 +23946,34 @@
  {
   "mot": "sɔ … fiɔ",
   "cat": "expression",
-  "sens": "montrer",
+  "sens": "montrer, montrer par là que",
   "exemple": "yì èdù kè mù la sɔ fiɔ wòa mè",
   "trad": "va dans le pays que je te montrerai",
   "ref": "Genèse 12:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "montrer",
+    "exemples": [
+     {
+      "mina": "yì èdù kè mù la sɔ fiɔ wòa mè",
+      "trad": "va dans le pays que je te montrerai",
+      "ref": "Genèse 12:1"
+     }
+    ]
+   },
+   {
+    "sens": "montrer par là que",
+    "exemples": [
+     {
+      "mina": "ne woa sɔ ɖèfiɔ be yèwo nyi àmè nyuɛ̰woa",
+      "trad": "pour montrer qu'ils sont des gens bien",
+      "ref": "Marc 12:40"
+     }
+    ],
+    "var": "sɔ ɖèfiɔ"
+   }
+  ]
  },
  {
   "mot": "sɔ … do … mè",
@@ -24522,6 +24670,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ènu tìkɔ̀ na",
+  "cat": "expression",
+  "sens": "être épuisé",
+  "exemple": "ènu la va tìkɔ̀ na mù",
+  "trad": "je finirai par être épuisé",
+  "ref": "Luc 18:5",
+  "statut": "confirmé"
+ },
+ {
   "mot": "titi",
   "cat": "adjectif",
   "sens": "pur (parfum)",
@@ -25031,6 +25188,15 @@
   "exemple": "… la va trɔ zṵ tɔ̀ nyè ò ?",
   "trad": "… qu'il deviendra le mien ?",
   "ref": "Genèse 15:8",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "tɔ̀ ye nyi",
+  "cat": "expression",
+  "sens": "c'est à … qu'appartient",
+  "exemple": "Àmè kɛ tɔ̀ ye nyi èla̰ha kè …",
+  "trad": "à qui est le troupeau qui …",
+  "ref": "Genèse 32:18",
   "statut": "confirmé"
  },
  {
@@ -28142,6 +28308,15 @@
   "exemple": "… gbe mù zè ètɔ̰ be yè mu djèsi …",
   "trad": "… tu m'auras renié trois fois …",
   "ref": "Marc 14:72",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "zè ètɔ̰gɔ̰",
+  "cat": "expression",
+  "sens": "troisième fois",
+  "exemple": "e gbà gblɔ̰ na wo, zè ètɔ̰gɔ̰a be",
+  "trad": "il leur dit encore, pour la troisième fois",
+  "ref": "Luc 23:22",
   "statut": "confirmé"
  },
  {
@@ -32334,7 +32509,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "lè … ànɔnu",
+  "mot": "lè ànɔnu",
   "cat": "expression",
   "sens": "être au sein",
   "exemple": "Àmèwo kɔ vifɛ̰ lè ànɔnuwo tsa̰ va Yesù gbɔ",
@@ -32485,6 +32660,15 @@
   "exemple": "mì nana ègbe huɛ̰ titi … be màma èwogɔ̰a",
   "trad": "vous donnez le dixième des herbes parfumées",
   "ref": "Luc 11:42",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tèpe èwogɔ̰",
+  "cat": "expression",
+  "sens": "dixième part, dîme",
+  "exemple": "Mù nana ènu kèwo mù ɖoa be tèpe èwogɔ̰a",
+  "trad": "je donne la dixième part de ce que j'ai",
+  "ref": "Luc 18:12",
   "statut": "attesté"
  },
  {
@@ -32798,7 +32982,7 @@
   "exemple": "ma sò kòdjo djɔ̀djɔɛ na àhòsì kèa",
   "trad": "que je juge avec justice l'affaire de cette veuve",
   "ref": "Luc 18:5",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "sò",
   "nom": "kòdjo"
  },
@@ -33432,11 +33616,34 @@
  {
   "mot": "zè nenè",
   "cat": "expression",
-  "sens": "combien de fois",
+  "sens": "combien de fois, plusieurs fois",
   "exemple": "Mìawo ya mì xɔ̀asì zè nenè ɖe wu xèviwo!",
   "trad": "et vous, combien de fois plus que les oiseaux vous valez !",
   "ref": "Luc 12:24",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "combien de fois",
+    "exemples": [
+     {
+      "mina": "Mìawo ya mì xɔ̀asì zè nenè ɖe wu xèviwo!",
+      "trad": "et vous, combien de fois plus que les oiseaux vous valez !",
+      "ref": "Luc 12:24"
+     }
+    ]
+   },
+   {
+    "sens": "plusieurs fois",
+    "exemples": [
+     {
+      "mina": "Mawu la na nène mèa … zè nenè ɖe",
+      "trad": "Dieu donnera à cette personne … plusieurs fois",
+      "ref": "Luc 18:30"
+     }
+    ],
+    "var": "zè nenè ɖe"
+   }
+  ]
  },
  {
   "mot": "zè ènè",
@@ -33652,7 +33859,7 @@
   "exemple": "woa kpata wo tɔ àkɔta pòpo, trɔ yì àxomè",
   "trad": "tous se mirent à se frapper la poitrine et rentrèrent chez eux",
   "ref": "Luc 23:48",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àleke … ɖo ò",

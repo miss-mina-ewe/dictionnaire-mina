@@ -2,13 +2,13 @@
 
 À lire en premier, avec le `README.md`, pour reprendre le travail dans une nouvelle conversation. Pas besoin des anciens échanges.
 
-## Où on en est (25 décembre 2026)
-- Marc 1-16 et Luc 1-17 vérifiés, appliqués et envoyés. **Prochain chapitre : Luc 18.**
-- 3231 fiches.
+## Où on en est (26 décembre 2026)
+- Marc 1-16 et Luc 1-18 vérifiés, appliqués et envoyés. **Prochain chapitre : Luc 19.**
+- 3241 fiches.
 - Paires qui ne diffèrent que par la voyelle du début : triées et appliquées (voir plus bas).
 
 ## Méthode, chapitre par chapitre
-1. Lire l'alignement du chapitre ligne par ligne (`Projetmina/BFC/luc-18.md`, dépôt privé, en lecture seule) et comparer chaque fiche.
+1. Lire l'alignement du chapitre ligne par ligne (`Projetmina/BFC/luc-19.md`, dépôt privé, en lecture seule) et comparer chaque fiche.
 2. Montrer à l'autrice les corrections proposées, en français (tableau ou listes courtes), **sans rien modifier**, et finir par une seule question d'accord.
 3. Seulement après son « oui » : appliquer, lancer `python3 outils/generer.py`, recontrôler, envoyer sur `main`, mettre à jour la dernière ligne du README et ce fichier.
 4. Court compte rendu, puis proposer le chapitre suivant.
@@ -22,11 +22,11 @@ Cloner `Projetmina` à côté de ce dépôt (ou définir la variable `PROJETMINA
 
 | Commande | Rôle |
 |---|---|
-| `python3 outils/verif/fiches.py Luc 18` | fiches qui citent le chapitre |
-| `python3 outils/verif/compare.py Luc 18` | gloses absentes du dictionnaire ; sens et statuts comparés |
+| `python3 outils/verif/fiches.py Luc 19` | fiches qui citent le chapitre |
+| `python3 outils/verif/compare.py Luc 19` | gloses absentes du dictionnaire ; sens et statuts comparés |
 | `python3 outils/verif/cherche.py 'mot1\|mot2'` | un mot existe-t-il déjà (sans tenir compte des tons et des espaces) ? |
 | `python3 outils/verif/regex.py '^kpɔ'` | recherche par expression régulière |
-| `python3 outils/verif/preuves.py luc-18 'mot' 'nom=>regex'` | autres passages, pour passer en `confirmé` |
+| `python3 outils/verif/preuves.py luc-19 'mot' 'nom=>regex'` | autres passages, pour passer en `confirmé` |
 | `python3 outils/verif/exemples.py` | chaque exemple contre son verset |
 | `python3 outils/verif/traductions.py` | chaque traduction contre le français du verset |
 | `python3 outils/verif/doublons.py` | mots qui ne diffèrent que par les tons ou les espaces |
@@ -58,3 +58,4 @@ Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle
 - Luc 12, laissés de côté car « (?) » : *ɖèkpa*, *àgṵ tòpò*, *vlo*, *ɖì ɖo e mè*, *ɖe xòmèku*, *gbèsɔ̀sɔɛ*, *hɔ̰nuvi*.
 - Luc 13, laissés de côté car « (?) » : *xa gòbà*, *klu*, *àɖìkunuwɔ̀tɔ*.
 - Luc 14, laissé de côté car « (?) » : *ɖe kpò ye*.
+- Luc 18, laissés de côté car « (?) » : *èdjì ɖè lè pò na*, *mu sɔ èɖe lè e mè na*.
