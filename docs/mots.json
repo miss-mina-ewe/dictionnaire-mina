@@ -173,7 +173,7 @@
   "exemple": "ekèa nyi ŋùkèkè àdɛ̰gɔ̰a",
   "trad": "ce fut le sixième jour",
   "ref": "Genèse 1:31",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àdɛ̰gɔ̰",
@@ -3829,7 +3829,7 @@
   "exemple": "Wo tùtù Lɔt da̰ŋùgbe",
   "trad": "ils repoussèrent Loth",
   "ref": "Genèse 19:9",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "dàzò ŋàŋlà",
@@ -4202,13 +4202,14 @@
  {
   "mot": "do àlɔ̀",
   "cat": "syntagme verbal",
-  "sens": "« donner la main » = aider",
+  "sens": "aider",
   "exemple": "ne wòa do mi àlɔ̀",
   "trad": "et aide-nous",
   "ref": "Marc 9:22",
   "statut": "confirmé",
   "verbe": "do",
-  "nom": "àlɔ̀"
+  "nom": "àlɔ̀",
+  "litt": "donner/main"
  },
  {
   "mot": "do àmà",
@@ -4444,18 +4445,6 @@
   "nom": "ènu"
  },
  {
-  "mot": "do èse",
-  "cat": "syntagme verbal",
-  "sens": "donner un ordre, une loi",
-  "exemple": "Yesù do èse na wo be …",
-  "trad": "Jésus leur ordonna que …",
-  "ref": "Marc 9:9",
-  "statut": "attesté",
-  "verbe": "do",
-  "nom": "èse",
-  "litt": "poser/loi"
- },
- {
   "mot": "do èse na",
   "cat": "syntagme verbal",
   "sens": "ordonner, donner un ordre, une loi à",
@@ -4565,15 +4554,6 @@
   "trad": "qui a livré tes ennemis entre tes mains",
   "ref": "Genèse 14:20",
   "statut": "attesté"
- },
- {
-  "mot": "do … àsi na",
-  "cat": "expression",
-  "sens": "confier, remettre, livrer",
-  "exemple": "E sɔ èla̰ha … do àsi na yebe sumɔ̰viawo",
-  "trad": "il confia les troupeaux … à ses serviteurs",
-  "ref": "Genèse 32:17",
-  "statut": "confirmé"
  },
  {
   "mot": "do … dji",
@@ -5192,7 +5172,7 @@
   "exemple": "So yebe ɖèvi mè ke",
   "trad": "depuis son enfance même",
   "ref": "Marc 9:21",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖewo",
@@ -7280,15 +7260,6 @@
   "trad": "les bergers d'Abram",
   "ref": "Genèse 13:7",
   "statut": "confirmé"
- },
- {
-  "mot": "dji nyè",
-  "cat": "expression",
-  "sens": "en moi",
-  "exemple": "vifɛ̰ kèwo xɔ̀ dji nyè sèawo dòmètɔ ɖèka",
-  "trad": "l'un de ces petits qui croient en moi",
-  "ref": "Marc 9:42",
-  "statut": "attesté"
  },
  {
   "mot": "dji tsɔ̰",
@@ -9399,15 +9370,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "èmɔ dji",
-  "cat": "expression",
-  "sens": "sur le chemin",
-  "exemple": "wàlɛbɛ kè mi lè èmɔ djia ò ?",
-  "trad": "quand nous étions en chemin ?",
-  "ref": "Marc 9:33",
-  "statut": "attesté"
- },
- {
   "mot": "èmɔ̰ nu",
   "cat": "expression",
   "sens": "entrée",
@@ -10179,21 +10141,48 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ètokukunɔ̀",
-  "cat": "nom",
-  "sens": "sourd",
-  "exemple": "gbɔ̰gbɔ̰ àmumui ku ètokukunɔ̀",
-  "trad": "esprit muet et sourd",
-  "ref": "Marc 9:25",
-  "statut": "confirmé"
- },
- {
   "mot": "ètokunɔ̀",
   "cat": "nom",
   "sens": "sourd",
   "exemple": "ètokunɔ̀wo le sè ènu",
   "trad": "les sourds entendent",
   "ref": "Luc 7:22",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sourd",
+    "var": "ètokukunɔ̀",
+    "exemples": [
+     {
+      "mina": "ètokunɔ̀wo le sè ènu",
+      "trad": "les sourds entendent",
+      "ref": "Luc 7:22"
+     },
+     {
+      "mina": "gbɔ̰gbɔ̰ àmumui ku ètokukunɔ̀",
+      "trad": "esprit muet et sourd",
+      "ref": "Marc 9:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "màxɔ̀sètɔ",
+  "cat": "nom",
+  "sens": "personne sans foi, incroyant",
+  "exemple": "Mìa jìjimè màxɔ̀sètɔ kèawo",
+  "trad": "vous, génération sans foi",
+  "ref": "Marc 9:19",
+  "statut": "attesté"
+ },
+ {
+  "mot": "edji-edji",
+  "cat": "adverbe",
+  "sens": "souvent",
+  "exemple": "Yòhanɛ̀s be nukplaviwo blana ènu edji-edji",
+  "trad": "les disciples de Jean jeûnent souvent",
+  "ref": "Luc 5:33",
   "statut": "confirmé"
  },
  {
@@ -11201,7 +11190,7 @@
   "exemple": "lè fikèa fifì",
   "trad": "ici maintenant",
   "ref": "Marc 9:1",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "fíkɛ́",
@@ -11394,11 +11383,11 @@
  {
   "mot": "fɔ̰fɔ̰",
   "cat": "nom",
-  "sens": "le fait de se lever, action de se relever, nom formé par redoublement",
+  "sens": "le fait de se lever, de se relever",
   "exemple": "Eye mu nya yebe dɔ̰dɔ̰ ku yebe fɔ̰fɔ̰ ò",
   "trad": "et il ne sut ni quand elle se coucha ni quand elle se leva",
   "ref": "Genèse 19:33",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "fɔ̰fɔ̰ so èku",
@@ -11795,7 +11784,7 @@
   "exemple": "kaka va na gà kɛ mè",
   "trad": "jusqu'à quand",
   "ref": "Marc 9:19",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "gà pòpo",
@@ -12148,15 +12137,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "gbà … tsa̰",
-  "cat": "expression",
-  "sens": "aussi, en plus",
-  "exemple": "… e gbà xɔ̀ àmè kè dɔ̰ mù ɖoɖaa tsa̰ …",
-  "trad": "il reçoit aussi celui qui m'a envoyé",
-  "ref": "Marc 9:37",
-  "statut": "attesté"
- },
- {
   "mot": "gbè",
   "cat": "nom",
   "sens": "jour",
@@ -12186,7 +12166,7 @@
  {
   "mot": "gbèɖe",
   "cat": "adverbe",
-  "sens": "jamais, redoublé pour insister",
+  "sens": "jamais",
   "exemple": "kè mu tsina gbèɖe òa",
   "trad": "qui ne s'éteint jamais",
   "ref": "Marc 9:43",
@@ -12611,7 +12591,7 @@
   "exemple": "ɣe peŋu-peŋu",
   "trad": "d'une blancheur éclatante",
   "ref": "Marc 9:3",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ha",
@@ -12857,7 +12837,7 @@
   "exemple": "hɔ̰ ɛ̀ da̰ŋùgbe",
   "trad": "arrache-le et jette-le",
   "ref": "Marc 9:47",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "hɔ̰hlɔ̰",
@@ -14742,15 +14722,6 @@
   "statut": "grammaire"
  },
  {
-  "mot": "ku àpa",
-  "cat": "expression",
-  "sens": "avec un cri",
-  "exemple": "eye be to lè e mè ku àpa",
-  "trad": "et il sortit de lui avec un cri",
-  "ref": "Marc 9:26",
-  "statut": "attesté"
- },
- {
   "mot": "ku àtɔ",
   "cat": "expression",
   "sens": "chanter, pour le coq",
@@ -14815,17 +14786,6 @@
   "trad": "utilisent leur autorité avec force",
   "ref": "Marc 10:42",
   "statut": "attesté"
- },
- {
-  "mot": "ku ŋuzḭzḭ",
-  "cat": "syntagme verbal",
-  "sens": "avoir pitié",
-  "exemple": "ku ŋuzḭzḭ na mi",
-  "trad": "aie pitié de nous",
-  "ref": "Marc 9:22",
-  "statut": "attesté",
-  "verbe": "ku",
-  "nom": "ŋuzḭzḭ"
  },
  {
   "mot": "ku ŋuzḭzḭ na",
@@ -15200,6 +15160,15 @@
   "trad": "Dieu vit",
   "ref": "Genèse 1:31",
   "statut": "confirmé"
+ },
+ {
+  "mot": "kpɔkpɔmè",
+  "cat": "nom",
+  "sens": "apparence, aspect",
+  "exemple": "Yesù be kpɔkpɔmè trɔ",
+  "trad": "l'apparence de Jésus changea",
+  "ref": "Marc 9:2",
+  "statut": "attesté"
  },
  {
   "mot": "kpɔkpɔ",
@@ -15656,7 +15625,7 @@
   "exemple": "Vɔ̀a, Yesù le àlɔ̀ na ɛ̀",
   "trad": "mais Jésus lui prit la main",
   "ref": "Marc 9:27",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "le",
   "nom": "àlɔ̀",
   "litt": "saisir/main"
@@ -16341,7 +16310,7 @@
   "exemple": "… wò hɛ̰ àlɔ̀ ɖèka yì àgbè màvɔ mèa",
   "trad": "… entrer dans la vie éternelle avec une seule main",
   "ref": "Marc 9:43",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "mawɛhua̰nu",
@@ -16719,15 +16688,6 @@
   "trad": "en le pressant",
   "ref": "Marc 5:24",
   "statut": "confirmé"
- },
- {
-  "mot": "mìmli",
-  "cat": "verbe",
-  "sens": "se rouler",
-  "exemple": "eye ɖèvia tɔ mìmli",
-  "trad": "et l'enfant se mit à se rouler",
-  "ref": "Marc 9:20",
-  "statut": "attesté"
  },
  {
   "mot": "mìɔ̰",
@@ -17261,7 +17221,7 @@
   "exemple": "la teŋu wɔ bèa ɣe nènea ò",
   "trad": "ne pourrait les rendre aussi blancs",
   "ref": "Marc 9:3",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "nèneake",
@@ -17900,15 +17860,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "nya … to",
-  "cat": "expression",
-  "sens": "chasser dehors",
-  "exemple": "be nya gbɔ̰gbɔ̰ vuɛ̰ adrɛ̰ to lè",
-  "trad": "qu'il avait chassé sept esprits mauvais",
-  "ref": "Marc 16:9",
-  "statut": "attesté"
- },
- {
   "mot": "nyè",
   "cat": "pronom possessif",
   "sens": "mon",
@@ -18044,6 +17995,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "e nyɔ be",
+  "cat": "expression",
+  "sens": "il est bon que",
+  "exemple": "E nyɔ be mia nɔ̀ fikèa",
+  "trad": "il est bon que nous soyons ici",
+  "ref": "Marc 9:5",
+  "statut": "confirmé"
+ },
+ {
   "mot": "nyɔ̰́nù",
   "cat": "nom",
   "sens": "femme",
@@ -18104,15 +18064,6 @@
   "exemple": "wɔ̀ ènu kè nyɔ na wòa ku ì",
   "trad": "fais-lui ce qui te semble bon",
   "ref": "Genèse 16:6",
-  "statut": "confirmé"
- },
- {
-  "mot": "nyɔ wu",
-  "cat": "expression",
-  "sens": "être meilleur",
-  "exemple": "e nyɔ wu ne ma sɔ ɛ̀ na …",
-  "trad": "il vaut mieux que je te la donne …",
-  "ref": "Genèse 29:19",
   "statut": "confirmé"
  },
  {
@@ -18783,11 +18734,11 @@
  {
   "mot": "peŋu-peŋu",
   "cat": "idéophone",
-  "sens": "idéophone d'éclat",
+  "sens": "éclatant (pour le blanc)",
   "exemple": "ɣe peŋu-peŋu",
   "trad": "d'une blancheur éclatante",
   "ref": "Marc 9:3",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "peplelu",
@@ -19142,7 +19093,7 @@
   "exemple": "wo sa̰ ŋùku kpɔ àfi sia àfi",
   "trad": "ils tournèrent les yeux pour regarder partout",
   "ref": "Marc 9:8",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sè",
@@ -19682,15 +19633,6 @@
   "litt": "couper/prépuce"
  },
  {
-  "mot": "so e ŋuti",
-  "cat": "expression",
-  "sens": "à son sujet",
-  "exemple": "sìgbè àlekè wo ŋlɔ̀ ɖɛ so e ŋutia nène",
-  "trad": "comme on l'a écrit à son sujet",
-  "ref": "Marc 9:13",
-  "statut": "attesté"
- },
- {
   "mot": "só gàkèmè",
   "cat": "conjonction",
   "sens": "depuis que",
@@ -20151,7 +20093,7 @@
   "exemple": "sɔ ɛ̀ sitè",
   "trad": "la fit lever",
   "ref": "Marc 9:27",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sɔ … sɔ",
@@ -20764,7 +20706,7 @@
   "exemple": "èɖe tovò na èɖe",
   "trad": "l'un était différent de l'autre",
   "ref": "Marc 14:59",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "to ɖo",
@@ -20773,7 +20715,7 @@
   "exemple": "to ɖo woa dji",
   "trad": "leur apparurent",
   "ref": "Marc 9:4",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "to ɖo … dji",
@@ -22178,15 +22120,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "vitukui",
-  "cat": "nom",
-  "sens": "tout petit",
-  "exemple": "e kplɔ̀ ɖèvi vitukui ɖèka",
-  "trad": "il amena un tout petit enfant",
-  "ref": "Marc 9:36",
-  "statut": "attesté"
- },
- {
   "mot": "víví",
   "cat": "verbe",
   "sens": "être doux, sucré",
@@ -22341,7 +22274,7 @@
  {
   "mot": "vɔ̀a",
   "cat": "conjonction",
-  "sens": "déjà, mais",
+  "sens": "mais, cependant",
   "exemple": "Mù xɔ̀sè vɔ̀a",
   "trad": "je crois, mais",
   "ref": "Marc 9:24",
@@ -29493,7 +29426,7 @@
   "exemple": "eye èŋɔ tsa̰ mu ɖùnà ènu lè funu ò",
   "trad": "et les vers n'y rongent rien non plus",
   "ref": "Luc 12:33",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ŋlɔ̀ … ɖɛ",
