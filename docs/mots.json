@@ -4044,7 +4044,24 @@
   "exemple": "ne bɔ̀ ɖo tèpe ɖèka",
   "trad": "qu'elles se rassemblent en un seul lieu",
   "ref": "Genèse 1:9",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se réunir, s'assembler",
+    "exemples": [
+     {
+      "mina": "ne bɔ̀ ɖo tèpe ɖèka",
+      "trad": "qu'elles se rassemblent en un seul lieu",
+      "ref": "Genèse 1:9"
+     },
+     {
+      "mina": "ye àklàsuwo bɔ̀nà ɖo",
+      "trad": "c'est là que les vautours se rassemblent",
+      "ref": "Luc 17:37"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "bɔ̀ ɖodu",
@@ -5215,11 +5232,28 @@
  {
   "mot": "do … dji",
   "cat": "expression",
-  "sens": "mettre dessus = ajouter",
+  "sens": "ajouter à, augmenter",
   "exemple": "eye wo la gbà do e dji na mì",
   "trad": "et on vous en ajoutera encore",
   "ref": "Marc 4:24",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ajouter à, augmenter",
+    "exemples": [
+     {
+      "mina": "eye wo la gbà do e dji na mì",
+      "trad": "et on vous en ajoutera encore",
+      "ref": "Marc 4:24"
+     },
+     {
+      "mina": "Do xɔ̀sè, xɔ̀sè dji na mi",
+      "trad": "ajoute-nous de la foi à la foi",
+      "ref": "Luc 17:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do … mè",
@@ -6536,7 +6570,25 @@
   "exemple": "kèwo nyi àmèdjrowoa ɖodu",
   "trad": "ceux qui étaient étrangers aussi",
   "ref": "Genèse 17:26-27",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ensemble, aussi",
+    "exemples": [
+     {
+      "mina": "kèwo nyi àmèdjrowoa ɖodu",
+      "trad": "ceux qui étaient étrangers aussi",
+      "ref": "Genèse 17:26-27"
+     },
+     {
+      "mina": "la nɔ̀ tù ènuku ɖo èdù",
+      "trad": "seront en train de moudre du grain ensemble",
+      "ref": "Luc 17:35"
+     }
+    ],
+    "var": "ɖo èdu"
+   }
+  ]
  },
  {
   "mot": "ɖoɖa",
@@ -6920,11 +6972,33 @@
  {
   "mot": "ɖo na",
   "cat": "expression",
-  "sens": "ordonner, recommander",
+  "sens": "ordonner, recommander, confier à, fixer",
   "exemple": "eye wòa wɔ̀ ènu kè mù ɖo na wòa",
   "trad": "et fais ce que je t'ordonne",
   "ref": "Genèse 27:8",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ordonner, recommander",
+    "exemples": [
+     {
+      "mina": "eye wòa wɔ̀ ènu kè mù ɖo na wòa",
+      "trad": "et fais ce que je t'ordonne",
+      "ref": "Genèse 27:8"
+     }
+    ]
+   },
+   {
+    "sens": "confier à, fixer",
+    "exemples": [
+     {
+      "mina": "ènu kèwo keŋu Mawu ɖo na mìa …",
+      "trad": "tout ce que Dieu vous a fixé …",
+      "ref": "Luc 17:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖo nyikɔ",
@@ -8475,11 +8549,29 @@
  {
   "mot": "djo yì",
   "cat": "expression",
-  "sens": "partir",
+  "sens": "partir, s'en aller",
   "exemple": "be zrò djo yì",
   "trad": "et elle s'envola",
   "ref": "Genèse 8:10",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "partir, s'en aller",
+    "exemples": [
+     {
+      "mina": "be zrò djo yì",
+      "trad": "et elle s'envola",
+      "ref": "Genèse 8:10"
+     },
+     {
+      "mina": "Sitè ne wòa djoyì",
+      "trad": "lève-toi et va-t'en",
+      "ref": "Luc 17:19"
+     }
+    ],
+    "var": "djoyì"
+   }
+  ]
  },
  {
   "mot": "djɔ̀",
@@ -8865,6 +8957,15 @@
   "exemple": "do èdɔ̀",
   "trad": "rendre malade",
   "ref": "Cantique des cantiques 5:8",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èdɔ̀ vɔ̀ na",
+  "cat": "expression",
+  "sens": "être guéri (« la maladie est finie pour »)",
+  "exemple": "ekè be kpɔ be èdɔ̀a vɔ̀ na yèa",
+  "trad": "quand il vit que sa maladie était finie",
+  "ref": "Luc 17:15",
   "statut": "confirmé"
  },
  {
@@ -9915,7 +10016,7 @@
   "exemple": "e sè wo le pò èhṵ, le ɖu èwè",
   "trad": "il entendit qu'on battait le tambour et qu'on dansait",
   "ref": "Luc 15:25",
-  "statut": "confirmé"
+  "statut": "attesté"
  },
  {
   "mot": "èhua̰vi",
@@ -10001,7 +10102,7 @@
  {
   "mot": "èxɔ̀tǎ",
   "cat": "nom",
-  "sens": "toit",
+  "sens": "toit, terrasse",
   "exemple": "àmè kè lè èxɔ̀ta …",
   "trad": "celui qui est sur le toit …",
   "ref": "Luc 17:31",
@@ -10285,6 +10386,15 @@
   "trad": "qu'est-ce que c'est que ceci ? qu'est-ce que cela ? que se passe-t-il ?",
   "ref": "Marc 1:27",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èkè dji",
+  "cat": "expression",
+  "sens": "cet endroit-ci",
+  "exemple": "Hɔ̰ so èkè dji",
+  "trad": "lève-toi d'ici",
+  "ref": "Luc 17:6",
+  "statut": "attesté"
  },
  {
   "mot": "ekèawo",
@@ -10950,8 +11060,8 @@
       "ref": "Marc 12:14"
      },
      {
-      "mina": "Èmɔ ɖèɖe lè be, woa teŋu dà èdɔ̀ na àmè …",
-      "trad": "est-il permis de guérir quelqu'un …",
+      "mina": "Èmɔ ɖèɖe lè be, woa teŋu dà èdɔ̀ …",
+      "trad": "est-il permis de guérir …",
       "ref": "Luc 14:3"
      }
     ]
@@ -11043,8 +11153,8 @@
   "mot": "ènu ga̰",
   "cat": "expression",
   "sens": "grande chose",
-  "exemple": "ènu kè nyi ènu ga̰ lè àmèwo be ŋùmè a",
-  "trad": "ce qui est une grande chose aux yeux des gens",
+  "exemple": "ènu ga̰ lè àmèwo be ŋùmè a",
+  "trad": "une grande chose aux yeux des gens",
   "ref": "Luc 16:15",
   "statut": "confirmé"
  },
@@ -11587,6 +11697,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "èsì ɖɔ",
+  "cat": "expression",
+  "sens": "l'eau monte, déborde",
+  "exemple": "eye èsì ɖɔ, tsrɔ̰ woawo keŋu",
+  "trad": "et l'eau monta et les fit tous périr",
+  "ref": "Luc 17:27",
+  "statut": "confirmé"
  },
  {
   "mot": "èsìtutu",
@@ -12624,6 +12743,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "èza̰ ŋua mè",
+  "cat": "expression",
+  "sens": "cette nuit-là",
+  "exemple": "lè èza̰ ŋua mèa, àmè èvè la mlɔ̰ …",
+  "trad": "en cette nuit-là, deux personnes seront couchées …",
+  "ref": "Luc 17:34",
+  "statut": "confirmé"
+ },
+ {
   "mot": "èza̰ blibo",
   "cat": "expression",
   "sens": "toute la nuit",
@@ -13570,20 +13698,34 @@
  {
   "mot": "gàkɛ́mè",
   "cat": "adverbe",
-  "sens": "quand ?",
+  "sens": "quand ?, à quel moment",
   "exemple": "Gàkɛ́mè òlàɖù nú ò ?",
   "trad": "Quand mangeras-tu ?",
   "ref": "",
-  "statut": "confirmé"
- },
- {
-  "mot": "gàkɛ mè",
-  "cat": "expression",
-  "sens": "à quel moment",
-  "exemple": "… fifìa ɖe, gàkɛ mè ye nyè tsa̰ mù …",
-  "trad": "… et maintenant, quand moi aussi …",
-  "ref": "Genèse 30:30",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "quand ?, à quel moment",
+    "var": "gàkɛ mè, gà kɛ mè",
+    "exemples": [
+     {
+      "mina": "Gàkɛ́mè òlàɖù nú ò ?",
+      "trad": "Quand mangeras-tu ?",
+      "ref": ""
+     },
+     {
+      "mina": "… fifìa ɖe, gàkɛ mè ye nyè tsa̰ mù …",
+      "trad": "… et maintenant, quand moi aussi …",
+      "ref": "Genèse 30:30"
+     },
+     {
+      "mina": "Gà kɛ mè Mawu be fìɔɖùɖua la va …",
+      "trad": "à quel moment le règne de Dieu viendra …",
+      "ref": "Luc 17:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "Galileatɔ",
@@ -14039,8 +14181,8 @@
   "mot": "gbà wua",
   "cat": "expression",
   "sens": "de plus",
-  "exemple": "Gbà wua, mu nyi ènu kèa ŋuti kpò ye ò",
-  "trad": "de plus, ce n'est pas seulement à cause de cela",
+  "exemple": "Gbà wua, mu nyi ènu kèa ŋuti kpò …",
+  "trad": "de plus, ce n'est pas seulement à cause de cela …",
   "ref": "Luc 16:26",
   "statut": "confirmé"
  },
@@ -15537,12 +15679,14 @@
  },
  {
   "mot": "xɔ̀ ŋuti",
-  "cat": "expression",
+  "cat": "syntagme verbal",
   "sens": "couvrir le corps",
   "exemple": "Àbì xɔ̀ yebe ŋuti fuu",
   "trad": "son corps était tout couvert de plaies",
   "ref": "Luc 16:20",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "verbe": "xɔ̀",
+  "nom": "ŋuti"
  },
  {
   "mot": "xɔ̀ … ɖo … mè",
@@ -15985,7 +16129,7 @@
   "mot": "kaka va sɛ̰",
   "cat": "expression",
   "sens": "jusqu'à",
-  "exemple": "kaka va sɛ̰ gà kè mè mì la gblɔ̰ be …",
+  "exemple": "kaka va sɛ̰ gà kè mè mì la gblɔ̰ …",
   "trad": "jusqu'au moment où vous direz …",
   "ref": "Luc 13:35",
   "statut": "confirmé"
@@ -16212,6 +16356,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ke ye",
+  "cat": "expression",
+  "sens": "c'est cela même qui",
+  "exemple": "ke ye la djɔ̀ …",
+  "trad": "c'est cela même qui se passera …",
+  "ref": "Luc 17:26",
+  "statut": "attesté"
+ },
+ {
   "mot": "kè",
   "cat": "pronom relatif",
   "sens": "qui, que",
@@ -16371,8 +16524,8 @@
   "mot": "kɛwo",
   "cat": "déterminant interrogatif",
   "sens": "quels, quelles",
-  "exemple": "Ènyà kɛwo ye mù le sè so ŋuti wò ò?",
-  "trad": "quelles choses est-ce que j'entends à ton sujet ?",
+  "exemple": "Ènyà kɛwo ye mù le sè …",
+  "trad": "quelles choses est-ce que j'entends …",
   "ref": "Luc 16:2",
   "statut": "confirmé"
  },
@@ -16654,8 +16807,8 @@
   "mot": "tɔ … kòko",
   "cat": "expression",
   "sens": "se mettre à rire de",
-  "exemple": "àmè kèwo keŋu la kpɔ ɛ̀awo, la tɔ ɛ̀ kòko",
-  "trad": "tous ceux qui le verront se mettront à rire de lui",
+  "exemple": "la tɔ ɛ̀ kòko",
+  "trad": "se mettront à rire de lui",
   "ref": "Luc 14:29",
   "statut": "attesté"
  },
@@ -18440,8 +18593,8 @@
     "sens": "être à, appartenir à",
     "exemples": [
      {
-      "mina": "ènu kèwo lè àsi nyèwoa, tɔ̀ wò ye wo nyi",
-      "trad": "ce que j'ai est à toi",
+      "mina": "ènu kèwo lè àsi nyèwoa",
+      "trad": "ce que j'ai, ce qui est à moi",
       "ref": "Luc 15:31"
      }
     ]
@@ -19955,8 +20108,8 @@
   "mot": "mu gbà … ke ò",
   "cat": "expression",
   "sens": "ne … plus du tout",
-  "exemple": "wo mu gbà pò nupo na àmè ɖekpe … ke ò",
-  "trad": "de ne plus parler à personne",
+  "exemple": "wo mu gbà pò nupo … ke ò",
+  "trad": "de ne plus parler du tout …",
   "ref": "Actes 4:17",
   "statut": "confirmé",
   "acceptions": [
@@ -19964,8 +20117,8 @@
     "sens": "ne … plus du tout",
     "exemples": [
      {
-      "mina": "wo mu gbà pò nupo na àmè ɖekpe … ke ò",
-      "trad": "de ne plus parler à personne",
+      "mina": "wo mu gbà pò nupo … ke ò",
+      "trad": "de ne plus parler du tout …",
       "ref": "Actes 4:17"
      },
      {
@@ -20532,6 +20685,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "tsa̰ ɖe",
+  "cat": "expression",
+  "sens": "et quand bien même",
+  "exemple": "ne sumɔ̰via wɔ̀ ènu kèwo … tsa̰ ɖe",
+  "trad": "et quand bien même le serviteur a fait ce que …",
+  "ref": "Luc 17:9",
+  "statut": "attesté"
+ },
+ {
   "mot": "mu nyi … òa",
   "cat": "expression",
   "sens": "n'est-ce pas … ?",
@@ -20539,6 +20701,15 @@
   "trad": "n'est-ce pas moi qui ai fait toutes ces choses ?",
   "ref": "Actes 7:50",
   "statut": "confirmé"
+ },
+ {
+  "mot": "mu ɖe ye … òa",
+  "cat": "expression",
+  "sens": "n'est-ce pas que … ?",
+  "exemple": "Mu ɖe ye be la to … òa?",
+  "trad": "ne dira-t-il pas … ?",
+  "ref": "Luc 17:8",
+  "statut": "attesté"
  },
  {
   "mot": "nɛ̌nɛ̀",
@@ -21060,6 +21231,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "nuvuɛ̰wɔ̀wɔ",
+  "cat": "nom",
+  "sens": "le fait de pécher",
+  "exemple": "Nuvuɛ̰wɔ̀wɔ",
+  "trad": "le fait de pécher",
+  "ref": "Luc 17:1-4 (titre)",
+  "statut": "attesté"
  },
  {
   "mot": "nu va yì",
@@ -23270,6 +23450,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "so … yì",
+  "cat": "expression",
+  "sens": "de … jusqu'à",
+  "exemple": "so djiŋùkusi be àkpa ɖe yìnà àkpa bua",
+  "trad": "d'un côté du ciel jusqu'à l'autre",
+  "ref": "Luc 17:24",
+  "statut": "confirmé"
+ },
+ {
   "mot": "so … dji sɔ yì",
   "cat": "expression",
   "sens": "à partir de",
@@ -23943,8 +24132,8 @@
   "mot": "sɔ ye ɖokoe pu … dji",
   "cat": "expression",
   "sens": "se mettre au service de",
-  "exemple": "E yì sɔ ye ɖokoe pu èdùa mè tɔ ɖè dji",
-  "trad": "il alla se mettre au service d'un habitant du pays",
+  "exemple": "sɔ ye ɖokoe pu èdùa mè tɔ ɖè dji",
+  "trad": "se mettre au service d'un habitant du pays",
   "ref": "Luc 15:15",
   "statut": "attesté"
  },
@@ -24412,6 +24601,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "to lè",
+  "cat": "expression",
+  "sens": "sortir de",
+  "exemple": "lè àza̰ kè gbè Lɔt to lè Sodɔ̀m-a",
+  "trad": "le jour où Loth sortit de Sodome",
+  "ref": "Luc 17:29",
+  "statut": "confirmé"
  },
  {
   "mot": "togbɔ be",
@@ -25223,7 +25421,7 @@
  {
   "mot": "tù",
   "cat": "verbe",
-  "sens": "construire, dresser, monter, s'élever, bâtir",
+  "sens": "construire, dresser, monter, s'élever, bâtir, moudre, piler",
   "exemple": "kè àgbètɔwo tùa",
   "trad": "que les hommes ont construit",
   "ref": "Marc 14:58",
@@ -25239,8 +25437,30 @@
      }
     ],
     "lome": "tsù"
+   },
+   {
+    "sens": "moudre, piler",
+    "exemples": [
+     {
+      "mina": "Nyɔ̰nù èvè la nɔ̀ tù ènuku ɖo èdù",
+      "trad": "deux femmes seront en train de moudre du grain ensemble",
+      "ref": "Luc 17:35"
+     }
+    ]
    }
   ]
+ },
+ {
+  "mot": "tù ènuku",
+  "cat": "syntagme verbal",
+  "sens": "moudre du grain",
+  "exemple": "Nyɔ̰nù èvè la nɔ̀ tù ènuku …",
+  "trad": "deux femmes seront en train de moudre du grain …",
+  "ref": "Luc 17:35",
+  "statut": "attesté",
+  "verbe": "tù",
+  "nom": "ènuku",
+  "litt": "moudre/grain"
  },
  {
   "mot": "tùgù",
@@ -25760,8 +25980,8 @@
   "mot": "e va e mè be",
   "cat": "expression",
   "sens": "il arriva que",
-  "exemple": "E va e mè be, Yesù yì ènu ɖù gbe",
-  "trad": "il arriva que Jésus alla prendre un repas",
+  "exemple": "E va e mè be, Yesù yì …",
+  "trad": "il arriva que Jésus alla …",
   "ref": "Luc 14:1",
   "statut": "attesté"
  },
@@ -25804,11 +26024,34 @@
  {
   "mot": "va djɔ̀",
   "cat": "expression",
-  "sens": "arriver, se produire",
-  "exemple": "E va djɔ̀ be Yesù le yì Yèruzàlɛm",
-  "trad": "il arriva que Jésus allait à Jérusalem",
-  "ref": "Luc 17:11",
-  "statut": "confirmé"
+  "sens": "arriver, se produire, il arriva que",
+  "exemple": "E va djɔ̀ lè djɛ̰gbɔ̰za̰ bu gbè be",
+  "trad": "un autre jour de sabbat, il arriva que",
+  "ref": "Luc 6:6",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "arriver, se produire",
+    "exemples": [
+     {
+      "mina": "E va djɔ̀ lè djɛ̰gbɔ̰za̰ bu gbè be",
+      "trad": "un autre jour de sabbat, il arriva que",
+      "ref": "Luc 6:6"
+     }
+    ]
+   },
+   {
+    "sens": "il arriva que",
+    "var": "va djɔ̀ be",
+    "exemples": [
+     {
+      "mina": "E va djɔ̀ be Yesù le yì Yèruzàlɛm",
+      "trad": "il arriva que Jésus allait à Jérusalem",
+      "ref": "Luc 17:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "va le yì",
@@ -26998,6 +27241,17 @@
   "trad": "le Seigneur travaillait avec eux",
   "ref": "Marc 16:20",
   "statut": "confirmé"
+ },
+ {
+  "mot": "wɔ̀ ènu ɖùɖu",
+  "cat": "syntagme verbal",
+  "sens": "préparer à manger",
+  "exemple": "Wɔ̀ ènu ɖùɖu nyè na mù",
+  "trad": "prépare mon repas",
+  "ref": "Luc 17:8",
+  "statut": "confirmé",
+  "verbe": "wɔ̀",
+  "nom": "ènu ɖùɖu"
  },
  {
   "mot": "wɔ̀ ètsɔ",
@@ -30567,7 +30821,25 @@
   "exemple": "E tu sì na wo gbèŋua̰gbè",
   "trad": "il les bénit ce jour-là",
   "ref": "Genèse 48:20",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ce jour-là",
+    "exemples": [
+     {
+      "mina": "E tu sì na wo gbèŋua̰gbè",
+      "trad": "il les bénit ce jour-là",
+      "ref": "Genèse 48:20"
+     },
+     {
+      "mina": "Lè àza̰ ŋua gbèa, àmè kè lè èxɔ̀ta …",
+      "trad": "ce jour-là, celui qui est sur le toit …",
+      "ref": "Luc 17:31"
+     }
+    ],
+    "var": "gbè ŋua gbè, àza̰ ŋua gbè"
+   }
+  ]
  },
  {
   "mot": "to dji wò",
@@ -31232,8 +31504,8 @@
     "sens": "mériter que, convenir que",
     "exemples": [
      {
-      "mina": "Nyè mu gbà djè be wòa yɔ mù be èvi wò …",
-      "trad": "je ne mérite plus que tu m'appelles ton enfant …",
+      "mina": "Nyè mu gbà djè be wòa yɔ mù …",
+      "trad": "je ne mérite plus que tu m'appelles …",
       "ref": "Luc 15:19"
      }
     ],
@@ -31452,7 +31724,20 @@
   "exemple": "àmè kè la dɔ̰ àmè ɖo ènuvuɛ̰ mèa",
   "trad": "celui qui entraînera quelqu'un dans le péché",
   "ref": "Luc 17:1",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "entraîner dans le péché",
+    "exemples": [
+     {
+      "mina": "àmè kè la dɔ̰ àmè ɖo ènuvuɛ̰ mèa",
+      "trad": "celui qui entraînera quelqu'un dans le péché",
+      "ref": "Luc 17:1"
+     }
+    ],
+    "var": "dɔ̰ … ɖo nuvuɛ̰ mè"
+   }
+  ]
  },
  {
   "mot": "dɔ̰ŋùkusu ènu ɖùɖu",
@@ -31976,8 +32261,8 @@
   "mot": "àlo mu lè ò",
   "cat": "expression",
   "sens": "ou non",
-  "exemple": "woa teŋu dà èdɔ̀ na àmè …, àlo mu lè ò?",
-  "trad": "peut-on guérir quelqu'un …, ou non ?",
+  "exemple": "teŋu dà èdɔ̀ …, àlo mu lè ò?",
+  "trad": "peut-on guérir …, ou non ?",
   "ref": "Luc 14:3",
   "statut": "attesté"
  },
@@ -32038,6 +32323,15 @@
   "trad": "mais tu enseignes le chemin de Dieu selon la vérité",
   "ref": "Luc 20:21",
   "statut": "attesté"
+ },
+ {
+  "mot": "lè nyàwo toto mè",
+  "cat": "expression",
+  "sens": "en vérité",
+  "exemple": "Ne, lè nyàwo toto mèa, mì ɖo xɔ̀sè …",
+  "trad": "si, en vérité, vous aviez de la foi …",
+  "ref": "Luc 17:6",
+  "statut": "confirmé"
  },
  {
   "mot": "lè … ànɔnu",
@@ -32432,7 +32726,7 @@
   "exemple": "Sa̰ àvɔ ɖo àlì, ne wòa sumɔ mù",
   "trad": "attache un pagne à tes reins pour me servir",
   "ref": "Luc 17:8",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sa̰fe",
@@ -32665,7 +32959,25 @@
   "exemple": "Ào, Martà; wò tsidji",
   "trad": "non, Marthe ; tu es inquiète",
   "ref": "Luc 10:41",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'inquiéter",
+    "exemples": [
+     {
+      "mina": "Ào, Martà; wò tsidji",
+      "trad": "non, Marthe ; tu es inquiète",
+      "ref": "Luc 10:41"
+     },
+     {
+      "mina": "mì mu gbà tsi dji …",
+      "trad": "ne vous mettez pas en peine …",
+      "ref": "Luc 17:23"
+     }
+    ],
+    "var": "tsi dji"
+   }
+  ]
  },
  {
   "mot": "èdji tsitsi",
@@ -32855,15 +33167,6 @@
   "trad": "le temps où Dieu est venu te visiter …",
   "ref": "Luc 19:44",
   "statut": "confirmé"
- },
- {
-  "mot": "va djɔ̀ be",
-  "cat": "expression",
-  "sens": "il arriva que",
-  "exemple": "E va djɔ̀ be Yesù le yì Yèruzàlɛm",
-  "trad": "il arriva que Jésus allait à Jérusalem",
-  "ref": "Luc 17:11",
-  "statut": "attesté"
  },
  {
   "mot": "vava",
@@ -35767,8 +36070,8 @@
   "mot": "hṵ … mè",
   "cat": "expression",
   "sens": "révéler, déclarer ouvertement",
-  "exemple": "àmè sia àmè kè la hṵ e mè lè àmèwo …",
-  "trad": "quiconque le déclarera devant les gens …",
+  "exemple": "àmè kè la hṵ e mè lè àmèwo …",
+  "trad": "celui qui le déclarera devant les gens …",
   "ref": "Luc 12:8",
   "statut": "confirmé",
   "acceptions": [
@@ -35776,8 +36079,8 @@
     "sens": "révéler, déclarer ouvertement",
     "exemples": [
      {
-      "mina": "àmè sia àmè kè la hṵ e mè lè àmèwo …",
-      "trad": "quiconque le déclarera devant les gens …",
+      "mina": "àmè kè la hṵ e mè lè àmèwo …",
+      "trad": "celui qui le déclarera devant les gens …",
       "ref": "Luc 12:8"
      },
      {
