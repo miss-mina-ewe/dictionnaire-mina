@@ -205,7 +205,7 @@
  {
   "mot": "àdɔ̀",
   "cat": "nom",
-  "sens": "ventre, faim, famine, ventre ici",
+  "sens": "ventre, faim, famine",
   "exemple": "àdɔ̀ wù ye",
   "trad": "il avait faim",
   "ref": "Marc 2:25",
@@ -1563,6 +1563,15 @@
   "exemple": "àmèha a",
   "trad": "la foule",
   "ref": "Marc 2:4",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àmèdjɔ̀djɔɛ",
+  "cat": "nom",
+  "sens": "personne juste, droite",
+  "exemple": "Nyè mu va be ma yɔ àmèdjɔ̀djɔɛwo ò",
+  "trad": "je ne suis pas venu appeler les justes",
+  "ref": "Marc 2:17",
   "statut": "confirmé"
  },
  {
@@ -7115,29 +7124,49 @@
  {
   "mot": "djɔ̀",
   "cat": "verbe",
-  "sens": "arriver, se produire, se passer, naître, se lever, se tenir droit, se redresser",
-  "exemple": "lè èdɛ̰ djɔ̀pe",
-  "trad": "au bureau des impôts",
-  "ref": "Marc 2:14",
+  "sens": "arriver, se produire, se passer, naître, se lever, se tenir droit, redresser, percevoir, recueillir",
+  "exemple": "Eye ekèa djɔ̀ tututu",
+  "trad": "et cela arriva exactement ainsi",
+  "ref": "Genèse 1:7",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "arriver, se produire, se passer, naître, se lever",
+    "sens": "arriver, se produire, se passer",
+    "exemples": [
+     {
+      "mina": "Eye ekèa djɔ̀ tututu",
+      "trad": "et cela arriva exactement ainsi",
+      "ref": "Genèse 1:7"
+     }
+    ]
+   },
+   {
+    "sens": "naître, se lever",
+    "exemples": [
+     {
+      "mina": "eye èfìɔwo la djɔ̀ so èwò mè",
+      "trad": "et des rois naîtront de toi",
+      "ref": "Genèse 35:11"
+     }
+    ]
+   },
+   {
+    "sens": "se tenir droit, redresser",
+    "exemples": [
+     {
+      "mina": "djɔ̀ tututu",
+      "trad": "et se tint bien droite",
+      "ref": "Genèse 37:7"
+     }
+    ]
+   },
+   {
+    "sens": "percevoir, recueillir",
     "exemples": [
      {
       "mina": "lè èdɛ̰ djɔ̀pe",
       "trad": "au bureau des impôts",
       "ref": "Marc 2:14"
-     }
-    ]
-   },
-   {
-    "sens": "se tenir droit, se redresser",
-    "exemples": [
-     {
-      "mina": "Troloa, nyɔ̰nùa djɔ̀",
-      "trad": "aussitôt, la femme se redressa",
-      "ref": "Luc 13:13"
      }
     ]
    }
@@ -7350,6 +7379,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "èdɛ̰djɔ̀tɔ",
+  "cat": "nom",
+  "sens": "collecteur d'impôts",
+  "exemple": "ku nuvuɛ̰wɔ̀tɔwo kudo èdɛ̰djɔ̀tɔwo",
+  "trad": "avec les pécheurs et les collecteurs d'impôts",
+  "ref": "Marc 2:16",
+  "statut": "attesté"
+ },
+ {
   "mot": "èdɛ̰ɖɔ̀li",
   "cat": "nom",
   "sens": "conversion, changement de conduite",
@@ -7410,6 +7448,15 @@
   "exemple": "e gblɔ̰ na èdɔ̀nɔ̀kplibɔa be",
   "trad": "il dit au paralysé",
   "ref": "Luc 5:24",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "kplibɔ",
+  "cat": "adjectif",
+  "sens": "paralysé",
+  "exemple": "Ŋusù ɖe lè, kè kplibɔ",
+  "trad": "il y avait un homme paralysé",
+  "ref": "Actes 3:2",
   "statut": "confirmé"
  },
  {
@@ -8834,7 +8881,16 @@
   "exemple": "èla̰gbàzegò xoxo",
   "trad": "de vieilles outres",
   "ref": "Marc 2:22",
-  "statut": "attesté"
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èla̰gbàzegò",
+  "cat": "nom",
+  "sens": "outre",
+  "exemple": "èla̰gbàzegò yeye mè",
+  "trad": "dans des outres neuves",
+  "ref": "Marc 2:22",
+  "statut": "confirmé"
  },
  {
   "mot": "èla̰kpa",
@@ -9028,7 +9084,7 @@
  {
   "mot": "ènè",
   "cat": "numéral",
-  "sens": "quatre, 160",
+  "sens": "quatre",
   "exemple": "àmè ènè",
   "trad": "quatre personnes",
   "ref": "Marc 2:3",
@@ -9234,7 +9290,20 @@
   "exemple": "ku dùgadjɔ̀tɔwo kudo ènuvuɛ̰wɔ̀tɔwo",
   "trad": "avec les percepteurs et les pécheurs",
   "ref": "Luc 5:30",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pécheur",
+    "var": "nuvuɛ̰wɔ̀tɔ",
+    "exemples": [
+     {
+      "mina": "ku dùgadjɔ̀tɔwo kudo ènuvuɛ̰wɔ̀tɔwo",
+      "trad": "avec les percepteurs et les pécheurs",
+      "ref": "Luc 5:30"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ènuwo",
@@ -9266,7 +9335,7 @@
  {
   "mot": "ènu ɖùɖu",
   "cat": "expression",
-  "sens": "« chose, nourriture, repas",
+  "sens": "nourriture, repas",
   "exemple": "ènu ɖùɖu",
   "trad": "la nourriture",
   "ref": "Marc 2:26",
@@ -9403,9 +9472,9 @@
   "cat": "nom",
   "sens": "jour",
   "exemple": "èŋù ɖewo",
-  "trad": "des moments",
+  "trad": "des jours",
   "ref": "Marc 2:20",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "eŋua̰",
@@ -9657,7 +9726,7 @@
   "exemple": "wo le bù èta mè",
   "trad": "ils réfléchissaient en eux-mêmes",
   "ref": "Marc 2:6",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èta mu nyɔ òa",
@@ -13337,7 +13406,7 @@
   "exemple": "ènu kèawo",
   "trad": "ces choses-ci",
   "ref": "Marc 2:8",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kèke",
@@ -13638,15 +13707,6 @@
   "trad": "qu'il soit l'esclave de tous",
   "ref": "Marc 10:44",
   "statut": "confirmé"
- },
- {
-  "mot": "ko",
-  "cat": "verbe",
-  "sens": "creuser, percer",
-  "exemple": "wo ko",
-  "trad": "ils percèrent",
-  "ref": "Marc 2:4",
-  "statut": "attesté"
  },
  {
   "mot": "kò",
@@ -14639,6 +14699,15 @@
   "exemple": "Wàlɛbɛ kè Leà kpɔ be yè kpò èvia",
   "trad": "quand Léa vit qu'elle avait cessé d'avoir des enfants",
   "ref": "Genèse 30:9",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "kpò",
+  "cat": "adverbe",
+  "sens": "seulement",
+  "exemple": "mawunɔwo kpò ye teŋu ɖù ènu ɖùɖu ŋua",
+  "trad": "seuls les prêtres peuvent manger cette nourriture",
+  "ref": "Marc 2:26",
   "statut": "confirmé"
  },
  {
@@ -16341,7 +16410,7 @@
  {
   "mot": "mu gbà … ò",
   "cat": "expression",
-  "sens": "défense, ne… plus, pour que ne … pas, pour que ne… pas",
+  "sens": "ne… plus, pour que ne… pas",
   "exemple": "mu gbà lè … ò",
   "trad": "n'existait plus",
   "ref": "Marc 2:2",
@@ -16930,8 +16999,8 @@
   "mot": "nɔ̀ ànyi",
   "cat": "syntagme verbal",
   "sens": "rester, demeurer, vivre, être assis, s'asseoir",
-  "exemple": "nɔ̀ ànyi",
-  "trad": "se trouver",
+  "exemple": "Ènuŋlɔ̀tɔ ɖewo nɔ̀ ànyi lè funua",
+  "trad": "quelques scribes étaient assis là",
   "ref": "Marc 2:6",
   "statut": "confirmé",
   "verbe": "nɔ̀",
@@ -17228,8 +17297,8 @@
  },
  {
   "mot": "nya",
-  "cat": "verbe ?",
-  "sens": "savoir, parole, affaire, connaître",
+  "cat": "verbe",
+  "sens": "savoir, connaître",
   "exemple": "Yesù nya be …",
   "trad": "Jésus sut que …",
   "ref": "Marc 2:8",
@@ -19334,7 +19403,7 @@
   "exemple": "kè wo sɔ savɔ na Mawu a",
   "trad": "qu'on avait offerts à Dieu",
   "ref": "Marc 2:26",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sɔ wu",
@@ -19769,7 +19838,7 @@
   "exemple": "wo lia … ta …",
   "trad": "ils montèrent sur …",
   "ref": "Marc 2:4",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "tà",
@@ -21911,15 +21980,24 @@
   "exemple": "èvuɛ̰ wòwo",
   "trad": "tes fautes",
   "ref": "Marc 2:9",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "wo",
   "cat": "pronom personnel",
-  "sens": "on, sens passif, ils, tu, éclater",
-  "exemple": "woèvè",
-  "trad": "douze",
-  "ref": "Marc 3:14",
+  "sens": "on (sens passif), ils, tu",
+  "exemple": "wo sɔ àpo nuvuɛ̰wo kè wò",
+  "trad": "on t'a pardonné tes péchés",
+  "ref": "Marc 2:5",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "wo",
+  "cat": "verbe",
+  "sens": "éclater, crever, faire éclater",
+  "exemple": "vɛ̰a la wo èla̰gbàzegòa",
+  "trad": "le vin fera éclater l'outre",
+  "ref": "Marc 2:22",
   "statut": "attesté"
  },
  {
@@ -21965,7 +22043,7 @@
   "exemple": "eye woawo tsa̰ wo ɖù ì",
   "trad": "et eux aussi en mangèrent",
   "ref": "Marc 2:26",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "woa de",
@@ -22407,10 +22485,19 @@
  {
   "mot": "wu",
   "cat": "verbe",
-  "sens": "verser, plus que, dépasser, plus, semer",
+  "sens": "dépasser, plus que, plus",
   "exemple": "la nyra̰ wu …",
   "trad": "sera pire que …",
   "ref": "Marc 2:21",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "wu",
+  "cat": "verbe",
+  "sens": "semer",
+  "exemple": "la yì wu ènu",
+  "trad": "pour aller semer",
+  "ref": "Marc 4:3",
   "statut": "confirmé"
  },
  {
