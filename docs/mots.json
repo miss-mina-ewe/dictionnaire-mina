@@ -1060,7 +1060,7 @@
   "exemple": "… ku mia nɔ̀vi nyɔ̰nùa sìgbè àhasìtɔ nènea ?",
   "trad": "… notre sœur comme une prostituée ?",
   "ref": "Genèse 34:31",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àhà sɛ̰sɛ̰",
@@ -3451,7 +3451,7 @@
  {
   "mot": "be",
   "cat": "pronom logophorique",
-  "sens": "il (dans une relative, dire, logophorique « lui »",
+  "sens": "il (dans une relative), dire, logophorique « lui »",
   "exemple": "Tɔhonɔ̀ Mawu be",
   "trad": "le Seigneur Dieu dit",
   "ref": "Genèse 2:18",
@@ -4066,6 +4066,15 @@
   ]
  },
  {
+  "mot": "bubu",
+  "cat": "adjectif",
+  "sens": "perdu",
+  "exemple": "Àlɛ̰ bubu kè wo gbìgbɔ̀ kpɔa",
+  "trad": "le mouton perdu qu'on a retrouvé",
+  "ref": "Luc 15:1-7 (titre)",
+  "statut": "attesté"
+ },
+ {
   "mot": "bù",
   "cat": "verbe",
   "sens": "penser, honorer, respecter, compter, calculer",
@@ -4525,7 +4534,25 @@
   "exemple": "yì le ènyìvi doàmì ɖèka",
   "trad": "alla attraper un veau gras",
   "ref": "Genèse 18:7",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "gras",
+    "exemples": [
+     {
+      "mina": "yì le ènyìvi doàmì ɖèka",
+      "trad": "alla attraper un veau gras",
+      "ref": "Genèse 18:7"
+     },
+     {
+      "mina": "Mì yì le ènyìvi kè do àmìa va …",
+      "trad": "allez prendre le veau gras …",
+      "ref": "Luc 15:23"
+     }
+    ],
+    "var": "do àmì"
+   }
+  ]
  },
  {
   "mot": "dòdòmè",
@@ -7533,7 +7560,7 @@
  {
   "mot": "djà",
   "cat": "verbe",
-  "sens": "tomber (pluie",
+  "sens": "tomber (pluie)",
   "exemple": "mu na èdji djà ɖo ànyigba̰ dji hàɖe ò",
   "trad": "n'avait pas encore fait tomber la pluie sur la terre",
   "ref": "Genèse 2:5",
@@ -8700,7 +8727,25 @@
   "exemple": "èdɛ̰ɖɔ̀li be mawusilèle",
   "trad": "le baptême de la conversion",
   "ref": "Luc 3:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "conversion, changement de conduite",
+    "exemples": [
+     {
+      "mina": "èdɛ̰ɖɔ̀li be mawusilèle",
+      "trad": "le baptême de la conversion",
+      "ref": "Luc 3:3"
+     },
+     {
+      "mina": "kèwo mu hia̰ èdɛ̰ ɖɔ̀lì òa",
+      "trad": "qui n'ont pas besoin de changer de conduite",
+      "ref": "Luc 15:7"
+     }
+    ],
+    "var": "èdɛ̰ ɖɔ̀lì"
+   }
+  ]
  },
  {
   "mot": "èdo",
@@ -8847,11 +8892,34 @@
  {
   "mot": "èdùamètɔ",
   "cat": "nom",
-  "sens": "habitant, habitant de la ville",
+  "sens": "habitant, habitant de la ville, habitant du pays",
   "exemple": "… pò nupo na èdùamètɔwo ku ènyà kèawo be",
   "trad": "… parlèrent aux habitants de la ville en ces termes",
   "ref": "Genèse 34:20",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "habitant, habitant de la ville",
+    "exemples": [
+     {
+      "mina": "… pò nupo na èdùamètɔwo ku ènyà kèawo be",
+      "trad": "… parlèrent aux habitants de la ville en ces termes",
+      "ref": "Genèse 34:20"
+     }
+    ]
+   },
+   {
+    "sens": "habitant du pays",
+    "exemples": [
+     {
+      "mina": "sɔ ye ɖokoe pu èdùa mè tɔ ɖè dji",
+      "trad": "se mettre au service d'un habitant du pays",
+      "ref": "Luc 15:15"
+     }
+    ],
+    "var": "èdùa mè tɔ"
+   }
+  ]
  },
  {
   "mot": "èdùdjiɖùtɔ",
@@ -9696,6 +9764,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "djè èhia̰ mè",
+  "cat": "expression",
+  "sens": "tomber dans le besoin",
+  "exemple": "eye e djè èhia̰ mè",
+  "trad": "et il tomba dans le besoin",
+  "ref": "Luc 15:14",
+  "statut": "attesté"
+ },
+ {
   "mot": "èhlɔ̰",
   "cat": "nom",
   "sens": "vengeance, compte à rendre",
@@ -9738,6 +9815,15 @@
   "exemple": "àsrɔ̀kewo le ŋɛ̰ kɔ̀ ɖo èhṵa mè",
   "trad": "les vagues se déversaient dans la barque",
   "ref": "Marc 4:37",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èhṵ",
+  "cat": "nom",
+  "sens": "tambour",
+  "exemple": "e sè wo le pò èhṵ, le ɖu èwè",
+  "trad": "il entendit qu'on battait le tambour et qu'on dansait",
+  "ref": "Luc 15:25",
   "statut": "confirmé"
  },
  {
@@ -9869,7 +9955,7 @@
  {
   "mot": "èkà èwì vɔ àtɔ̰",
   "cat": "numéral",
-  "sens": "mille (40 × 25)",
+  "sens": "1 000, mille (25 × 40)",
   "exemple": "klòsalò-ga èkà èwì vɔ àtɔ̰",
   "trad": "mille pièces d'argent",
   "ref": "Genèse 20:16",
@@ -9878,7 +9964,7 @@
  {
   "mot": "èkà àtɔ̰ tsi woèvè",
   "cat": "numéral",
-  "sens": "5 × 40",
+  "sens": "212, deux cent douze (5 × 40 + 12)",
   "exemple": "… àgbè nɔ̀za̰ nyi èpè èkà àtɔ̰ tsi woèvè",
   "trad": "… la vie d'Ismaël fut de deux cent douze ans",
   "ref": "Genèse 25:17",
@@ -9905,7 +9991,7 @@
  {
   "mot": "èkà ènè takpo",
   "cat": "numéral",
-  "sens": "4 × 40",
+  "sens": "180, cent quatre-vingts (4 × 40 + 20)",
   "exemple": "… àgbènɔ̀za̰a kpata nyi èpè èkà ènè takpo (180)",
   "trad": "… toute la vie fut de cent quatre-vingts ans",
   "ref": "Genèse 35:28",
@@ -9914,7 +10000,7 @@
  {
   "mot": "èkà ènè tsi woeàtɔ̰",
   "cat": "numéral",
-  "sens": "4 × 40",
+  "sens": "175, cent soixante-quinze (4 × 40 + 15)",
   "exemple": "nyi èpè èkà ènè tsi woeàtɔ̰",
   "trad": "fut de cent soixante-quinze ans",
   "ref": "Genèse 25:7",
@@ -9941,7 +10027,7 @@
  {
   "mot": "èkà ètɔ̰ tsi adrɛ̰",
   "cat": "numéral",
-  "sens": "3 × 40",
+  "sens": "127, cent vingt-sept (3 × 40 + 7)",
   "exemple": "nyi èpè èkà ètɔ̰ tsi adrɛ̰ (127)",
   "trad": "furent cent vingt-sept ans",
   "ref": "Genèse 23:1",
@@ -9959,7 +10045,7 @@
  {
   "mot": "èkà èvè takpo",
   "cat": "numéral",
-  "sens": "2 × 40, 100",
+  "sens": "100, cent (2 × 40 + 20)",
   "exemple": "Abràham xɔ̀ èpè èkà èvè takpo",
   "trad": "Abraham avait cent ans",
   "ref": "Genèse 21:5",
@@ -9968,7 +10054,7 @@
  {
   "mot": "èkà èvè tsi àdɛ̰",
   "cat": "numéral",
-  "sens": "2 × 40",
+  "sens": "86, quatre-vingt-six (2 × 40 + 6)",
   "exemple": "Abràm ɖo èpè èkà èvè tsi àdɛ̰",
   "trad": "Abram avait quatre-vingt-six ans",
   "ref": "Genèse 16:16",
@@ -9986,11 +10072,11 @@
  {
   "mot": "èkà èvè tsi woeàsiɖèkɛ",
   "cat": "numéral",
-  "sens": "2 × 40",
+  "sens": "99, quatre-vingt-dix-neuf (2 × 40 + 19)",
   "exemple": "E xɔ̀ èpè èkà èvè tsi woeàsiɖèkɛ",
   "trad": "il avait atteint quatre-vingt-dix-neuf ans",
   "ref": "Genèse 17:1",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èkà èwì",
@@ -10000,15 +10086,6 @@
   "trad": "huit cents ans",
   "ref": "Genèse 5:4",
   "statut": "attesté"
- },
- {
-  "mot": "èkà èwì vɔ àtɔ̰",
-  "cat": "numéral",
-  "sens": "40 × 25 = 1 000",
-  "exemple": "… sɔ klòsalò-ga èkà èwì vɔ àtɔ̰ na nɔ̀vi …",
-  "trad": "… je donne mille pièces d'argent à ton frère …",
-  "ref": "Genèse 20:16",
-  "statut": "confirmé"
  },
  {
   "mot": "èkà èwo",
@@ -14088,6 +14165,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gbìgbɔ̀ kpɔ",
+  "cat": "expression",
+  "sens": "retrouver",
+  "exemple": "Klòsalòga kè wo gbìgbɔ̀ kpɔa",
+  "trad": "la pièce d'argent qu'on a retrouvée",
+  "ref": "Luc 15:8-10 (titre)",
+  "statut": "attesté"
+ },
+ {
   "mot": "gbìgbɔ̀ sɔ … na",
   "cat": "expression",
   "sens": "rendre à",
@@ -16325,7 +16411,7 @@
  {
   "mot": "klòsalò",
   "cat": "nom",
-  "sens": "argent (métal",
+  "sens": "argent (métal)",
   "exemple": "lè klòsalò ku sìka gomè",
   "trad": "en argent et en or",
   "ref": "Genèse 13:2",
@@ -17132,6 +17218,15 @@
   "exemple": "za̰na woabe àtsɛ̀a ku ŋusɛ̰",
   "trad": "utilisent leur autorité avec force",
   "ref": "Marc 10:42",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ku djìdjɔɛ",
+  "cat": "expression",
+  "sens": "avec joie",
+  "exemple": "e la sɔ ɛ̀ ɖo kɔ̀lìgba mè ku djìdjɔɛ",
+  "trad": "il le met sur ses épaules avec joie",
+  "ref": "Luc 15:5",
   "statut": "confirmé"
  },
  {
@@ -18110,11 +18205,33 @@
  {
   "mot": "lè àsi",
   "cat": "expression",
-  "sens": "dans la main",
+  "sens": "dans la main, être à, appartenir à",
   "exemple": "Yì sà ènu kèwo keŋu lè àsi woawo",
   "trad": "va vendre toutes les choses que tu as en main",
   "ref": "Marc 10:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dans la main",
+    "exemples": [
+     {
+      "mina": "Yì sà ènu kèwo keŋu lè àsi woawo",
+      "trad": "va vendre toutes les choses que tu as en main",
+      "ref": "Marc 10:21"
+     }
+    ]
+   },
+   {
+    "sens": "être à, appartenir à",
+    "exemples": [
+     {
+      "mina": "ènu kèwo lè àsi nyèwoa, tɔ̀ wò ye wo nyi",
+      "trad": "ce que j'ai est à toi",
+      "ref": "Luc 15:31"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lè àsi wò",
@@ -18250,6 +18367,15 @@
   "exemple": "e gblɔ̰ lè ye ɖokoe mè be",
   "trad": "il se dit en lui-même",
   "ref": "Genèse 17:17",
+  "statut": "attesté"
+ },
+ {
+  "mot": "yì ye ɖokoe mè kpɔ",
+  "cat": "expression",
+  "sens": "rentrer en soi-même, réfléchir",
+  "exemple": "E va yì ye ɖokoe mè kpɔ, gblɔ̰ be",
+  "trad": "il finit par rentrer en lui-même et se dit",
+  "ref": "Luc 15:17",
   "statut": "attesté"
  },
  {
@@ -19602,6 +19728,33 @@
   "statut": "confirmé"
  },
  {
+  "mot": "mu gbà … ke ò",
+  "cat": "expression",
+  "sens": "ne … plus du tout",
+  "exemple": "wo mu gbà pò nupo na àmè ɖekpe … ke ò",
+  "trad": "de ne plus parler à personne",
+  "ref": "Actes 4:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ne … plus du tout",
+    "exemples": [
+     {
+      "mina": "wo mu gbà pò nupo na àmè ɖekpe … ke ò",
+      "trad": "de ne plus parler à personne",
+      "ref": "Actes 4:17"
+     },
+     {
+      "mina": "Nyè mu gbà djè be … èvi wò kè ò",
+      "trad": "je ne mérite plus … ton enfant",
+      "ref": "Luc 15:19"
+     }
+    ],
+    "var": "mu gbà … kè ò"
+   }
+  ]
+ },
+ {
   "mot": "mù gbà … ò",
   "cat": "expression",
   "sens": "ne… pas (défense à une personne)",
@@ -19766,7 +19919,7 @@
  {
   "mot": "nana",
   "cat": "verbe",
-  "sens": "donne (habituel",
+  "sens": "donne (habituel)",
   "exemple": "àti kè nana àgbèa",
   "trad": "l'arbre qui donne la vie",
   "ref": "Genèse 2:9",
@@ -20004,7 +20157,7 @@
  {
   "mot": "ne",
   "cat": "conjonction",
-  "sens": "que (subjonctif, pour, à, pour que, si",
+  "sens": "que (subjonctif), pour, à, pour que, si",
   "exemple": "ne va e mè",
   "trad": "qu'elle soit",
   "ref": "Genèse 1:3",
@@ -23536,6 +23689,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "sɔ ye ɖokoe pu … dji",
+  "cat": "expression",
+  "sens": "se mettre au service de",
+  "exemple": "E yì sɔ ye ɖokoe pu èdùa mè tɔ ɖè dji",
+  "trad": "il alla se mettre au service d'un habitant du pays",
+  "ref": "Luc 15:15",
+  "statut": "attesté"
+ },
+ {
   "mot": "sumɔ̰vi",
   "cat": "nom",
   "sens": "serviteur, enfant ici, ailleurs serviteur",
@@ -26612,7 +26774,25 @@
   "exemple": "yebe ènu wɔ̀ ŋuzḭzḭ na ɛ̀",
   "trad": "elle lui fit pitié",
   "ref": "Luc 7:13",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire pitié à",
+    "var": "… be ènu wɔ̀ ŋuzḭzḭ na",
+    "exemples": [
+     {
+      "mina": "yebe ènu wɔ̀ ŋuzḭzḭ na ɛ̀",
+      "trad": "elle lui fit pitié",
+      "ref": "Luc 7:13"
+     },
+     {
+      "mina": "Yebe ènu wɔ̀ ŋuzḭzḭ na ɛ̀",
+      "trad": "il eut pitié de lui",
+      "ref": "Luc 15:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wɔ̀ ŋúsù",
@@ -29420,9 +29600,27 @@
   "exemple": "na mìabe àmè kèwo le ku àdɔ̀a",
   "trad": "à vos gens qui meurent de faim",
   "ref": "Genèse 42:19",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "ku",
-  "nom": "àdɔ̀"
+  "nom": "àdɔ̀",
+  "acceptions": [
+   {
+    "sens": "mourir de faim",
+    "exemples": [
+     {
+      "mina": "na mìabe àmè kèwo le ku àdɔ̀a",
+      "trad": "à vos gens qui meurent de faim",
+      "ref": "Genèse 42:19"
+     },
+     {
+      "mina": "Ènyè ye lè ku àdɔ̀-ku lè fikèa yà",
+      "trad": "c'est moi qui meurs de faim ici !",
+      "ref": "Luc 15:17"
+     }
+    ],
+    "var": "ku àdɔ̀-ku"
+   }
+  ]
  },
  {
   "mot": "ètodɔ̰",
@@ -30551,7 +30749,7 @@
   "exemple": "biɔ ènu kè le djɔ̀ a gɔ̰mè sè",
   "trad": "et demanda la raison de ce qui se passait",
   "ref": "Luc 15:26",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "biɔ ènyà",
@@ -30712,7 +30910,7 @@
  {
   "mot": "e djè be",
   "cat": "expression",
-  "sens": "il faut que",
+  "sens": "il faut que, mériter que, convenir que",
   "exemple": "E djè be, mìawo tsa̰, mìa nɔ̀ ŋùzɔ̰",
   "trad": "il faut que vous aussi, vous restiez éveillés",
   "ref": "Luc 12:40",
@@ -30733,6 +30931,17 @@
       "ref": "Luc 3:10"
      }
     ]
+   },
+   {
+    "sens": "mériter que, convenir que",
+    "exemples": [
+     {
+      "mina": "Nyè mu gbà djè be wòa yɔ mù be èvi wò …",
+      "trad": "je ne mérite plus que tu m'appelles ton enfant …",
+      "ref": "Luc 15:19"
+     }
+    ],
+    "var": "djè be"
    }
   ]
  },
@@ -32046,7 +32255,7 @@
   "exemple": "mu la sṵ ka̰ligbɛ̰ la kplɔ̀ yebe àxomè",
   "trad": "n'allumera-t-elle pas une lampe pour balayer sa maison",
   "ref": "Luc 15:8",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "sṵ",
   "nom": "ka̰ligbɛ̰",
   "litt": "allumer/lampe"
@@ -32444,15 +32653,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "… be ènu wɔ̀ ŋuzḭzḭ na",
-  "cat": "expression",
-  "sens": "faire pitié à",
-  "exemple": "Yebe ènu wɔ̀ ŋuzḭzḭ na ɛ̀",
-  "trad": "il eut pitié de lui",
-  "ref": "Luc 15:20",
-  "statut": "attesté"
- },
- {
   "mot": "xixa",
   "cat": "adjectif",
   "sens": "étroit",
@@ -32536,7 +32736,24 @@
   "exemple": "E za̰ yebe ènuwo yàkà yàkà",
   "trad": "il dépensa ses biens n'importe comment",
   "ref": "Luc 15:13",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "n'importe comment",
+    "exemples": [
+     {
+      "mina": "E za̰ yebe ènuwo yàkà yàkà",
+      "trad": "il dépensa ses biens n'importe comment",
+      "ref": "Luc 15:13"
+     },
+     {
+      "mina": "kè za̰ ènu wòwo yàkà yàkà …",
+      "trad": "qui a gaspillé tes biens …",
+      "ref": "Luc 15:30"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "yì gbe",
@@ -33192,11 +33409,11 @@
  {
   "mot": "ègbegbà",
   "cat": "nom",
-  "sens": "brousse",
+  "sens": "brousse, désert",
   "exemple": "gble àlɛ̰ … ɖɛ ɖo ègbegbà dji",
   "trad": "laisser les moutons dans la brousse",
   "ref": "Luc 15:4",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ègbè lelele",
@@ -33771,6 +33988,33 @@
   "trad": "vous ne tendez pas même un seul doigt",
   "ref": "Luc 11:46",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ɖèka pɛ",
+  "cat": "expression",
+  "sens": "un seul",
+  "exemple": "so ènuvuɛ̰wɔ̀tɔ ɖèka pɛ kè ɖɔ̀lì èdɛ̰a ŋuti",
+  "trad": "pour un seul pécheur qui change de conduite",
+  "ref": "Luc 15:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "un seul",
+    "exemples": [
+     {
+      "mina": "so ènuvuɛ̰wɔ̀tɔ ɖèka pɛ kè ɖɔ̀lì èdɛ̰a ŋuti",
+      "trad": "pour un seul pécheur qui change de conduite",
+      "ref": "Luc 15:7"
+     },
+     {
+      "mina": "mù la biɔ mì ènyà ɖèka pɛɛ",
+      "trad": "je vous poserai une seule question",
+      "ref": "Luc 20:3"
+     }
+    ],
+    "var": "ɖèka pɛɛ"
+   }
+  ]
  },
  {
   "mot": "ɖù àdjè ɖase",

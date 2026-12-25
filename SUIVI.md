@@ -3,12 +3,12 @@
 À lire en premier, avec le `README.md`, pour reprendre le travail dans une nouvelle conversation. Pas besoin des anciens échanges.
 
 ## Où on en est (25 décembre 2026)
-- Marc 1-16 et Luc 1-14 vérifiés, appliqués et envoyés. **Prochain chapitre : Luc 15.**
-- 3201 fiches.
+- Marc 1-16 et Luc 1-15 vérifiés, appliqués et envoyés. **Prochain chapitre : Luc 16.**
+- 3208 fiches.
 - Paires qui ne diffèrent que par la voyelle du début : triées et appliquées (voir plus bas).
 
 ## Méthode, chapitre par chapitre
-1. Lire l'alignement du chapitre ligne par ligne (`Projetmina/BFC/luc-15.md`, dépôt privé, en lecture seule) et comparer chaque fiche.
+1. Lire l'alignement du chapitre ligne par ligne (`Projetmina/BFC/luc-16.md`, dépôt privé, en lecture seule) et comparer chaque fiche.
 2. Montrer à l'autrice les corrections proposées, en français (tableau ou listes courtes), **sans rien modifier**, et finir par une seule question d'accord.
 3. Seulement après son « oui » : appliquer, lancer `python3 outils/generer.py`, recontrôler, envoyer sur `main`, mettre à jour la dernière ligne du README et ce fichier.
 4. Court compte rendu, puis proposer le chapitre suivant.
@@ -20,11 +20,11 @@ Cloner `Projetmina` à côté de ce dépôt (ou définir la variable `PROJETMINA
 
 | Commande | Rôle |
 |---|---|
-| `python3 outils/verif/fiches.py Luc 15` | fiches qui citent le chapitre |
-| `python3 outils/verif/compare.py Luc 15` | gloses absentes du dictionnaire ; sens et statuts comparés |
+| `python3 outils/verif/fiches.py Luc 16` | fiches qui citent le chapitre |
+| `python3 outils/verif/compare.py Luc 16` | gloses absentes du dictionnaire ; sens et statuts comparés |
 | `python3 outils/verif/cherche.py 'mot1\|mot2'` | un mot existe-t-il déjà (sans tenir compte des tons et des espaces) ? |
 | `python3 outils/verif/regex.py '^kpɔ'` | recherche par expression régulière |
-| `python3 outils/verif/preuves.py luc-15 'mot' 'nom=>regex'` | autres passages, pour passer en `confirmé` |
+| `python3 outils/verif/preuves.py luc-16 'mot' 'nom=>regex'` | autres passages, pour passer en `confirmé` |
 | `python3 outils/verif/exemples.py` | chaque exemple contre son verset |
 | `python3 outils/verif/traductions.py` | chaque traduction contre le français du verset |
 | `python3 outils/verif/doublons.py` | mots qui ne diffèrent que par les tons ou les espaces |
@@ -34,7 +34,7 @@ Cloner `Projetmina` à côté de ce dépôt (ou définir la variable `PROJETMINA
 
 ### Fausses alertes connues
 - `exemples.py` : 19 signalements (1 Rois 7:31 ×3, Genèse 10:19, Jérémie 49:10, Job 33:23, Luc 10:1, Marc 1:12, 1:22, 1:35, 3:19, 4:33, 4:41 ×2, 6:56 ×3, Psaumes 142:7 ×2). Au-delà de 19, il y a une vraie erreur à chercher.
-- `traductions.py` : 4 signalements (*ɖo* Genèse 1:1 ; *màdjè* Luc 14:15, titre ; *we ènu na* Luc 6:35 ; *hṵ … mè* Luc 9:18, titre).
+- `traductions.py` : 5 signalements (*ɖo* Genèse 1:1 ; *bubu* Luc 15:1, titre ; *màdjè* Luc 14:15, titre ; *we ènu na* Luc 6:35 ; *hṵ … mè* Luc 9:18, titre).
 
 ## Paires : voyelle du début (trié le 25 décembre 2026)
 Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle, l'autre en variante (`var`, ou `lome` pour l'usage de Lomé).
