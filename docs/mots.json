@@ -2801,12 +2801,34 @@
  },
  {
   "mot": "àvìvɔ",
-  "cat": "nom ?",
-  "sens": "froid",
+  "cat": "nom",
+  "sens": "froid, fièvre",
   "exemple": "eye àvìvɔ wɔ̀nà mù lè èza̰ mè",
   "trad": "et le froid me tourmentait la nuit",
   "ref": "Genèse 31:40",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "froid",
+    "exemples": [
+     {
+      "mina": "eye àvìvɔ wɔ̀nà mù lè èza̰ mè",
+      "trad": "et le froid me tourmentait la nuit",
+      "ref": "Genèse 31:40"
+     }
+    ]
+   },
+   {
+    "sens": "fièvre",
+    "exemples": [
+     {
+      "mina": "eye àvìvɔa djo lè nyɔ̰nùa dji",
+      "trad": "et la fièvre quitta la femme",
+      "ref": "Luc 4:39"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àwa",
@@ -3528,7 +3550,25 @@
   "exemple": "Yesù blù do gbɔ̰gbɔ̰ vuɛ̰",
   "trad": "Jésus gronda l'esprit mauvais",
   "ref": "Luc 4:35",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "gronder, réprimander",
+    "var": "blù",
+    "exemples": [
+     {
+      "mina": "Yesù blù do gbɔ̰gbɔ̰ vuɛ̰",
+      "trad": "Jésus gronda l'esprit mauvais",
+      "ref": "Luc 4:35"
+     },
+     {
+      "mina": "Yesù blù veve ɖe ɖo gbɔ̰gbɔ̰ vuɛ̰ a dji",
+      "trad": "Jésus gronda sévèrement l'esprit mauvais",
+      "ref": "Marc 1:25"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "bòhṵ",
@@ -4666,11 +4706,29 @@
  {
   "mot": "do nupo na",
   "cat": "expression",
-  "sens": "tracasser, presser, faire des reproches",
+  "sens": "tracasser, tourmenter, presser, faire des reproches",
   "exemple": "ne wo do nupo na woa",
   "trad": "si on les presse",
   "ref": "Genèse 33:13",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tracasser, tourmenter, presser, faire des reproches",
+    "var": "donupo na",
+    "exemples": [
+     {
+      "mina": "ne wo do nupo na woa",
+      "trad": "si on les presse",
+      "ref": "Genèse 33:13"
+     },
+     {
+      "mina": "gbɔ̰gbɔ̰ vuɛ̰ ɖe le donupo na ɛ̀",
+      "trad": "un esprit mauvais le tourmentait",
+      "ref": "Luc 4:33"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do ŋùkpɛ̰",
@@ -5202,7 +5260,25 @@
   "exemple": "ɖo àlɔ̀ èdɔ̀nɔ̀awo dji ɖèka ɖèka",
   "trad": "posa la main sur les malades un par un",
   "ref": "Luc 4:40",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "un par un, un à un",
+    "var": "ɖèka-ɖèka",
+    "exemples": [
+     {
+      "mina": "ɖo àlɔ̀ èdɔ̀nɔ̀awo dji ɖèka ɖèka",
+      "trad": "posa la main sur les malades un par un",
+      "ref": "Luc 4:40"
+     },
+     {
+      "mina": "le to djɛ̰gbɔ̰pewo ɖèka-ɖèka",
+      "trad": "en passant par les haltes une à une",
+      "ref": "Genèse 12:9"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖèkáɖèká",
@@ -5248,15 +5324,6 @@
   "trad": "si tu es borgne",
   "ref": "Marc 9:47",
   "statut": "attesté"
- },
- {
-  "mot": "ɖèka-ɖèka",
-  "cat": "numéral",
-  "sens": "un à un, un par un",
-  "exemple": "le to djɛ̰gbɔ̰pewo ɖèka-ɖèka",
-  "trad": "en passant par les haltes une à une",
-  "ref": "Genèse 12:9",
-  "statut": "confirmé"
  },
  {
   "mot": "ɖèka kpò",
@@ -5421,7 +5488,25 @@
   "statut": "confirmé",
   "verbe": "ɖè",
   "nom": "èfṵ",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "tourmenter, faire souffrir",
+    "var": "ɖè fṵ na",
+    "exemples": [
+     {
+      "mina": "ɖo wo la ɖèfṵ na mì",
+      "trad": "car on vous fera souffrir",
+      "ref": "Marc 13:9"
+     },
+     {
+      "mina": "àfi kè àmè ɖe mu la ɖè fṵ na ɛ̀ lè òa",
+      "trad": "là où personne ne le dérangerait",
+      "ref": "Luc 4:42"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖè ègà",
@@ -5487,7 +5572,25 @@
   "statut": "confirmé",
   "verbe": "ɖè",
   "nom": "ègbè",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "commander",
+    "var": "ɖègbè na",
+    "exemples": [
+     {
+      "mina": "Mù le ɖè ègbè na wò",
+      "trad": "je t'ordonne, je te commande",
+      "ref": "Marc 2:11"
+     },
+     {
+      "mina": "E la ɖègbè na yebe àtikplɔtɔwo",
+      "trad": "il ordonnera à ses anges",
+      "ref": "Luc 4:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖè èla̰",
@@ -8447,7 +8550,25 @@
   "exemple": "yebe èfìɔɖùɖua mu la vɔ̀ gbèɖe ò",
   "trad": "son règne ne finira jamais",
   "ref": "Luc 1:33",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "règne",
+    "var": "fìɔɖùɖu",
+    "exemples": [
+     {
+      "mina": "yebe èfìɔɖùɖua mu la vɔ̀ gbèɖe ò",
+      "trad": "son règne ne finira jamais",
+      "ref": "Luc 1:33"
+     },
+     {
+      "mina": "Mawu be fìɔɖùɖua be àŋɛ̀nyuɛ̰ a",
+      "trad": "la Bonne Nouvelle du règne de Dieu",
+      "ref": "Luc 4:43"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èfìɔgbɔfìɔ",
@@ -9827,6 +9948,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ènu kè ŋuti",
+  "cat": "expression",
+  "sens": "c'est pourquoi, la raison pour laquelle",
+  "exemple": "ènu kè ŋuti ye wo yɔ na tèpea be Sukɔ̀t",
+  "trad": "c'est pourquoi on appela l'endroit Soukoth",
+  "ref": "Genèse 33:17",
+  "statut": "confirmé"
+ },
+ {
   "mot": "ènu",
   "cat": "nom",
   "sens": "chose",
@@ -10649,6 +10779,15 @@
   "exemple": "àlo ètɔ̀ mè",
   "trad": "ou dans l'eau",
   "ref": "Marc 9:22",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ètɔ̀ sàsra",
+  "cat": "expression",
+  "sens": "fleuve, rivière (litt. eau qui coule)",
+  "exemple": "lè ètɔ̀ sàsra kè wo yɔna be Yɔrdàn",
+  "trad": "dans la rivière qu'on appelle le Jourdain",
+  "ref": "Marc 1:5",
   "statut": "confirmé"
  },
  {
@@ -11639,15 +11778,6 @@
   "trad": "dans laquelle on presse les raisins",
   "ref": "Marc 12:1",
   "statut": "attesté"
- },
- {
-  "mot": "fìɔdu",
-  "cat": "nom",
-  "sens": "royaume",
-  "exemple": "Yebe fìɔdua be èdù tsutsugba̰wo",
-  "trad": "les premières villes de son royaume",
-  "ref": "Genèse 10:10",
-  "statut": "confirmé"
  },
  {
   "mot": "fìɔga̰",
@@ -12730,6 +12860,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gbìgbɔ̀ sɔ … na",
+  "cat": "expression",
+  "sens": "rendre à",
+  "exemple": "ekè e gbìgbɔ̀ sɔ ɛ̀ na àmè kè …",
+  "trad": "quand il l'eut rendu à celui qui …",
+  "ref": "Luc 4:20",
+  "statut": "attesté"
+ },
+ {
   "mot": "gbigbɔ̰",
   "cat": "verbe",
   "sens": "embrasser, baiser",
@@ -13715,6 +13854,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "xɔ̀ … ɖo … mè",
+  "cat": "expression",
+  "sens": "recevoir dans",
+  "exemple": "Simeɔ̀n xɔ̀ ɖèvia ɖo àlɔ̀ mè",
+  "trad": "Siméon prit l'enfant dans ses bras",
+  "ref": "Luc 2:28",
+  "statut": "confirmé"
  },
  {
   "mot": "xɔ",
@@ -14859,6 +15007,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kɔ … pu ànyi",
+  "cat": "expression",
+  "sens": "jeter à terre",
+  "exemple": "ekè gbɔ̰gbɔ̰a kɔ ɛ̀ pu ànyi lè woa dòmèa",
+  "trad": "quand l'esprit l'eut jeté à terre au milieu d'eux",
+  "ref": "Luc 4:35",
+  "statut": "attesté"
+ },
+ {
   "mot": "kɔ̀",
   "cat": "verbe",
   "sens": "verser",
@@ -15676,6 +15833,15 @@
   "exemple": "Saraì èsrɔ̰a kplɔ̀ Hagàr",
   "trad": "Saraï, sa femme",
   "ref": "Genèse 16:3",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "kplɔ̀ … va",
+  "cat": "expression",
+  "sens": "amener",
+  "exemple": "kplɔ̀ wo va Yesù gbɔ",
+  "trad": "les amenèrent à Jésus",
+  "ref": "Luc 4:40",
   "statut": "confirmé"
  },
  {
@@ -17683,6 +17849,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "mu nyi … yeŋua̰",
+  "cat": "expression",
+  "sens": "n'est-ce pas … ?",
+  "exemple": "Mu nyi Yozɛ̀f be èvi-ŋusùa yeŋua̰?",
+  "trad": "n'est-ce pas le fils de Joseph ?",
+  "ref": "Luc 4:22",
+  "statut": "attesté"
+ },
+ {
   "mot": "na",
   "cat": "verbe",
   "sens": "donner, faire, permettre, faire que, causatif",
@@ -17820,23 +17995,32 @@
  {
   "mot": "na èmɔ̰",
   "cat": "syntagme verbal",
-  "sens": "laisser, permettre, ouvrir le chemin",
+  "sens": "permettre, autoriser, laisser, ouvrir le chemin",
   "exemple": "ànyigba̰ la na mì èmɔ̰",
   "trad": "le pays vous sera ouvert",
   "ref": "Genèse 34:10",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "na",
   "nom": "èmɔ̰",
-  "litt": "donner/chemin"
- },
- {
-  "mot": "na èmɔ",
-  "cat": "expression",
-  "sens": "permettre, autoriser (litt. « donner le chemin »)",
-  "exemple": "be bèa na èmɔ",
-  "trad": "qu'il permette",
-  "ref": "Marc 6:56",
-  "statut": "confirmé"
+  "litt": "donner/chemin",
+  "acceptions": [
+   {
+    "sens": "permettre, autoriser, laisser, ouvrir le chemin",
+    "var": "na èmɔ",
+    "exemples": [
+     {
+      "mina": "ànyigba̰ la na mì èmɔ̰",
+      "trad": "le pays vous sera ouvert",
+      "ref": "Genèse 34:10"
+     },
+     {
+      "mina": "be bèa na èmɔ",
+      "trad": "qu'il permette",
+      "ref": "Marc 6:56"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "na gogo",
@@ -18063,6 +18247,24 @@
   "trad": "il resta là-bas",
   "ref": "Marc 1:13",
   "statut": "confirmé"
+ },
+ {
+  "mot": "nɔ̀ ku",
+  "cat": "expression",
+  "sens": "être avec, rester avec",
+  "exemple": "Gbɔ̰gbɔ̰ a nɔ̀ ku ì ŋùkèkè èkà",
+  "trad": "l'Esprit resta avec lui quarante jours",
+  "ref": "Luc 4:2",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "nɔ̀ … ɖokoe sinu",
+  "cat": "expression",
+  "sens": "être libre, être son propre maître (litt. être dans sa propre main)",
+  "exemple": "woa nɔ̀ woa ɖokoe sinu",
+  "trad": "qu'ils soient leurs propres maîtres",
+  "ref": "Luc 4:18",
+  "statut": "attesté"
  },
  {
   "mot": "nɔ",
@@ -19907,7 +20109,7 @@
   "exemple": "Ètɔ̀ sàsra ɖe",
   "trad": "un fleuve",
   "ref": "Genèse 2:10",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sàtɔ",
@@ -20882,6 +21084,15 @@
   ]
  },
  {
+  "mot": "sɔ … fiɔ",
+  "cat": "expression",
+  "sens": "montrer",
+  "exemple": "yì èdù kè mù la sɔ fiɔ wòa mè",
+  "trad": "va dans le pays que je te montrerai",
+  "ref": "Genèse 12:1",
+  "statut": "confirmé"
+ },
+ {
   "mot": "sɔ … do … mè",
   "cat": "expression",
   "sens": "mettre dans",
@@ -21556,6 +21767,33 @@
   "trad": "Loth sortit",
   "ref": "Genèse 19:6",
   "statut": "confirmé"
+ },
+ {
+  "mot": "to lè … mè",
+  "cat": "expression",
+  "sens": "sortir de",
+  "exemple": "ne wòa to lè ŋusù kèa mè!",
+  "trad": "sors de cet homme !",
+  "ref": "Luc 4:35",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sortir de",
+    "var": "to so … mè",
+    "exemples": [
+     {
+      "mina": "ne wòa to lè ŋusù kèa mè!",
+      "trad": "sors de cet homme !",
+      "ref": "Luc 4:35"
+     },
+     {
+      "mina": "èsì ɖe to so ànyigba̰ mè",
+      "trad": "une eau sortait de la terre",
+      "ref": "Genèse 2:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "togbɔ be",
@@ -23680,6 +23918,15 @@
   "exemple": "le wɔ̀",
   "trad": "faisait",
   "ref": "Marc 1:30",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "wɔ̀ èvuɛ̰ ku",
+  "cat": "expression",
+  "sens": "faire du mal à",
+  "exemple": "Mì djro la wɔ̀ èvuɛ̰ ku mù",
+  "trad": "vous avez voulu me faire du mal",
+  "ref": "Genèse 50:20",
   "statut": "confirmé"
  },
  {
@@ -27726,6 +27973,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "djo lè … dji",
+  "cat": "expression",
+  "sens": "quitter",
+  "exemple": "eye àvìvɔa djo lè nyɔ̰nùa dji",
+  "trad": "et la fièvre quitta la femme",
+  "ref": "Luc 4:39",
+  "statut": "confirmé"
+ },
+ {
   "mot": "djrà … ɖo ɖɛ",
   "cat": "expression",
   "sens": "préparer d'avance, mettre en réserve",
@@ -30109,7 +30365,25 @@
   "exemple": "eye, èfìɔdu ɖe la sitè ɖo èfìɔdu bu ŋuti",
   "trad": "et un royaume se lèvera contre un autre royaume",
   "ref": "Luc 21:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "royaume",
+    "var": "fìɔdu",
+    "exemples": [
+     {
+      "mina": "eye, èfìɔdu ɖe la sitè ɖo èfìɔdu bu ŋuti",
+      "trad": "et un royaume se lèvera contre un autre royaume",
+      "ref": "Luc 21:10"
+     },
+     {
+      "mina": "Yebe fìɔdua be èdù tsutsugba̰wo",
+      "trad": "les premières villes de son royaume",
+      "ref": "Genèse 10:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èfɛ̰ɖùtɔ",
