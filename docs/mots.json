@@ -641,7 +641,7 @@
   "exemple": "Fikɛ àgɔ̀djèdje nyèa ɖe ?",
   "trad": "où est ma faute ?",
   "ref": "Genèse 31:36",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àgɔ̀djènu",
@@ -3183,10 +3183,10 @@
  {
   "mot": "bla",
   "cat": "verbe",
-  "sens": "attacher, lier ; bla èse : tenir conseil",
-  "exemple": "wo bla èse",
-  "trad": "ils tinrent conseil",
-  "ref": "Marc 3:6",
+  "sens": "attacher, lier",
+  "exemple": "ne mu bla ɛ̀ ɖo èkà mè gbɔ̀xue ò",
+  "trad": "s'il ne l'a pas d'abord attaché avec une corde",
+  "ref": "Marc 3:27",
   "statut": "confirmé"
  },
  {
@@ -3284,11 +3284,33 @@
  {
   "mot": "blìbɔ̀",
   "cat": "verbe",
-  "sens": "se courber, plier",
+  "sens": "se courber, plier, se prosterner, supplier, prier",
   "exemple": "eye e blìbɔ̀ zè adrɛ̰ lè ànyigba̰",
   "trad": "et il se courba sept fois jusqu'à terre",
   "ref": "Genèse 33:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se courber, plier, se prosterner",
+    "exemples": [
+     {
+      "mina": "eye e blìbɔ̀ zè adrɛ̰ lè ànyigba̰",
+      "trad": "et il se courba sept fois jusqu'à terre",
+      "ref": "Genèse 33:3"
+     }
+    ]
+   },
+   {
+    "sens": "supplier, prier",
+    "exemples": [
+     {
+      "mina": "Mù le blìbɔ̀ na wò",
+      "trad": "je te supplie",
+      "ref": "Marc 5:23"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "blìbɔ̀ ɖo èta X",
@@ -3562,6 +3584,15 @@
   "trad": "afin qu'aucun malheur n'arrive",
   "ref": "Genèse 31:52",
   "statut": "attesté"
+ },
+ {
+  "mot": "bùsu-nya",
+  "cat": "nom",
+  "sens": "blasphème, insulte",
+  "exemple": "àmè kè la gblɔ̰ bùsu-nya",
+  "trad": "celui qui dira un blasphème",
+  "ref": "Marc 3:29",
+  "statut": "confirmé"
  },
  {
   "mot": "bùsunya",
@@ -4446,11 +4477,43 @@
  {
   "mot": "dɔ̰",
   "cat": "verbe",
-  "sens": "dormir, entraîner, envoyer, coucher",
-  "exemple": "la nɔ dɔ̰ wò",
-  "trad": "t'entraînera, te poussera",
-  "ref": "Genèse 4:7",
-  "statut": "confirmé"
+  "sens": "dormir, coucher, envoyer, entraîner, attirer",
+  "exemple": "mìa dɔ̰ funu ne èŋù kèa",
+  "trad": "dormez là jusqu'à ce que le jour se lève",
+  "ref": "Genèse 19:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dormir, coucher",
+    "exemples": [
+     {
+      "mina": "mìa dɔ̰ funu ne èŋù kèa",
+      "trad": "dormez là jusqu'à ce que le jour se lève",
+      "ref": "Genèse 19:2"
+     }
+    ]
+   },
+   {
+    "sens": "envoyer",
+    "exemples": [
+     {
+      "mina": "ne bèa nɔ̀ dɔ̰ wo",
+      "trad": "pour qu'il les envoie",
+      "ref": "Marc 3:14"
+     }
+    ]
+   },
+   {
+    "sens": "entraîner, attirer",
+    "exemples": [
+     {
+      "mina": "la nɔ dɔ̰ wò",
+      "trad": "t'entraînera, te poussera",
+      "ref": "Genèse 4:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dɔ̰dɔ̰",
@@ -5596,12 +5659,12 @@
   "statut": "attesté"
  },
  {
-  "mot": "ɖotè",
-  "cat": "verbe",
-  "sens": "mettre debout, tenir prêt",
-  "exemple": "wo ne sɔ … ɖotè",
-  "trad": "de tenir prête",
-  "ref": "Marc 3:9",
+  "mot": "fɔ̰ … ɖotè",
+  "cat": "expression",
+  "sens": "remettre debout, relever",
+  "exemple": "e la fɔ̰ àmè sùgbɔ ɖotè",
+  "trad": "il relèvera beaucoup de gens",
+  "ref": "Luc 2:34",
   "statut": "attesté"
  },
  {
@@ -5647,7 +5710,7 @@
   "exemple": "Woa hlùɛ̰ àmè ɖo àgbè",
   "trad": "sauver la vie de quelqu'un",
   "ref": "Marc 3:4",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖo àlekè … dji",
@@ -6495,11 +6558,33 @@
  {
   "mot": "djè",
   "cat": "verbe",
-  "sens": "convenir",
+  "sens": "convenir, tomber, se mettre",
   "exemple": "lè ènu kè djèa ku ènu djɔ̀djɔɛ wɔ̀wɔ mè",
   "trad": "en faisant ce qui convient et ce qui est juste",
   "ref": "Genèse 18:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "convenir",
+    "exemples": [
+     {
+      "mina": "lè ènu kè djèa ku ènu djɔ̀djɔɛ wɔ̀wɔ mè",
+      "trad": "en faisant ce qui convient et ce qui est juste",
+      "ref": "Genèse 18:19"
+     }
+    ]
+   },
+   {
+    "sens": "tomber, se mettre",
+    "exemples": [
+     {
+      "mina": "wo djènà ànyi",
+      "trad": "ils tombent",
+      "ref": "Marc 4:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djèklò",
@@ -7316,6 +7401,15 @@
   ]
  },
  {
+  "mot": "djro",
+  "cat": "nom",
+  "sens": "volonté",
+  "exemple": "le wɔ̀ Mawu be djro a",
+  "trad": "fait la volonté de Dieu",
+  "ref": "Marc 3:35",
+  "statut": "confirmé"
+ },
+ {
   "mot": "e",
   "cat": "pronom personnel",
   "sens": "il",
@@ -7632,7 +7726,29 @@
   "exemple": "èdjia tɔtè djàdja",
   "trad": "la pluie cessa de tomber",
   "ref": "Genèse 8:2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pluie",
+    "exemples": [
+     {
+      "mina": "èdjia tɔtè djàdja",
+      "trad": "la pluie cessa de tomber",
+      "ref": "Genèse 8:2"
+     }
+    ]
+   },
+   {
+    "sens": "haut, ciel",
+    "exemples": [
+     {
+      "mina": "Mawu kè lè èdji",
+      "trad": "Dieu qui est en haut",
+      "ref": "Marc 5:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èdjì",
@@ -8607,7 +8723,7 @@
   "exemple": "ye nyi ekèawo",
   "trad": "ce sont ceux-ci",
   "ref": "Marc 3:34",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ekèa ŋuti",
@@ -10831,7 +10947,7 @@
   "exemple": "fìɔdu ɖe",
   "trad": "un royaume",
   "ref": "Marc 3:24",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "fiɔ̰",
@@ -11470,7 +11586,7 @@
   "exemple": "E trɔ gòdò",
   "trad": "il se retourna",
   "ref": "Marc 5:30",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "gòdo",
@@ -13508,7 +13624,7 @@
   "exemple": "kè be àlɔ̀ kua",
   "trad": "dont la main était morte",
   "ref": "Marc 3:1",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kè … ŋuti",
@@ -13598,7 +13714,7 @@
   "exemple": "ne yebe fìɔdua kla̰a",
   "trad": "si son royaume se divise",
   "ref": "Marc 3:26",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "klɛ̰",
@@ -14114,10 +14230,19 @@
  {
   "mot": "ku",
   "cat": "verbe",
-  "sens": "mourir, avec (instrument, avoir, grain, mort",
+  "sens": "mourir",
   "exemple": "wò la ku",
   "trad": "tu mourras",
   "ref": "Genèse 2:17",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ku",
+  "cat": "conjonction",
+  "sens": "avec, et",
+  "exemple": "Yesù ku yebe nukplaviwo djo lè funua",
+  "trad": "Jésus et ses disciples partirent de là",
+  "ref": "Marc 3:7",
   "statut": "confirmé"
  },
  {
@@ -14176,7 +14301,7 @@
   "exemple": "Sɛm, Tsam kudo Djafɛ̀t",
   "trad": "Sem, Cham et Japhet",
   "ref": "Genèse 6:10",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kúdógbè",
@@ -15018,7 +15143,7 @@
   "exemple": "wo mu la sɔ kè è kpɔ gbèɖe ò",
   "trad": "on ne lui pardonnera jamais",
   "ref": "Marc 3:29",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kpɔ … xɔ̀",
@@ -15054,7 +15179,7 @@
   "exemple": "Bɛlzebul lè la̰mè na ɛ̀",
   "trad": "Béelzébul est dans son corps",
   "ref": "Marc 3:22",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "la ɖù",
@@ -17482,7 +17607,7 @@
   "exemple": "be nyikɔ mè ye …",
   "trad": "c'est en son nom que …",
   "ref": "Marc 3:22",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "nyìnégá̰",
@@ -20733,7 +20858,7 @@
   "exemple": "trɔ do èawo",
   "trad": "autour de lui",
   "ref": "Marc 3:34",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "trɔ gbɔ̀",
@@ -22614,7 +22739,7 @@
  {
   "mot": "ye",
   "cat": "particule de focalisation",
-  "sens": "c'est, c'est … que, mise en relief, focalisation, logophorique « lui »",
+  "sens": "c'est, c'est… que, c'est… qui (mise en relief)",
   "exemple": "Èsì ye …",
   "trad": "c'est de l'eau que …",
   "ref": "Marc 1:8",
@@ -22623,7 +22748,7 @@
  {
   "mot": "yè",
   "cat": "pronom logophorique",
-  "sens": "lui-même, logophorique, lui, elle, logophorique « il »",
+  "sens": "lui, elle (celui ou celle qui parle ou pense)",
   "exemple": "ɖè yè sia",
   "trad": "le faire connaître",
   "ref": "Marc 3:12",
@@ -22963,7 +23088,7 @@
   "exemple": "ku Herod be yomè djètɔ ɖewo",
   "trad": "et quelques partisans d'Hérode",
   "ref": "Marc 12:13",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "yo mè",
@@ -29164,6 +29289,15 @@
   "exemple": "mù sa̰ ɛ̀ ɖo dukù to …",
   "trad": "je l'ai nouée au bord d'un foulard …",
   "ref": "Luc 19:20",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "sa̰ ŋùku gòdò",
+  "cat": "expression",
+  "sens": "promener son regard autour, regarder tout autour",
+  "exemple": "e sa̰ ŋùku gòdò lè woa dji",
+  "trad": "il promena son regard sur eux",
+  "ref": "Marc 3:5",
   "statut": "confirmé"
  },
  {
