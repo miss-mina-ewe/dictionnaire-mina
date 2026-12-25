@@ -3831,6 +3831,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "tsa̰ … bɔ̀",
+  "cat": "expression",
+  "sens": "ramasser, rassembler",
+  "exemple": "vifɛ̰tɔa tsa̰ yebe ènuwo keŋu bɔ̀",
+  "trad": "le plus jeune rassembla tous ses biens",
+  "ref": "Luc 15:13",
+  "statut": "confirmé"
+ },
+ {
   "mot": "bɔ̀ ɖo",
   "cat": "expression",
   "sens": "se réunir, s'assembler",
@@ -4376,6 +4385,15 @@
   "trad": "puisque tu as eu le courage de faire cela",
   "ref": "Genèse 22:16",
   "statut": "confirmé"
+ },
+ {
+  "mot": "dodjì ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "se fier à",
+  "exemple": "àhùawɔ̀nu kèwo ŋuti be donadjì ɖoa",
+  "trad": "les armes auxquelles il se fiait",
+  "ref": "Luc 11:22",
+  "statut": "attesté"
  },
  {
   "mot": "dogò",
@@ -5183,6 +5201,15 @@
   "trad": "de porter une marchandise",
   "ref": "Marc 11:16",
   "statut": "confirmé"
+ },
+ {
+  "mot": "drotɔ",
+  "cat": "nom",
+  "sens": "porteur",
+  "exemple": "be yèwoa kpe ɖo e drotɔwo ŋuti ò",
+  "trad": "pour aider ceux qui les portent",
+  "ref": "Luc 11:46",
+  "statut": "attesté"
  },
  {
   "mot": "drɔ̰",
@@ -8260,6 +8287,28 @@
   "statut": "confirmé"
  },
  {
+  "mot": "djɔ̀djɔɛ wɔ̀wɔ",
+  "cat": "nom",
+  "sens": "le fait de faire ce qui est juste",
+  "exemple": "lè ènu kè djèa ku ènu djɔ̀djɔɛ wɔ̀wɔ mè",
+  "trad": "en faisant ce qui convient et ce qui est juste",
+  "ref": "Genèse 18:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le fait de faire ce qui est juste",
+    "var": "djɔ̀djɔɛwɔ̀wɔ",
+    "exemples": [
+     {
+      "mina": "lè ènu kè djèa ku ènu djɔ̀djɔɛ wɔ̀wɔ mè",
+      "trad": "en faisant ce qui convient et ce qui est juste",
+      "ref": "Genèse 18:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "djɔ̀djɔmè",
   "cat": "nom",
   "sens": "descendance, lignée",
@@ -9260,6 +9309,24 @@
   "exemple": "sìgbè àlekè ègbe mumu ya lè na mì …",
   "trad": "comme l'herbe verte vous était donnée …",
   "ref": "Genèse 9:3",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gbekui",
+  "cat": "nom",
+  "sens": "petite herbe, légume",
+  "exemple": "gbekui bu ɖè sia ɖè be màma èwogɔ̰a",
+  "trad": "le dixième de toutes les autres petites plantes",
+  "ref": "Luc 11:42",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ègbe huɛ̰ titi",
+  "cat": "expression",
+  "sens": "herbe parfumée",
+  "exemple": "mì nana ègbe huɛ̰ titi … be màma èwogɔ̰a",
+  "trad": "vous donnez le dixième des herbes parfumées",
+  "ref": "Luc 11:42",
   "statut": "attesté"
  },
  {
@@ -10604,15 +10671,6 @@
   ]
  },
  {
-  "mot": "ènu nɔ̀ àmèsi",
-  "cat": "expression",
-  "sens": "bien, possession",
-  "exemple": "ènu nɔ̀ àmèsiwo le sùgbɔ na ɛ̀",
-  "trad": "ses biens se multipliaient",
-  "ref": "Genèse 26:13",
-  "statut": "attesté"
- },
- {
   "mot": "ènu sia ènu",
   "cat": "expression",
   "sens": "chaque chose, tout, toute chose",
@@ -11247,7 +11305,25 @@
   "exemple": "tɔ̀mèla̰ èvè",
   "trad": "deux poissons",
   "ref": "Marc 6:38",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "poisson",
+    "var": "ètɔ̀mèla̰",
+    "exemples": [
+     {
+      "mina": "tɔ̀mèla̰ èvè",
+      "trad": "deux poissons",
+      "ref": "Marc 6:38"
+     },
+     {
+      "mina": "ne èvia biɔ ɛ̀ ètɔ̀mèla̰a …",
+      "trad": "si son enfant lui demande un poisson …",
+      "ref": "Luc 11:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ètɔ́",
@@ -12681,6 +12757,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ga̰ga̰ ɖe",
+  "cat": "adverbe",
+  "sens": "tranquillement",
+  "exemple": "yebe ènunɔ̀amèsiwo nɔ̀nà ànyi ga̰ga̰ ɖe",
+  "trad": "ses biens restent bien tranquilles",
+  "ref": "Luc 11:21",
+  "statut": "confirmé"
+ },
+ {
   "mot": "ga̰ke",
   "cat": "conjonction",
   "sens": "pourtant, cependant",
@@ -12908,6 +12993,15 @@
   "exemple": "ŋusù glo ɖe",
   "trad": "un homme fort",
   "ref": "Marc 3:27",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "sɛ̰ŋu wu",
+  "cat": "expression",
+  "sens": "être plus fort que",
+  "exemple": "Ɖèka la sɛ̰ŋu wu èvègɔ̰a",
+  "trad": "l'un sera plus fort que le second",
+  "ref": "Genèse 25:23",
   "statut": "confirmé"
  },
  {
@@ -14369,6 +14463,15 @@
   "exemple": "mì mu gbà xe èmɔ na wo ò",
   "trad": "ne leur barrez pas le chemin",
   "ref": "Marc 10:14",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "lè èmɔ dji",
+  "cat": "expression",
+  "sens": "être en route, en chemin",
+  "exemple": "Wàlɛbɛ kè wo lè èmɔ dji le yìa",
+  "trad": "pendant qu'ils étaient en chemin",
+  "ref": "Luc 9:57",
   "statut": "confirmé"
  },
  {
@@ -17067,6 +17170,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "lè nyuɛ̰ ɖe",
+  "cat": "expression",
+  "sens": "aller bien, être en bon état",
+  "exemple": "Àpo sumɔ̰vi mia tɔ, lè nyuɛ̰ ɖe",
+  "trad": "ton serviteur notre père va bien",
+  "ref": "Genèse 43:28",
+  "statut": "confirmé"
+ },
+ {
   "mot": "kpɔ … gbèɖe",
   "cat": "expression",
   "sens": "jamais",
@@ -18117,6 +18229,28 @@
   "trad": "et des mains innocentes",
   "ref": "Genèse 20:5",
   "statut": "attesté"
+ },
+ {
+  "mot": "lè mànya mè",
+  "cat": "expression",
+  "sens": "sans le savoir",
+  "exemple": "eye àmèwo tona woa dji lè mà nya mèa",
+  "trad": "et sur lesquels les gens passent sans le savoir",
+  "ref": "Luc 11:44",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sans le savoir",
+    "var": "lè mà nya mè",
+    "exemples": [
+     {
+      "mina": "eye àmèwo tona woa dji lè mà nya mèa",
+      "trad": "et sur lesquels les gens passent sans le savoir",
+      "ref": "Luc 11:44"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "mànya gblɔ̰",
@@ -19295,6 +19429,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "mu nyi … òa",
+  "cat": "expression",
+  "sens": "n'est-ce pas … ?",
+  "exemple": "Mu nyi ènyè ye wɔ̀ ènu kèawo keŋu òa?",
+  "trad": "n'est-ce pas moi qui ai fait toutes ces choses ?",
+  "ref": "Actes 7:50",
+  "statut": "confirmé"
+ },
+ {
   "mot": "nɛ̌nɛ̀",
   "cat": "adverbe",
   "sens": "combien",
@@ -20231,6 +20374,15 @@
   "trad": "sera pire que …",
   "ref": "Marc 2:21",
   "statut": "confirmé"
+ },
+ {
+  "mot": "nyràku",
+  "cat": "verbe",
+  "sens": "être méchant",
+  "exemple": "kèwo nyràku wu ye ŋutɔa",
+  "trad": "encore plus méchants que lui-même",
+  "ref": "Luc 11:26",
+  "statut": "attesté"
  },
  {
   "mot": "nyúíé",
@@ -27242,10 +27394,28 @@
   "mot": "ɛ̰̀ɛ̰̀",
   "cat": "interjection",
   "sens": "oui",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Ɛ̰ɛ, lè àza̰ ŋuawo mèa …",
+  "trad": "oui, en ces jours-là …",
+  "ref": "Actes 2:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "oui",
+    "var": "ɛ̰ɛ, ɛ̰",
+    "exemples": [
+     {
+      "mina": "Ɛ̰ɛ, lè àza̰ ŋuawo mèa …",
+      "trad": "oui, en ces jours-là …",
+      "ref": "Actes 2:18"
+     },
+     {
+      "mina": "Ɛ̰, mù le to na mì be",
+      "trad": "oui, je vous le dis",
+      "ref": "Luc 11:51"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "bábáyí",
@@ -27920,7 +28090,25 @@
   "exemple": "ku yebe ènunɔ̀amèsiwo",
   "trad": "et ses biens, ses possessions",
   "ref": "Genèse 39:4",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "biens, possessions",
+    "var": "ènu nɔ̀ àmèsi",
+    "exemples": [
+     {
+      "mina": "ku yebe ènunɔ̀amèsiwo",
+      "trad": "et ses biens, ses possessions",
+      "ref": "Genèse 39:4"
+     },
+     {
+      "mina": "ènu nɔ̀ àmèsiwo le sùgbɔ na ɛ̀",
+      "trad": "ses biens se multipliaient",
+      "ref": "Genèse 26:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àlɔ̀do",
@@ -28146,11 +28334,11 @@
  {
   "mot": "pupu",
   "cat": "adjectif",
-  "sens": "desséché",
+  "sens": "desséché, sec",
   "exemple": "Èlùtikpe pupuawo",
   "trad": "les épis desséchés",
   "ref": "Genèse 41:24",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àgblèmènuku",
@@ -30103,7 +30291,7 @@
   "exemple": "Yesù mu klɔ àsi … gbɔ̀xue lè ɖù ènu ò",
   "trad": "Jésus ne s'est pas lavé les mains avant de manger",
   "ref": "Luc 11:38",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "klɔ",
   "nom": "àsi",
   "litt": "laver/main"
@@ -30713,7 +30901,7 @@
   "exemple": "mì pò èhɔ̰, ne woa hṵ ì na mì",
   "trad": "frappez à la porte, et l'on vous ouvrira",
   "ref": "Luc 11:9",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "pò",
   "nom": "èhɔ̰",
   "litt": "frapper/porte"
@@ -31248,7 +31436,7 @@
   "exemple": "Àmè ɖekpe mu sṵnà ka̰ligbɛ̰, ɖona wawlape",
   "trad": "personne n'allume une lampe pour la mettre dans une cachette",
   "ref": "Luc 11:33",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "wu ekèa",
@@ -32302,15 +32490,6 @@
   "exemple": "xɔ̀ èto dɔ̰dɔ̰ ɖèka ŋùkumè",
   "trad": "reçois la même sorte de punition",
   "ref": "Luc 23:40",
-  "statut": "attesté"
- },
- {
-  "mot": "ètɔ̀mèla̰",
-  "cat": "nom",
-  "sens": "poisson",
-  "exemple": "ne èvia biɔ ɛ̀ ètɔ̀mèla̰a …",
-  "trad": "si son enfant lui demande un poisson …",
-  "ref": "Luc 11:11",
   "statut": "attesté"
  },
  {
@@ -33498,6 +33677,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "ka̰ka̰ … hlɛ̰",
+  "cat": "expression",
+  "sens": "disperser çà et là",
+  "exemple": "àmè kè mu le tsa̰ ènu bɔ̀ kudo mù òa, le ka̰ka̰ ɛ̀ hlɛ̰",
+  "trad": "celui qui ne ramasse pas avec moi disperse",
+  "ref": "Luc 11:23",
+  "statut": "attesté"
  },
  {
   "mot": "gba̰do",
