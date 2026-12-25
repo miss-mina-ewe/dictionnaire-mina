@@ -356,6 +356,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àɖèkukunɔ̀",
+  "cat": "nom",
+  "sens": "muet",
+  "exemple": "eye àɖèkukunɔ̀wo pònà nupo",
+  "trad": "et que les muets parlent",
+  "ref": "Marc 7:37",
+  "statut": "attesté"
+ },
+ {
   "mot": "àɖèsa̰",
   "cat": "nom",
   "sens": "saint",
@@ -951,7 +960,7 @@
   "exemple": "àhasì wɔ̀wɔ",
   "trad": "l'adultère",
   "ref": "Marc 7:21-22",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àhasìtɔ",
@@ -1591,6 +1600,24 @@
   "trad": "la foule",
   "ref": "Marc 2:4",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àmè wùwu",
+  "cat": "expression",
+  "sens": "meurtre",
+  "exemple": "ɖo èzḭ tɔ̀tɔ kudo àmè wùwu ŋutia",
+  "trad": "à cause d'une révolte et d'un meurtre",
+  "ref": "Luc 23:19",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àmè ɖokoe kpɔkpɔ",
+  "cat": "expression",
+  "sens": "orgueil (litt. « se regarder soi-même »)",
+  "exemple": "àmè ɖokoe kpɔkpɔ",
+  "trad": "l'orgueil",
+  "ref": "Marc 7:22",
+  "statut": "attesté"
  },
  {
   "mot": "àmèdjɔ̀djɔɛ",
@@ -2336,6 +2363,28 @@
   "trad": "les mains vides",
   "ref": "Marc 12:3",
   "statut": "attesté"
+ },
+ {
+  "mot": "àsàmè",
+  "cat": "adverbe",
+  "sens": "à l'écart, en privé",
+  "exemple": "yì kpɔ ɛ̀ lè àsàmè",
+  "trad": "allèrent le voir à l'écart",
+  "ref": "Marc 13:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "à l'écart, en privé",
+    "var": "àsà mè",
+    "exemples": [
+     {
+      "mina": "yì kpɔ ɛ̀ lè àsàmè",
+      "trad": "allèrent le voir à l'écart",
+      "ref": "Marc 13:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àsì",
@@ -3160,7 +3209,7 @@
   "exemple": "yebe nukplaviwo biɔ ɛ̀ ènyà sè",
   "trad": "ses disciples l'interrogèrent",
   "ref": "Marc 7:17",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "biɔ sè",
@@ -3372,7 +3421,7 @@
   "exemple": "lè àzɔ̀ge boo",
   "trad": "de très loin",
   "ref": "Marc 11:13",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "bòṵ̌",
@@ -3603,22 +3652,31 @@
   "statut": "attesté"
  },
  {
-  "mot": "bùsu-nya",
-  "cat": "nom",
-  "sens": "blasphème, insulte",
-  "exemple": "àmè kè la gblɔ̰ bùsu-nya",
-  "trad": "celui qui dira un blasphème",
-  "ref": "Marc 3:29",
-  "statut": "confirmé"
- },
- {
   "mot": "bùsunya",
   "cat": "nom",
-  "sens": "blasphème",
+  "sens": "blasphème, insulte",
   "exemple": "bùsunya gbɔ̰gblɔ̰",
   "trad": "dire des paroles injurieuses",
   "ref": "Marc 7:21-22",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "blasphème, insulte",
+    "exemples": [
+     {
+      "mina": "bùsunya gbɔ̰gblɔ̰",
+      "trad": "dire des paroles injurieuses",
+      "ref": "Marc 7:21-22"
+     },
+     {
+      "mina": "àmè kè la gblɔ̰ bùsu-nya",
+      "trad": "celui qui dira un blasphème",
+      "ref": "Marc 3:29"
+     }
+    ],
+    "var": "bùsu-nya"
+   }
+  ]
  },
  {
   "mot": "bù ènu",
@@ -3687,11 +3745,33 @@
  {
   "mot": "da̰",
   "cat": "verbe",
-  "sens": "errer",
+  "sens": "errer, ne pas comprendre, ignorer",
   "exemple": "… ègbe, le da̰ lè Bɛr-Sevà be zògbè dji",
   "trad": "… la brousse, errant dans le désert de Berchéba",
   "ref": "Genèse 21:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "errer",
+    "exemples": [
+     {
+      "mina": "… ègbe, le da̰ lè Bɛr-Sevà be zògbè dji",
+      "trad": "… la brousse, errant dans le désert de Berchéba",
+      "ref": "Genèse 21:14"
+     }
+    ]
+   },
+   {
+    "sens": "ne pas comprendre, ignorer",
+    "exemples": [
+     {
+      "mina": "mì gbà da̰ ènu kèa ye à ?",
+      "trad": "ne comprenez-vous toujours pas cela ?",
+      "ref": "Marc 7:18"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dàda",
@@ -4036,7 +4116,7 @@
   "exemple": "Yesù be nukplaviwo dòmètɔ ɖewo",
   "trad": "certains des disciples de Jésus",
   "ref": "Marc 7:2",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "doŋùkpɛ̰",
@@ -8003,7 +8083,7 @@
   "exemple": "èfḭ fìfi",
   "trad": "le vol",
   "ref": "Marc 7:21-22",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èfìɔ",
@@ -9371,10 +9451,19 @@
  {
   "mot": "ènu",
   "cat": "nom",
-  "sens": "bouche, chose",
+  "sens": "bouche",
   "exemple": "le kafu mù ku ènu kpò",
   "trad": "me loue seulement des lèvres",
   "ref": "Marc 7:6",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ènu",
+  "cat": "nom",
+  "sens": "chose",
+  "exemple": "Yesù fiɔ ènu sùgbɔ àmèha a",
+  "trad": "Jésus enseigna beaucoup de choses à la foule",
+  "ref": "Marc 4:2",
   "statut": "confirmé"
  },
  {
@@ -9959,7 +10048,7 @@
   "exemple": "e tu èta̰",
   "trad": "il cracha",
   "ref": "Marc 7:33",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ètǎmè",
@@ -11054,7 +11143,7 @@
   "exemple": "èfḭ fìfi",
   "trad": "le vol",
   "ref": "Marc 7:21-22",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "fìfḭ",
@@ -11438,11 +11527,11 @@
  {
   "mot": "fùu",
   "cat": "idéophone",
-  "sens": "idéophone",
+  "sens": "profondément (en soufflant)",
   "exemple": "E gbɔ̰ fùu",
   "trad": "il soupira profondément",
   "ref": "Marc 7:34",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ga",
@@ -12335,16 +12424,25 @@
   "exemple": "gbòlò wɔ̀wɔ",
   "trad": "la débauche",
   "ref": "Marc 7:21-22",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "gbɔ̰",
   "cat": "verbe",
-  "sens": "souffler, respirer, souffle",
+  "sens": "souffler, respirer, soupirer",
   "exemple": "E gbɔ̰ fùu",
   "trad": "il soupira profondément",
   "ref": "Marc 7:34",
-  "statut": "attesté"
+  "statut": "confirmé"
+ },
+ {
+  "mot": "gbɔ̰ fùu",
+  "cat": "expression",
+  "sens": "soupirer",
+  "exemple": "Yesù gbɔ̰ fùu",
+  "trad": "Jésus soupira profondément",
+  "ref": "Marc 8:12",
+  "statut": "confirmé"
  },
  {
   "mot": "gbɔ",
@@ -12443,7 +12541,7 @@
   "exemple": "keŋu gbɔ̀xue … la … a",
   "trad": "avant que …",
   "ref": "Marc 7:3",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "gbɔsùsu",
@@ -12661,10 +12759,19 @@
  {
   "mot": "hlɛ̰",
   "cat": "verbe",
-  "sens": "compter, lire, « çà et là », en se dispersant, çà et là",
+  "sens": "compter, lire",
   "exemple": "hlɛ̰ wètriviwo",
   "trad": "compte les étoiles",
   "ref": "Genèse 15:5",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "hlɛ̰",
+  "cat": "adverbe",
+  "sens": "çà et là, en se dispersant",
+  "exemple": "kè hlɛ̰ kɔ̀ ɖo ànyigba̰a",
+  "trad": "qui est tombée par terre",
+  "ref": "Marc 7:28",
   "statut": "confirmé"
  },
  {
@@ -14015,6 +14122,15 @@
   "trad": "pour que vous vous laviez les pieds",
   "ref": "Genèse 18:4",
   "statut": "confirmé"
+ },
+ {
+  "mot": "kɔklɔ",
+  "cat": "nom",
+  "sens": "lavage",
+  "exemple": "kogòwo ku èzewo kudo àgba̰wo be kɔklɔ",
+  "trad": "le lavage des gobelets, des cruches et des plats",
+  "ref": "Marc 7:4",
+  "statut": "attesté"
  },
  {
   "mot": "kluvi",
@@ -15385,10 +15501,19 @@
  {
   "mot": "lè",
   "cat": "verbe",
-  "sens": "laver, être",
+  "sens": "être, se trouver",
   "exemple": "Ànyigba̰ lè nyàmà",
   "trad": "la terre était informe",
   "ref": "Genèse 1:2",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "lè",
+  "cat": "verbe",
+  "sens": "laver, se laver",
+  "exemple": "le lè èsì",
+  "trad": "en train de se baigner",
+  "ref": "Cantique des cantiques 5:12",
   "statut": "confirmé"
  },
  {
@@ -16685,6 +16810,15 @@
   "litt": "se coucher/sol"
  },
  {
+  "mot": "ànyimɔmlɔ̰",
+  "cat": "nom",
+  "sens": "position couchée",
+  "exemple": "eye be lè ànyimɔmlɔ̰",
+  "trad": "et qu'elle était couchée",
+  "ref": "Marc 7:30",
+  "statut": "confirmé"
+ },
+ {
   "mot": "Mòabvi",
   "cat": "nom",
   "sens": "Moabite, « enfant de Moab »",
@@ -17566,11 +17700,11 @@
  {
   "mot": "nupo pòpo",
   "cat": "expression",
-  "sens": "parole",
+  "sens": "le fait de parler, discours",
   "exemple": "eye e tɔ nupo pòpo nyuɛ̰ ɖe",
   "trad": "et il se mit à bien parler",
   "ref": "Marc 7:35",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "núsɔ́sɔ́",
@@ -18281,7 +18415,7 @@
   "exemple": "Eye ŋuhua̰ ɖo Filistìtɔwo mè",
   "trad": "et les Philistins furent pris de jalousie",
   "ref": "Genèse 26:14",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ŋùkèkè be ènuɖùɖu",
@@ -18681,7 +18815,7 @@
  {
   "mot": "pɛpɛpɛ",
   "cat": "idéophone",
-  "sens": "idéophone : exactement",
+  "sens": "exactement, tout à fait",
   "exemple": "sɔ̀gbè pɛpɛpɛ",
   "trad": "est tout à fait juste",
   "ref": "Marc 7:6",
@@ -18771,7 +18905,7 @@
   "exemple": "le ɖù ènu ku àlɔ̀ pòɖi",
   "trad": "mangeaient avec des mains sales",
   "ref": "Marc 7:2",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "pòhla do",
@@ -20211,20 +20345,29 @@
  {
   "mot": "susu",
   "cat": "nom",
-  "sens": "pensée, idée, penser",
+  "sens": "pensée, idée, intelligence, penser",
   "exemple": "susu vuɛ̰wo sona",
   "trad": "viennent les mauvaises pensées",
   "ref": "Marc 7:21-22",
-  "statut": "confirmé"
- },
- {
-  "mot": "sùsu",
-  "cat": "nom",
-  "sens": "pensée, intelligence",
-  "exemple": "ku sùsu be …",
-  "trad": "en pensant que …",
-  "ref": "Marc 12:6",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pensée, idée, intelligence, penser",
+    "exemples": [
+     {
+      "mina": "susu vuɛ̰wo sona",
+      "trad": "viennent les mauvaises pensées",
+      "ref": "Marc 7:21-22"
+     },
+     {
+      "mina": "ku sùsu be …",
+      "trad": "en pensant que …",
+      "ref": "Marc 12:6"
+     }
+    ],
+    "var": "sùsu"
+   }
+  ]
  },
  {
   "mot": "sù … si",
@@ -20760,11 +20903,20 @@
  {
   "mot": "tɔ",
   "cat": "verbe",
-  "sens": "commencer, père, toucher",
+  "sens": "commencer, se mettre à",
   "exemple": "tɔ miɔ̰-miɔ̰",
   "trad": "commença à se retirer peu à peu",
   "ref": "Genèse 8:3",
-  "statut": "attesté"
+  "statut": "confirmé"
+ },
+ {
+  "mot": "tɔ",
+  "cat": "verbe",
+  "sens": "toucher",
+  "exemple": "Àmè kɛ ye tɔ àsi mùa ?",
+  "trad": "qui m'a touché ?",
+  "ref": "Marc 5:31",
+  "statut": "confirmé"
  },
  {
   "mot": "tɔ̀",
@@ -21223,22 +21375,42 @@
  {
   "mot": "tu",
   "cat": "verbe",
-  "sens": "fermer, boucher, cracher, délier, rejeter, payer",
-  "exemple": "e tu èta̰",
-  "trad": "il cracha",
-  "ref": "Marc 7:33",
+  "sens": "fermer, boucher, délier, défaire, cracher, rejeter, payer",
+  "exemple": "Tɔhonɔ̀ tu hɔ̰tru a do è",
+  "trad": "le Seigneur ferma la porte sur lui",
+  "ref": "Genèse 7:16",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "fermer, boucher, cracher, délier, rejeter",
+    "sens": "fermer, boucher",
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ tu hɔ̰tru a do è",
+      "trad": "le Seigneur ferma la porte sur lui",
+      "ref": "Genèse 7:16"
+     }
+    ],
+    "lome": "tsú"
+   },
+   {
+    "sens": "délier, défaire",
+    "exemples": [
+     {
+      "mina": "yebe àɖèkawo tu",
+      "trad": "les liens de sa langue se délièrent",
+      "ref": "Marc 7:35"
+     }
+    ]
+   },
+   {
+    "sens": "cracher, rejeter",
     "exemples": [
      {
       "mina": "e tu èta̰",
       "trad": "il cracha",
       "ref": "Marc 7:33"
      }
-    ],
-    "lome": "tsú"
+    ]
    },
    {
     "sens": "payer",
@@ -21566,7 +21738,7 @@
   "exemple": "ènu nana kè wo tsa̰ ɖɛ na Mawu a",
   "trad": "une offrande mise de côté pour Dieu",
   "ref": "Marc 7:11-12",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "tsi",
@@ -23811,10 +23983,19 @@
  {
   "mot": "zṵ",
   "cat": "verbe",
-  "sens": "injurier, insulter, devenir",
+  "sens": "injurier, insulter",
   "exemple": "zṵnà ɛ̀",
   "trad": "l'insultaient",
   "ref": "Marc 15:29",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "zṵ",
+  "cat": "verbe",
+  "sens": "devenir",
+  "exemple": "mì zṵ ɖàsèfowo",
+  "trad": "vous êtes devenus des témoins",
+  "ref": "Luc 11:48",
   "statut": "confirmé"
  },
  {
@@ -28849,7 +29030,7 @@
   "exemple": "Àyèmènuwɔ̀tɔwo!",
   "trad": "hypocrites !",
   "ref": "Luc 13:15",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àzìkpe djè ŋùmè",
