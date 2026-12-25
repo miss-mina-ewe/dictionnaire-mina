@@ -4213,7 +4213,25 @@
   "exemple": "ɖo dòdoea ɖo àkpa̰ dji",
   "trad": "posa les fondations sur le roc",
   "ref": "Luc 6:48",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fondation",
+    "var": "dodoe",
+    "exemples": [
+     {
+      "mina": "ɖo dòdoea ɖo àkpa̰ dji",
+      "trad": "posa les fondations sur le roc",
+      "ref": "Luc 6:48"
+     },
+     {
+      "mina": "eye mu ɖo dodoe na ɛ̀ òa",
+      "trad": "sans lui donner de fondations",
+      "ref": "Luc 6:49"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do-gà",
@@ -5917,6 +5935,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ɖè … to lè … mè",
+  "cat": "expression",
+  "sens": "faire sortir de",
+  "exemple": "ɖè wo to lè èdù kèa mè",
+  "trad": "fais-les sortir de cette ville",
+  "ref": "Genèse 19:12",
+  "statut": "confirmé"
+ },
+ {
   "mot": "ɖɛ",
   "cat": "adverbe",
   "sens": "là, au loin",
@@ -6817,6 +6844,15 @@
   "trad": "que les eaux se remplissent de …",
   "ref": "Genèse 1:20",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ɖɔ … fla̰ŋu",
+  "cat": "expression",
+  "sens": "remplir à déborder",
+  "exemple": "ènu kè ɖɔ àmè be èdjì mè fla̰ŋu a",
+  "trad": "ce qui remplit le cœur jusqu'à déborder",
+  "ref": "Luc 6:45",
+  "statut": "attesté"
  },
  {
   "mot": "ɖɔ̌ … kpɔ̌",
@@ -10452,6 +10488,33 @@
   "statut": "confirmé"
  },
  {
+  "mot": "èsìɖɔɖɔ",
+  "cat": "nom",
+  "sens": "inondation, déluge",
+  "exemple": "Ɖo èsìɖɔɖɔa ŋutia",
+  "trad": "à cause du déluge",
+  "ref": "Genèse 7:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "inondation, déluge",
+    "var": "èsì ɖɔɖɔ",
+    "exemples": [
+     {
+      "mina": "Ɖo èsìɖɔɖɔa ŋutia",
+      "trad": "à cause du déluge",
+      "ref": "Genèse 7:7"
+     },
+     {
+      "mina": "Èsì ɖɔɖɔa ɖè èxɔ̀a",
+      "trad": "l'inondation emporta la maison",
+      "ref": "Luc 6:49"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "èsìtutu",
   "cat": "nom",
   "sens": "bénédiction",
@@ -11128,6 +11191,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "èvò",
+  "cat": "nom",
+  "sens": "figue",
+  "exemple": "Wo mu gba̰nà èvò lè àŋùdjati dji ò",
+  "trad": "on ne cueille pas de figues sur un buisson d'épines",
+  "ref": "Luc 6:44",
+  "statut": "attesté"
+ },
+ {
   "mot": "èvo be àyu",
   "cat": "expression",
   "sens": "prépuce",
@@ -11556,6 +11628,15 @@
   "exemple": "fa̰kue na ɛ̀",
   "trad": "le pria",
   "ref": "Marc 5:18",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "fa̰kue ɖo … ta",
+  "cat": "expression",
+  "sens": "prier pour",
+  "exemple": "wo fa̰kue ɖo xɔ̀sètɔwo ta",
+  "trad": "ils prièrent pour les croyants",
+  "ref": "Actes 8:15",
   "statut": "confirmé"
  },
  {
@@ -12406,6 +12487,15 @@
   "trad": "les étoiles tomberont du ciel",
   "ref": "Marc 13:25",
   "statut": "confirmé"
+ },
+ {
+  "mot": "gɛ̰ djè",
+  "cat": "expression",
+  "sens": "tomber dans",
+  "exemple": "Wo àmè èvèawo mu la gɛ̰ djè èdo mè òa?",
+  "trad": "ne tomberont-ils pas tous les deux dans un trou ?",
+  "ref": "Luc 6:39",
+  "statut": "attesté"
  },
  {
   "mot": "gìdìgìdì",
@@ -13485,6 +13575,15 @@
   "exemple": "hlùɛ̰ yebe àgbè ga̰a",
   "trad": "sauver sa vie",
   "ref": "Marc 8:35",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "hlùɛ̰ … ɖo àgbè",
+  "cat": "expression",
+  "sens": "garder en vie, sauver la vie de",
+  "exemple": "Wo ɖè èmɔ be woa hlùɛ̰ àmè ɖo àgbè",
+  "trad": "permet-on de sauver la vie de quelqu'un",
+  "ref": "Luc 6:9",
   "statut": "confirmé"
  },
  {
@@ -16698,6 +16797,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "le … kpɔ",
+  "cat": "expression",
+  "sens": "examiner, délibérer",
+  "exemple": "Wo le ènyàa kpɔ lè woa nɔ̀nɔwo dòmè",
+  "trad": "ils examinèrent l'affaire entre eux",
+  "ref": "Luc 20:5",
+  "statut": "confirmé"
+ },
+ {
   "mot": "le … ɖo èta mè",
   "cat": "expression",
   "sens": "retenir, garder en tête",
@@ -17377,6 +17485,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "mà nyɔ mà nyɔ",
+  "cat": "expression",
+  "sens": "mauvais (litt. pas bon pas bon)",
+  "exemple": "Àti nyuɛ̰ ɖekpe mu sɛ̰na èku mà nyɔ mà nyɔ ò",
+  "trad": "aucun bon arbre ne porte de mauvais fruits",
+  "ref": "Luc 6:43",
+  "statut": "attesté"
  },
  {
   "mot": "màkɔ̀ màkɔ",
@@ -22298,6 +22415,15 @@
   "litt": "toucher/main"
  },
  {
+  "mot": "tɔ àsi … ŋuti",
+  "cat": "expression",
+  "sens": "toucher",
+  "exemple": "Àmè kɛ ye tɔ àsi àwù nyè ŋuti ò ?",
+  "trad": "qui a touché mes vêtements ?",
+  "ref": "Marc 5:30",
+  "statut": "confirmé"
+ },
+ {
   "mot": "tɔ̀ djɔ̀",
   "cat": "expression",
   "sens": "s'il te plaît, je t'en prie",
@@ -22478,6 +22604,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "trɔ … na",
+  "cat": "expression",
+  "sens": "rendre à",
+  "exemple": "wo la trɔ ɛ̀ na yèwoa",
+  "trad": "qu'ils vous rendront",
+  "ref": "Luc 6:34",
+  "statut": "attesté"
  },
  {
   "mot": "trɛ̰",
@@ -23234,6 +23369,15 @@
   "exemple": "Ènu kɛ ye ɖèvi kèa la va nyi ò?",
   "trad": "que deviendra cet enfant ?",
   "ref": "Luc 1:66",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "va djɔ̀",
+  "cat": "expression",
+  "sens": "arriver, se produire",
+  "exemple": "E va djɔ̀ be Yesù le yì Yèruzàlɛm",
+  "trad": "il arriva que Jésus allait à Jérusalem",
+  "ref": "Luc 17:11",
   "statut": "confirmé"
  },
  {
@@ -24090,6 +24234,24 @@
   "exemple": "le wɔ̀",
   "trad": "faisait",
   "ref": "Marc 1:30",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "wɔ̀ àdɔ̀mènyuɛ̰ na",
+  "cat": "expression",
+  "sens": "être bon pour, faire du bien à",
+  "exemple": "Tɔhonɔ̀ wɔ̀ àdɔ̀mènyuɛ̰ na ɛ̀",
+  "trad": "le Seigneur lui avait fait du bien",
+  "ref": "Luc 1:58",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "wɔ̀ nyuɛ̰ na",
+  "cat": "expression",
+  "sens": "faire du bien à",
+  "exemple": "mì wɔ̀ nyuɛ̰ na àmè kèwo tsrì mìawo",
+  "trad": "faites du bien à ceux qui vous haïssent",
+  "ref": "Luc 6:27",
   "statut": "confirmé"
  },
  {
@@ -28070,6 +28232,15 @@
   "exemple": "Blamùtùmùwo!",
   "trad": "hypocrites !",
   "ref": "Luc 12:56",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "blamùtùmù wɔ̀tɔ",
+  "cat": "expression",
+  "sens": "hypocrite",
+  "exemple": "Èwò blamùtùmù wɔ̀tɔ",
+  "trad": "toi, hypocrite",
+  "ref": "Luc 6:42",
   "statut": "attesté"
  },
  {
@@ -29202,7 +29373,7 @@
   "exemple": "nyɔ̰nù ɖewo … le fa̰ àvi, le na àle",
   "trad": "des femmes pleuraient et se lamentaient",
   "ref": "Luc 23:27",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "na",
   "nom": "àle"
  },
@@ -31694,6 +31865,15 @@
   "trad": "tous les gens leur étaient favorables",
   "ref": "Actes 2:47",
   "statut": "attesté"
+ },
+ {
+  "mot": "kɔ̀ àdɔ̀mè",
+  "cat": "expression",
+  "sens": "être bon, être généreux (litt. verser son ventre)",
+  "exemple": "ye ŋutɔ kɔ̀nà àdɔ̀mè ɖo àkpe mà ɖotɔwo …",
+  "trad": "lui-même est bon pour les ingrats …",
+  "ref": "Luc 6:35",
+  "statut": "confirmé"
  },
  {
   "mot": "ɖo èta … mè",
