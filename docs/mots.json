@@ -2791,6 +2791,33 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àwa",
+  "cat": "nom",
+  "sens": "cour, galerie",
+  "exemple": "Salomɔ̀n be àwaa mè",
+  "trad": "la galerie de Salomon",
+  "ref": "Actes 3:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cour, galerie",
+    "var": "àwamè",
+    "exemples": [
+     {
+      "mina": "Salomɔ̀n be àwaa mè",
+      "trad": "la galerie de Salomon",
+      "ref": "Actes 3:11"
+     },
+     {
+      "mina": "Pilatò be èfìɔsaa be àwamè",
+      "trad": "dans la cour du palais de Pilate",
+      "ref": "Marc 15:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "àvìvɔ hùenu",
   "cat": "expression",
   "sens": "saison froide",
@@ -3045,7 +3072,7 @@
  {
   "mot": "àza̰ ɖùɖu",
   "cat": "expression",
-  "sens": "« manger la fête », célébrer",
+  "sens": "célébration d'une fête (litt. manger la fête)",
   "exemple": "… Toŋutivayì be àza̰ ɖùɖu ɖe sia ɖe be …",
   "trad": "… à chaque célébration de la Pâque …",
   "ref": "Marc 15:6",
@@ -3804,7 +3831,7 @@
  {
   "mot": "bù ètamè",
   "cat": "syntagme verbal",
-  "sens": "réfléchir",
+  "sens": "réfléchir, se concerter",
   "exemple": "bùnà ètamè so e ŋuti",
   "trad": "y réfléchissaient",
   "ref": "Luc 1:66",
@@ -4403,11 +4430,20 @@
   "exemple": "Wo do àwù dìdi djɛ̰ɛ ɖe na Yesù",
   "trad": "ils mirent à Jésus un long vêtement rouge",
   "ref": "Marc 15:17",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "do",
   "nom": "àwù",
   "suite": "na",
   "litt": "mettre/vêtement"
+ },
+ {
+  "mot": "do èzò la̰mè na",
+  "cat": "expression",
+  "sens": "exciter, échauffer (litt. mettre le feu dans le corps de)",
+  "exemple": "Mawunɔ ga̰wo do èzò la̰mè na àmèha a",
+  "trad": "les grands prêtres excitèrent la foule",
+  "ref": "Marc 15:11",
+  "statut": "attesté"
  },
  {
   "mot": "do àyà na",
@@ -5619,15 +5655,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ɖè … lè èkɔ̀",
-  "cat": "expression",
-  "sens": "ôter du cou",
-  "exemple": "wo va ɖè àwù djɛ̰a lè èkɔ̀ na ɛ̀",
-  "trad": "ils lui ôtèrent le vêtement rouge",
-  "ref": "Marc 15:20",
-  "statut": "attesté"
- },
- {
   "mot": "ɖè … lè … ŋuti",
   "cat": "expression",
   "sens": "retirer de, détacher de",
@@ -5739,10 +5766,10 @@
   "mot": "ɖìnyi",
   "cat": "adjectif",
   "sens": "puissant, illustre, respecté, honorable",
-  "exemple": "àsàfɔ̀tsɛ̀ ɖìnyi ɖe",
-  "trad": "un conseiller respecté",
-  "ref": "Marc 15:43",
-  "statut": "attesté"
+  "exemple": "E ye nyi àdèla̰ ɖìnyi",
+  "trad": "c'est lui qui fut un chasseur puissant",
+  "ref": "Genèse 10:9",
+  "statut": "confirmé"
  },
  {
   "mot": "ɖìsà",
@@ -5830,15 +5857,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "ɖoɖa lè àzɔ̀ge",
-  "cat": "expression",
-  "sens": "au loin",
-  "exemple": "… ènu kè le djɔ̀ a ɖoɖa lè àzɔ̀ge",
-  "trad": "… ce qui se passait, de loin",
-  "ref": "Marc 15:40",
-  "statut": "attesté"
- },
- {
   "mot": "ɖoɖo",
   "cat": "nom",
   "sens": "disposition, ordre, création, coutume, règle",
@@ -5863,7 +5881,7 @@
   "exemple": "Hlùɛ̰ ɖokoe wò ga̰",
   "trad": "sauve-toi toi-même",
   "ref": "Marc 15:30",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖokoewo",
@@ -6208,7 +6226,7 @@
  {
   "mot": "ɖo ŋùkuvi … va",
   "cat": "expression",
-  "sens": "« poser l'œil » sur ce qui vient, attendre, espérer",
+  "sens": "attendre, espérer (litt. poser l'œil sur ce qui vient)",
   "exemple": "… tsa̰ le ɖo ŋùkuvi Mawu be èfìɔɖùɖua va",
   "trad": "… attendait aussi la venue du Royaume de Dieu",
   "ref": "Marc 15:43",
@@ -7176,15 +7194,6 @@
   "exemple": "fifì djɛ̰",
   "trad": "tout de suite",
   "ref": "Marc 6:25",
-  "statut": "attesté"
- },
- {
-  "mot": "djɛ̰ɛ",
-  "cat": "adjectif",
-  "sens": "rouge",
-  "exemple": "Wo do àwù dìdi djɛ̰ɛ ɖe na Yesù",
-  "trad": "ils mirent à Jésus un long vêtement rouge",
-  "ref": "Marc 15:17",
   "statut": "attesté"
  },
  {
@@ -8544,11 +8553,33 @@
  {
   "mot": "ègbè dodo",
   "cat": "expression",
-  "sens": "langue, manière de parler",
+  "sens": "langue, manière de parler, salutation",
   "exemple": "ànyigba̰ kpata be ègbè dodoa",
   "trad": "la langue de toute la terre",
   "ref": "Genèse 11:9",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "langue, manière de parler",
+    "exemples": [
+     {
+      "mina": "ànyigba̰ kpata be ègbè dodoa",
+      "trad": "la langue de toute la terre",
+      "ref": "Genèse 11:9"
+     }
+    ]
+   },
+   {
+    "sens": "salutation",
+    "exemples": [
+     {
+      "mina": "Wo tɔ ègbè dodo na ɛ̀",
+      "trad": "ils se mirent à le saluer",
+      "ref": "Marc 15:18"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ègbè ɖèɖe",
@@ -10228,6 +10259,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ètagbe",
+  "cat": "nom",
+  "sens": "côté de la tête, chevet",
+  "exemple": "lè yebe àbàti a be ètagbe",
+  "trad": "à la tête de son lit",
+  "ref": "Genèse 47:31",
+  "statut": "confirmé"
+ },
+ {
   "mot": "èta mè",
   "cat": "expression",
   "sens": "dans la tête",
@@ -11693,15 +11733,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "fùtù",
-  "cat": "adverbe",
-  "sens": "très tôt",
-  "exemple": "bɔ̀ ŋùdekɛ̰nyɛ fùtù",
-  "trad": "se réunirent très tôt le matin",
-  "ref": "Marc 15:1",
-  "statut": "attesté"
- },
- {
   "mot": "futukpɛ",
   "cat": "nom",
   "sens": "écume",
@@ -11717,7 +11748,25 @@
   "exemple": "ŋùdekɛ̰nyɛ fùtùu",
   "trad": "de très bon matin",
   "ref": "Marc 16:2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "très tôt",
+    "var": "fùtù",
+    "exemples": [
+     {
+      "mina": "ŋùdekɛ̰nyɛ fùtùu",
+      "trad": "de très bon matin",
+      "ref": "Marc 16:2"
+     },
+     {
+      "mina": "bɔ̀ ŋùdekɛ̰nyɛ fùtù",
+      "trad": "se réunirent très tôt le matin",
+      "ref": "Marc 15:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fuu",
@@ -11749,7 +11798,7 @@
  {
   "mot": "gà",
   "cat": "nom",
-  "sens": "heure ; gà ètɔ̰ : trois heures",
+  "sens": "heure, temps, moment",
   "exemple": "Ŋùdekɛ̰nyɛ, gà àsiɖèkɛ mè ye …",
   "trad": "c'est le matin, à neuf heures, que …",
   "ref": "Marc 15:25",
@@ -12136,6 +12185,15 @@
   "exemple": "e gɔ̰mè nyi be",
   "trad": "dont le sens est",
   "ref": "Genèse 4:25",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "gɔ̰mè ye nyi",
+  "cat": "expression",
+  "sens": "cela veut dire, signifie",
+  "exemple": "kè gɔ̰mè ye nyi « Àmèta tèpea »",
+  "trad": "ce qui veut dire « le lieu du crâne »",
+  "ref": "Marc 15:22",
   "statut": "confirmé"
  },
  {
@@ -12838,6 +12896,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "hoo",
+  "cat": "interjection",
+  "sens": "hé ! (moquerie)",
+  "exemple": "Hoo na wò",
+  "trad": "hé, toi !",
+  "ref": "Marc 15:29",
+  "statut": "attesté"
+ },
+ {
   "mot": "hàɖé … ò",
   "cat": "expression",
   "sens": "pas encore",
@@ -12991,6 +13058,15 @@
   "exemple": "hlɛ̰ wètriviwo",
   "trad": "compte les étoiles",
   "ref": "Genèse 15:5",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "hlɛ̰ … ɖo … dòmè",
+  "cat": "expression",
+  "sens": "compter parmi",
+  "exemple": "Wo hlɛ̰ ɛ̀ ɖo èvuɛ̰wɔ̀tɔwo dòmè",
+  "trad": "on l'a compté parmi les malfaiteurs",
+  "ref": "Marc 15:28",
   "statut": "confirmé"
  },
  {
@@ -14265,6 +14341,15 @@
   "trad": "un homme de Cyrène s'appelait Simon",
   "ref": "Marc 15:21",
   "statut": "attesté"
+ },
+ {
+  "mot": "Romàtɔ",
+  "cat": "nom",
+  "sens": "Romain, habitant de Rome",
+  "exemple": "Romàtɔwo be àhùaga",
+  "trad": "l'officier des Romains",
+  "ref": "Marc 15:39",
+  "statut": "confirmé"
  },
  {
   "mot": "kísì",
@@ -18421,7 +18506,7 @@
  {
   "mot": "nyɔ lè … gbɔ",
   "cat": "expression",
-  "sens": "« être bon auprès de », plaire",
+  "sens": "plaire à (litt. être bon auprès de)",
   "exemple": "… dji be yèa nyɔ lè àmèha a gbɔa",
   "trad": "… voulait plaire à la foule",
   "ref": "Marc 15:15",
@@ -19170,7 +19255,7 @@
  {
   "mot": "pò",
   "cat": "verbe",
-  "sens": "souffler, parler, battre, jouer, frapper",
+  "sens": "souffler, parler, battre, jouer, frapper, sonner",
   "exemple": "wo pò è",
   "trad": "ils le battirent",
   "ref": "Marc 12:3",
@@ -19214,6 +19299,16 @@
    {
     "sens": "souffler",
     "exemples": []
+   },
+   {
+    "sens": "sonner (heure)",
+    "exemples": [
+     {
+      "mina": "Kè gà ètɔ̰ pòa",
+      "trad": "quand trois heures sonnèrent",
+      "ref": "Marc 15:34"
+     }
+    ]
    }
   ]
  },
@@ -19341,7 +19436,7 @@
   "exemple": "… a, e na wo pò Yesù ku àta̰ŋù",
   "trad": "… puis il fit fouetter Jésus",
   "ref": "Marc 15:15",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "pu",
@@ -21978,11 +22073,11 @@
  {
   "mot": "tu … nu",
   "cat": "expression",
-  "sens": "fermer la bouche de, fermer l'ouverture, boucher",
+  "sens": "fermer l'ouverture de, boucher",
   "exemple": "sɔ tu èyɔ̀doa nu",
   "trad": "pour fermer l'entrée du tombeau",
   "ref": "Marc 15:46",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "tsa̰",
@@ -22281,11 +22376,11 @@
  {
   "mot": "va le yì",
   "cat": "expression",
-  "sens": "aller et venir",
+  "sens": "passer, passer son chemin",
   "exemple": "Àmè kèwo to funu va le yìawo",
   "trad": "ceux qui passaient par là",
   "ref": "Marc 15:29",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "va yì",
@@ -22823,7 +22918,25 @@
   "exemple": "kaka va na wètrɔ gà ètɔ̰ mè",
   "trad": "jusqu'à trois heures de l'après-midi",
   "ref": "Marc 15:33",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "après-midi, soir",
+    "var": "wɛ̀trɔ",
+    "exemples": [
+     {
+      "mina": "kaka va na wètrɔ gà ètɔ̰ mè",
+      "trad": "jusqu'à trois heures de l'après-midi",
+      "ref": "Marc 15:33"
+     },
+     {
+      "mina": "lè wɛ̀trɔ kpa dji",
+      "trad": "vers le soir",
+      "ref": "Genèse 24:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wètrɔmè",
@@ -22845,15 +22958,6 @@
   "verbe": "we",
   "nom": "ènu",
   "suite": "na"
- },
- {
-  "mot": "wɛ̀trɔ",
-  "cat": "nom",
-  "sens": "soir",
-  "exemple": "lè wɛ̀trɔ kpa dji",
-  "trad": "vers le soir",
-  "ref": "Genèse 24:11",
-  "statut": "attesté"
  },
  {
   "mot": "wla",
@@ -23510,15 +23614,6 @@
   "trad": "une vie de désordre",
   "ref": "Marc 7:21-22",
   "statut": "confirmé"
- },
- {
-  "mot": "Yakobò-vi",
-  "cat": "nom",
-  "sens": "Jacques le petit",
-  "exemple": "ku Mari kè djì Yakobò-vi kudo Djoze",
-  "trad": "et Marie, qui était la mère de Jacques le jeune et de Joses",
-  "ref": "Marc 15:40",
-  "statut": "attesté"
  },
  {
   "mot": "Yáwòɖá",
@@ -25363,11 +25458,11 @@
  {
   "mot": "nyrɔ̰",
   "cat": "verbe",
-  "sens": "tremper",
+  "sens": "tremper, plonger",
   "exemple": "sɔ nyrɔ̰ ɖo ègbɔsu kè wo wùa be èhṵ mè",
   "trad": "et la trempèrent dans le sang d'un bouc qu'ils avaient tué",
   "ref": "Genèse 37:31",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "zɛ̰ àwù lè èkɔ̀",
@@ -28030,7 +28125,7 @@
   "exemple": "E yomè a, e miɔ̰ ènu",
   "trad": "ensuite, il expira",
   "ref": "Luc 23:46",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "miɔ̰",
   "nom": "ènu",
   "litt": "fermer/bouche"
@@ -30125,7 +30220,25 @@
   "exemple": "e dona àwù djɛ̰ xɔ̀asìwo",
   "trad": "il portait des vêtements rouges de grand prix",
   "ref": "Luc 16:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rouge",
+    "var": "djɛ̰ɛ",
+    "exemples": [
+     {
+      "mina": "e dona àwù djɛ̰ xɔ̀asìwo",
+      "trad": "il portait des vêtements rouges de grand prix",
+      "ref": "Luc 16:19"
+     },
+     {
+      "mina": "Wo do àwù dìdi djɛ̰ɛ ɖe na Yesù",
+      "trad": "ils mirent à Jésus un long vêtement rouge",
+      "ref": "Marc 15:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dji",
