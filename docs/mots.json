@@ -241,10 +241,10 @@
  {
   "mot": "àdɔ̀mè",
   "cat": "nom",
-  "sens": "ventre, intérieur ; ve àdɔ̀mè na : fâcher, indigner",
-  "exemple": "ve àdɔ̀mè na",
-  "trad": "fâcha, indigna (litt. « fit mal au ventre de »)",
-  "ref": "Marc 14:4",
+  "sens": "ventre, intérieur",
+  "exemple": "Dùkɔ̰ èvè lè àpo àdɔ̀mè",
+  "trad": "deux peuples sont dans ton ventre",
+  "ref": "Genèse 25:23",
   "statut": "confirmé"
  },
  {
@@ -1601,6 +1601,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "àma-àma",
+  "cat": "adjectif",
+  "sens": "tout nu",
+  "exemple": "Eye wo àmè èvèa lè àma-àma",
+  "trad": "et tous les deux étaient nus",
+  "ref": "Genèse 2:25",
+  "statut": "confirmé"
+ },
+ {
   "mot": "àmà",
   "cat": "nom",
   "sens": "feuille",
@@ -2446,7 +2455,7 @@
   "exemple": "xɔ̀ àsì ɖe",
   "trad": "qui coûtait cher",
   "ref": "Marc 14:3",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àsiɖèkɛ",
@@ -3151,13 +3160,13 @@
   "statut": "grammaire"
  },
  {
-  "mot": "be ènyà",
+  "mot": "kè be ènyà",
   "cat": "expression",
-  "sens": "son affaire, à son sujet",
-  "exemple": "be ènyà mì le gblɔ̰ na mùa ò",
-  "trad": "dont vous me parlez",
-  "ref": "Marc 14:71",
-  "statut": "attesté"
+  "sens": "dont, au sujet de qui",
+  "exemple": "èdù kè be ènyà wò le gblɔ̰ na mù",
+  "trad": "la ville dont tu me parles",
+  "ref": "Genèse 19:21",
+  "statut": "confirmé"
  },
  {
   "mot": "be so",
@@ -5709,6 +5718,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ɖìɖi",
+  "cat": "nom",
+  "sens": "enterrement",
+  "exemple": "djrà ɛ̀ ɖo na yebe ɖìɖi",
+  "trad": "elle l'a préparé pour son enterrement",
+  "ref": "Marc 14:8",
+  "statut": "confirmé"
+ },
+ {
   "mot": "ɖǐɖɔ́",
   "cat": "verbe",
   "sens": "lécher",
@@ -6840,12 +6858,12 @@
  },
  {
   "mot": "djèŋùkɔ̀",
-  "cat": "adverbe",
-  "sens": "d'avance, à l'avance, « prendre le devant »",
+  "cat": "verbe",
+  "sens": "devancer, faire d'avance",
   "exemple": "E djèŋùkɔ̀ sì àmì na ŋutila̰ nyè",
   "trad": "elle a d'avance parfumé mon corps",
   "ref": "Marc 14:8",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "djèsi",
@@ -7362,10 +7380,10 @@
   "mot": "djì èhà",
   "cat": "syntagme verbal",
   "sens": "chanter",
-  "exemple": "wo djì àkpedodo be èhàwo",
-  "trad": "ils chantèrent des chants d'action de grâce",
-  "ref": "Marc 14:26",
-  "statut": "attesté",
+  "exemple": "sɔna kàsa̰ŋùgu ku èkpɛ̰wo djìnà èhà",
+  "trad": "prennent la lyre et la flûte pour chanter",
+  "ref": "Genèse 4:21",
+  "statut": "confirmé",
   "verbe": "djì",
   "nom": "èhà"
  },
@@ -7611,7 +7629,7 @@
   "exemple": "mia yì djràɖo na Toŋutivayì be ènu ɖùɖua …",
   "trad": "que nous allions préparer le repas de la Pâque …",
   "ref": "Marc 14:12",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "djrà … ɖo",
@@ -8117,7 +8135,7 @@
  {
   "mot": "èdjì djɔ̀",
   "cat": "expression",
-  "sens": "« le cœur se lève », se réjouir",
+  "sens": "se réjouir (litt. le cœur se lève)",
   "exemple": "èdjì djɔ̀ wo ŋutɔ",
   "trad": "ils se réjouirent beaucoup",
   "ref": "Marc 14:11",
@@ -8422,7 +8440,7 @@
   "exemple": "hɛ̰ àlùbatrò-kpe be ègò ɖo àlɔ̀ mè",
   "trad": "tenant à la main un flacon",
   "ref": "Marc 14:3",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "égódó",
@@ -8787,11 +8805,11 @@
  {
   "mot": "èkà adrɛ̰",
   "cat": "numéral",
-  "sens": "7 × 40 = 280",
+  "sens": "280 (7 × 40)",
   "exemple": "wu klòsalò gà èkà adrɛ̰ takpo",
   "trad": "plus de trois cents pièces d'argent",
   "ref": "Marc 14:5",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èkà àsiɖèkɛ",
@@ -10230,7 +10248,7 @@
  {
   "mot": "èta̰ tutu",
   "cat": "expression",
-  "sens": "cracher la salive",
+  "sens": "le fait de cracher",
   "exemple": "… ɖewo tɔ èta̰ tutu kɔ̀ ɖo e ŋuti",
   "trad": "… quelques-uns se mirent à cracher sur lui",
   "ref": "Marc 14:65",
@@ -11218,7 +11236,25 @@
   "exemple": "… wɔ̀ ènu kè e fìa̰ na Abràham yeŋu",
   "trad": "… accomplira ce qu'il a promis à Abraham",
   "ref": "Genèse 18:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "promettre",
+    "var": "fìa̰ na",
+    "exemples": [
+     {
+      "mina": "… wɔ̀ ènu kè e fìa̰ na Abràham yeŋu",
+      "trad": "… accomplira ce qu'il a promis à Abraham",
+      "ref": "Genèse 18:19"
+     },
+     {
+      "mina": "eye wo fìa̰ na ɛ̀ be yèwo la …",
+      "trad": "et ils lui promirent de …",
+      "ref": "Marc 14:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fìa̰fì",
@@ -11249,15 +11285,6 @@
   "verbe": "fìa̰",
   "nom": "àdjɔ̀gbè",
   "litt": "promettre/promesse"
- },
- {
-  "mot": "fìa̰ na",
-  "cat": "expression",
-  "sens": "promettre à",
-  "exemple": "eye wo fìa̰ na ɛ̀ be yèwo la …",
-  "trad": "et ils lui promirent de …",
-  "ref": "Marc 14:11",
-  "statut": "attesté"
  },
  {
   "mot": "Fíɖá",
@@ -11938,7 +11965,7 @@
   "exemple": "eye ne mì djro gà ɖekpekpe gàmèa",
   "trad": "et quand vous voulez, à n'importe quel moment",
   "ref": "Marc 14:7",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "gà ètɔ̰",
@@ -12643,7 +12670,25 @@
   "exemple": "gbɔ̰djɛ̰ lè èmɔ̰a dji",
   "trad": "en faisant des haltes en chemin",
   "ref": "Genèse 13:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se reposer",
+    "var": "gbɔ̰ djɛ̰",
+    "exemples": [
+     {
+      "mina": "gbɔ̰djɛ̰ lè èmɔ̰a dji",
+      "trad": "en faisant des haltes en chemin",
+      "ref": "Genèse 13:3"
+     },
+     {
+      "mina": "le gbɔ̰ djɛ̰a !",
+      "trad": "et vous vous reposez",
+      "ref": "Marc 14:41"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gbɔdjɔ",
@@ -12739,15 +12784,6 @@
   "litt": "revenir/vie"
  },
  {
-  "mot": "gbɔ̰ djɛ̰",
-  "cat": "expression",
-  "sens": "se reposer",
-  "exemple": "le gbɔ̰ djɛ̰a !",
-  "trad": "et vous vous reposez",
-  "ref": "Marc 14:41",
-  "statut": "attesté"
- },
- {
   "mot": "gbɔ̀ va",
   "cat": "expression",
   "sens": "revenir",
@@ -12835,6 +12871,15 @@
   "exemple": "ènu kèa hati",
   "trad": "une chose comme celle-ci",
   "ref": "Marc 2:12",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "hèlu na",
+  "cat": "expression",
+  "sens": "malheur à",
+  "exemple": "hèlu na àmè kè la xɔ̀kpli na ɛ̀a",
+  "trad": "malheur à celui qui le trahira",
+  "ref": "Marc 14:21",
   "statut": "confirmé"
  },
  {
@@ -13184,11 +13229,11 @@
  {
   "mot": "huɛ̰",
   "cat": "adjectif",
-  "sens": "odorant",
+  "sens": "parfumé, odorant",
   "exemple": "Ègòa ɖɔ ku àmì huɛ̰ tititi",
   "trad": "le flacon était plein d'huile parfumée pure",
   "ref": "Marc 14:3",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "huɛ̰huɛ̰",
@@ -13606,31 +13651,40 @@
   "statut": "confirmé"
  },
  {
-  "mot": "X ye",
-  "cat": "expression",
-  "sens": "c'est X que, c'est X qui, focalisation",
-  "exemple": "ye dɔ̰ wo ɖoɖa",
-  "trad": "ce sont eux qui les avaient envoyés",
-  "ref": "Marc 14:43",
-  "statut": "attesté"
- },
- {
-  "mot": "X ye nyi",
-  "cat": "expression",
-  "sens": "c'est X qui est",
-  "exemple": "Èwò ye nyi Mɛ̀sia",
-  "trad": "est-ce toi le Messie",
-  "ref": "Marc 14:61",
-  "statut": "attesté"
- },
- {
   "mot": "X ye …",
   "cat": "expression",
-  "sens": "c'est X que",
+  "sens": "c'est X que, c'est X qui",
   "exemple": "ɖo Mawu be nɔ̀nɔmè mè ye …",
   "trad": "c'est à l'image de Dieu que …",
   "ref": "Genèse 1:27",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "c'est X que",
+    "exemples": [
+     {
+      "mina": "ɖo Mawu be nɔ̀nɔmè mè ye …",
+      "trad": "c'est à l'image de Dieu que …",
+      "ref": "Genèse 1:27"
+     }
+    ]
+   },
+   {
+    "sens": "c'est X qui",
+    "exemples": [
+     {
+      "mina": "ye dɔ̰ wo ɖoɖa",
+      "trad": "ce sont eux qui les avaient envoyés",
+      "ref": "Marc 14:43"
+     },
+     {
+      "mina": "Èwò ye nyi Mɛ̀sia",
+      "trad": "est-ce toi le Messie",
+      "ref": "Marc 14:61"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "X ye … na",
@@ -13762,6 +13816,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "ka̰ hlɛ̰",
+  "cat": "expression",
+  "sens": "se disperser",
+  "exemple": "eye àlɛ̰awo la ka̰ hlɛ̰",
+  "trad": "et les moutons se disperseront",
+  "ref": "Marc 14:27",
+  "statut": "attesté"
  },
  {
   "mot": "kàkà",
@@ -13996,7 +14059,7 @@
  {
   "mot": "ke",
   "cat": "adverbe",
-  "sens": "encore, aussi",
+  "sens": "encore, aussi, même",
   "exemple": "Vɔ̀a, Petrò gbà mɔnu ke",
   "trad": "mais Pierre nia encore",
   "ref": "Marc 14:70",
@@ -14444,7 +14507,7 @@
  {
   "mot": "kòklo-su",
   "cat": "nom",
-  "sens": "coq, « poule mâle »",
+  "sens": "coq (litt. poule mâle)",
   "exemple": "kòklo-su ɖe ku àtɔ zè èvègɔ̰a",
   "trad": "un coq chanta pour la deuxième fois",
   "ref": "Marc 14:72",
@@ -15370,15 +15433,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "kpoo",
-  "cat": "idéophone",
-  "sens": "idéophone de calme, tranquillement",
-  "exemple": "Mì tàsi ì ɖɛ kpoo",
-  "trad": "laissez-la tranquille",
-  "ref": "Marc 14:6",
-  "statut": "attesté"
- },
- {
   "mot": "kpòtɛ̰",
   "cat": "nom",
   "sens": "boiteux",
@@ -15882,6 +15936,15 @@
   "verbe": "le",
   "nom": "àlɔ̀",
   "litt": "saisir/main"
+ },
+ {
+  "mot": "le ŋùkuvi ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "fixer du regard",
+  "exemple": "e le ŋùkuvi ɖo e ŋuti dṵu",
+  "trad": "elle le fixa du regard",
+  "ref": "Marc 14:67",
+  "statut": "attesté"
  },
  {
   "mot": "lè àlɔ̰ mè",
@@ -18790,11 +18853,11 @@
  {
   "mot": "ŋùmè ka̰ka̰",
   "cat": "expression",
-  "sens": "gronder, blâmer",
+  "sens": "reproches, dureté",
   "exemple": "Eye wo tɔ ŋùmè ka̰ka̰ na nyɔ̰nùa",
   "trad": "et ils se mirent à la réprimander",
   "ref": "Marc 14:5",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ŋusɛ̰",
@@ -19358,16 +19421,25 @@
   "exemple": "kaka va ɖo tèpe kè e nɔ̀ sa̰",
   "trad": "jusqu'à l'endroit où il avait séjourné auparavant",
   "ref": "Genèse 13:3",
-  "statut": "confirmé"
- },
- {
-  "mot": "sa̰a",
-  "cat": "adverbe",
-  "sens": "déjà, auparavant",
-  "exemple": "be la̰mè gbɔ̰gbɔ̰ vuɛ̰wo nɔ̀ sa̰a",
-  "trad": "dans le corps duquel les esprits mauvais avaient été",
-  "ref": "Marc 5:15",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "auparavant",
+    "var": "sa̰a",
+    "exemples": [
+     {
+      "mina": "kaka va ɖo tèpe kè e nɔ̀ sa̰",
+      "trad": "jusqu'à l'endroit où il avait séjourné auparavant",
+      "ref": "Genèse 13:3"
+     },
+     {
+      "mina": "be la̰mè gbɔ̰gbɔ̰ vuɛ̰wo nɔ̀ sa̰a",
+      "trad": "dans le corps duquel les esprits mauvais avaient été",
+      "ref": "Marc 5:15"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sàsra",
@@ -19784,7 +19856,7 @@
   "exemple": "E djèŋùkɔ̀ sì àmì na ŋutila̰ nyè",
   "trad": "elle a d'avance parfumé mon corps",
   "ref": "Marc 14:8",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "sì",
   "nom": "àmì"
  },
@@ -19807,7 +19879,7 @@
   "exemple": "si djo àma àma",
   "trad": "s'enfuit tout nu",
   "ref": "Marc 14:52",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "si lè … ŋùkɔ̀",
@@ -20131,6 +20203,15 @@
   "exemple": "la sɔ ɖo ŋùku e dji",
   "trad": "en mémoire d'elle",
   "ref": "Marc 14:9",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "sɔ ŋùmè tsɔ̰ ànyi",
+  "cat": "expression",
+  "sens": "se prosterner (litt. poser le visage au sol)",
+  "exemple": "eye e sɔ ŋùmè tsɔ̰ ànyi",
+  "trad": "et il se prosterna face contre terre",
+  "ref": "Marc 14:35",
   "statut": "confirmé"
  },
  {
@@ -21271,7 +21352,7 @@
   "exemple": "mù la yì tɔtè kpɔ mì lè Galilea",
   "trad": "j'irai vous attendre en Galilée",
   "ref": "Marc 14:28",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "tɔ̌trɔ́",
@@ -21790,7 +21871,7 @@
  {
   "mot": "tututu",
   "cat": "idéophone",
-  "sens": "exactement, bel et bien, en effet, idéophone : exactement, pareil",
+  "sens": "exactement, bel et bien, en effet, pareil",
   "exemple": "Wàlɛbɛ ŋua tututua",
   "trad": "à ce moment même",
   "ref": "Marc 14:72",
@@ -22173,11 +22254,29 @@
  {
   "mot": "va kpɔ",
   "cat": "expression",
-  "sens": "venir à voir",
-  "exemple": "Mì la va kpɔ Àgbètɔ be Èvia",
-  "trad": "vous verrez le Fils de l'homme",
-  "ref": "Marc 14:62",
-  "statut": "attesté"
+  "sens": "venir voir",
+  "exemple": "Petrò ɖì va kpɔ àmèawo",
+  "trad": "Pierre descendit voir ces gens",
+  "ref": "Actes 10:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "venir voir",
+    "var": "va … kpɔ",
+    "exemples": [
+     {
+      "mina": "Petrò ɖì va kpɔ àmèawo",
+      "trad": "Pierre descendit voir ces gens",
+      "ref": "Actes 10:21"
+     },
+     {
+      "mina": "Mawu va dji Aràmtɔ Labàn kpɔ za̰ mè",
+      "trad": "Dieu vint voir Laban l'Araméen la nuit",
+      "ref": "Genèse 31:24"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "va le yì",
@@ -22207,22 +22306,22 @@
   "statut": "attesté"
  },
  {
-  "mot": "va … kpɔ",
-  "cat": "expression",
-  "sens": "venir voir",
-  "exemple": "Mawu va dji Aràmtɔ Labàn kpɔ za̰ mè",
-  "trad": "Dieu vint voir Laban l'Araméen la nuit",
-  "ref": "Genèse 31:24",
-  "statut": "attesté"
- },
- {
   "mot": "ve",
   "cat": "verbe",
   "sens": "faire mal",
   "exemple": "e ve Tɔhonɔ̀",
   "trad": "le Seigneur regretta",
   "ref": "Genèse 6:6",
-  "statut": "attesté"
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ve àdɔ̀mè na",
+  "cat": "expression",
+  "sens": "fâcher, indigner (litt. faire mal au ventre de)",
+  "exemple": "ve àdɔ̀mè na",
+  "trad": "fâcha, indigna",
+  "ref": "Marc 14:4",
+  "statut": "confirmé"
  },
  {
   "mot": "vesì-vesì",
@@ -23496,7 +23595,7 @@
  {
   "mot": "yeŋu",
   "cat": "particule de focalisation",
-  "sens": "particule finale, particule finale de focalisation",
+  "sens": "particule finale, après « c'est … »",
   "exemple": "Ènu kè àmè ŋuawo gblɔ̰ so ŋuti wòa yeŋu",
   "trad": "voilà ce que ces gens ont dit à ton sujet",
   "ref": "Marc 14:60",
@@ -23993,7 +24092,7 @@
   "exemple": "keŋu gbɔ̀xue kòklo la ku àtɔ zè èvèa",
   "trad": "avant même que le coq chante deux fois",
   "ref": "Marc 14:30",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "zè èvègɔ̰",
@@ -24002,7 +24101,7 @@
   "exemple": "kòklo-su ɖe ku àtɔ zè èvègɔ̰a",
   "trad": "un coq chanta pour la deuxième fois",
   "ref": "Marc 14:72",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "zè èwo",
@@ -29726,6 +29825,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "èza̰ ɖe kpò",
+  "cat": "expression",
+  "sens": "un petit moment",
+  "exemple": "E yomè, èza̰ ɖe kpòa",
+  "trad": "un petit moment après",
+  "ref": "Marc 14:70",
+  "statut": "attesté"
+ },
+ {
   "mot": "èzòkpe",
   "cat": "nom",
   "sens": "soufre (« pierre de feu »)",
@@ -30126,6 +30234,18 @@
   "trad": "de ce que vous mettrez sur vous",
   "ref": "Luc 12:22",
   "statut": "confirmé"
+ },
+ {
+  "mot": "tà àvɔ",
+  "cat": "syntagme verbal",
+  "sens": "porter un pagne, un tissu",
+  "exemple": "kè tà àvɔ kpòa",
+  "trad": "qui portait seulement un pagne",
+  "ref": "Marc 14:51",
+  "statut": "attesté",
+  "verbe": "tà",
+  "nom": "àvɔ",
+  "litt": "se vêtir/tissu"
  },
  {
   "mot": "kɔ̀",
