@@ -12,6 +12,8 @@ Site : https://miss-mina-ewe.github.io/dictionnaire-mina/
 - Une proposition retenue entre avec `statut` = `proposé`, `ref` = « Proposé par NOM » (ou « Proposition d'un locuteur » sans nom). Elle passe en `attesté` ou `confirmé` quand une autre source (Bible, grammaire, autre locuteur) la vérifie.
 
 ## Fichiers
+- `SUIVI.md` : où en est la vérification, méthode, outils, points en attente. **À lire en premier pour reprendre le travail.**
+- `outils/verif/` : outils de contrôle contre les alignements.
 - `docs/index.html` : la page (recherche mina / français, tri alphabétique).
 - `docs/mots.json` : les entrées. Une entrée = `mot`, `cat`, `sens`, `exemple`, `trad` (traduction française de l'exemple, tirée de l'alignement), `ref`, `statut`.
 - Mot à plusieurs sens ou à plusieurs exemples : champ facultatif `acceptions`, une liste de `{ "sens", "var" (facultatif), "exemples": [{ "mina", "trad", "ref" }] }`. La page numérote les sens et range chaque exemple sous le sien. La page met d'elle-même une majuscule au début et un point à la fin de chaque exemple et de sa traduction (pas de guillemets autour de la traduction). Un extrait coupé en cours de phrase se termine par « … », sans point. `sens` garde tous les sens (pour la recherche). Homographes d'origine différente (ex. *èto* montagne / *èto* oreille) : une entrée chacun.
