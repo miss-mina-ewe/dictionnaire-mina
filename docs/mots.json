@@ -466,7 +466,7 @@
  {
   "mot": "àfi",
   "cat": "nom",
-  "sens": "cendre, lieu",
+  "sens": "lieu, endroit",
   "exemple": "so àfi dìdi",
   "trad": "viennent de loin",
   "ref": "Marc 8:3",
@@ -534,15 +534,6 @@
   "trad": "là où l'on extrait de l'or",
   "ref": "Genèse 2:11",
   "statut": "confirmé"
- },
- {
-  "mot": "àfi kèa",
-  "cat": "expression",
-  "sens": "cet endroit",
-  "exemple": "bu lè àfi kèa",
-  "trad": "va-t'en d'ici",
-  "ref": "Marc 8:33",
-  "statut": "attesté"
  },
  {
   "mot": "àfi sia àfi",
@@ -3064,11 +3055,11 @@
  {
   "mot": "bèa",
   "cat": "pronom personnel",
-  "sens": "qu'il, subjonctif",
+  "sens": "qu'il, qu'elle (souhait, ordre)",
   "exemple": "bèa kpe èfṵ sùgbɔ",
   "trad": "souffre beaucoup",
   "ref": "Marc 8:31",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "bèběmè",
@@ -3596,11 +3587,42 @@
  {
   "mot": "bu",
   "cat": "adjectif",
-  "sens": "autre, disparaître, se perdre, perdre",
+  "sens": "autre",
+  "exemple": "Abràham gbà ɖè nyɔ̰nù bu",
+  "trad": "Abraham épousa encore une autre femme",
+  "ref": "Genèse 25:1",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "bu",
+  "cat": "verbe",
+  "sens": "disparaître, se perdre, perdre",
   "exemple": "e bu",
   "trad": "il disparut",
   "ref": "Genèse 5:24",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "disparaître, se perdre",
+    "exemples": [
+     {
+      "mina": "e bu",
+      "trad": "il disparut",
+      "ref": "Genèse 5:24"
+     }
+    ]
+   },
+   {
+    "sens": "perdre",
+    "exemples": [
+     {
+      "mina": "àmè ɖekpekpe kè la bu yebe àgbè",
+      "trad": "quiconque perdra sa vie",
+      "ref": "Marc 8:35"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "bù",
@@ -5871,7 +5893,7 @@
   "exemple": "hɛ̰ ènu ɖùɖu ɖo àsi",
   "trad": "prendre de la nourriture avec eux",
   "ref": "Marc 8:14",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖo àsitè na",
@@ -5950,7 +5972,7 @@
   "exemple": "ɖo èta nyè",
   "trad": "à cause de moi",
   "ref": "Marc 8:35",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖo èta wò",
@@ -6966,15 +6988,6 @@
   "suite": "na"
  },
  {
-  "mot": "djè yo X mè",
-  "cat": "expression",
-  "sens": "venir après X, suivre",
-  "exemple": "djè yo nyè mèa",
-  "trad": "entrer à ma suite",
-  "ref": "Marc 8:34",
-  "statut": "attesté"
- },
- {
   "mot": "djè yo … mè",
   "cat": "expression",
   "sens": "venir après, suivre",
@@ -7103,10 +7116,19 @@
  {
   "mot": "djìdji",
   "cat": "verbe",
-  "sens": "enfanter, naissance",
-  "exemple": "djìdjimè kèa",
-  "trad": "cette génération",
-  "ref": "Marc 8:12",
+  "sens": "enfanter, accoucher",
+  "exemple": "lè èvidjìdji be gàmè",
+  "trad": "au moment d'enfanter",
+  "ref": "Genèse 3:16",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "djìdji",
+  "cat": "nom",
+  "sens": "naissance",
+  "exemple": "ɖo yebe djìdji ŋuti",
+  "trad": "à cause de sa naissance",
+  "ref": "Luc 1:14",
   "statut": "confirmé"
  },
  {
@@ -12126,15 +12148,6 @@
   "statut": "confirmé"
  },
  {
-  "mot": "gbà tɔ",
-  "cat": "expression",
-  "sens": "recommencer",
-  "exemple": "Yesù gbà tɔ ènufiɔfiɔ yebe nukplaviwo",
-  "trad": "Jésus se mit de nouveau à enseigner ses disciples",
-  "ref": "Marc 8:31",
-  "statut": "attesté"
- },
- {
   "mot": "gbà … tsa̰",
   "cat": "expression",
   "sens": "aussi, en plus",
@@ -12474,11 +12487,11 @@
  {
   "mot": "gbɔdjɔ",
   "cat": "verbe",
-  "sens": "s'affaiblir, défaillir",
-  "exemple": "wo la gbɔdjɔ lè èmɔ dji",
-  "trad": "ils défailliront en chemin",
-  "ref": "Marc 8:3",
-  "statut": "attesté"
+  "sens": "être faible, épuisé, s'affaiblir",
+  "exemple": "ɖo ènuxàxa na be wo gbɔdjɔ",
+  "trad": "car le chagrin les avait affaiblis",
+  "ref": "Luc 22:45",
+  "statut": "confirmé"
  },
  {
   "mot": "gbɔ̀djɔ̀gbɔdjɔme",
@@ -12616,7 +12629,7 @@
   "exemple": "mù gbà trɔyì èdùa mè hàɖe ò",
   "trad": "ne retourne plus dans la ville",
   "ref": "Marc 8:26",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "hàɖé … ò",
@@ -15024,7 +15037,7 @@
   "exemple": "la kpɛ̰ŋù ɖo ènyè ku ènyà nyèwo ŋuti",
   "trad": "aura honte de moi et de mes paroles",
   "ref": "Marc 8:38",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kpɛ̰sɛ̰",
@@ -15488,15 +15501,6 @@
   "trad": "Béelzébul est dans son corps",
   "ref": "Marc 3:22",
   "statut": "confirmé"
- },
- {
-  "mot": "la ɖù",
-  "cat": "expression",
-  "sens": "à manger",
-  "exemple": "Ekè wo mu ɖo ènu ɖe la ɖù òa",
-  "trad": "comme ils n'avaient rien à manger",
-  "ref": "Marc 8:1",
-  "statut": "attesté"
  },
  {
   "mot": "lè",
@@ -16902,7 +16906,7 @@
  {
   "mot": "mù gbà … ò",
   "cat": "expression",
-  "sens": "ne… pas (défense, défense",
+  "sens": "ne… pas (défense à une personne)",
   "exemple": "mù gbà trɔyì èdùa mè hàɖe ò",
   "trad": "ne retourne plus dans la ville",
   "ref": "Marc 8:26",
@@ -18478,7 +18482,7 @@
   "exemple": "Ŋùvìnɔ̀a hṵ ŋùku",
   "trad": "l'aveugle ouvrit les yeux",
   "ref": "Marc 8:24",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ŋùkumè",
@@ -20787,7 +20791,7 @@
   "exemple": "kplɔ̀ ɛ̀ to djo lè kɔpea mè",
   "trad": "et le conduisit hors du village",
   "ref": "Marc 8:23",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "to djo lè … mè",
@@ -23119,20 +23123,29 @@
  {
   "mot": "wuiwli",
   "cat": "adjectif",
-  "sens": "petits",
+  "sens": "petit",
   "exemple": "Èla̰vi wuiwli ɖewo tsa̰ lè woa si",
   "trad": "ils avaient aussi quelques petits poissons",
   "ref": "Marc 8:7",
-  "statut": "attesté"
- },
- {
-  "mot": "wuwlui",
-  "cat": "adjectif",
-  "sens": "petit",
-  "exemple": "wuwlui ku ga̰ga̰wo",
-  "trad": "petits et grands",
-  "ref": "Genèse 6:7",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "petit",
+    "var": "wuwlui",
+    "exemples": [
+     {
+      "mina": "Èla̰vi wuiwli ɖewo tsa̰ lè woa si",
+      "trad": "ils avaient aussi quelques petits poissons",
+      "ref": "Marc 8:7"
+     },
+     {
+      "mina": "wuwlui ku ga̰ga̰wo",
+      "trad": "petits et grands",
+      "ref": "Genèse 6:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wu ènu",
