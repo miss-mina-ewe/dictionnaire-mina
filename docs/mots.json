@@ -194,6 +194,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àdìka sò",
+  "cat": "expression",
+  "sens": "être pris de peur (litt. la peur saisit)",
+  "exemple": "eye àdìka sò wo",
+  "trad": "et la peur les saisit",
+  "ref": "Marc 16:5",
+  "statut": "confirmé"
+ },
+ {
   "mot": "àdodoe",
   "cat": "adjectif",
   "sens": "vrai, véritable",
@@ -2024,7 +2033,7 @@
   "exemple": "plè àmì hɔ̰hɔ̰ɛwo",
   "trad": "achetèrent des huiles parfumées",
   "ref": "Marc 16:1",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àmìdjḛ̌",
@@ -5866,6 +5875,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ɖo àlɔ̀ … dji",
+  "cat": "expression",
+  "sens": "poser la main sur, imposer les mains",
+  "exemple": "Yesù ɖo àlɔ̀ èdɔ̀nɔ̀a dji",
+  "trad": "Jésus posa la main sur le malade",
+  "ref": "Luc 14:4",
+  "statut": "confirmé"
+ },
+ {
   "mot": "ɖoxɔ̀",
   "cat": "verbe",
   "sens": "se coucher (soleil)",
@@ -7034,24 +7052,31 @@
   "nom": "èklò"
  },
  {
-  "mot": "djè èmɔ̰",
-  "cat": "syntagme verbal",
-  "sens": "se mettre en route",
-  "exemple": "Ŋusùawo djè èmɔ̰ tùtà Sodɔ̀m",
-  "trad": "les hommes prirent le chemin vers Sodome",
-  "ref": "Genèse 18:22",
-  "statut": "confirmé",
-  "verbe": "djè",
-  "nom": "èmɔ̰"
- },
- {
   "mot": "djè èmɔ",
   "cat": "expression",
-  "sens": "prendre la route",
+  "sens": "prendre la route, se mettre en route",
   "exemple": "Ekè Yesù djè èmɔ le yìa",
   "trad": "comme Jésus se mettait en chemin",
   "ref": "Marc 10:17",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prendre la route, se mettre en route",
+    "var": "djè èmɔ̰",
+    "exemples": [
+     {
+      "mina": "Ekè Yesù djè èmɔ le yìa",
+      "trad": "comme Jésus se mettait en chemin",
+      "ref": "Marc 10:17"
+     },
+     {
+      "mina": "Ŋusùawo djè èmɔ̰ tùtà Sodɔ̀m",
+      "trad": "les hommes prirent le chemin vers Sodome",
+      "ref": "Genèse 18:22"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè e dji",
@@ -14873,7 +14898,7 @@
   "exemple": "E kɔ ŋùkuvi yì dji",
   "trad": "il leva les yeux",
   "ref": "Genèse 18:2",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kɔ ŋùmè yì dji",
@@ -14887,7 +14912,7 @@
  {
   "mot": "kɔ ŋùmè yì èdji",
   "cat": "expression",
-  "sens": "lever le visage vers le haut",
+  "sens": "lever la tête, lever les yeux",
   "exemple": "Vɔ̀a, ekè wo kɔ ŋùmè yì èdjia",
   "trad": "mais quand elles levèrent les yeux",
   "ref": "Marc 16:4",
@@ -14999,7 +15024,7 @@
  {
   "mot": "kuasiɖa gbè",
   "cat": "expression",
-  "sens": "le jour de la semaine, dimanche",
+  "sens": "dimanche (litt. jour de la semaine)",
   "exemple": "Lè kuasiɖa gbè, ŋùdekɛ̰nyɛ fùtùua",
   "trad": "le dimanche, de très bon matin",
   "ref": "Marc 16:9",
@@ -16128,20 +16153,39 @@
  {
   "mot": "lè mawusi",
   "cat": "expression",
-  "sens": "laver avec l'eau de Dieu, baptiser, être baptisé",
+  "sens": "baptiser, recevoir le baptême",
   "exemple": "e lènà mawusi na wo",
   "trad": "il les baptisait",
   "ref": "Marc 1:5",
-  "statut": "confirmé"
- },
- {
-  "mot": "lè mawusi na",
-  "cat": "expression",
-  "sens": "baptiser",
-  "exemple": "eye wo la lè mawusi na ɛ̀a",
-  "trad": "et qu'on baptisera",
-  "ref": "Marc 16:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "baptiser (avec na)",
+    "var": "lè mawusi na",
+    "exemples": [
+     {
+      "mina": "e lènà mawusi na wo",
+      "trad": "il les baptisait",
+      "ref": "Marc 1:5"
+     },
+     {
+      "mina": "eye wo la lè mawusi na ɛ̀a",
+      "trad": "et qu'on baptisera",
+      "ref": "Marc 16:16"
+     }
+    ]
+   },
+   {
+    "sens": "recevoir le baptême, être baptisé",
+    "exemples": [
+     {
+      "mina": "la gbà lè mawusi kè mù la lèa nyàwo",
+      "trad": "et vous recevrez vraiment le baptême que je vais recevoir",
+      "ref": "Marc 10:39"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lè ŋùkɔ̀ na",
@@ -16849,7 +16893,25 @@
   "exemple": "Nazarɛttɔwo be màxɔ̀sè",
   "trad": "le manque de foi des Nazaréens",
   "ref": "Marc 6:6",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "manque de foi, incrédulité",
+    "var": "mà xɔ̀sè",
+    "exemples": [
+     {
+      "mina": "Nazarɛttɔwo be màxɔ̀sè",
+      "trad": "le manque de foi des Nazaréens",
+      "ref": "Marc 6:6"
+     },
+     {
+      "mina": "so woabe mà xɔ̀sè ku èdjì tìtri ŋuti",
+      "trad": "à cause de leur manque de foi et de la dureté de leur cœur",
+      "ref": "Marc 16:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "mà a",
@@ -16868,15 +16930,6 @@
   "trad": "un homme sans reproche",
   "ref": "Genèse 6:9",
   "statut": "confirmé"
- },
- {
-  "mot": "mà xɔ̀sè",
-  "cat": "expression",
-  "sens": "ne pas croire",
-  "exemple": "so woabe mà xɔ̀sè ku èdjì tìtri ŋuti",
-  "trad": "à cause de leur manque de foi et de la dureté de leur cœur",
-  "ref": "Marc 16:14",
-  "statut": "attesté"
  },
  {
   "mot": "mà-kɔ̀",
@@ -17142,7 +17195,7 @@
  {
   "mot": "mlì … djo",
   "cat": "expression",
-  "sens": "rouler au loin",
+  "sens": "écarter en roulant",
   "exemple": "wo kpɔ be wo mlì èkpe ga̰a ŋua djo",
   "trad": "elles virent qu'on avait roulé cette grande pierre",
   "ref": "Marc 16:4",
@@ -17878,22 +17931,31 @@
   "litt": "rester/sol"
  },
  {
-  "mot": "nɔ̀ èdu",
-  "cat": "expression",
-  "sens": "habiter ensemble",
-  "exemple": "be wo mu gbà teŋu nɔ̀ èdu ò",
-  "trad": "qu'ils ne pouvaient plus habiter ensemble",
-  "ref": "Genèse 13:6",
-  "statut": "attesté"
- },
- {
   "mot": "nɔ̀ èdu ku",
   "cat": "expression",
-  "sens": "vivre avec, être ensemble avec",
+  "sens": "vivre avec, vivre ensemble",
   "exemple": "àmè kèwo nɔ̀ èdu ku Yesù",
   "trad": "ceux qui avaient vécu avec Jésus",
   "ref": "Marc 16:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vivre avec, vivre ensemble",
+    "var": "nɔ̀ èdu",
+    "exemples": [
+     {
+      "mina": "àmè kèwo nɔ̀ èdu ku Yesù",
+      "trad": "ceux qui avaient vécu avec Jésus",
+      "ref": "Marc 16:10"
+     },
+     {
+      "mina": "be wo mu gbà teŋu nɔ̀ èdu ò",
+      "trad": "qu'ils ne pouvaient plus habiter ensemble",
+      "ref": "Genèse 13:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nɔ̀ èsì dji",
@@ -18834,15 +18896,6 @@
   "exemple": "gbɔ̀xue wò la kpɔ ŋùkèkè be ènuɖùɖu",
   "trad": "avant que tu trouves ta nourriture de chaque jour",
   "ref": "Genèse 3:17",
-  "statut": "attesté"
- },
- {
-  "mot": "ŋùkèkè tsutsugba̰",
-  "cat": "expression",
-  "sens": "premier jour",
-  "exemple": "lè kuasiɖa be ŋùkèkè tsutsugba̰a dji",
-  "trad": "le premier jour de la semaine",
-  "ref": "Marc 16:2",
   "statut": "attesté"
  },
  {
@@ -21116,11 +21169,11 @@
  {
   "mot": "tìtìtì",
   "cat": "idéophone",
-  "sens": "idéophone de tremblement",
+  "sens": "de tout son corps, fort (en parlant de trembler)",
   "exemple": "ɖoa wo le hṵhṵ tìtìtì",
   "trad": "car elles tremblaient de tout leur corps",
   "ref": "Marc 16:8",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "tḭ yo",
@@ -21317,7 +21370,7 @@
  {
   "mot": "-tɔ̀",
   "cat": "particule",
-  "sens": "celle de, habitant de, habitante de",
+  "sens": "celui de, celle de, habitant de, habitante de",
   "exemple": "Mari Magdalà tɔ̀a",
   "trad": "Marie de Magdala",
   "ref": "Marc 16:1",
@@ -23381,7 +23434,7 @@
   "exemple": "Tɔhonɔ̀ le wɔ̀ èdɔ ku wo",
   "trad": "le Seigneur travaillait avec eux",
   "ref": "Marc 16:20",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "wɔ̀ ètsɔ",
@@ -24375,11 +24428,29 @@
  {
   "mot": "zɔ̰ èmɔ",
   "cat": "expression",
-  "sens": "faire route",
+  "sens": "faire route, voyager",
   "exemple": "kèwo zɔ̰ èmɔ le yì kɔpe ɖe mèa",
   "trad": "qui étaient en route vers un village",
   "ref": "Marc 16:12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire route, voyager",
+    "var": "zɔ̰ èmɔ̰",
+    "exemples": [
+     {
+      "mina": "kèwo zɔ̰ èmɔ le yì kɔpe ɖe mèa",
+      "trad": "qui étaient en route vers un village",
+      "ref": "Marc 16:12"
+     },
+     {
+      "mina": "eye woa gbà na wo nuɖùɖu sɔ zɔ̰ èmɔ̰",
+      "trad": "et qu'on leur donne de la nourriture pour la route",
+      "ref": "Genèse 42:25"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "zɔ̰ gba̰nà",
@@ -26083,17 +26154,6 @@
   "trad": "car il avait un interprète à ses côtés",
   "ref": "Genèse 42:23",
   "statut": "attesté"
- },
- {
-  "mot": "zɔ̰ èmɔ̰",
-  "cat": "syntagme verbal",
-  "sens": "voyager",
-  "exemple": "eye woa gbà na wo nuɖùɖu sɔ zɔ̰ èmɔ̰",
-  "trad": "et qu'on leur donne de la nourriture pour la route",
-  "ref": "Genèse 42:25",
-  "statut": "confirmé",
-  "verbe": "zɔ̰",
-  "nom": "èmɔ̰"
  },
  {
   "mot": "ègàkpɛtɛvi",
