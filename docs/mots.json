@@ -1104,7 +1104,7 @@
   "exemple": "àxuea mè",
   "trad": "dans la maison",
   "ref": "Marc 1:30",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àxuedo",
@@ -2034,7 +2034,7 @@
   "exemple": "àŋɛ̀nyuɛ̰",
   "trad": "bonne nouvelle",
   "ref": "Marc 1:1",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àŋɛ̀nyuɛ̰",
@@ -2191,7 +2191,7 @@
   "exemple": "àpo èdɔ̀a",
   "trad": "ta maladie",
   "ref": "Marc 1:41",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àpo àmèwo",
@@ -3593,7 +3593,39 @@
   "exemple": "le dà èɖɔ",
   "trad": "en train de jeter le filet",
   "ref": "Marc 1:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jeter, lancer",
+    "exemples": [
+     {
+      "mina": "le dà èɖɔ",
+      "trad": "en train de jeter le filet",
+      "ref": "Marc 1:16"
+     }
+    ]
+   },
+   {
+    "sens": "soigner",
+    "exemples": [
+     {
+      "mina": "wò teŋu dà èdɔ̀ na mù",
+      "trad": "tu peux me guérir",
+      "ref": "Marc 1:40"
+     }
+    ]
+   },
+   {
+    "sens": "planter, cultiver",
+    "exemples": [
+     {
+      "mina": "Ŋusù ɖe dà vɛ̰-gble ɖèka",
+      "trad": "un homme planta une vigne",
+      "ref": "Marc 12:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "da̰",
@@ -4662,10 +4694,19 @@
  {
   "mot": "ɖe",
   "cat": "déterminant indéfini",
-  "sens": "un, être (là, où est, indéfini, particule de thème/question",
+  "sens": "un, une (indéfini)",
   "exemple": "Ègbè ɖe",
   "trad": "une voix",
   "ref": "Marc 1:3",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ɖe",
+  "cat": "particule interrogative",
+  "sens": "où est … ?",
+  "exemple": "Sarà èsrɔ̰ wòa ɖe ?",
+  "trad": "où est Sara, ta femme ?",
+  "ref": "Genèse 18:9",
   "statut": "confirmé"
  },
  {
@@ -5323,7 +5364,7 @@
   "exemple": "wo gble … ɖɛ",
   "trad": "ils laissèrent là",
   "ref": "Marc 1:18",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖi",
@@ -6766,7 +6807,7 @@
   "exemple": "djɛ̰gbɔ̰za̰",
   "trad": "sabbat",
   "ref": "Marc 1:21",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "djɛ̰gbɔ̰za̰",
@@ -7508,7 +7549,7 @@
   "exemple": "èɖɔkplɔ̀tɔwo",
   "trad": "pêcheurs",
   "ref": "Marc 1:16",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èɖɔkplɔ̀tɔ",
@@ -7523,7 +7564,7 @@
   "mot": "èdjè",
   "cat": "nom",
   "sens": "sel",
-  "exemple": "Đo èzò ye nyi èdjè",
+  "exemple": "Ɖo èzò ye nyi èdjè",
   "trad": "car c'est le feu qui est le sel",
   "ref": "Marc 9:49",
   "statut": "confirmé"
@@ -7777,11 +7818,20 @@
  {
   "mot": "èfu",
   "cat": "nom",
-  "sens": "plume, poil, ventre",
-  "exemple": "be èfu …",
-  "trad": "la plume de …",
+  "sens": "poil, plume",
+  "exemple": "èsɔ-kponɔ̀ be èfu",
+  "trad": "les poils de chameau",
   "ref": "Marc 1:6",
-  "statut": "attesté"
+  "statut": "confirmé"
+ },
+ {
+  "mot": "èfu",
+  "cat": "nom",
+  "sens": "ventre, grossesse",
+  "exemple": "nyɔ̰nù kèwo si èfu lèa",
+  "trad": "les femmes enceintes",
+  "ref": "Marc 13:17",
+  "statut": "confirmé"
  },
  {
   "mot": "èfṵ",
@@ -7898,7 +7948,7 @@
   "exemple": "ègo dji",
   "trad": "autour de la taille",
   "ref": "Marc 1:6",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ègò",
@@ -8501,7 +8551,7 @@
   "exemple": "Nukɛ ye nyi ekèa ò ?",
   "trad": "qu'est-ce que c'est que ceci ? qu'est-ce que cela ? que se passe-t-il ?",
   "ref": "Marc 1:27",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ekèawo",
@@ -8546,7 +8596,7 @@
   "exemple": "djè èklò",
   "trad": "s'agenouilla",
   "ref": "Marc 1:40",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èko",
@@ -9328,6 +9378,24 @@
   "exemple": "Woa wɔ̀ ènyuɛ̰",
   "trad": "faire le bien",
   "ref": "Marc 3:4",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ènuŋlɔ̀tɔ",
+  "cat": "nom",
+  "sens": "scribe",
+  "exemple": "Ènuŋlɔ̀tɔ ɖewo nɔ̀ ànyi lè funua",
+  "trad": "quelques scribes étaient assis là",
+  "ref": "Marc 2:6",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "nyuɛ̰",
+  "cat": "adjectif",
+  "sens": "bon, beau",
+  "exemple": "djè ànyigba̰ nyuɛ̰ dji",
+  "trad": "tombèrent dans la bonne terre",
+  "ref": "Marc 4:8",
   "statut": "confirmé"
  },
  {
@@ -10538,7 +10606,7 @@
   "exemple": "lè fikèa",
   "trad": "d'ici",
   "ref": "Marc 1:38",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "fìa̰",
@@ -10965,7 +11033,7 @@
   "exemple": "E nɔ̀ funua",
   "trad": "il resta là-bas",
   "ref": "Marc 1:13",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "funu funua ke",
@@ -11365,10 +11433,19 @@
  {
   "mot": "gogo",
   "cat": "verbe",
-  "sens": "être proche, s'approcher, approcher, gloire",
+  "sens": "être proche, s'approcher, approcher",
   "exemple": "Yesù gogo",
   "trad": "Jésus s'approcha",
   "ref": "Marc 1:31",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "gogo",
+  "cat": "nom",
+  "sens": "gloire",
+  "exemple": "ɖo yebe gogo mè",
+  "trad": "entrer dans sa gloire",
+  "ref": "Luc 24:26",
   "statut": "confirmé"
  },
  {
@@ -11672,7 +11749,7 @@
   "cat": "expression",
   "sens": "un jour",
   "exemple": "va le yì gbè ɖèka",
-  "trad": "en poursuivant son chemin",
+  "trad": "il passait un jour",
   "ref": "Marc 1:16",
   "statut": "confirmé"
  },
@@ -11831,7 +11908,7 @@
   "exemple": "gblɔ̰ɖɛtɔ",
   "trad": "prophète",
   "ref": "Marc 1:2",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "gblɔ̰ɖɛtɔ",
@@ -13251,7 +13328,7 @@
   "exemple": "lè ŋusù kèa mè",
   "trad": "de cet homme",
   "ref": "Marc 1:25",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kèawo",
@@ -14517,7 +14594,7 @@
   "exemple": "àgbètɔ kplɔ̀tɔwo",
   "trad": "pêcheurs d'hommes",
   "ref": "Marc 1:17",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kplɔ̀ … do",
@@ -15173,7 +15250,7 @@
   "exemple": "e lènà mawusi na wo",
   "trad": "il les baptisait",
   "ref": "Marc 1:5",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "lè mawusi na",
@@ -16000,7 +16077,7 @@
  {
   "mot": "mi",
   "cat": "pronom personnel",
-  "sens": "nous, complément",
+  "sens": "nous (complément)",
   "exemple": "la tsrɔ̰ mi",
   "trad": "pour nous détruire",
   "ref": "Marc 1:24",
@@ -16366,7 +16443,7 @@
   "sens": "pas encore",
   "exemple": "mu kpɔ sù hàɖe ò",
   "trad": "n'était pas encore arrivé",
-  "ref": "Genèse 2:5",
+  "ref": "Marc 11:13",
   "statut": "confirmé"
  },
  {
@@ -16385,7 +16462,7 @@
   "exemple": "àmè ɖe mu lè ò",
   "trad": "il n'y a personne",
   "ref": "Marc 1:12",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "na",
@@ -16535,7 +16612,7 @@
   "exemple": "Mì na ne mia djo",
   "trad": "laissez-nous partir",
   "ref": "Marc 1:38",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "na nyikɔ",
@@ -16714,7 +16791,7 @@
  {
   "mot": "nɔ̀",
   "cat": "verbe",
-  "sens": "être, mère, habiter, rester, propriétaire",
+  "sens": "être, rester, habiter",
   "exemple": "E nɔ̀ funua",
   "trad": "il resta là-bas",
   "ref": "Marc 1:13",
@@ -17318,7 +17395,7 @@
   "exemple": "Galilea nyigba̰",
   "trad": "le pays de Galilée",
   "ref": "Marc 1:9",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "nyikɔ",
@@ -17687,7 +17764,7 @@
   "exemple": "Gà ŋua mèa",
   "trad": "à ce moment-là",
   "ref": "Marc 1:23",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ŋùa̰lì",
@@ -17804,7 +17881,7 @@
   "exemple": "yì ŋùkɔ̀",
   "trad": "en avant",
   "ref": "Marc 1:19",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ŋùkɔ̀gbe",
@@ -18625,12 +18702,21 @@
  },
  {
   "mot": "sɛ̰",
-  "cat": "verbe",
-  "sens": "produire, fort",
+  "cat": "adjectif",
+  "sens": "fort",
   "exemple": "sɛ̰sɛ̰ ɖe",
   "trad": "fortement",
   "ref": "Marc 1:26",
   "statut": "attesté"
+ },
+ {
+  "mot": "sɛ̰",
+  "cat": "verbe",
+  "sens": "produire, porter (du fruit)",
+  "exemple": "sɛ̰ èku nyuɛ̰ ɖe",
+  "trad": "portèrent de bons fruits",
+  "ref": "Marc 4:8",
+  "statut": "confirmé"
  },
  {
   "mot": "sɛ̰kpɛ̰",
@@ -18724,12 +18810,12 @@
  },
  {
   "mot": "sia",
-  "cat": "déterminant démonstratif",
-  "sens": "ce",
+  "cat": "déterminant indéfini",
+  "sens": "chaque",
   "exemple": "Àmè sia àmè",
   "trad": "tout le monde",
   "ref": "Marc 1:37",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sidù",
@@ -19927,9 +20013,9 @@
   "mot": "tɛ̀gbɛ̀",
   "cat": "adverbe",
   "sens": "toujours, à jamais",
-  "exemple": "Đo wɔ̀amènɔ̀wo lè mìa dòmè tɛ̀gbɛ̀",
+  "exemple": "Ɖo wɔ̀amènɔ̀wo lè mìa dòmè tɛ̀gbɛ̀",
   "trad": "car les pauvres sont toujours parmi vous",
-  "ref": "Genèse 9:27",
+  "ref": "Marc 14:7",
   "statut": "confirmé"
  },
  {
@@ -21861,7 +21947,7 @@
   "exemple": "woabe nuvuɛ̰wo",
   "trad": "leurs péchés",
   "ref": "Marc 1:5",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "wóámèvè",
@@ -22754,7 +22840,7 @@
   "exemple": "lè yo nyè",
   "trad": "après moi",
   "ref": "Marc 1:7",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "yómè",
