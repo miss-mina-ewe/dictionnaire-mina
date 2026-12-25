@@ -632,7 +632,7 @@
   "exemple": "mù la sɔ kɛ̰tɔ wòwo ɖo àpo àfɔ̀wo gɔ̰mèaa",
   "trad": "je mettrai tes ennemis sous tes pieds",
   "ref": "Marc 12:36",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àgo",
@@ -853,6 +853,15 @@
   "trad": "le cultivateur",
   "ref": "Marc 4:29",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àgblè-djikpɔxɔ",
+  "cat": "nom",
+  "sens": "tour de garde d'un champ",
+  "exemple": "gbà tù àgblè-djikpɔxɔ ɖèka ɖo e mè",
+  "trad": "et il y construisit aussi une tour de garde",
+  "ref": "Marc 12:1",
+  "statut": "attesté"
  },
  {
   "mot": "àgblèdàtɔ",
@@ -1479,10 +1488,32 @@
   "mot": "àlɔ̀",
   "cat": "nom",
   "sens": "main, bras",
-  "exemple": "àsigba àlɔ̀gba",
-  "trad": "les mains vides",
-  "ref": "Marc 12:3",
-  "statut": "confirmé"
+  "exemple": "Petrò le yebe àlɔ̀",
+  "trad": "Pierre lui prit la main",
+  "ref": "Actes 9:41",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "main",
+    "exemples": [
+     {
+      "mina": "Petrò le yebe àlɔ̀",
+      "trad": "Pierre lui prit la main",
+      "ref": "Actes 9:41"
+     }
+    ]
+   },
+   {
+    "sens": "bras",
+    "exemples": [
+     {
+      "mina": "Simeɔ̀n xɔ̀ ɖèvia ɖo àlɔ̀ mè",
+      "trad": "Siméon prit l'enfant dans ses bras",
+      "ref": "Luc 2:28"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àlɔ̀lépé",
@@ -1922,6 +1953,15 @@
   "trad": "ils jetèrent son corps",
   "ref": "Marc 12:8",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àmè ɖe djè àmè ɖe yomè",
+  "cat": "expression",
+  "sens": "l'un après l'autre",
+  "exemple": "Wo ɖè nyɔ̰nùa, àmè ɖe djè àmè ɖe yomè",
+  "trad": "ils épousèrent la femme l'un après l'autre",
+  "ref": "Marc 12:22",
+  "statut": "attesté"
  },
  {
   "mot": "àmè ɖèka",
@@ -2381,10 +2421,10 @@
   "mot": "àsi",
   "cat": "nom",
   "sens": "main",
-  "exemple": "àsigba àlɔ̀gba",
-  "trad": "les mains vides",
-  "ref": "Marc 12:3",
-  "statut": "attesté"
+  "exemple": "Nɔà drɛ̰ àsi ɖoɖa",
+  "trad": "Noé tendit la main",
+  "ref": "Genèse 8:9",
+  "statut": "confirmé"
  },
  {
   "mot": "àsàmè",
@@ -2721,7 +2761,7 @@
   "exemple": "àve mumu kè le bìzòa",
   "trad": "du buisson vert qui brûlait",
   "ref": "Marc 12:26",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àvi",
@@ -3189,6 +3229,15 @@
   "exemple": "wo biɔ",
   "trad": "ils demandèrent",
   "ref": "Marc 1:27",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "bìzò",
+  "cat": "verbe",
+  "sens": "brûler, être en feu",
+  "exemple": "àve mumu kè le bìzòa",
+  "trad": "le buisson vert qui brûlait",
+  "ref": "Marc 12:26",
   "statut": "confirmé"
  },
  {
@@ -4371,7 +4420,7 @@
   "exemple": "Wo la do bùbu èvi nyèa ŋuti",
   "trad": "ils respecteront mon fils",
   "ref": "Marc 12:6",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "do djèsìdo",
@@ -7076,6 +7125,15 @@
   ]
  },
  {
+  "mot": "djikpɔtɔ",
+  "cat": "nom",
+  "sens": "gardien, surveillant",
+  "exemple": "Àgbògbòa-djikpɔtɔ ga̰",
+  "trad": "le chef des gardiens de la forteresse",
+  "ref": "Genèse 40:4",
+  "statut": "confirmé"
+ },
+ {
   "mot": "djè … yomè",
   "cat": "expression",
   "sens": "poursuivre, suivre, venir après",
@@ -7889,7 +7947,7 @@
   "exemple": "Wo pò èɖewo, wù èbuwo",
   "trad": "ils battirent les uns et tuèrent les autres",
   "ref": "Marc 12:5",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "èɖe dji",
@@ -9467,6 +9525,15 @@
   "trad": "était assis au bord du chemin",
   "ref": "Marc 10:46",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èmɔ ɖèɖe",
+  "cat": "expression",
+  "sens": "permission",
+  "exemple": "Èmɔ ɖèɖe lè be mia tu tatsi …",
+  "trad": "est-il permis que nous payions l'impôt …",
+  "ref": "Marc 12:14",
+  "statut": "attesté"
  },
  {
   "mot": "èmɔ̰ zɔ̰zɔ̰",
@@ -13827,7 +13894,7 @@
   "exemple": "Romà fìɔga̰ Kayizarò tɔ̀ ye",
   "trad": "c'est celui de l'empereur romain César",
   "ref": "Marc 12:16",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ka̰ àta̰ŋu",
@@ -13976,6 +14043,15 @@
   "exemple": "keŋu-keŋu",
   "trad": "absolument tout",
   "ref": "Marc 3:27",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "keŋua̰",
+  "cat": "déterminant indéfini",
+  "sens": "tous, tout entier",
+  "exemple": "sè ekèawo keŋua̰",
+  "trad": "entendirent tout cela",
+  "ref": "Luc 16:14",
   "statut": "confirmé"
  },
  {
@@ -15460,15 +15536,6 @@
   "litt": "voir/chose"
  },
  {
-  "mot": "kpɔ gbèɖe",
-  "cat": "expression",
-  "sens": "jamais",
-  "exemple": "mì mu hlɛ̰ … kpɔ gbèɖe òa ?",
-  "trad": "n'avez-vous jamais lu",
-  "ref": "Marc 12:26",
-  "statut": "attesté"
- },
- {
   "mot": "kpɔ màdje",
   "cat": "syntagme verbal",
   "sens": "trouver grâce",
@@ -15938,16 +16005,38 @@
   "exemple": "eye e wɔ̀ ŋùda̰ lè mìabe ŋùmè",
   "trad": "et c'est étonnant à nos yeux",
   "ref": "Marc 12:11",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "lè … si",
   "cat": "expression",
-  "sens": "de la main de, être en possession de",
+  "sens": "être en possession de, de la main de",
   "exemple": "Wo hlànà ènu kèwo lè àhòsìwo sia kpata",
   "trad": "ils dépouillent les veuves de tout ce qu'elles ont",
   "ref": "Marc 12:40",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être en possession de",
+    "exemples": [
+     {
+      "mina": "Wo hlànà ènu kèwo lè àhòsìwo sia kpata",
+      "trad": "ils dépouillent les veuves de tout ce qu'elles ont",
+      "ref": "Marc 12:40"
+     }
+    ]
+   },
+   {
+    "sens": "de la main de, auprès de",
+    "exemples": [
+     {
+      "mina": "Àgblè kè Abràham plè lè Hetì be vi ŋusùawo sia",
+      "trad": "le champ qu'Abraham acheta aux fils de Heth",
+      "ref": "Genèse 25:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lè … tèpe",
@@ -16942,7 +17031,7 @@
   "exemple": "àmìti be àmàkpa mumu",
   "trad": "une feuille fraîche d'olivier",
   "ref": "Genèse 8:11",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "mu gbà … ɖe ò",
@@ -17023,7 +17112,7 @@
   "exemple": "fɔ̰fɔ̰ so èku ɖe mu lè ò",
   "trad": "il n'y a pas de résurrection",
   "ref": "Marc 12:18",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "mu nyi ye tɔ̀ ò",
@@ -17055,11 +17144,11 @@
  {
   "mot": "mu … gbɔ̀xue … ò",
   "cat": "expression",
-  "sens": "sans avoir d'abord",
+  "sens": "sans avoir d'abord, pas avant de",
   "exemple": "vɔ̀a mu djì èvi gbɔ̀xue ku ò",
   "trad": "mais il mourut sans avoir eu d'enfant",
   "ref": "Marc 12:20",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "mu … hàɖe ò",
@@ -17964,6 +18053,15 @@
   ]
  },
  {
+  "mot": "nyàwototɔ",
+  "cat": "nom",
+  "sens": "personne qui dit la vérité",
+  "exemple": "nyàwototɔ ye wò nyi",
+  "trad": "tu es quelqu'un qui dit la vérité",
+  "ref": "Marc 12:14",
+  "statut": "attesté"
+ },
+ {
   "mot": "nya kpɔ",
   "cat": "expression",
   "sens": "beau à voir",
@@ -18793,7 +18891,7 @@
   "exemple": "sìgbè wo ŋutɔ ke nène",
   "trad": "comme toi-même",
   "ref": "Marc 12:31",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ŋutɔ tsa̰",
@@ -20378,15 +20476,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "sùgbɔ kè lè woa si",
-  "cat": "expression",
-  "sens": "le beaucoup qu'ils ont",
-  "exemple": "sùgbɔ kè lè woa sia, ye wo sɔ …",
-  "trad": "c'est de leur abondance qu'ils ont donné …",
-  "ref": "Marc 12:44",
-  "statut": "attesté"
- },
- {
   "mot": "sùkúlù",
   "cat": "nom",
   "sens": "école",
@@ -21250,9 +21339,9 @@
   "mot": "tra̰ èmɔ",
   "cat": "expression",
   "sens": "s'écarter du chemin, se tromper",
-  "exemple": "… kpɔ be mì le tra̰ èmɔ òa ?",
-  "trad": "… ne voyez-vous pas que vous vous égarez ?",
-  "ref": "Marc 12:24",
+  "exemple": "Mì tra̰ èmɔ ŋutɔ",
+  "trad": "vous vous égarez beaucoup",
+  "ref": "Marc 12:27",
   "statut": "attesté"
  },
  {
@@ -21734,7 +21823,7 @@
   "exemple": "… be mia tu tatsi na Romà fìɔga̰a ?",
   "trad": "… payer l'impôt à l'empereur romain ?",
   "ref": "Marc 12:14",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "tu … nu",
@@ -22163,7 +22252,7 @@
  {
   "mot": "vɛ̰gblè-djikpɔtɔ",
   "cat": "nom",
-  "sens": "vigneron, gardien de vigne (djikpɔtɔ : gardien)",
+  "sens": "vigneron, gardien de vigne",
   "exemple": "E sɔ vɛ̰-gblea do àsi na vɛ̰gblè-djikpɔtɔ ɖewo",
   "trad": "il confia la vigne à des gardiens de vigne",
   "ref": "Marc 12:1",
@@ -23050,7 +23139,7 @@
   "exemple": "… ye wo wɔ̀ ku ŋusùa be sumɔ̰vi buwo …",
   "trad": "… ils traitèrent ainsi les autres serviteurs …",
   "ref": "Marc 12:5",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "wɔ̀ ŋùda̰",
@@ -23759,11 +23848,11 @@
  {
   "mot": "za̰ gbè",
   "cat": "expression",
-  "sens": "le jour de",
+  "sens": "le jour de (une fête, un événement)",
   "exemple": "Lè fɔ̰fɔ̰ so èku za̰ gbèa",
   "trad": "le jour de la résurrection",
   "ref": "Marc 12:23",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "zè",
@@ -28211,7 +28300,7 @@
   "exemple": "Wo mu sànà àfixèvi àtɔ̰, taŋugavi èvè òa?",
   "trad": "ne vend-on pas cinq moineaux pour deux petites pièces ?",
   "ref": "Luc 12:6",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "to djè àgbo dji",
@@ -28935,6 +29024,15 @@
   "exemple": "gblɔ̰ àlekè Pilatò wù Galileatɔ ɖewo",
   "trad": "raconter comment Pilate avait tué des Galiléens",
   "ref": "Luc 13:1",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àleke wɔ̀ ye … ɖo",
+  "cat": "expression",
+  "sens": "comment se fait-il que",
+  "exemple": "Àleke wɔ̀ ye Ènuŋlɔ̀tɔwo gblɔ̰ be …",
+  "trad": "comment se fait-il que les scribes disent que …",
+  "ref": "Marc 12:35",
   "statut": "confirmé"
  },
  {
@@ -29981,7 +30079,7 @@
  {
   "mot": "zɛ̰",
   "cat": "verbe",
-  "sens": "se déchirer",
+  "sens": "fendre, déchirer, se déchirer",
   "exemple": "xɔ̀mèsòvɔ … zɛ̰ ɖo èvè",
   "trad": "le rideau se déchira en deux",
   "ref": "Luc 23:45",
