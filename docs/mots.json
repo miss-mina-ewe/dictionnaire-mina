@@ -572,6 +572,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "lè … àfɔ̀ nu",
+  "cat": "expression",
+  "sens": "aux pieds de",
+  "exemple": "nɔ̀ ànyi lè Tɔhonɔ̀a be àfɔ̀ nu",
+  "trad": "s'assit aux pieds du Seigneur",
+  "ref": "Luc 10:39",
+  "statut": "confirmé"
+ },
+ {
   "mot": "àfɔ̀nu",
   "cat": "nom",
   "sens": "aux pieds de, pied",
@@ -650,6 +659,15 @@
   "exemple": "kpɔ̀tɔ̀ tsi àgo",
   "trad": "resta sur la rive",
   "ref": "Marc 6:47",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àgo ɖèa",
+  "cat": "expression",
+  "sens": "l'autre rive",
+  "exemple": "yì ètɔ̀a be àgo ɖèa dji",
+  "trad": "alla sur l'autre rive du lac",
+  "ref": "Marc 8:13",
   "statut": "confirmé"
  },
  {
@@ -3044,6 +3062,15 @@
   "exemple": "Mì, àyèmènuwɔ̀tɔwo !",
   "trad": "vous, hypocrites !",
   "ref": "Marc 7:6",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "àyè sɔ̀gbè",
+  "cat": "expression",
+  "sens": "être sain d'esprit (litt. l'esprit est en ordre)",
+  "exemple": "E do àwù, eye yebe àyè sɔ̀gbè",
+  "trad": "il était habillé et avait toute sa raison",
+  "ref": "Luc 8:35",
   "statut": "confirmé"
  },
  {
@@ -7162,6 +7189,15 @@
   "exemple": "mu na èdji djà ɖo ànyigba̰ dji hàɖe ò",
   "trad": "n'avait pas encore fait tomber la pluie sur la terre",
   "ref": "Genèse 2:5",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "dja̰",
+  "cat": "verbe",
+  "sens": "serrer, étouffer",
+  "exemple": "eye wo la dja̰ wò lè àfi sia àfi",
+  "trad": "et ils te serreront de tous côtés",
+  "ref": "Luc 19:43",
   "statut": "confirmé"
  },
  {
@@ -13831,6 +13867,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "hùenu vi ɖe",
+  "cat": "expression",
+  "sens": "un peu de temps",
+  "exemple": "Wo xɔ̀nà e dji sè hùenu vi ɖe kpò",
+  "trad": "ils ne croient qu'un peu de temps",
+  "ref": "Luc 8:13",
+  "statut": "attesté"
+ },
+ {
   "mot": "hùe do",
   "cat": "expression",
   "sens": "manquer à",
@@ -15593,6 +15638,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ku ètɔ̀ ku",
+  "cat": "expression",
+  "sens": "se noyer (litt. mourir de la mort de l'eau)",
+  "exemple": "eye wo ku ètɔ̀ ku",
+  "trad": "et ils se noyèrent",
+  "ref": "Luc 8:33",
+  "statut": "attesté"
+ },
+ {
   "mot": "ku",
   "cat": "conjonction",
   "sens": "avec, et",
@@ -16517,7 +16571,7 @@
   "exemple": "àmè kèwo kpɔ woa tèpe so gɔ̰mèdjèdje a",
   "trad": "ceux qui en ont été témoins depuis le commencement",
   "ref": "Luc 1:2",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "kpɔ nyuɛ̰ ɖe",
@@ -16580,6 +16634,15 @@
   "exemple": "Ànyigba̰ lè nyàmà",
   "trad": "la terre était informe",
   "ref": "Genèse 1:2",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "lè wawla",
+  "cat": "expression",
+  "sens": "être caché",
+  "exemple": "Ènu ɖekpe mu lè wawla kè wo mu la ɖè sia ò",
+  "trad": "rien n'est caché qu'on ne dévoilera",
+  "ref": "Luc 8:17",
   "statut": "confirmé"
  },
  {
@@ -16897,6 +16960,15 @@
   "exemple": "Sumɔvi kèa le ŋùku ɖo tùgbɛ̀djɛvia ŋuti",
   "trad": "ce serviteur gardait les yeux sur la jeune fille",
   "ref": "Genèse 24:21",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "le èto ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "faire attention à",
+  "exemple": "Mì le èto ɖo ènu kè mì le sè a ŋuti",
+  "trad": "faites attention à ce que vous entendez",
+  "ref": "Marc 4:24",
   "statut": "confirmé"
  },
  {
@@ -17812,6 +17884,15 @@
   "exemple": "Mì ɖo èto mù",
   "trad": "écoutez-moi",
   "ref": "Marc 4:3",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "mì na mia",
+  "cat": "expression",
+  "sens": "allons, faisons (litt. laissez que nous)",
+  "exemple": "Mì na mia sò èdù ɖèka",
+  "trad": "allons, bâtissons une ville",
+  "ref": "Genèse 11:4",
   "statut": "confirmé"
  },
  {
@@ -19264,6 +19345,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "nyà … do ègbe",
+  "cat": "expression",
+  "sens": "chasser vers la brousse",
+  "exemple": "gbɔ̰gbɔ̰ vuɛ̰ a nyànà ɛ̀ do ègbe",
+  "trad": "l'esprit mauvais le chassait vers la brousse",
+  "ref": "Luc 8:29",
+  "statut": "attesté"
+ },
+ {
   "mot": "nyà … to",
   "cat": "expression",
   "sens": "chasser dehors, chasser",
@@ -19540,6 +19630,15 @@
   "exemple": "tɔ … ŋɛ̰ŋɛ̰",
   "trad": "se mirent à cueillir",
   "ref": "Marc 2:23",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "ŋɛ̰ kɔ̀ ɖo",
+  "cat": "expression",
+  "sens": "déferler dans",
+  "exemple": "eye èsì le ŋɛ̰ kɔ̀ ɖo èhṵa mè",
+  "trad": "l'eau déferlait dans la barque",
+  "ref": "Luc 8:23",
   "statut": "confirmé"
  },
  {
@@ -21398,7 +21497,7 @@
   "exemple": "Mi la wɔ̀ nuvuɛ̰ ku ì sɔ wu ŋusùawo",
   "trad": "nous lui ferons plus de mal qu'aux hommes",
   "ref": "Genèse 19:9",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "plus que",
@@ -22208,14 +22307,14 @@
  {
   "mot": "to lè … mè",
   "cat": "expression",
-  "sens": "sortir de",
+  "sens": "sortir de, sortir de l'intérieur de",
   "exemple": "ne wòa to lè ŋusù kèa mè!",
   "trad": "sors de cet homme !",
   "ref": "Luc 4:35",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "sortir de",
+    "sens": "sortir de, sortir de l'intérieur de",
     "var": "to so … mè",
     "exemples": [
      {
@@ -22341,15 +22440,6 @@
   "exemple": "Mawu to na nyɔ̰nùa be",
   "trad": "Dieu dit à la femme",
   "ref": "Genèse 3:16",
-  "statut": "confirmé"
- },
- {
-  "mot": "to so … mè",
-  "cat": "expression",
-  "sens": "sortir de l'intérieur de, sortir de",
-  "exemple": "èsì ɖe to so ànyigba̰ mè",
-  "trad": "une eau sortait de la terre",
-  "ref": "Genèse 2:6",
   "statut": "confirmé"
  },
  {
@@ -23641,22 +23731,31 @@
   ]
  },
  {
-  "mot": "veve ɖe",
-  "cat": "expression",
-  "sens": "fortement, avec insistance",
-  "exemple": "wo ɖè kuku na ɛ̀ veve ɖe",
-  "trad": "ils le supplièrent instamment",
-  "ref": "Luc 7:4",
-  "statut": "confirmé"
- },
- {
   "mot": "veveɖe",
   "cat": "adverbe",
-  "sens": "vivement, fortement",
+  "sens": "vivement, fortement, avec insistance",
   "exemple": "hɛ̰ ènyà ku Labàn veveɖe",
   "trad": "se disputa vivement avec Laban",
   "ref": "Genèse 31:36",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vivement, fortement, avec insistance",
+    "var": "veve ɖe",
+    "exemples": [
+     {
+      "mina": "hɛ̰ ènyà ku Labàn veveɖe",
+      "trad": "se disputa vivement avec Laban",
+      "ref": "Genèse 31:36"
+     },
+     {
+      "mina": "wo ɖè kuku na ɛ̀ veve ɖe",
+      "trad": "ils le supplièrent instamment",
+      "ref": "Luc 7:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "vevesèse",
@@ -25217,6 +25316,15 @@
   "trad": "des gens portaient un mort pour aller l'enterrer",
   "ref": "Luc 7:12",
   "statut": "attesté"
+ },
+ {
+  "mot": "yì … gbe",
+  "cat": "expression",
+  "sens": "aller pour faire",
+  "exemple": "Ènukuwutɔ ɖe to yì ènuku wu gbe",
+  "trad": "un semeur sortit pour aller semer",
+  "ref": "Luc 8:5",
+  "statut": "confirmé"
  },
  {
   "mot": "yì to",
@@ -27037,6 +27145,15 @@
   "nom": "ègà"
  },
  {
+  "mot": "do ègà àfɔ̀ na",
+  "cat": "expression",
+  "sens": "mettre des fers aux pieds de",
+  "exemple": "gbà dona ègà àfɔ̀ na ɛ̀",
+  "trad": "et on lui mettait aussi des fers aux pieds",
+  "ref": "Marc 5:4",
+  "statut": "confirmé"
+ },
+ {
   "mot": "gɔ̰mèsèse",
   "cat": "nom",
   "sens": "sens, signification",
@@ -27517,6 +27634,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "dɔ̰ va",
+  "cat": "expression",
+  "sens": "s'avancer",
+  "exemple": "àmèdɔ̰dɔ̰ woèvèawo dɔ̰ va Yesù gbɔ",
+  "trad": "les douze apôtres s'avancèrent vers Jésus",
+  "ref": "Luc 9:12",
+  "statut": "confirmé"
+ },
+ {
   "mot": "àdɔ̀kù",
   "cat": "nom",
   "sens": "richesse, trésor",
@@ -27623,7 +27749,26 @@
   "statut": "confirmé",
   "verbe": "ɖè",
   "nom": "èmɔ̰",
-  "suite": "na"
+  "suite": "na",
+  "litt": "ouvrir/chemin",
+  "acceptions": [
+   {
+    "sens": "permettre à",
+    "var": "ɖè èmɔ na",
+    "exemples": [
+     {
+      "mina": "Ɖè èmɔ̰ na sumɔ̰vi wò",
+      "trad": "permets à ton serviteur",
+      "ref": "Genèse 44:18"
+     },
+     {
+      "mina": "Ɖè èmɔ na mi",
+      "trad": "permets-nous",
+      "ref": "Marc 5:12"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kebe na",
@@ -28660,6 +28805,15 @@
   "trad": "tenez bon",
   "ref": "Luc 21:19",
   "statut": "confirmé"
+ },
+ {
+  "mot": "veve do ènu",
+  "cat": "nom",
+  "sens": "persévérance",
+  "exemple": "E lenabè na wo, ku veve do ènu",
+  "trad": "ils la gardent avec persévérance",
+  "ref": "Luc 8:15",
+  "statut": "attesté"
  },
  {
   "mot": "do xòmè na",
@@ -30779,7 +30933,7 @@
   "exemple": "ɖo àpù kudo àsrɔ̀kewo be ègbèɖèɖe ŋuti",
   "trad": "à cause du bruit de la mer et des vagues",
   "ref": "Luc 21:25",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àti mumu",
@@ -31525,18 +31679,6 @@
   "statut": "attesté",
   "verbe": "ɖè",
   "nom": "èwui"
- },
- {
-  "mot": "ɖè èmɔ na",
-  "cat": "syntagme verbal",
-  "sens": "permettre à",
-  "exemple": "Ɖè èmɔ na mi",
-  "trad": "permets-nous",
-  "ref": "Marc 5:12",
-  "statut": "confirmé",
-  "verbe": "ɖè",
-  "nom": "èmɔ",
-  "litt": "ouvrir/chemin"
  },
  {
   "mot": "ɖè … ɖo àzɔ̀ge na",
