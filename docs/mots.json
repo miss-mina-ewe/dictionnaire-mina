@@ -572,22 +572,31 @@
   "statut": "confirmé"
  },
  {
-  "mot": "lè … àfɔ̀ nu",
-  "cat": "expression",
-  "sens": "aux pieds de",
-  "exemple": "nɔ̀ ànyi lè Tɔhonɔ̀a be àfɔ̀ nu",
-  "trad": "s'assit aux pieds du Seigneur",
-  "ref": "Luc 10:39",
-  "statut": "confirmé"
- },
- {
   "mot": "àfɔ̀nu",
   "cat": "nom",
   "sens": "aux pieds de, pied",
   "exemple": "e djè èklò ɖo yebe àfɔ̀nu",
   "trad": "il tomba à genoux à ses pieds",
   "ref": "Marc 5:22",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "aux pieds de, pied",
+    "var": "lè … àfɔ̀ nu",
+    "exemples": [
+     {
+      "mina": "e djè èklò ɖo yebe àfɔ̀nu",
+      "trad": "il tomba à genoux à ses pieds",
+      "ref": "Marc 5:22"
+     },
+     {
+      "mina": "nɔ̀ ànyi lè Tɔhonɔ̀a be àfɔ̀ nu",
+      "trad": "s'assit aux pieds du Seigneur",
+      "ref": "Luc 10:39"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àfɔ̀ga",
@@ -1814,6 +1823,15 @@
   "trad": "ceux qui étaient étrangers aussi",
   "ref": "Genèse 17:26-27",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àmèdjro xɔ̀xɔ",
+  "cat": "nom",
+  "sens": "accueil des hôtes, hospitalité",
+  "exemple": "Martà yaa tsidji ɖo àmèdjroawo xɔ̀xɔ ŋuti",
+  "trad": "Marthe, elle, s'inquiétait pour l'accueil des hôtes",
+  "ref": "Luc 10:40",
+  "statut": "attesté"
  },
  {
   "mot": "àmèdjro nyigba̰",
@@ -9659,6 +9677,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "èkà takpo tsi woèvè",
+  "cat": "numéral",
+  "sens": "soixante-douze (40 + 20 + 12)",
+  "exemple": "Àmè èkà takpo tsi woèvèawo trɔ gbɔ̀ va",
+  "trad": "les soixante-douze revinrent",
+  "ref": "Luc 10:17",
+  "statut": "attesté"
+ },
+ {
   "mot": "èkà tsi àtɔ̰",
   "cat": "numéral",
   "sens": "45",
@@ -9746,7 +9773,25 @@
   "exemple": "Ekèa ŋuti ye ŋusù la gble ètɔa …",
   "trad": "c'est pourquoi l'homme quittera son père …",
   "ref": "Genèse 2:24",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "c’est pourquoi, à cause de cela",
+    "var": "ekèa ŋutia",
+    "exemples": [
+     {
+      "mina": "Ekèa ŋuti ye ŋusù la gble ètɔa …",
+      "trad": "c'est pourquoi l'homme quittera son père …",
+      "ref": "Genèse 2:24"
+     },
+     {
+      "mina": "Ekèa ŋutia, dɔ̰ àmè ɖoɖa Jope",
+      "trad": "c'est pourquoi, envoie des gens à Jaffa",
+      "ref": "Actes 10:32"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èkɛ̰tɔ",
@@ -14255,6 +14300,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "hṵhṵ … ɖɛ",
+  "cat": "expression",
+  "sens": "secouer",
+  "exemple": "Mi hṵhṵ mìabe èdùa be èkɔ … ɖɛ na mì",
+  "trad": "nous secouons pour vous la poussière de votre ville …",
+  "ref": "Luc 10:11",
+  "statut": "confirmé"
+ },
+ {
   "mot": "hṵi",
   "cat": "adjectif",
   "sens": "élevé, très haut",
@@ -14451,6 +14505,15 @@
   "exemple": "Simeɔ̀n xɔ̀ ɖèvia ɖo àlɔ̀ mè",
   "trad": "Siméon prit l'enfant dans ses bras",
   "ref": "Luc 2:28",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "xɔ̀ … ɖo àxomè",
+  "cat": "expression",
+  "sens": "recevoir chez soi",
+  "exemple": "ne àmèwo ne xɔ̀ mù ɖo àxomè",
+  "trad": "pour que des gens me reçoivent chez eux",
+  "ref": "Luc 16:4",
   "statut": "confirmé"
  },
  {
@@ -15942,6 +16005,15 @@
   "exemple": "kɔ àmè bɔ̀bɔɛwo yì èdji",
   "trad": "il a élevé les humbles",
   "ref": "Luc 1:52",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "kɔ … yì",
+  "cat": "expression",
+  "sens": "élever vers, porter vers",
+  "exemple": "Mawu be àtikplɔtɔwo kɔ ɛ̀ yì Abràham gbɔ",
+  "trad": "les anges de Dieu l'emportèrent auprès d'Abraham",
+  "ref": "Luc 16:22",
   "statut": "confirmé"
  },
  {
@@ -21688,6 +21760,15 @@
   "suite": "na"
  },
  {
+  "mot": "sì àfi",
+  "cat": "expression",
+  "sens": "se couvrir de cendre (litt. s'enduire de cendre)",
+  "exemple": "wo kè tà kòtòku, la sì àfi",
+  "trad": "ils auraient mis le sac et se seraient couverts de cendre",
+  "ref": "Luc 10:13",
+  "statut": "attesté"
+ },
+ {
   "mot": "si djo",
   "cat": "expression",
   "sens": "fuir, s'enfuir",
@@ -22485,6 +22566,15 @@
   ]
  },
  {
+  "mot": "sù … àsi",
+  "cat": "expression",
+  "sens": "être obtenu par, parvenir à",
+  "exemple": "ne àgbè màvɔa bèa sù àsi nyè ò?",
+  "trad": "pour avoir la vie éternelle ?",
+  "ref": "Luc 10:25",
+  "statut": "attesté"
+ },
+ {
   "mot": "la sù",
   "cat": "expression",
   "sens": "environ, à peu près",
@@ -22617,6 +22707,15 @@
   "exemple": "Yakɔb tà ètɔa Izàk be ènusɛ̰sɛ̰a",
   "trad": "Jacob jura par la Terreur de son père Isaac",
   "ref": "Genèse 31:53",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "tà kòtòku",
+  "cat": "expression",
+  "sens": "prendre le deuil (litt. nouer le sac)",
+  "exemple": "tà kòtòku ɖo àlì",
+  "trad": "ceignit ses reins d'un sac",
+  "ref": "Genèse 37:34",
   "statut": "confirmé"
  },
  {
@@ -22766,6 +22865,15 @@
   "trad": "vous laissez de côté",
   "ref": "Marc 7:8",
   "statut": "confirmé"
+ },
+ {
+  "mot": "tàsi … ɖo … dji",
+  "cat": "expression",
+  "sens": "laisser à la charge de",
+  "exemple": "nɔ̀vi nyèa tàsi èdɔa ɖo nyè ɖèka dji nyè",
+  "trad": "ma sœur m'a laissé tout le travail à moi seule",
+  "ref": "Luc 10:40",
+  "statut": "attesté"
  },
  {
   "mot": "tàsi lè … ŋuti",
@@ -22956,6 +23064,15 @@
   "exemple": "Lɔt to",
   "trad": "Loth sortit",
   "ref": "Genèse 19:6",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "to djè",
+  "cat": "expression",
+  "sens": "sortir jusqu'à, sortir à",
+  "exemple": "mì to djè èdùa be àgbonu",
+  "trad": "sortez à l'entrée de la ville",
+  "ref": "Luc 10:10",
   "statut": "confirmé"
  },
  {
@@ -29602,7 +29719,7 @@
   "exemple": "Mì do àŋɛ̀ na wo be",
   "trad": "annoncez-leur",
   "ref": "Luc 10:9",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "do",
   "nom": "àŋɛ̀",
   "suite": "na",
@@ -30709,7 +30826,7 @@
   "exemple": "Vɔ̀ Sàmarìatɔ ɖe, kè le zɔ̰ èmɔa",
   "trad": "mais un Samaritain, qui était en voyage",
   "ref": "Luc 10:33",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "sò kòdjo",
@@ -31327,7 +31444,7 @@
   "exemple": "kè mi yɔ nyikɔ wòa",
   "trad": "quand nous invoquons ton nom",
   "ref": "Luc 10:17",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "yɔ",
   "nom": "nyikɔ",
   "litt": "appeler/nom"
@@ -31564,7 +31681,7 @@
   "exemple": "eye àleke wò sè e gɔ̰mè ɖo ò?",
   "trad": "et comment la comprends-tu ?",
   "ref": "Luc 10:26",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àlekè",
