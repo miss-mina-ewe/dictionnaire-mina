@@ -979,11 +979,34 @@
  {
   "mot": "àgboanu",
   "cat": "nom",
-  "sens": "porte de la ville, place devant la porte",
+  "sens": "porte de la ville, place devant la porte, place publique",
   "exemple": "Mi la nɔ̀ àgboanu lè èza̰ bliboa mè",
   "trad": "nous resterons dehors, sur la place",
   "ref": "Genèse 19:2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "porte de la ville, place devant la porte",
+    "exemples": [
+     {
+      "mina": "Mi la nɔ̀ àgboanu lè èza̰ bliboa mè",
+      "trad": "nous resterons dehors, sur la place",
+      "ref": "Genèse 19:2"
+     }
+    ]
+   },
+   {
+    "sens": "place publique",
+    "exemples": [
+     {
+      "mina": "Wò fiɔ ènu lè miabe èdùgbowo nu e!",
+      "trad": "tu as enseigné sur les places de notre ville !",
+      "ref": "Luc 13:26"
+     }
+    ],
+    "var": "àgbo nu, èdùgbo nu"
+   }
+  ]
  },
  {
   "mot": "àgbómɔ́nú",
@@ -3256,6 +3279,15 @@
   ]
  },
  {
+  "mot": "àza̰-nuɖùpe",
+  "cat": "nom",
+  "sens": "lieu du festin",
+  "exemple": "la va nɔ̀ ànyi lè àza̰-nuɖùpe …",
+  "trad": "viendront s'asseoir au repas de fête …",
+  "ref": "Luc 13:29",
+  "statut": "attesté"
+ },
+ {
   "mot": "àzǎ̰gbè",
   "cat": "nom",
   "sens": "jour de fête",
@@ -4213,6 +4245,15 @@
   "trad": "quelques malades sur qui il posa les mains",
   "ref": "Marc 6:5",
   "statut": "confirmé"
+ },
+ {
+  "mot": "dà àlɔ̀ ɖo … dji",
+  "cat": "expression",
+  "sens": "poser la main sur",
+  "exemple": "E dà àlɔ̀ ɖo nyɔ̰nùa dji",
+  "trad": "il posa la main sur la femme",
+  "ref": "Luc 13:13",
+  "statut": "attesté"
  },
  {
   "mot": "dà ɖo",
@@ -7596,6 +7637,18 @@
   "nom": "èdɔ̀"
  },
  {
+  "mot": "do èdɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "rendre malade",
+  "exemple": "Nyɔ̰nù ɖe kè gbɔ̰gbɔ̰ vuɛ̰ do èdɔ̀ …",
+  "trad": "une femme qu'un esprit mauvais avait rendue malade …",
+  "ref": "Luc 13:11",
+  "statut": "confirmé",
+  "verbe": "do",
+  "nom": "èdɔ̀",
+  "litt": "mettre/maladie"
+ },
+ {
   "mot": "djè ègbe",
   "cat": "expression",
   "sens": "partir en brousse",
@@ -8442,6 +8495,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "e !",
+  "cat": "particule",
+  "sens": "marque l'insistance, en fin de phrase",
+  "exemple": "Mi ɖù, eye mi nù kudo wò e!",
+  "trad": "nous avons mangé et bu avec toi !",
+  "ref": "Luc 13:26",
+  "statut": "attesté"
+ },
+ {
   "mot": "è",
   "cat": "pronom personnel",
   "sens": "le, la",
@@ -8539,6 +8601,17 @@
   "trad": "de passer par le trou de l'aiguille",
   "ref": "Marc 10:25",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ɖè èdo",
+  "cat": "syntagme verbal",
+  "sens": "creuser un trou",
+  "exemple": "Mù la ɖè èdo pòxla ɛ̀",
+  "trad": "je creuserai un trou autour de lui",
+  "ref": "Luc 13:8",
+  "statut": "confirmé",
+  "verbe": "ɖè",
+  "nom": "èdo"
  },
  {
   "mot": "èdɔ̀",
@@ -10207,6 +10280,18 @@
   "statut": "confirmé"
  },
  {
+  "mot": "dà èkpe",
+  "cat": "syntagme verbal",
+  "sens": "lancer des pierres",
+  "exemple": "dànà èkpe sɔ wùnà àmè kèwo …",
+  "trad": "et tuez à coups de pierres ceux que …",
+  "ref": "Luc 13:34",
+  "statut": "attesté",
+  "verbe": "dà",
+  "nom": "èkpé",
+  "litt": "lancer/pierre"
+ },
+ {
   "mot": "èkpe-nyigba̰",
   "cat": "nom",
   "sens": "sol rocheux",
@@ -10682,11 +10767,33 @@
  {
   "mot": "ènuɖùpe",
   "cat": "nom",
-  "sens": "lieu où l'on mange",
+  "sens": "lieu où l'on mange, mangeoire",
   "exemple": "ku tèpe ga̰ga̰wo lè ènuɖùpewo",
   "trad": "et les grandes places dans les lieux de festin",
   "ref": "Marc 12:39",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lieu où l'on mange",
+    "exemples": [
+     {
+      "mina": "ku tèpe ga̰ga̰wo lè ènuɖùpewo",
+      "trad": "et les grandes places dans les lieux de festin",
+      "ref": "Marc 12:39"
+     }
+    ]
+   },
+   {
+    "sens": "mangeoire",
+    "exemples": [
+     {
+      "mina": "ɖènà èkà yebe ènyì àlo èsɔ-àkɛtɛ lè ènuɖùpe",
+      "trad": "détache son bœuf ou son âne de la mangeoire",
+      "ref": "Luc 13:15"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "énúénú",
@@ -11744,7 +11851,25 @@
   "exemple": "kpɔ èvègo, àpùgo",
   "trad": "regarde vers le nord",
   "ref": "Genèse 13:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nord",
+    "var": "àvego",
+    "exemples": [
+     {
+      "mina": "kpɔ èvègo, àpùgo",
+      "trad": "regarde vers le nord",
+      "ref": "Genèse 13:14"
+     },
+     {
+      "mina": "Àmèwo, la so èwèzɛ̰pe ku èwèɖoxɔ̀pe, àvego kudo àpùgo",
+      "trad": "des gens viendront de l'est et de l'ouest, du nord et du sud",
+      "ref": "Luc 13:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èvègɔ̰́á",
@@ -13136,6 +13261,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gà ŋua mè",
+  "cat": "expression",
+  "sens": "à ce moment-là, en ce temps-là",
+  "exemple": "Gà ŋua mèa, àmè ɖewo va",
+  "trad": "à ce moment-là, quelques personnes vinrent",
+  "ref": "Luc 13:1",
+  "statut": "confirmé"
+ },
+ {
   "mot": "gàmèdjí",
   "cat": "adverbe",
   "sens": "à l'heure, en temps voulu",
@@ -13880,6 +14014,15 @@
   "trad": "et l'abandonnèrent",
   "ref": "Marc 14:50",
   "statut": "confirmé"
+ },
+ {
+  "mot": "hṵ gble … ɖɛ",
+  "cat": "expression",
+  "sens": "abandonner, laisser à l'abandon",
+  "exemple": "wo la hṵ gble mìabe àxuea ɖɛ",
+  "trad": "on abandonnera votre maison",
+  "ref": "Luc 13:35",
+  "statut": "attesté"
  },
  {
   "mot": "gble … kpɔ̀tɔ̀",
@@ -15427,6 +15570,15 @@
   "exemple": "kaka va na gà kè mè …",
   "trad": "jusqu'au moment où …",
   "ref": "Genèse 3:19",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "kaka va sɛ̰",
+  "cat": "expression",
+  "sens": "jusqu'à",
+  "exemple": "kaka va sɛ̰ gà kè mè mì la gblɔ̰ be …",
+  "trad": "jusqu'au moment où vous direz …",
+  "ref": "Luc 13:35",
   "statut": "confirmé"
  },
  {
@@ -18724,6 +18876,15 @@
   ]
  },
  {
+  "mot": "màsɛ̰ku",
+  "cat": "adjectif",
+  "sens": "sans fruit",
+  "exemple": "Lododo so vòti màsɛ̰kua ŋuti",
+  "trad": "la parabole du figuier sans fruits",
+  "ref": "Luc 13:6-9 (titre)",
+  "statut": "attesté"
+ },
+ {
   "mot": "mà nyɔ mà nyɔ",
   "cat": "expression",
   "sens": "mauvais (litt. pas bon pas bon)",
@@ -19640,6 +19801,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ne mu nyi nène òa",
+  "cat": "expression",
+  "sens": "sinon",
+  "exemple": "vɔ̀ ne mu nyi nène òa, wò teŋu …",
+  "trad": "mais sinon, tu peux …",
+  "ref": "Luc 13:9",
+  "statut": "confirmé"
+ },
+ {
   "mot": "négbé ɖékpòě",
   "cat": "conjonction",
   "sens": "à moins que",
@@ -19809,6 +19979,32 @@
   "trad": "toute chèvre qui aura des taches ou des poils …",
   "ref": "Genèse 30:32",
   "statut": "attesté"
+ },
+ {
+  "mot": "nɔ",
+  "cat": "particule",
+  "sens": "continuer à, ne cesser de (devant un verbe)",
+  "exemple": "Nukɛ ŋuti be la nɔ gṵ ànyigba̰a ɖo ò?",
+  "trad": "pourquoi continuerait-il à abîmer la terre ?",
+  "ref": "Luc 13:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "continuer à, ne cesser de (devant un verbe)",
+    "exemples": [
+     {
+      "mina": "Nukɛ ŋuti be la nɔ gṵ ànyigba̰a ɖo ò?",
+      "trad": "pourquoi continuerait-il à abîmer la terre ?",
+      "ref": "Luc 13:7"
+     },
+     {
+      "mina": "mì la tsi e godo, la nɔ pò èhɔ̰a …",
+      "trad": "vous resterez dehors, à frapper à la porte …",
+      "ref": "Luc 13:25"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nɔ̀nà",
@@ -20058,6 +20254,18 @@
   "trad": "et il but le vin",
   "ref": "Genèse 9:21",
   "statut": "confirmé"
+ },
+ {
+  "mot": "nù èsì",
+  "cat": "syntagme verbal",
+  "sens": "boire de l'eau",
+  "exemple": "kplɔ̀nà ɛ̀ yìnà ne bèa nù èsì …",
+  "trad": "le mène boire …",
+  "ref": "Luc 13:15",
+  "statut": "confirmé",
+  "verbe": "nù",
+  "nom": "èsì",
+  "litt": "boire/eau"
  },
  {
   "mot": "núbíɔ́tɔ́",
@@ -20378,6 +20586,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "nyàwo be nyi",
+  "cat": "expression",
+  "sens": "c'est vrai",
+  "exemple": "nyàwo be nyi be àmè vi ɖe kpò …",
+  "trad": "est-il vrai que peu de gens seulement …",
+  "ref": "Luc 13:23",
+  "statut": "confirmé"
  },
  {
   "mot": "nyàwototɔ",
@@ -21340,6 +21557,15 @@
   "trad": "dans les villages, dans les villes ou dans les campagnes",
   "ref": "Marc 6:56",
   "statut": "attesté"
+ },
+ {
+  "mot": "oò",
+  "cat": "interjection",
+  "sens": "ô, oh",
+  "exemple": "Yèruzàlɛmtɔwo, Oò, Yèruzàlɛmtɔwo!",
+  "trad": "gens de Jérusalem, ô gens de Jérusalem !",
+  "ref": "Luc 13:34",
+  "statut": "confirmé"
  },
  {
   "mot": "pàpá",
@@ -24537,6 +24763,17 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ɖè èkà",
+  "cat": "syntagme verbal",
+  "sens": "détacher (litt. ôter la corde)",
+  "exemple": "ɖènà èkà yebe ènyì àlo èsɔ-àkɛtɛ lè ènuɖùpe",
+  "trad": "détache son bœuf ou son âne de la mangeoire",
+  "ref": "Luc 13:15",
+  "statut": "attesté",
+  "verbe": "ɖè",
+  "nom": "èkà"
+ },
+ {
   "mot": "tù èkɔ̰",
   "cat": "expression",
   "sens": "frapper du poing",
@@ -25201,6 +25438,32 @@
   "statut": "confirmé"
  },
  {
+  "mot": "vi ɖe kpò",
+  "cat": "expression",
+  "sens": "seulement un peu, peu de",
+  "exemple": "àmè vi ɖe kpò ye la ga̰a?",
+  "trad": "peu de gens seulement seront sauvés ?",
+  "ref": "Luc 13:23",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "seulement un peu, peu de",
+    "exemples": [
+     {
+      "mina": "àmè vi ɖe kpò ye la ga̰a?",
+      "trad": "peu de gens seulement seront sauvés ?",
+      "ref": "Luc 13:23"
+     },
+     {
+      "mina": "wo la pò è vi ɖe kpò",
+      "trad": "on le battra seulement un peu",
+      "ref": "Luc 12:48"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "vlàvò",
   "cat": "adverbe",
   "sens": "rarement",
@@ -25768,7 +26031,7 @@
   "exemple": "e bɔ̀ yebe sumɔ̰vi èkà adrɛ̰ takpo tsi woènyi",
   "trad": "il rassembla ses trois cent dix-huit serviteurs",
   "ref": "Genèse 14:14",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "wòètrɔ́",
@@ -31578,7 +31841,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "tsi godo",
+  "mot": "tsi … godo",
   "cat": "expression",
   "sens": "rester dehors",
   "exemple": "mì la tsi e godo …",
@@ -31620,7 +31883,7 @@
   "exemple": "Ɖo ne àxuetɔa va sitè, eye be tu èhɔ̰a",
   "trad": "car lorsque le maître de maison se lèvera et fermera la porte",
   "ref": "Luc 13:25",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "tu",
   "nom": "èhɔ̰",
   "litt": "fermer/porte"
@@ -32431,15 +32694,6 @@
   "exemple": "ne wo le wɔ̀ ekèa kudo àti mumua …",
   "trad": "si l'on fait cela au bois vert …",
   "ref": "Luc 23:31",
-  "statut": "attesté"
- },
- {
-  "mot": "àvego",
-  "cat": "nom",
-  "sens": "nord",
-  "exemple": "Àmèwo, la so èwèzɛ̰pe ku èwèɖoxɔ̀pe, àvego kudo àpùgo",
-  "trad": "des gens viendront de l'est et de l'ouest, du nord et du sud",
-  "ref": "Luc 13:29",
   "statut": "attesté"
  },
  {
