@@ -66,6 +66,7 @@ Cloner `Projetmina` à côté de ce dépôt (ou définir la variable `PROJETMINA
 | `python3 outils/verif/statuts.py` | fiches `attesté` vues dans deux passages ou plus : à relire avant de passer en `confirmé` |
 | `python3 outils/verif/doublons.py` | mots qui ne diffèrent que par les tons ou les espaces |
 | `python3 outils/verif/initiales.py` | mots qui ne diffèrent que par la voyelle du début |
+| `python3 outils/verif/sous.py` | expressions rangées sous leur mot principal : liens cassés, expressions seules (sans `Projetmina`) |
 
 `edition.py` contient les fonctions pour corriger `mots.json` par script (exemple en tête du fichier).
 

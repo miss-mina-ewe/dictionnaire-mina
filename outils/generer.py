@@ -26,8 +26,20 @@ def phrase(t):  # majuscule au début, point à la fin
     return t[:1].upper() + t[1:] + ("" if re.search(r"[.!?…]\)?$", t) else ".")
 # un syntagme verbal est rangé sous son nom, juste après lui
 mots.sort(key=lambda m: cle(m.get("nom") or m["mot"]) + [-1] + cle(m.get("verbe") or "") + [-1] + cle(m.get("suite") or ""))
+# expression rangée sous son mot principal (champ sous) : même calcul dans la page, fonction ranger
+def tete(m, mots):
+    h = m["sous"]
+    return next((x for x in mots if x is not m and x["mot"] == h["mot"] and (not h.get("cat") or x["cat"] == h["cat"]) and (not h.get("sens") or x["sens"].startswith(h["sens"]))), None)
+def ranger(mots):
+    par = {}
+    for m in mots: par.setdefault(m["mot"], []).append(m)
+    for m in mots:
+        t = tete(m, par.get(m["sous"]["mot"], [])) if m.get("sous") else None
+        if t: t.setdefault("_sous", []).append(m); m["_tete"] = t
+ranger(mots)
 groupes = {}
-for m in mots: groupes.setdefault((lettres(m.get("nom") or m["mot"]) or [""])[0], []).append(m)
+for m in mots:
+    if not m.get("_tete"): groupes.setdefault((lettres(m.get("nom") or m["mot"]) or [""])[0], []).append(m)
 ordre = [l for l in ALPHA if l in groupes]
 maj = lambda l: l[:1].upper() + l[1:]
 # expressions reliées à chaque mot (même calcul dans la page, fonction relier)
@@ -47,7 +59,8 @@ def relier(mots):
     for k, (m, n) in der.items():
         l = par.get(k, [])
         if k in pris or not l or len(l) > 120 or SANS.match(m.get("cat", "")): continue
-        m["_liees"] = [{"titre": "tous sens confondus" if n > 1 else "", "mots": [{"mot": x["mot"], "sens": x["sens"].split(",")[0].split(";")[0].strip()} for x in l]}]
+        m["_liees"] = [{"titre": "tous sens confondus" if n > 1 else "", "mots": [{"mot": x["mot"], "sens": x["sens"].split(",")[0].split(";")[0].strip()} for x in l if x.get("_tete") is not m]}]
+        if not m["_liees"][0]["mots"]: del m["_liees"]
 relier(mots)
 def entree(m):
     c, l = abrev(m["cat"]) if m.get("cat") else ("", "")
@@ -79,10 +92,11 @@ def entree(m):
     locs = m.get("locutions") or m.get("_liees")
     if locs:
         n = sum(len(g["mots"]) for g in locs)
-        s += f'<details class="locs"><summary>Expressions ({n})</summary>'
+        s += f'<details class="locs"><summary>{"Par thème" if m.get("locutions") else "Voir aussi"} ({n})</summary>'
         for g in locs:
             s += '<p>' + (f'<b>{e(g["titre"])} :</b> ' if g["titre"] else "") + " · ".join(f'<button type="button" class="loc" data-mot="{e(x["mot"])}">{e(x["mot"])}</button> {e(x["sens"])}' for x in g["mots"]) + '</p>'
         s += '</details>'
+    if m.get("_sous"): s += f'<details class="locs"><summary>Expressions ({len(m["_sous"])})</summary>' + "".join(entree(x) for x in m["_sous"]) + '</details>'
     return s + '</div>'
 liste = "".join(f'<h2 id="l-{l}">{maj(l)}</h2>' + "".join(entree(m) for m in groupes[l]) for l in ordre)
 boutons = "".join(f'<a href="#l-{l}">{maj(l)}</a>' for l in ordre)
