@@ -81,7 +81,7 @@ Fichier écrit par `python3 outils/verif/frequence.py` : ne pas le modifier à l
 | ✅ | sù | arriver, atteindre, suffire | 48 |
 | ✅ | gba̰nà | venir, être en chemin, à venir, prochain | 48 |
 | ✅ | fa̰ | embrasser, pleurer | 46 |
-| ✅ | nyà | chasser, poursuivre | 45 |
+| ✅ | nyà | chasser, poursuivre ; laver (un vêtement) | 45 |
 | ✅ | lɔ̰ | tresser | 45 |
 | ✅ | hṵ | ouvrir, s'ouvrir, lever (en parlant de la pâte) | 43 |
 | ✅ | kù | puiser, creuser, conduire (une barque) | 43 |
@@ -176,7 +176,7 @@ Fichier écrit par `python3 outils/verif/frequence.py` : ne pas le modifier à l
 | ✅ | nɔ | femelle ; continuer à, ne cesser de (devant un verbe) | 47 |
 | ✅ | àfɔ̀ | pied | 46 |
 | ✅ | èdɔ̌ | travail, œuvre | 46 |
-| ✅ | ta | sommet, dessus | 45 |
+| ✅ | ta | sommet, dessus ; ramper | 45 |
 | ✅ | ènɔ | mère, femelle | 44 |
 | ✅ | ɖùɖǔ | le fait de manger, nourriture, repas, « manger » = régner | 44 |
 | ✅ | mawuxɔ | maison de Dieu, temple | 44 |
@@ -296,7 +296,7 @@ Fichier écrit par `python3 outils/verif/frequence.py` : ne pas le modifier à l
 | ✅ | fikèa | ici | 53 |
 | ✅ | yèwo | eux, elles (ceux qui parlent ou pensent) | 53 |
 | ✅ | miabe | notre | 49 |
-| ✅ | ŋùkumè | visage, face, devant, surface | 49 |
+| ✅ | ŋùkumè | visage, face, devant, surface, sorte, espèce | 49 |
 | ✅ | woawo | eux, forme appuyée | 47 |
 | ✅ | tǎkpó | 20, + 20 | 47 |
 | ✅ | yèa | qu'il, qu'elle (celui ou celle qui parle ou qui veut) | 47 |

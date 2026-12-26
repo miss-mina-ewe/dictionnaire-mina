@@ -7,11 +7,12 @@
 - **Les 300 mots les plus fréquents** ont leur article (360 fiches, 528 sens). *do* et *kpɔ* ont été rédigés à la main ; pour les autres, les sens ont été séparés à la main, et les preuves et une partie des exemples ont été choisis par script dans `Projetmina`, puis relus.
 - **Tous les autres mots** gardent leur fiche ; leurs expressions sont reliées automatiquement (fonction `relier`).
 - **La suite : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants).
-- 3258 fiches.
+- 3448 fiches.
+- **Relevé complet du 26 décembre 2026** : toutes les gloses sûres de tous les alignements (Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés) comparées au dictionnaire par `restes.py` et `statuts.py`. Ces chapitres n'ont pas été relus ligne par ligne comme Marc et Luc 1-19 : les mots et tournures utiles ont été choisis à la main dans le relevé, chaque exemple ajouté est contrôlé contre son verset.
 - Ancienne vérification par chapitre : arrêtée à Luc 18.
 
 ## Méthode mélangée : le chapitre pour trouver, le mot pour rédiger (26 décembre 2026)
-Elle complète la méthode par mot, elle ne la remplace pas. La lecture par chapitre reprend à **Luc 20** (Luc 19 fait), pour ne pas manquer de mots.
+Elle complète la méthode par mot, elle ne la remplace pas. Elle sert pour chaque **nouveau chapitre aligné** (prochain : Actes 11). Les chapitres déjà alignés sont tous passés au relevé.
 1. **Lire un chapitre** ligne par ligne et comparer chaque fiche (`fiches.py`, `compare.py`, `cherche.py`).
 2. **Classer ce qu'on trouve** : mot nouveau et simple = petite fiche ; sens vu une 2ᵉ fois = verset ajouté aux `preuves` et `confirmé` ; mot important à plusieurs sens = son article est perfectionné, à partir de tous les chapitres (2 ou 3 par chapitre, pas plus).
 3. **Montrer les changements du chapitre à l'autrice en une fois**, sans rien modifier, et attendre son « oui » avant de les envoyer.
@@ -63,6 +64,8 @@ Cloner `Projetmina` à côté de ce dépôt (ou définir la variable `PROJETMINA
 | `python3 outils/verif/preuves.py luc-19 'mot' 'nom=>regex'` | autres passages, pour passer en `confirmé` |
 | `python3 outils/verif/exemples.py` | chaque exemple contre son verset |
 | `python3 outils/verif/traductions.py` | chaque traduction contre le français du verset |
+| `python3 outils/verif/restes.py absents actes` | gloses sûres absentes du dictionnaire (`absents`) ou dont le sens n'y est pas (`sens`), par début de nom de chapitre |
+| `python3 outils/verif/statuts.py` | fiches `attesté` vues dans deux passages ou plus : à relire avant de passer en `confirmé` |
 | `python3 outils/verif/doublons.py` | mots qui ne diffèrent que par les tons ou les espaces |
 | `python3 outils/verif/initiales.py` | mots qui ne diffèrent que par la voyelle du début |
 
