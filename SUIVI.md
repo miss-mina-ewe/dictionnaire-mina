@@ -121,6 +121,8 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - 26 déc. 2026 : lot 4, 40 phrases (1 à 6 : refaites ; 7 à 40 : mots fréquents) : 33 oui et 1 corrigée par elle (versées), 1 non (« Àtsùkpá̰á nyí rɔ̀bà. »), 5 passées (« Míáyì ! », « Kofí vá èsɔ̀à. », « Èdɔ̌ sùgbɔ̌ l'àsínyè. », « Kofí kɔ́ àɖǎkèà. », « Àmà kísì ɖèvíá. »).
   - Sa correction : « Mùgbà̰ àtsùkpá̰á. » (et non *gbḛ̀*). À trancher avec elle : *gbà̰* ou *gbá̰* (« Ɖèvíá gbá̰ àgba̰á. » validée au lot 1), et si la fiche *gbḛ̀* « casser » reste.
   - *èsɔ̀à* au sens de « hier » : passé 3 fois sur 3 ; demander comment elle dit « hier ».
-- 26 déc. 2026 : lot 5, 40 phrases, en attente de ses réponses.
+- 26 déc. 2026 : lot 5, 40 phrases : 31 oui (versées), 9 passées (« Àmè èvè lè àhómè. », « Àmè sùgbɔ̌ lè àsìmè. », « Èzòá kú. », « Kofí vá gbà. », « Ɖì só àtíá djí. », « Mùkpé kú Kofí lè àsìmè. », « Àmà lè lɔ̰́ ɖà. », « Àzǎ̰á nyó. », « Kofí bé pàpá nyí ŋkúgbà̰. »).
+  - Fiche ajoutée : *ŋ́kɔ́* « nom », employée dans deux phrases validées mais absente du dictionnaire (il n'y avait que *nyikɔ*).
+- 26 déc. 2026 : lot 6, 37 phrases (1 à 8 : refaites), en attente de ses réponses.
 - Pour préparer un lot : `python3 outils/verif/lot.py NUMÉRO phrases.txt`.
 - Pour verser des réponses : les coller dans un fichier, puis `python3 outils/verif/verser.py fichier.txt` et `python3 outils/generer.py`.

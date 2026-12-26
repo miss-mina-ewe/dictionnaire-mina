@@ -662,9 +662,9 @@
   "mot": "àfɔ̀",
   "cat": "nom",
   "sens": "pied",
-  "exemple": "yebe àfɔ̀kpawo",
-  "trad": "ses sandales",
-  "ref": "Marc 1:7",
+  "exemple": "Àfɔ̀ lè ɖùm.",
+  "trad": "J'ai mal au pied.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -677,6 +677,11 @@
      "Luc 1:79"
     ],
     "exemples": [
+     {
+      "mina": "Àfɔ̀ lè ɖùm.",
+      "trad": "J'ai mal au pied.",
+      "ref": ""
+     },
      {
       "mina": "yebe àfɔ̀kpawo",
       "trad": "ses sandales",
@@ -836,10 +841,23 @@
   "mot": "àgò",
   "cat": "interjection",
   "sens": "pardon, attention",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 6",
-  "statut": "grammaire"
+  "exemple": "Àgò, nyè múkpɔ́ wò ò.",
+  "trad": "Pardon, je ne t'avais pas vu.",
+  "ref": "",
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "pardon, attention",
+    "statut": "grammaire",
+    "exemples": [
+     {
+      "mina": "Àgò, nyè múkpɔ́ wò ò.",
+      "trad": "Pardon, je ne t'avais pas vu.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àgɔ̀",
@@ -2032,18 +2050,36 @@
   "mot": "àlɔ̰ bla",
   "cat": "expression",
   "sens": "avoir sommeil (litt. le sommeil lie)",
-  "exemple": "Petrò ku ye tɔ̀wo yaa, àlɔ̰ bla wo",
-  "trad": "Pierre et les siens étaient pris de sommeil",
-  "ref": "Luc 9:32",
-  "statut": "attesté"
+  "exemple": "Àlɔ̰̀ lè blám.",
+  "trad": "J'ai sommeil.",
+  "ref": "",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avoir sommeil (litt. le sommeil lie)",
+    "statut": "attesté",
+    "exemples": [
+     {
+      "mina": "Àlɔ̰̀ lè blám.",
+      "trad": "J'ai sommeil.",
+      "ref": ""
+     },
+     {
+      "mina": "Petrò ku ye tɔ̀wo yaa, àlɔ̰ bla wo",
+      "trad": "Pierre et les siens étaient pris de sommeil",
+      "ref": "Luc 9:32"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àlɔ̀",
   "cat": "nom",
   "sens": "main, bras",
-  "exemple": "Petrò le yebe àlɔ̀",
-  "trad": "Pierre lui prit la main",
-  "ref": "Actes 9:41",
+  "exemple": "Àlɔ̀wò múkɔ̀ ò.",
+  "trad": "Ta main n'est pas propre.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -2056,6 +2092,11 @@
      "Genèse 45:22"
     ],
     "exemples": [
+     {
+      "mina": "Àlɔ̀wò múkɔ̀ ò.",
+      "trad": "Ta main n'est pas propre.",
+      "ref": ""
+     },
      {
       "mina": "Petrò le yebe àlɔ̀",
       "trad": "Pierre lui prit la main",
@@ -7566,9 +7607,9 @@
   "mot": "ɖè",
   "cat": "verbe",
   "sens": "enlever, retirer, extraire, épouser, choisir, désigner, atteindre, survenir, ouvrir",
-  "exemple": "e ɖè yebe àwù ga̰a",
-  "trad": "il enleva son grand vêtement",
-  "ref": "Marc 10:50",
+  "exemple": "Ɖè àfɔ̀kpáwò.",
+  "trad": "Enlève tes chaussures.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -7581,6 +7622,11 @@
      "Marc 3:14"
     ],
     "exemples": [
+     {
+      "mina": "Ɖè àfɔ̀kpáwò.",
+      "trad": "Enlève tes chaussures.",
+      "ref": ""
+     },
      {
       "mina": "e ɖè yebe àwù ga̰a",
       "trad": "il enleva son grand vêtement",
@@ -9827,9 +9873,9 @@
   "mot": "ɖɔ",
   "cat": "verbe",
   "sens": "remplir, être plein",
-  "exemple": "ɖɔpò",
-  "trad": "fut rassasié",
-  "ref": "Marc 6:42",
+  "exemple": "Àtsùkpá̰á ɖɔ́.",
+  "trad": "Le verre est plein.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -9842,6 +9888,11 @@
      "Genèse 24:16"
     ],
     "exemples": [
+     {
+      "mina": "Àtsùkpá̰á ɖɔ́.",
+      "trad": "Le verre est plein.",
+      "ref": ""
+     },
      {
       "mina": "ɖɔpò",
       "trad": "fut rassasié",
@@ -10961,9 +11012,9 @@
   "mot": "dji",
   "cat": "postposition",
   "sens": "sur, dessus, haut",
-  "exemple": "lè ànyigba̰ dji",
-  "trad": "sur la terre",
-  "ref": "Marc 9:3",
+  "exemple": "Àséá lè kplɔ̰̌á djí.",
+  "trad": "Le chat est sur la table.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -10976,6 +11027,11 @@
      "Marc 9:4"
     ],
     "exemples": [
+     {
+      "mina": "Àséá lè kplɔ̰̌á djí.",
+      "trad": "Le chat est sur la table.",
+      "ref": ""
+     },
      {
       "mina": "lè ànyigba̰ dji",
       "trad": "sur la terre",
@@ -11966,9 +12022,9 @@
   "mot": "èdɔ̌",
   "cat": "nom",
   "sens": "travail, œuvre",
-  "exemple": "èdɔ djiŋɔ kèawo",
-  "trad": "ces œuvres merveilleuses",
-  "ref": "Marc 6:2",
+  "exemple": "Mùkpɔ́ dɔ̌.",
+  "trad": "J'ai trouvé du travail.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -11981,6 +12037,11 @@
      "Genèse 40:13"
     ],
     "exemples": [
+     {
+      "mina": "Mùkpɔ́ dɔ̌.",
+      "trad": "J'ai trouvé du travail.",
+      "ref": ""
+     },
      {
       "mina": "èdɔ djiŋɔ kèawo",
       "trad": "ces œuvres merveilleuses",
@@ -12797,8 +12858,8 @@
   "mot": "ègà",
   "cat": "nom",
   "sens": "argent, fer, métal",
-  "exemple": "Ègá múl'àsínyè ò.",
-  "trad": "Je n'ai pas d'argent.",
+  "exemple": "Ègá nɛ̌nɛ̀ yé ò ?",
+  "trad": "C'est combien ?",
   "ref": "",
   "statut": "confirmé",
   "acceptions": [
@@ -12812,6 +12873,11 @@
      "Marc 11:15"
     ],
     "exemples": [
+     {
+      "mina": "Ègá nɛ̌nɛ̀ yé ò ?",
+      "trad": "C'est combien ?",
+      "ref": ""
+     },
      {
       "mina": "Ègá múl'àsínyè ò.",
       "trad": "Je n'ai pas d'argent.",
@@ -14339,9 +14405,9 @@
   "mot": "èkpé",
   "cat": "nom",
   "sens": "pierre, brique",
-  "exemple": "djè èkpe nyigba̰ dji",
-  "trad": "tombèrent sur un sol rocheux",
-  "ref": "Marc 4:5",
+  "exemple": "Èkpéá kpḛ̀.",
+  "trad": "La pierre est lourde.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -14354,6 +14420,11 @@
      "Marc 12:10"
     ],
     "exemples": [
+     {
+      "mina": "Èkpéá kpḛ̀.",
+      "trad": "La pierre est lourde.",
+      "ref": ""
+     },
      {
       "mina": "djè èkpe nyigba̰ dji",
       "trad": "tombèrent sur un sol rocheux",
@@ -15527,9 +15598,9 @@
   "mot": "èpè",
   "cat": "nom",
   "sens": "année",
-  "exemple": "ŋùkèkè ku èpèwo",
-  "trad": "les jours et les années",
-  "ref": "Genèse 1:14",
+  "exemple": "Mùnɔ̀ Lomé èpè àtɔ̰́.",
+  "trad": "J'ai vécu cinq ans à Lomé.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -15542,6 +15613,11 @@
      "Luc 4:19"
     ],
     "exemples": [
+     {
+      "mina": "Mùnɔ̀ Lomé èpè àtɔ̰́.",
+      "trad": "J'ai vécu cinq ans à Lomé.",
+      "ref": ""
+     },
      {
       "mina": "ŋùkèkè ku èpèwo",
       "trad": "les jours et les années",
@@ -16212,9 +16288,9 @@
   "mot": "ètɔ̰",
   "cat": "numéral",
   "sens": "trois",
-  "exemple": "Ekèa nyi ŋùkèkè ètɔ̰gɔ̰a",
-  "trad": "ce fut le troisième jour",
-  "ref": "Genèse 1:13",
+  "exemple": "Èvǐ ètɔ̰̀ lè dàdà nyè sí.",
+  "trad": "Ma mère a trois enfants.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -16226,6 +16302,11 @@
      "Genèse 1:13"
     ],
     "exemples": [
+     {
+      "mina": "Èvǐ ètɔ̰̀ lè dàdà nyè sí.",
+      "trad": "Ma mère a trois enfants.",
+      "ref": ""
+     },
      {
       "mina": "Ekèa nyi ŋùkèkè ètɔ̰gɔ̰a",
       "trad": "ce fut le troisième jour",
@@ -17150,9 +17231,9 @@
   "mot": "èzǎ̰",
   "cat": "nom",
   "sens": "nuit",
-  "exemple": "Ne èza̰ do a",
-  "trad": "quand la nuit tombe",
-  "ref": "Marc 4:27",
+  "exemple": "Zǎ̰ dó.",
+  "trad": "La nuit est tombée.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -17165,6 +17246,11 @@
      "Genèse 1:5"
     ],
     "exemples": [
+     {
+      "mina": "Zǎ̰ dó.",
+      "trad": "La nuit est tombée.",
+      "ref": ""
+     },
      {
       "mina": "Ne èza̰ do a",
       "trad": "quand la nuit tombe",
@@ -18764,10 +18850,23 @@
   "mot": "gàpòpǒ fá̰",
   "cat": "expression",
   "sens": "une demi-heure",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 52",
-  "statut": "grammaire"
+  "exemple": "Mùnɔ̀tè gàpòpǒ fá̰.",
+  "trad": "J'ai attendu une demi-heure.",
+  "ref": "",
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "une demi-heure",
+    "statut": "grammaire",
+    "exemples": [
+     {
+      "mina": "Mùnɔ̀tè gàpòpǒ fá̰.",
+      "trad": "J'ai attendu une demi-heure.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gàsìágàmè",
@@ -19476,9 +19575,9 @@
   "mot": "gbe",
   "cat": "verbe",
   "sens": "refuser, rejeter, nier, renier",
-  "exemple": "Vɔ̀a, Yesù gbe",
-  "trad": "mais Jésus refusa",
-  "ref": "Marc 5:19",
+  "exemple": "Kofí gbé vǎvá.",
+  "trad": "Kofi a refusé de venir.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -19492,6 +19591,11 @@
      "Marc 5:19"
     ],
     "exemples": [
+     {
+      "mina": "Kofí gbé vǎvá.",
+      "trad": "Kofi a refusé de venir.",
+      "ref": ""
+     },
      {
       "mina": "Vɔ̀a, Yesù gbe",
       "trad": "mais Jésus refusa",
@@ -20122,9 +20226,9 @@
   "mot": "gbɔ",
   "cat": "postposition",
   "sens": "auprès, vers, auprès de, chez",
-  "exemple": "àlo àgbètɔwo gbɔ ye ?",
-  "trad": "ou des hommes ?",
-  "ref": "Marc 11:30",
+  "exemple": "Vǎ gbɔ́nyè.",
+  "trad": "Viens chez moi.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -20136,6 +20240,11 @@
      "Genèse 16:8"
     ],
     "exemples": [
+     {
+      "mina": "Vǎ gbɔ́nyè.",
+      "trad": "Viens chez moi.",
+      "ref": ""
+     },
      {
       "mina": "àlo àgbètɔwo gbɔ ye ?",
       "trad": "ou des hommes ?",
@@ -23175,9 +23284,9 @@
   "mot": "kɔ",
   "cat": "verbe",
   "sens": "porter, soulever",
-  "exemple": "kɔkɔ",
-  "trad": "portèrent",
-  "ref": "Marc 2:3",
+  "exemple": "Kofí kɔ́ ɖèvíá.",
+  "trad": "Kofi porte l'enfant.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -23190,6 +23299,11 @@
      "Genèse 47:30"
     ],
     "exemples": [
+     {
+      "mina": "Kofí kɔ́ ɖèvíá.",
+      "trad": "Kofi porte l'enfant.",
+      "ref": ""
+     },
      {
       "mina": "kɔkɔ",
       "trad": "portèrent",
@@ -24460,10 +24574,28 @@
   "mot": "kpla ènu",
   "cat": "expression",
   "sens": "apprendre",
-  "exemple": "Mì kpla ènu so vòti ŋuti",
-  "trad": "apprenez quelque chose du figuier",
-  "ref": "Marc 13:28",
-  "statut": "confirmé"
+  "exemple": "Ɖèvíá lè kplá nú.",
+  "trad": "L'enfant apprend.",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "apprendre",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Ɖèvíá lè kplá nú.",
+      "trad": "L'enfant apprend.",
+      "ref": ""
+     },
+     {
+      "mina": "Mì kpla ènu so vòti ŋuti",
+      "trad": "apprenez quelque chose du figuier",
+      "ref": "Marc 13:28"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kplògòdò",
@@ -25545,9 +25677,9 @@
   "mot": "lè",
   "cat": "verbe",
   "sens": "laver, se laver",
-  "exemple": "le lè èsì",
-  "trad": "en train de se baigner",
-  "ref": "Cantique des cantiques 5:12",
+  "exemple": "Kofí lè lè sì.",
+  "trad": "Kofi se lave.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -25557,6 +25689,11 @@
      "Cantique des cantiques 5:12"
     ],
     "exemples": [
+     {
+      "mina": "Kofí lè lè sì.",
+      "trad": "Kofi se lave.",
+      "ref": ""
+     },
      {
       "mina": "le lè èsì",
       "trad": "en train de se baigner",
@@ -29784,9 +29921,9 @@
   "mot": "nyi",
   "cat": "verbe",
   "sens": "être",
-  "exemple": "Ekèa nyi",
-  "trad": "cela fut",
-  "ref": "Genèse 1:5",
+  "exemple": "Àmà nyí nɔ̀vínyè.",
+  "trad": "Ama est ma sœur.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -29799,6 +29936,11 @@
      "Marc 10:35"
     ],
     "exemples": [
+     {
+      "mina": "Àmà nyí nɔ̀vínyè.",
+      "trad": "Ama est ma sœur.",
+      "ref": ""
+     },
      {
       "mina": "Ekèa nyi",
       "trad": "cela fut",
@@ -30146,6 +30288,15 @@
   "trad": "Le chien est devant la maison.",
   "ref": "",
   "statut": "grammaire"
+ },
+ {
+  "mot": "ŋ́kɔ́",
+  "cat": "nom",
+  "sens": "nom (voir aussi nyikɔ)",
+  "exemple": "Mùŋlɔ̰̀ ŋ́kɔ́wò.",
+  "trad": "J'ai écrit ton nom.",
+  "ref": "",
+  "statut": "usage"
  },
  {
   "mot": "ŋkúmè",
@@ -31655,9 +31806,9 @@
   "mot": "pu",
   "cat": "verbe",
   "sens": "sécher, grouiller",
-  "exemple": "pu keŋu-keŋu ɖa !",
-  "trad": "s'est complètement desséché",
-  "ref": "Marc 11:21",
+  "exemple": "Àwùwó pú.",
+  "trad": "Les vêtements sont secs.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -31670,6 +31821,11 @@
      "Genèse 8:13"
     ],
     "exemples": [
+     {
+      "mina": "Àwùwó pú.",
+      "trad": "Les vêtements sont secs.",
+      "ref": ""
+     },
      {
       "mina": "pu keŋu-keŋu ɖa !",
       "trad": "s'est complètement desséché",
@@ -32437,9 +32593,9 @@
   "mot": "sitè",
   "cat": "verbe",
   "sens": "se lever, se dresser",
-  "exemple": "sɔ ɛ̀ sitè",
-  "trad": "la fit lever",
-  "ref": "Marc 1:31",
+  "exemple": "Sítè !",
+  "trad": "Lève-toi !",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -32452,6 +32608,11 @@
      "Luc 23:1"
     ],
     "exemples": [
+     {
+      "mina": "Sítè !",
+      "trad": "Lève-toi !",
+      "ref": ""
+     },
      {
       "mina": "sɔ ɛ̀ sitè",
       "trad": "la fit lever",
@@ -32655,9 +32816,9 @@
   "mot": "sò",
   "cat": "verbe",
   "sens": "couper, rompre, traverser, bâtir, fonder, aménager, suspendre, saisir (en parlant de la peur)",
-  "exemple": "mù na wo sò èta na a",
-  "trad": "à qui j'ai fait couper la tête",
-  "ref": "Marc 6:16",
+  "exemple": "Sò kpɔ̰́nɔ́á.",
+  "trad": "Coupe le pain.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -32670,6 +32831,11 @@
      "Marc 11:8"
     ],
     "exemples": [
+     {
+      "mina": "Sò kpɔ̰́nɔ́á.",
+      "trad": "Coupe le pain.",
+      "ref": ""
+     },
      {
       "mina": "mù na wo sò èta na a",
       "trad": "à qui j'ai fait couper la tête",
@@ -34372,10 +34538,28 @@
   "mot": "tìkɔ̀",
   "cat": "verbe",
   "sens": "être fatigué, las",
-  "exemple": "Ènu tìkɔ̀ na ɛ̀",
-  "trad": "il était épuisé",
-  "ref": "Genèse 25:29",
-  "statut": "confirmé"
+  "exemple": "Nú tìkɔ̀ nâm.",
+  "trad": "Je suis fatiguée.",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être fatigué, las",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Nú tìkɔ̀ nâm.",
+      "trad": "Je suis fatiguée.",
+      "ref": ""
+     },
+     {
+      "mina": "Ènu tìkɔ̀ na ɛ̀",
+      "trad": "il était épuisé",
+      "ref": "Genèse 25:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ènu tìkɔ̀ na",
@@ -34884,9 +35068,9 @@
   "mot": "tɔ́gbé",
   "cat": "nom",
   "sens": "ancêtre, grand-père, vieil homme",
-  "exemple": "woa tɔgbewo be èkɔ̀nu",
-  "trad": "la coutume de leurs ancêtres",
-  "ref": "Marc 7:3",
+  "exemple": "Tɔ́gbé nyè múlè nyúíéɖé ò.",
+  "trad": "Mon grand-père ne va pas bien.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -34900,6 +35084,11 @@
      "Luc 16:24"
     ],
     "exemples": [
+     {
+      "mina": "Tɔ́gbé nyè múlè nyúíéɖé ò.",
+      "trad": "Mon grand-père ne va pas bien.",
+      "ref": ""
+     },
      {
       "mina": "woa tɔgbewo be èkɔ̀nu",
       "trad": "la coutume de leurs ancêtres",
@@ -36153,9 +36342,9 @@
   "mot": "tsi",
   "cat": "verbe",
   "sens": "rester, demeurer, devenir, se retrouver, s'éteindre",
-  "exemple": "eye be tsina",
-  "trad": "et elle reste",
-  "ref": "Marc 4:18-19",
+  "exemple": "Kofí tsí àhómè.",
+  "trad": "Kofi est resté à la maison.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -36168,6 +36357,11 @@
      "Genèse 38:11"
     ],
     "exemples": [
+     {
+      "mina": "Kofí tsí àhómè.",
+      "trad": "Kofi est resté à la maison.",
+      "ref": ""
+     },
      {
       "mina": "eye be tsina",
       "trad": "et elle reste",
@@ -39459,6 +39653,11 @@
     ],
     "exemples": [
      {
+      "mina": "Mùzá̰ ègá sùgbɔ̌.",
+      "trad": "J'ai dépensé beaucoup d'argent.",
+      "ref": ""
+     },
+     {
       "mina": "e za̰ yebe ègà kpata",
       "trad": "elle avait dépensé tout son argent",
       "ref": "Marc 5:26"
@@ -39490,9 +39689,9 @@
   "mot": "zè",
   "cat": "nom",
   "sens": "fois",
-  "exemple": "zè ɖèkaa",
-  "trad": "aussitôt",
-  "ref": "Marc 1:18",
+  "exemple": "Mùyì Ánexɔ zè èvè.",
+  "trad": "Je suis allée deux fois à Aného.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -39505,6 +39704,11 @@
      "Genèse 22:15"
     ],
     "exemples": [
+     {
+      "mina": "Mùyì Ánexɔ zè èvè.",
+      "trad": "Je suis allée deux fois à Aného.",
+      "ref": ""
+     },
      {
       "mina": "zè ɖèkaa",
       "trad": "aussitôt",
@@ -39927,9 +40131,9 @@
   "mot": "zṵ",
   "cat": "verbe",
   "sens": "injurier, insulter",
-  "exemple": "zṵnà ɛ̀",
-  "trad": "l'insultaient",
-  "ref": "Marc 15:29",
+  "exemple": "Mgbàzṵ̀ àmè ò.",
+  "trad": "N'insulte pas les gens.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -39942,6 +40146,11 @@
      "Luc 6:22"
     ],
     "exemples": [
+     {
+      "mina": "Mgbàzṵ̀ àmè ò.",
+      "trad": "N'insulte pas les gens.",
+      "ref": ""
+     },
      {
       "mina": "zṵnà ɛ̀",
       "trad": "l'insultaient",
@@ -40084,10 +40293,23 @@
   "mot": "àhànùpé",
   "cat": "nom",
   "sens": "bar",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Kofí lè àhànùpé.",
+  "trad": "Kofi est au bar.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "bar",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Kofí lè àhànùpé.",
+      "trad": "Kofi est au bar.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "núsàpé",
@@ -41397,10 +41619,23 @@
   "mot": "trálɛ́",
   "cat": "adjectif ?",
   "sens": "mince et grand",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Kofí lè trálɛ́.",
+  "trad": "Kofi est grand et mince.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "mince et grand",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Kofí lè trálɛ́.",
+      "trad": "Kofi est grand et mince.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gàtɔ́",

@@ -1,285 +1,264 @@
 {
- "lot": 5,
+ "lot": 6,
  "phrases": [
   {
    "n": 1,
-   "mot": "èdɔ̌",
-   "sens": "travail, œuvre",
-   "mina": "Mùkpɔ́ dɔ̌.",
-   "trad": "J'ai trouvé du travail."
-  },
-  {
-   "n": 2,
-   "mot": "kɔ",
-   "sens": "porter, soulever",
-   "mina": "Kofí kɔ́ ɖèvíá.",
-   "trad": "Kofi porte l'enfant."
-  },
-  {
-   "n": 3,
-   "mot": "àfɔ̀",
-   "sens": "pied",
-   "mina": "Àfɔ̀ lè ɖùm.",
-   "trad": "J'ai mal au pied."
-  },
-  {
-   "n": 4,
-   "mot": "àlɔ̀",
-   "sens": "main",
-   "mina": "Àlɔ̀wò múkɔ̀ ò.",
-   "trad": "Ta main n'est pas propre."
-  },
-  {
-   "n": 5,
    "mot": "àmè",
    "sens": "personne, être humain",
-   "mina": "Àmè èvè lè àhómè.",
-   "trad": "Il y a deux personnes à la maison."
-  },
-  {
-   "n": 6,
-   "mot": "sùgbɔ̌",
-   "sens": "beaucoup",
-   "mina": "Àmè sùgbɔ̌ lè àsìmè.",
+   "mina": "Àmèwó sùgbɔ̌ lè àsìmè.",
    "trad": "Il y a beaucoup de monde au marché."
   },
   {
-   "n": 7,
-   "mot": "èkpé",
-   "sens": "pierre, brique",
-   "mina": "Èkpéá kpḛ̀.",
-   "trad": "La pierre est lourde."
-  },
-  {
-   "n": 8,
-   "mot": "èpè",
-   "sens": "année",
-   "mina": "Mùnɔ̀ Lomé èpè àtɔ̰́.",
-   "trad": "J'ai vécu cinq ans à Lomé."
-  },
-  {
-   "n": 9,
-   "mot": "ètɔ̰",
-   "sens": "trois",
-   "mina": "Èvǐ ètɔ̰̀ lè dàdà nyè sí.",
-   "trad": "Ma mère a trois enfants."
-  },
-  {
-   "n": 10,
-   "mot": "èzò",
-   "sens": "feu",
-   "mina": "Èzòá kú.",
-   "trad": "Le feu s'est éteint."
-  },
-  {
-   "n": 11,
-   "mot": "èzǎ̰",
-   "sens": "nuit",
-   "mina": "Zǎ̰ dó.",
-   "trad": "La nuit est tombée."
-  },
-  {
-   "n": 12,
+   "n": 2,
    "mot": "gbà",
    "sens": "encore, de nouveau",
-   "mina": "Kofí vá gbà.",
-   "trad": "Kofi est encore venu."
+   "mina": "Ɖèvíá gbàlè dɔ̰́ àlɔ̰̀.",
+   "trad": "L'enfant dort encore."
   },
   {
-   "n": 13,
-   "mot": "gbe",
-   "sens": "refuser, rejeter",
-   "mina": "Kofí gbé vǎvá.",
-   "trad": "Kofi a refusé de venir."
-  },
-  {
-   "n": 14,
-   "mot": "gbɔ",
-   "sens": "auprès, vers, auprès de, chez",
-   "mina": "Vǎ gbɔ́nyè.",
-   "trad": "Viens chez moi."
-  },
-  {
-   "n": 15,
-   "mot": "nyi",
-   "sens": "être",
-   "mina": "Àmà nyí nɔ̀vínyè.",
-   "trad": "Ama est ma sœur."
-  },
-  {
-   "n": 16,
-   "mot": "sò",
-   "sens": "couper, rompre",
-   "mina": "Sò kpɔ̰́nɔ́á.",
-   "trad": "Coupe le pain."
-  },
-  {
-   "n": 17,
-   "mot": "ɖè",
-   "sens": "enlever, retirer, extraire",
-   "mina": "Ɖè àfɔ̀kpáwò.",
-   "trad": "Enlève tes chaussures."
-  },
-  {
-   "n": 18,
-   "mot": "ɖì",
-   "sens": "descendre",
-   "mina": "Ɖì só àtíá djí.",
-   "trad": "Descends de l'arbre."
-  },
-  {
-   "n": 19,
-   "mot": "lè",
-   "sens": "laver, se laver",
-   "mina": "Kofí lè lè sì.",
-   "trad": "Kofi se lave."
-  },
-  {
-   "n": 20,
-   "mot": "tsi",
-   "sens": "rester, demeurer",
-   "mina": "Kofí tsí àhómè.",
-   "trad": "Kofi est resté à la maison."
-  },
-  {
-   "n": 21,
-   "mot": "sitè",
-   "sens": "se lever, se dresser",
-   "mina": "Sítè !",
-   "trad": "Lève-toi !"
-  },
-  {
-   "n": 22,
-   "mot": "zè",
-   "sens": "fois",
-   "mina": "Mùyì Ánexɔ zè èvè.",
-   "trad": "Je suis allée deux fois à Aného."
-  },
-  {
-   "n": 23,
-   "mot": "za̰",
-   "sens": "dépenser",
-   "mina": "Mùzá̰ ègá sùgbɔ̌.",
-   "trad": "J'ai dépensé beaucoup d'argent."
-  },
-  {
-   "n": 24,
-   "mot": "zṵ",
-   "sens": "injurier, insulter",
-   "mina": "Mgbàzṵ̀ àmè ò.",
-   "trad": "N'insulte pas les gens."
-  },
-  {
-   "n": 25,
+   "n": 3,
    "mot": "kpe",
    "sens": "rencontrer",
-   "mina": "Mùkpé kú Kofí lè àsìmè.",
+   "mina": "Mùkpé Kofí lè àsìmè.",
    "trad": "J'ai rencontré Kofi au marché."
   },
   {
+   "n": 4,
+   "mot": "ɖì",
+   "sens": "descendre",
+   "mina": "Ɖì vá ànyí.",
+   "trad": "Descends."
+  },
+  {
+   "n": 5,
+   "mot": "lɔ̰",
+   "sens": "tresser",
+   "mina": "Àmà lɔ̰́ tǎ.",
+   "trad": "Ama s'est fait tresser les cheveux."
+  },
+  {
+   "n": 6,
+   "mot": "ŋkúgbà̰",
+   "sens": "aveugle",
+   "mina": "Kofí nyí ŋkúgbà̰.",
+   "trad": "Kofi est aveugle."
+  },
+  {
+   "n": 7,
+   "mot": "tsi",
+   "sens": "s'éteindre",
+   "mina": "Èzòá tsí.",
+   "trad": "Le feu s'est éteint."
+  },
+  {
+   "n": 8,
+   "mot": "àzǎ̰",
+   "sens": "fête",
+   "mina": "Àzǎ̰á víví.",
+   "trad": "La fête était agréable."
+  },
+  {
+   "n": 9,
+   "mot": "hlɛ̰",
+   "sens": "compter",
+   "mina": "Hlɛ̰̌ ègáá.",
+   "trad": "Compte l'argent."
+  },
+  {
+   "n": 10,
+   "mot": "susu",
+   "sens": "penser",
+   "mina": "Mùsúsú bé Kofí lává.",
+   "trad": "Je pense que Kofi viendra."
+  },
+  {
+   "n": 11,
+   "mot": "fìɛ̰si",
+   "sens": "soir",
+   "mina": "Mǎvá fìɛ̰̀sì.",
+   "trad": "Je viendrai ce soir."
+  },
+  {
+   "n": 12,
+   "mot": "àvìvɔ",
+   "sens": "froid",
+   "mina": "Àvìvɔ̌ lè wɔ̀m.",
+   "trad": "J'ai froid."
+  },
+  {
+   "n": 13,
+   "mot": "zòzo",
+   "sens": "chaleur, saison chaude",
+   "mina": "Zòzǒ lè wɔ̀m.",
+   "trad": "J'ai chaud."
+  },
+  {
+   "n": 14,
+   "mot": "èlà̰",
+   "sens": "animal, chair, viande, bête, muscle",
+   "mina": "Mùplè èlà̰ víɖé.",
+   "trad": "J'ai acheté un peu de viande."
+  },
+  {
+   "n": 15,
+   "mot": "ènyìnɔ́sí",
+   "sens": "lait",
+   "mina": "Ɖèvíá nù ènyìnɔ́sí.",
+   "trad": "L'enfant a bu du lait."
+  },
+  {
+   "n": 16,
+   "mot": "xɔ̀ àsì",
+   "sens": "avoir de la valeur, valoir cher",
+   "mina": "Àfɔ̀kpá yàwó xɔ̀ àsì.",
+   "trad": "Ces chaussures sont chères."
+  },
+  {
+   "n": 17,
+   "mot": "àlekè",
+   "sens": "comment, la manière dont",
+   "mina": "Àlékè òwɔ̀ɛ̀ ò ?",
+   "trad": "Comment l'as-tu fait ?"
+  },
+  {
+   "n": 18,
+   "mot": "gàkɛ́mè",
+   "sens": "quand ?, à quel moment",
+   "mina": "Gàkɛ́mè òlátrɔ́ vá ò ?",
+   "trad": "Quand reviendras-tu ?"
+  },
+  {
+   "n": 19,
+   "mot": "yómè",
+   "sens": "après",
+   "mina": "Vǎ lè núɖùɖǔá yómè.",
+   "trad": "Viens après le repas."
+  },
+  {
+   "n": 20,
+   "mot": "ku",
+   "sens": "avec, et",
+   "mina": "Kofí kú Àmà vá.",
+   "trad": "Kofi et Ama sont venus."
+  },
+  {
+   "n": 21,
+   "mot": "ye",
+   "sens": "c'est … qui, c'est … que (mise en relief)",
+   "mina": "Kofí yé vá.",
+   "trad": "C'est Kofi qui est venu."
+  },
+  {
+   "n": 22,
+   "mot": "ɖèɖě",
+   "sens": "seulement",
+   "mina": "Kofí ɖèɖě vá.",
+   "trad": "Seul Kofi est venu."
+  },
+  {
+   "n": 23,
+   "mot": "yì",
+   "sens": "aller",
+   "mina": "Nyè múyì Paris kpɔ́ ò.",
+   "trad": "Je ne suis jamais allée à Paris."
+  },
+  {
+   "n": 24,
+   "mot": "nyàwo",
+   "sens": "vérité",
+   "mina": "Kofí gblɔ̰̀ nyàwó.",
+   "trad": "Kofi a dit la vérité."
+  },
+  {
+   "n": 25,
+   "mot": "kù",
+   "sens": "puiser",
+   "mina": "Àmà yì kù sì.",
+   "trad": "Ama est allée puiser de l'eau."
+  },
+  {
    "n": 26,
-   "mot": "ɖɔ",
-   "sens": "remplir, être plein",
-   "mina": "Àtsùkpá̰á ɖɔ́.",
-   "trad": "Le verre est plein."
+   "mot": "tu èfɛ̰",
+   "sens": "payer, dédommager",
+   "mina": "Mùtú fɛ̰̀á.",
+   "trad": "J'ai payé la dette."
   },
   {
    "n": 27,
-   "mot": "kpla ènu",
-   "sens": "apprendre",
-   "mina": "Ɖèvíá lè kplá nú.",
-   "trad": "L'enfant apprend."
+   "mot": "djèsi",
+   "sens": "connaître, reconnaître",
+   "mina": "Mùdjèsí Kofí.",
+   "trad": "Je connais Kofi."
   },
   {
    "n": 28,
-   "mot": "pu",
-   "sens": "sécher",
-   "mina": "Àwùwó pú.",
-   "trad": "Les vêtements sont secs."
+   "mot": "klɔ",
+   "sens": "laver",
+   "mina": "Klɔ̌ àgba̰wó.",
+   "trad": "Lave les assiettes."
   },
   {
    "n": 29,
-   "mot": "tìkɔ̀",
-   "sens": "être fatigué, las",
-   "mina": "Nú tìkɔ̀ nâm.",
-   "trad": "Je suis fatiguée."
+   "mot": "fɔ̰̌",
+   "sens": "réveiller, relever",
+   "mina": "Fɔ̰̌ ɖèvíá.",
+   "trad": "Réveille l'enfant."
   },
   {
    "n": 30,
-   "mot": "àlɔ̰ bla",
-   "sens": "avoir sommeil (litt. le sommeil lie)",
-   "mina": "Àlɔ̰̀ lè blám.",
-   "trad": "J'ai sommeil."
+   "mot": "dɔ̰",
+   "sens": "envoyer",
+   "mina": "Pàpá dɔ̰́m àsìmè.",
+   "trad": "Papa m'a envoyée au marché."
   },
   {
    "n": 31,
-   "mot": "lɔ̰",
-   "sens": "tresser",
-   "mina": "Àmà lè lɔ̰́ ɖà.",
-   "trad": "Ama tresse les cheveux."
+   "mot": "djì èhà",
+   "sens": "chanter",
+   "mina": "Àmà lè djì hà.",
+   "trad": "Ama chante."
   },
   {
    "n": 32,
-   "mot": "tɔ́gbé",
-   "sens": "ancêtre, grand-père",
-   "mina": "Tɔ́gbé nyè múlè nyúíéɖé ò.",
-   "trad": "Mon grand-père ne va pas bien."
+   "mot": "ɖù èwè",
+   "sens": "danser",
+   "mina": "Ɖèvíwó lè ɖù wè.",
+   "trad": "Les enfants dansent."
   },
   {
    "n": 33,
-   "mot": "àzǎ̰",
-   "sens": "fête",
-   "mina": "Àzǎ̰á nyó.",
-   "trad": "La fête était bien."
+   "mot": "ŋ́kɔ́",
+   "sens": "nom (voir aussi nyikɔ)",
+   "mina": "Ŋ́kɔ́nyè nyí Àmà.",
+   "trad": "Je m'appelle Ama."
   },
   {
    "n": 34,
-   "mot": "dji",
-   "sens": "sur, dessus",
-   "mina": "Àséá lè kplɔ̰̌á djí.",
-   "trad": "Le chat est sur la table."
+   "mot": "ne",
+   "sens": "si, quand",
+   "mina": "N'èdjǐ lè djàà, nyè máyì ò.",
+   "trad": "S'il pleut, je n'irai pas."
   },
   {
    "n": 35,
-   "mot": "ŋkúgbà̰",
-   "sens": "aveugle",
-   "mina": "Kofí bé pàpá nyí ŋkúgbà̰.",
-   "trad": "Le père de Kofi est aveugle."
+   "mot": "núpó",
+   "sens": "parole, discours, affaire",
+   "mina": "Núpó sùgbɔ̌ múnyó ò.",
+   "trad": "Trop parler n'est pas bon."
   },
   {
    "n": 36,
-   "mot": "trálɛ́",
-   "sens": "mince et grand",
-   "mina": "Kofí lè trálɛ́.",
-   "trad": "Kofi est grand et mince."
+   "mot": "gble",
+   "sens": "laisser, abandonner",
+   "mina": "Mùgblé sáflɛ̀á ɖó àhómè.",
+   "trad": "J'ai laissé la clé à la maison."
   },
   {
    "n": 37,
-   "mot": "gàpòpǒ fá̰",
-   "sens": "une demi-heure",
-   "mina": "Mùnɔ̀tè gàpòpǒ fá̰.",
-   "trad": "J'ai attendu une demi-heure."
-  },
-  {
-   "n": 38,
-   "mot": "àhànùpé",
-   "sens": "bar",
-   "mina": "Kofí lè àhànùpé.",
-   "trad": "Kofi est au bar."
-  },
-  {
-   "n": 39,
-   "mot": "ègà",
-   "sens": "argent",
-   "mina": "Ègá nɛ̌nɛ̀ yé ò ?",
-   "trad": "C'est combien ?"
-  },
-  {
-   "n": 40,
-   "mot": "àgò",
-   "sens": "pardon, attention",
-   "mina": "Àgò, nyè múkpɔ́ wò ò.",
-   "trad": "Pardon, je ne t'avais pas vu."
+   "mot": "èdù",
+   "sens": "ville",
+   "mina": "Lomé nyí èdù gá̰ɖé.",
+   "trad": "Lomé est une grande ville."
   }
  ]
 }
