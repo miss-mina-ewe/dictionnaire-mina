@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Valider les phrases – Dictionnaire mina</title>
+<style>
+  @font-face { font-family:"Andika"; src:url("../fonts/andika-regular.woff2") format("woff2"); font-weight:400; font-display:swap; }
+  @font-face { font-family:"Andika"; src:url("../fonts/andika-bold.woff2") format("woff2"); font-weight:700; font-display:swap; }
+  :root { --fond:#fbfaf7; --texte:#22201c; --doux:#6b665d; --trait:#e3ded4; --accent:#8a4b1f; --oui:#2f6b3a; --non:#a3342b; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--fond); color:var(--texte); font:17px/1.5 "Andika","Noto Sans","DejaVu Sans",sans-serif; }
+  main { max-width:560px; margin:0 auto; padding:20px 18px 48px; }
+  a { color:var(--accent); }
+  h1 { font-size:1.35rem; margin:10px 0 2px; }
+  [hidden] { display:none !important; }
+  .doux { color:var(--doux); font-size:.95rem; margin:0; }
+  progress { width:100%; height:8px; margin:12px 0 18px; accent-color:var(--accent); }
+  .carte { background:#fff; border:1px solid var(--trait); border-radius:12px; padding:20px 18px; min-height:190px; }
+  .mina { font-size:1.6rem; font-weight:700; line-height:1.4; margin:12px 0 6px; overflow-wrap:anywhere; }
+  .trad { font-size:1.1rem; margin:0; }
+  .choix { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:16px; }
+  button { font:inherit; min-height:48px; border-radius:10px; border:1px solid var(--trait); background:#fff; color:var(--texte); padding:8px 14px; cursor:pointer; }
+  button:focus-visible, textarea:focus-visible { outline:3px solid var(--accent); outline-offset:2px; }
+  .gros { min-height:64px; font-size:1.25rem; font-weight:700; color:#fff; border:0; }
+  .oui { background:var(--oui); } .non { background:var(--non); }
+  .plein { background:var(--accent); color:#fff; border:0; font-weight:700; width:100%; }
+  .bas { display:flex; justify-content:space-between; gap:12px; margin-top:14px; }
+  textarea { width:100%; font:inherit; padding:10px; border:1px solid var(--doux); border-radius:10px; margin:6px 0 12px; }
+  label { display:block; margin-top:16px; font-weight:700; }
+  #fin { margin-top:26px; border-top:1px solid var(--trait); padding-top:18px; }
+</style>
+</head>
+<body>
+<main>
+  <a href="../">← Dictionnaire</a>
+  <h1>Valider les phrases</h1>
+  <p class="doux">Dirait-on cette phrase à Lomé ?</p>
+  <progress id="barre" value="0" max="1" aria-label="Avancement"></progress>
+
+  <section id="question" hidden>
+    <div class="carte" aria-live="polite">
+      <p class="doux" id="num"></p>
+      <p class="mina" id="mina" lang="gej"></p>
+      <p class="trad" id="trad"></p>
+      <p class="doux" id="mot" style="margin-top:14px"></p>
+    </div>
+    <div class="choix" id="choix">
+      <button class="gros oui" id="oui">Oui</button>
+      <button class="gros non" id="non">Non</button>
+    </div>
+    <div id="corriger" hidden>
+      <label for="texte">Comment dirais-tu ? (facultatif)</label>
+      <textarea id="texte" rows="2" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
+      <button class="plein" id="suivant">Suivante</button>
+    </div>
+    <div class="bas">
+      <button id="retour">← Précédente</button>
+      <button id="passer">Passer →</button>
+    </div>
+  </section>
+
+  <section id="fin" hidden>
+    <p id="bilan"></p>
+    <button class="plein" id="copier">Copier mes réponses</button>
+    <p class="doux" id="etat" role="status" style="margin-top:10px">Colle-les ensuite dans la conversation avec Claude.</p>
+    <textarea id="resultat" rows="6" readonly hidden aria-label="Mes réponses"></textarea>
+    <button id="reprendre" style="margin-top:12px" hidden>Voir les phrases passées</button>
+  </section>
+</main>
+<script>
+const $ = id => document.getElementById(id);
+let lot, P, R = {}, i = 0, cle;
+const garder = () => { try { localStorage.setItem(cle, JSON.stringify(R)); } catch (e) {} };
+const vide = k => P.findIndex((p, n) => n >= k && !R[p.n]);
+function montrer() {
+  const fait = P.filter(p => R[p.n]).length, oui = P.filter(p => R[p.n] && R[p.n].r === 'oui').length;
+  $('barre').max = P.length; $('barre').value = fait;
+  const fini = i >= P.length;
+  $('question').hidden = fini;
+  $('fin').hidden = !fait && !fini;
+  $('bilan').textContent = fait + ' réponse' + (fait > 1 ? 's' : '') + ' sur ' + P.length + ' : ' + oui + ' oui, ' + (fait - oui) + ' non.';
+  $('reprendre').hidden = !(fini && fait < P.length);
+  $('resultat').hidden = true;
+  $('etat').textContent = 'Colle-les ensuite dans la conversation avec Claude.';
+  if (fini) return;
+  const p = P[i], r = R[p.n];
+  $('num').textContent = 'Phrase ' + (i + 1) + ' sur ' + P.length + (r ? ' · ta réponse : ' + r.r : '');
+  $('mina').textContent = p.mina; $('trad').textContent = p.trad;
+  $('mot').textContent = 'Pour le mot ' + p.mot + (p.sens ? ' (' + p.sens + ')' : '');
+  $('retour').disabled = i === 0;
+  $('corriger').hidden = true; $('choix').hidden = false;
+}
+function resultat() {
+  return 'Lot ' + lot + ' – mes réponses\n' + P.filter(p => R[p.n]).map(p => {
+    const r = R[p.n]; return p.n + '. ' + r.r.toUpperCase() + ' | ' + p.mina + (r.c ? ' → ' + r.c : '');
+  }).join('\n');
+}
+$('oui').onclick = () => { R[P[i].n] = { r: 'oui' }; garder(); i++; montrer(); };
+$('non').onclick = () => {
+  const a = R[P[i].n]; R[P[i].n] = { r: 'non', c: (a && a.c) || '' }; garder();
+  $('texte').value = R[P[i].n].c || P[i].mina; $('choix').hidden = true; $('fin').hidden = true; $('corriger').hidden = false;
+};
+$('texte').oninput = () => { const t = $('texte').value.trim().replace(/\s+/g, ' '); R[P[i].n].c = t === P[i].mina ? '' : t; garder(); };
+$('suivant').onclick = $('passer').onclick = () => { i++; montrer(); };
+$('retour').onclick = () => { if (i) i--; montrer(); };
+$('reprendre').onclick = () => { i = vide(0); montrer(); };
+$('copier').onclick = async () => {
+  const t = resultat();
+  try { await navigator.clipboard.writeText(t); $('etat').textContent = 'Copié. Colle-les dans la conversation avec Claude.'; }
+  catch (e) { $('resultat').hidden = false; $('resultat').value = t; $('resultat').select(); $('etat').textContent = 'Copie le texte ci-dessous.'; }
+};
+fetch('lot.json', { cache: 'no-cache' }).then(r => r.json()).then(d => {
+  lot = d.lot; P = d.phrases; cle = 'valider-lot-' + lot;
+  try { R = JSON.parse(localStorage.getItem(cle)) || {}; } catch (e) { R = {}; }
+  const v = vide(0); i = v < 0 ? P.length : v; montrer();
+}).catch(() => { $('fin').hidden = false; $('bilan').textContent = 'Les phrases ne se chargent pas. Recharge la page.'; $('copier').hidden = true; $('etat').textContent = ''; });
+</script>
+</body>
+</html>

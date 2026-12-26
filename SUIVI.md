@@ -105,3 +105,11 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Luc 13, laissés de côté car « (?) » : *xa gòbà*, *klu*, *àɖìkunuwɔ̀tɔ*.
 - Luc 14, laissé de côté car « (?) » : *ɖe kpò ye*.
 - Luc 18, laissés de côté car « (?) » : *èdjì ɖè lè pò na*, *mu sɔ èɖe lè e mè na*.
+
+## Phrases maison à valider (page Oui / Non)
+
+- Page : `docs/valider/` (https://miss-mina-ewe.github.io/dictionnaire-mina/valider/), non indexée. Phrases du lot en cours : `docs/valider/lot.json`.
+- L'autrice clique Oui ou Non (avec une correction facultative), copie ses réponses et les colle dans la conversation.
+- Une phrase du lot n'entre dans `docs/mots.json` (exemple avec `ref` vide) qu'après un « Oui » ou avec sa correction. « Non » sans correction : la phrase est écartée ou réécrite dans le lot suivant.
+- Nouveau lot : changer le numéro `lot`, sinon les anciennes réponses gardées dans le navigateur s'affichent.
+- 26 déc. 2026 : lot 1, 40 phrases, en attente de ses réponses.
