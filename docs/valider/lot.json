@@ -1,285 +1,285 @@
 {
- "lot": 3,
+ "lot": 4,
  "phrases": [
   {
    "n": 1,
-   "mot": "do",
-   "sens": "porter, mettre sur soi (vêtement, chaussures)",
-   "mina": "Àmà dó àwù yìbɔ̀.",
-   "trad": "Ama porte un vêtement noir."
+   "mot": "gàmè sù",
+   "sens": "le temps est arrivé",
+   "mina": "Gàmè sù, míáyì.",
+   "trad": "C'est l'heure, allons-y."
   },
   {
    "n": 2,
    "mot": "yì",
    "sens": "aller",
-   "mina": "Míáyì, gà sù.",
-   "trad": "Allons-y, c'est l'heure."
+   "mina": "Míáyì !",
+   "trad": "Allons-y !"
   },
   {
    "n": 3,
-   "mot": "do àlɔ̀",
-   "sens": "aider",
-   "mina": "Dǒm àlɔ̀.",
-   "trad": "Aide-moi."
+   "mot": "èsɔ̀",
+   "sens": "demain, hier",
+   "mina": "Kofí vá èsɔ̀à.",
+   "trad": "Kofi est venu hier."
   },
   {
    "n": 4,
-   "mot": "do àlɔ̀",
-   "sens": "aider",
-   "mina": "Kofí dó dàdà nyè àlɔ̀.",
-   "trad": "Kofi a aidé ma mère."
+   "mot": "fìm̀",
+   "sens": "film",
+   "mina": "Mùkpɔ́ fìm̀ɖé.",
+   "trad": "J'ai regardé un film."
   },
   {
    "n": 5,
-   "mot": "to",
-   "sens": "passer, passer par",
-   "mina": "Kofí tó fíè égbè.",
-   "trad": "Kofi est passé par ici aujourd'hui."
+   "mot": "àtsùkpá̰",
+   "sens": "verre",
+   "mina": "Mùgbḛ̀ àtsùkpá̰á.",
+   "trad": "J'ai cassé le verre."
   },
   {
    "n": 6,
-   "mot": "pìpà̰",
-   "sens": "train",
-   "mina": "Pìpà̰á djó vɔ̀.",
-   "trad": "Le train est déjà parti."
+   "mot": "púsì",
+   "sens": "nager",
+   "mina": "Ɖèvíá lè púsì.",
+   "trad": "L'enfant nage."
   },
   {
    "n": 7,
-   "mot": "àyàmèhṵ́",
-   "sens": "avion",
-   "mina": "Àyàmèhṵ́á vá.",
-   "trad": "L'avion est arrivé."
+   "mot": "èsì",
+   "sens": "eau",
+   "mina": "Èsì múlè fíè ò.",
+   "trad": "Il n'y a pas d'eau ici."
   },
   {
    "n": 8,
-   "mot": "kěké",
-   "sens": "bicyclette",
-   "mina": "Kěké lè Kofí sí.",
-   "trad": "Kofi a un vélo."
+   "mot": "èxɔ̀",
+   "sens": "chambre, pièce",
+   "mina": "Èxɔ̀á lòlò.",
+   "trad": "La chambre est grande."
   },
   {
    "n": 9,
-   "mot": "àsìmè",
-   "sens": "marché",
-   "mina": "Mùyìnà àsìmè Mémléɖá.",
-   "trad": "Je vais au marché le samedi."
+   "mot": "àgblè",
+   "sens": "champ",
+   "mina": "Àgblèà lè dìdìpé.",
+   "trad": "Le champ est loin."
   },
   {
    "n": 10,
-   "mot": "núsàpé",
-   "sens": "magasin",
-   "mina": "Núsàpéá lè dìdìpé.",
-   "trad": "Le magasin est loin."
+   "mot": "èdɔ̌",
+   "sens": "travail, œuvre",
+   "mina": "Èdɔ̌ sùgbɔ̌ l'àsínyè.",
+   "trad": "J'ai beaucoup de travail."
   },
   {
    "n": 11,
-   "mot": "tsɔ́tsì",
-   "sens": "église",
-   "mina": "Dàdà nyè yì tsɔ́tsì.",
-   "trad": "Ma mère est allée à l'église."
+   "mot": "èmɔ́",
+   "sens": "chemin, rue",
+   "mina": "Èmɔ́á gblé.",
+   "trad": "La route est abîmée."
   },
   {
    "n": 12,
-   "mot": "sùkùlùví",
-   "sens": "élève, étudiant",
-   "mina": "Kofí nyí sùkùlùví.",
-   "trad": "Kofi est élève."
+   "mot": "nɔ̀ví",
+   "sens": "frère, sœur",
+   "mina": "Nɔ̀ví èvè l'àsínyè.",
+   "trad": "J'ai deux frères et sœurs."
   },
   {
    "n": 13,
-   "mot": "tsîtsà",
-   "sens": "enseignant",
-   "mina": "Tsîtsàá múvá égbè ò.",
-   "trad": "Le professeur n'est pas venu aujourd'hui."
+   "mot": "nyɔ̰́nù",
+   "sens": "femme",
+   "mina": "Nyɔ́nùà lè sà tɔ̀mèlà̰.",
+   "trad": "La femme vend du poisson."
   },
   {
    "n": 14,
-   "mot": "dɔ̀létɔ́",
-   "sens": "patient, malade",
-   "mina": "Dɔ̀létɔ́á lè dɔ̰́ àlɔ̰̀.",
-   "trad": "Le malade dort."
+   "mot": "ŋúsùví",
+   "sens": "garçon",
+   "mina": "Ŋúsùvíá lè pò bɔ́lù.",
+   "trad": "Le garçon joue au ballon."
   },
   {
    "n": 15,
-   "mot": "sɔ́djà",
-   "sens": "soldat",
-   "mina": "Nɔ̀vínyè nyí sɔ́djà.",
-   "trad": "Mon frère est soldat."
+   "mot": "nyɔ̰́nùví",
+   "sens": "fille",
+   "mina": "Nyɔ́nùvíá lè kò nú.",
+   "trad": "La petite fille rit."
   },
   {
    "n": 16,
-   "mot": "bɔ́lù",
-   "sens": "balle, ballon",
-   "mina": "Ɖèvíwó lè pò bɔ́lù.",
-   "trad": "Les enfants jouent au ballon."
+   "mot": "egbè",
+   "sens": "aujourd'hui",
+   "mina": "Égbè nyí Djóɖá.",
+   "trad": "Aujourd'hui, c'est lundi."
   },
   {
    "n": 17,
-   "mot": "fìm̀",
-   "sens": "film",
-   "mina": "Mùkpɔ́ fìm̀ɖé èsɔ̀à.",
-   "trad": "J'ai regardé un film hier."
+   "mot": "èvǐ",
+   "sens": "enfant",
+   "mina": "Èvǐ èvè lè Àmà sí.",
+   "trad": "Ama a deux enfants."
   },
   {
    "n": 18,
-   "mot": "gàtò",
-   "sens": "gâteau",
-   "mina": "Mùlèdjí gàtò víɖé.",
-   "trad": "Je voudrais un peu de gâteau."
+   "mot": "kpɔ̰nɔ",
+   "sens": "pain",
+   "mina": "Mùplè kpɔ̰́nɔ́.",
+   "trad": "J'ai acheté du pain."
   },
   {
    "n": 19,
-   "mot": "klǒklò",
-   "sens": "poulet",
-   "mina": "Mùɖù mɔ́lú kú klǒklò.",
-   "trad": "J'ai mangé du riz avec du poulet."
+   "mot": "kɔ̀",
+   "sens": "verser",
+   "mina": "Kɔ̀ sì ɖó àtsùkpá̰á mè.",
+   "trad": "Verse de l'eau dans le verre."
   },
   {
    "n": 20,
-   "mot": "ŋ̀tí",
-   "sens": "orange (fruit)",
-   "mina": "Ŋ̀tíá víví.",
-   "trad": "L'orange est sucrée."
+   "mot": "bla",
+   "sens": "attacher, lier",
+   "mina": "Blǎ àfɔ̀kpáwò.",
+   "trad": "Attache tes chaussures."
   },
   {
    "n": 21,
-   "mot": "gàtí",
-   "sens": "cuillère",
-   "mina": "Sɔ̌ gàtí vá nâm.",
-   "trad": "Apporte-moi une cuillère."
+   "mot": "ku",
+   "sens": "mourir",
+   "mina": "Àvṵ̌á kú.",
+   "trad": "Le chien est mort."
   },
   {
    "n": 22,
-   "mot": "gáfò",
-   "sens": "fourchette",
-   "mina": "Gáfòá lè kplɔ̰̌á djí.",
-   "trad": "La fourchette est sur la table."
+   "mot": "kɔ",
+   "sens": "porter, soulever",
+   "mina": "Kofí kɔ́ àɖǎkèà.",
+   "trad": "Kofi a soulevé la caisse."
   },
   {
    "n": 23,
-   "mot": "súklè",
-   "sens": "sucre",
-   "mina": "Súklè lè tsíá mè à ?",
-   "trad": "Y a-t-il du sucre dans le thé ?"
+   "mot": "tsa̰",
+   "sens": "aussi, même",
+   "mina": "Nyè tsá̰ mǎvá.",
+   "trad": "Moi aussi, je viendrai."
   },
   {
    "n": 24,
-   "mot": "tsí",
-   "sens": "thé",
-   "mina": "Mùnùnà tsí ŋ́dékɛ̰́.",
-   "trad": "Je bois du thé le matin."
+   "mot": "wu",
+   "sens": "plus que, plus",
+   "mina": "Kofí kɔ́ wú Àmà.",
+   "trad": "Kofi est plus grand qu'Ama."
   },
   {
    "n": 25,
-   "mot": "xɔ́gá̰mè",
-   "sens": "chambre à coucher",
-   "mina": "Dàdà nyè lè xɔ́gá̰mè.",
-   "trad": "Ma mère est dans la chambre à coucher."
+   "mot": "núkɛ́",
+   "sens": "quoi",
+   "mina": "Núkɛ́ òlèdjí ò ?",
+   "trad": "Que veux-tu ?"
   },
   {
    "n": 26,
-   "mot": "sìlèpé",
-   "sens": "salle de bain",
-   "mina": "Kofí lè sìlèpé.",
-   "trad": "Kofi est à la salle de bain."
+   "mot": "fúnú",
+   "sens": "là",
+   "mina": "Mgbàyì fúnú ò.",
+   "trad": "Ne va pas là-bas."
   },
   {
    "n": 27,
-   "mot": "sáflɛ̀",
-   "sens": "clé",
-   "mina": "Fíkɛ́ sáflɛ̀á lè ò ?",
-   "trad": "Où est la clé ?"
+   "mot": "vɔ̀a",
+   "sens": "mais, cependant",
+   "mina": "Mùvá, vɔ̀à òmúlè àhómè ò.",
+   "trad": "Je suis venue, mais tu n'étais pas chez toi."
   },
   {
    "n": 28,
-   "mot": "àtsùkpá̰",
-   "sens": "verre",
-   "mina": "Àtsùkpá̰á gbḛ̀.",
-   "trad": "Le verre est cassé."
+   "mot": "ɖe",
+   "sens": "où est … ?",
+   "mina": "Kofí ɖě ?",
+   "trad": "Où est Kofi ?"
   },
   {
    "n": 29,
-   "mot": "mù ɖèkúkú",
-   "sens": "s'il te plaît ; pardon",
-   "mina": "Mù ɖèkúkú, sɔ̌ sì vá nâm.",
-   "trad": "S'il te plaît, apporte-moi de l'eau."
+   "mot": "dji",
+   "sens": "chercher",
+   "mina": "Mùlè djí sáflɛ̀ nyè.",
+   "trad": "Je cherche ma clé."
   },
   {
    "n": 30,
-   "mot": "núɖùpé",
-   "sens": "restaurant",
-   "mina": "Míɖù nú lè núɖùpé.",
-   "trad": "Nous avons mangé au restaurant."
+   "mot": "ɖì",
+   "sens": "ressembler",
+   "mina": "Ɖèvíá ɖì dàdà nyè.",
+   "trad": "L'enfant ressemble à ma mère."
   },
   {
    "n": 31,
-   "mot": "dɔ̀wɔ̀pé",
-   "sens": "bureau, lieu de travail",
-   "mina": "Pàpá nyè lè dɔ̀wɔ̀pé.",
-   "trad": "Mon père est au travail."
+   "mot": "tɔ",
+   "sens": "commencer, se mettre à (le verbe qui suit est redoublé)",
+   "mina": "Èdjǐ tɔ́ djàdjǎ.",
+   "trad": "Il a commencé à pleuvoir."
   },
   {
    "n": 32,
-   "mot": "ègǒ",
-   "sens": "poche",
-   "mina": "Sáflɛ̀á lè ègǒ nyè mè.",
-   "trad": "La clé est dans ma poche."
+   "mot": "ŋ̀tísì",
+   "sens": "citron",
+   "mina": "Ŋ̀tísì lè tsíá mè.",
+   "trad": "Il y a du citron dans le thé."
   },
   {
    "n": 33,
-   "mot": "ègó",
-   "sens": "boîte",
-   "mina": "Súklèá lè ègó mè.",
-   "trad": "Le sucre est dans une boîte."
+   "mot": "àhà vévé",
+   "sens": "bière",
+   "mina": "Kofí lè nù àhà vévé.",
+   "trad": "Kofi boit une bière."
   },
   {
    "n": 34,
-   "mot": "àɖí",
-   "sens": "savon",
-   "mina": "Klɔ̌ àlɔ̀wò kú àɖí.",
-   "trad": "Lave-toi les mains avec du savon."
+   "mot": "àtáyà",
+   "sens": "pneu",
+   "mina": "Kěkéá bé àtáyà gblé.",
+   "trad": "Le pneu du vélo est abîmé."
   },
   {
    "n": 35,
-   "mot": "miniti",
-   "sens": "minute",
-   "mina": "Nɔ̀tè kpɔ̂m miniti ɖèká.",
-   "trad": "Attends-moi une minute."
+   "mot": "ŋgbódòmè",
+   "sens": "dos",
+   "mina": "Ŋgbódòmè lè ɖùm.",
+   "trad": "J'ai mal au dos."
   },
   {
    "n": 36,
-   "mot": "púsì",
-   "sens": "nager",
-   "mina": "Nyè múnyá púsì ò.",
-   "trad": "Je ne sais pas nager."
+   "mot": "tókú",
+   "sens": "sourd",
+   "mina": "Màmá̰ nyè nyí tókú.",
+   "trad": "Ma grand-mère est sourde."
   },
   {
    "n": 37,
-   "mot": "kpɔ̰́",
-   "sens": "bon marché",
-   "mina": "Tɔ̀mèlà̰á kpɔ̰́.",
-   "trad": "Le poisson est bon marché."
+   "mot": "fò",
+   "sens": "léger",
+   "mina": "Àɖǎkèà fò.",
+   "trad": "La caisse est légère."
   },
   {
    "n": 38,
-   "mot": "gàtɔ́",
-   "sens": "riche",
-   "mina": "Kofí nyí gàtɔ́.",
-   "trad": "Kofi est riche."
+   "mot": "tsíkpɔ́",
+   "sens": "sauter",
+   "mina": "Ɖèvíá lè tsíkpɔ́.",
+   "trad": "L'enfant saute."
   },
   {
    "n": 39,
-   "mot": "gblɔ̀",
-   "sens": "tiède",
-   "mina": "Èsìà gblɔ̀.",
-   "trad": "L'eau est tiède."
+   "mot": "rɔ̀bà",
+   "sens": "plastique",
+   "mina": "Àtsùkpá̰á nyí rɔ̀bà.",
+   "trad": "Le verre est en plastique."
   },
   {
    "n": 40,
-   "mot": "xlḛ̀",
-   "sens": "lire",
-   "mina": "Ɖèvíá lè xlḛ̀ xómá.",
-   "trad": "L'enfant lit un livre."
+   "mot": "kísì",
+   "sens": "embrasser",
+   "mina": "Àmà kísì ɖèvíá.",
+   "trad": "Ama a embrassé l'enfant."
   }
  ]
 }

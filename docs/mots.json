@@ -5837,6 +5837,11 @@
     ],
     "exemples": [
      {
+      "mina": "Àmà dó àwù yìbɔ̀.",
+      "trad": "Ama porte un vêtement noir.",
+      "ref": ""
+     },
+     {
       "mina": "Kofí dó àfɔ̀kpá.",
       "trad": "Kofi porte des chaussures.",
       "ref": ""
@@ -21237,10 +21242,23 @@
   "mot": "xlḛ̀",
   "cat": "verbe",
   "sens": "lire",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 5",
-  "statut": "grammaire"
+  "exemple": "Ɖèvíá lè xlḛ̀ xómá.",
+  "trad": "L'enfant lit un livre.",
+  "ref": "",
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "lire",
+    "statut": "grammaire",
+    "exemples": [
+     {
+      "mina": "Ɖèvíá lè xlḛ̀ xómá.",
+      "trad": "L'enfant lit un livre.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "xò",
@@ -34339,6 +34357,11 @@
     ],
     "exemples": [
      {
+      "mina": "Kofí tó fíè égbè.",
+      "trad": "Kofi est passé par ici aujourd'hui.",
+      "ref": ""
+     },
+     {
       "mina": "èmɔ kèwo dji be la toa",
       "trad": "les chemins par lesquels il passera",
       "ref": "Marc 1:3"
@@ -39845,28 +39868,67 @@
   "mot": "pìpà̰",
   "cat": "nom",
   "sens": "train",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Pìpà̰á djó vɔ̀.",
+  "trad": "Le train est déjà parti.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "train",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Pìpà̰á djó vɔ̀.",
+      "trad": "Le train est déjà parti.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àyàmèhṵ́",
   "cat": "nom",
   "sens": "avion",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Àyàmèhṵ́á vá.",
+  "trad": "L'avion est arrivé.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "avion",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Àyàmèhṵ́á vá.",
+      "trad": "L'avion est arrivé.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kěké",
   "cat": "nom",
   "sens": "bicyclette",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Kěké lè Kofí sí.",
+  "trad": "Kofi a un vélo.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "bicyclette",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Kěké lè Kofí sí.",
+      "trad": "Kofi a un vélo.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àtáyà",
@@ -39890,10 +39952,23 @@
   "mot": "núsàpé",
   "cat": "nom",
   "sens": "magasin",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Núsàpéá lè dìdìpé.",
+  "trad": "Le magasin est loin.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "magasin",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Núsàpéá lè dìdìpé.",
+      "trad": "Le magasin est loin.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kɔ̰́djí",
@@ -39921,19 +39996,45 @@
   "mot": "tsɔ́tsì",
   "cat": "nom",
   "sens": "église",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Dàdà nyè yì tsɔ́tsì.",
+  "trad": "Ma mère est allée à l'église.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "église",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Dàdà nyè yì tsɔ́tsì.",
+      "trad": "Ma mère est allée à l'église.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àsìmè",
   "cat": "nom",
   "sens": "marché",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Mùyìnà àsìmè Mémléɖá.",
+  "trad": "Je vais au marché le samedi.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "marché",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Mùyìnà àsìmè Mémléɖá.",
+      "trad": "Je vais au marché le samedi.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èfìɔ́srɔ̰̀",
@@ -39992,19 +40093,45 @@
   "mot": "sùkùlùví",
   "cat": "nom",
   "sens": "élève, étudiant",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Kofí nyí sùkùlùví.",
+  "trad": "Kofi est élève.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "élève, étudiant",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Kofí nyí sùkùlùví.",
+      "trad": "Kofi est élève.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tsîtsà",
   "cat": "nom",
   "sens": "enseignant",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Tsîtsàá múvá égbè ò.",
+  "trad": "Le professeur n'est pas venu aujourd'hui.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "enseignant",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Tsîtsàá múvá égbè ò.",
+      "trad": "Le professeur n'est pas venu aujourd'hui.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖɔ́kítà",
@@ -40032,10 +40159,23 @@
   "mot": "dɔ̀létɔ́",
   "cat": "nom",
   "sens": "patient, malade",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Dɔ̀létɔ́á lè dɔ̰́ àlɔ̰̀.",
+  "trad": "Le malade dort.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "patient, malade",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Dɔ̀létɔ́á lè dɔ̰́ àlɔ̰̀.",
+      "trad": "Le malade dort.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fàdà",
@@ -40050,10 +40190,23 @@
   "mot": "sɔ́djà",
   "cat": "nom",
   "sens": "soldat",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Nɔ̀vínyè nyí sɔ́djà.",
+  "trad": "Mon frère est soldat.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "soldat",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Nɔ̀vínyè nyí sɔ́djà.",
+      "trad": "Mon frère est soldat.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djìpó",
@@ -40121,10 +40274,23 @@
   "mot": "bɔ́lù",
   "cat": "nom",
   "sens": "balle, ballon",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Ɖèvíwó lè pò bɔ́lù.",
+  "trad": "Les enfants jouent au ballon.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "balle, ballon",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Ɖèvíwó lè pò bɔ́lù.",
+      "trad": "Les enfants jouent au ballon.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fìm̀",
@@ -40157,19 +40323,45 @@
   "mot": "gàtò",
   "cat": "nom",
   "sens": "gâteau",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Mùlèdjí gàtò víɖé.",
+  "trad": "Je voudrais un peu de gâteau.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "gâteau",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Mùlèdjí gàtò víɖé.",
+      "trad": "Je voudrais un peu de gâteau.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "klǒklò",
   "cat": "nom",
   "sens": "poulet",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Mùɖù mɔ́lú kú klǒklò.",
+  "trad": "J'ai mangé du riz avec du poulet.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "poulet",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Mùɖù mɔ́lú kú klǒklò.",
+      "trad": "J'ai mangé du riz avec du poulet.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àkɔ̀ɖú",
@@ -40184,10 +40376,23 @@
   "mot": "ŋ̀tí",
   "cat": "nom",
   "sens": "orange (fruit)",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Ŋ̀tíá víví.",
+  "trad": "L'orange est sucrée.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "orange (fruit)",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Ŋ̀tíá víví.",
+      "trad": "L'orange est sucrée.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ŋ̀tísì",
@@ -40202,28 +40407,67 @@
   "mot": "gàtí",
   "cat": "nom",
   "sens": "cuillère",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Sɔ̌ gàtí vá nâm.",
+  "trad": "Apporte-moi une cuillère.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "cuillère",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Sɔ̌ gàtí vá nâm.",
+      "trad": "Apporte-moi une cuillère.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gáfò",
   "cat": "nom",
   "sens": "fourchette",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Gáfòá lè kplɔ̰̌á djí.",
+  "trad": "La fourchette est sur la table.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "fourchette",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Gáfòá lè kplɔ̰̌á djí.",
+      "trad": "La fourchette est sur la table.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "súklè",
   "cat": "nom",
   "sens": "sucre",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Súklè lè tsíá mè à ?",
+  "trad": "Y a-t-il du sucre dans le thé ?",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "sucre",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Súklè lè tsíá mè à ?",
+      "trad": "Y a-t-il du sucre dans le thé ?",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àbàtí",
@@ -40238,28 +40482,67 @@
   "mot": "xɔ́gá̰mè",
   "cat": "nom",
   "sens": "chambre à coucher",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Dàdà nyè lè xɔ́gá̰mè.",
+  "trad": "Ma mère est dans la chambre à coucher.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "chambre à coucher",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Dàdà nyè lè xɔ́gá̰mè.",
+      "trad": "Ma mère est dans la chambre à coucher.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sìlèpé",
   "cat": "nom",
   "sens": "salle de bain",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Kofí lè sìlèpé.",
+  "trad": "Kofi est à la salle de bain.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "salle de bain",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Kofí lè sìlèpé.",
+      "trad": "Kofi est à la salle de bain.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sáflɛ̀",
   "cat": "nom",
   "sens": "clé",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Fíkɛ́ sáflɛ̀á lè ò ?",
+  "trad": "Où est la clé ?",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "clé",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Fíkɛ́ sáflɛ̀á lè ò ?",
+      "trad": "Où est la clé ?",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àlɔ̀gàví",
@@ -40337,10 +40620,23 @@
   "mot": "miniti",
   "cat": "nom",
   "sens": "minute",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Nɔ̀tè kpɔ̂m miniti ɖèká.",
+  "trad": "Attends-moi une minute.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "minute",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Nɔ̀tè kpɔ̂m miniti ɖèká.",
+      "trad": "Attends-moi une minute.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wɛ̀wɛ̀",
@@ -40458,10 +40754,23 @@
   "mot": "mù ɖèkúkú",
   "cat": "expression",
   "sens": "s'il te plaît ; pardon",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Mù ɖèkúkú, sɔ̌ sì vá nâm.",
+  "trad": "S'il te plaît, apporte-moi de l'eau.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "s'il te plaît ; pardon",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Mù ɖèkúkú, sɔ̌ sì vá nâm.",
+      "trad": "S'il te plaît, apporte-moi de l'eau.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "élém ɖé djì mé",
@@ -40494,61 +40803,132 @@
   "mot": "núɖùpé",
   "cat": "nom",
   "sens": "restaurant",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Míɖù nú lè núɖùpé.",
+  "trad": "Nous avons mangé au restaurant.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "restaurant",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Míɖù nú lè núɖùpé.",
+      "trad": "Nous avons mangé au restaurant.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dɔ̀wɔ̀pé",
   "cat": "nom",
   "sens": "bureau, lieu de travail",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Pàpá nyè lè dɔ̀wɔ̀pé.",
+  "trad": "Mon père est au travail.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "bureau, lieu de travail",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Pàpá nyè lè dɔ̀wɔ̀pé.",
+      "trad": "Mon père est au travail.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ègǒ",
   "cat": "nom",
   "sens": "poche",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Sáflɛ̀á lè ègǒ nyè mè.",
+  "trad": "La clé est dans ma poche.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "poche",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Sáflɛ̀á lè ègǒ nyè mè.",
+      "trad": "La clé est dans ma poche.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ègó",
   "cat": "nom",
   "sens": "boîte",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Súklèá lè ègó mè.",
+  "trad": "Le sucre est dans une boîte.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "boîte",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Súklèá lè ègó mè.",
+      "trad": "Le sucre est dans une boîte.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àɖí",
   "cat": "nom",
   "sens": "savon",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Klɔ̌ àlɔ̀wò kú àɖí.",
+  "trad": "Lave-toi les mains avec du savon.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "savon",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Klɔ̌ àlɔ̀wò kú àɖí.",
+      "trad": "Lave-toi les mains avec du savon.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tsí",
   "cat": "nom",
   "sens": "thé",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
+  "exemple": "Mùnùnà tsí ŋ́dékɛ̰́.",
+  "trad": "Je bois du thé le matin.",
+  "ref": "",
   "statut": "usage",
   "acceptions": [
    {
     "sens": "thé",
     "statut": "usage",
     "preuves": [],
-    "exemples": []
+    "exemples": [
+     {
+      "mina": "Mùnùnà tsí ŋ́dékɛ̰́.",
+      "trad": "Je bois du thé le matin.",
+      "ref": ""
+     }
+    ]
    }
   ],
   "article": "2026-12-26"
@@ -40706,19 +41086,45 @@
   "mot": "gblɔ̀",
   "cat": "adjectif ?",
   "sens": "tiède",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Èsìà gblɔ̀.",
+  "trad": "L'eau est tiède.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "tiède",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Èsìà gblɔ̀.",
+      "trad": "L'eau est tiède.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpɔ̰́",
   "cat": "adjectif ?",
   "sens": "bon marché",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Tɔ̀mèlà̰á kpɔ̰́.",
+  "trad": "Le poisson est bon marché.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "bon marché",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Tɔ̀mèlà̰á kpɔ̰́.",
+      "trad": "Le poisson est bon marché.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nyrà",
@@ -40742,10 +41148,23 @@
   "mot": "gàtɔ́",
   "cat": "nom",
   "sens": "riche",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Kofí nyí gàtɔ́.",
+  "trad": "Kofi est riche.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "riche",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Kofí nyí gàtɔ́.",
+      "trad": "Kofi est riche.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àɖúbá",
