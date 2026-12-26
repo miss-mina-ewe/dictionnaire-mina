@@ -77,7 +77,7 @@ Cloner `Projetmina` à côté de ce dépôt (ou définir la variable `PROJETMINA
 
 ## Paires : voyelle du début (trié le 25 décembre 2026)
 Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle, l'autre en variante (`var`, ou `lome` pour l'usage de Lomé).
-`initiales.py` affiche encore 10 paires, gardées séparées d'accord avec l'autrice : *ɖewo / èɖéwó*, *dji / èdji*, *godo / égódó*, *hia̰ / èhia̰*, *xòmètɔ / àxomètɔ*, *tǎmè / ètǎmè*, *tǎmè / èta mè*, *vuɛ̰ / èvuɛ̰*, *yómè / e yomè*, *za̰ gbè / àzǎ̰gbè*. Au-delà de 10, il y a un nouveau doublon à trier.
+`initiales.py` affichait 10 paires (9 depuis le relevé), gardées séparées d'accord avec l'autrice : *ɖewo / èɖéwó*, *dji / èdji*, *godo / égódó*, *hia̰ / èhia̰*, *xòmètɔ / àxomètɔ*, *tǎmè / ètǎmè*, *tǎmè / èta mè*, *vuɛ̰ / èvuɛ̰*, *yómè / e yomè*, *za̰ gbè / àzǎ̰gbè*. Au-delà de 10, il y a un nouveau doublon à trier.
 
 ## Gardés séparés, d'accord avec l'autrice
 *fa / fà / fǎ*, *kɔ̀* (homographes), *màma / mama̰*, *fɔ / fɔ̰*, *vɔ / vɔ̀*, *ye tɔ̀ / yè tɔ̀*, *ɖo tèpe / ɖo … tèpe*, *doŋùkpɛ̰ / do ŋùkpɛ̰*, *ènɔ̀ / ènɔ*, *àwà / àwàda* (aile), *màdje / màdjè* (grâce / indigne).
