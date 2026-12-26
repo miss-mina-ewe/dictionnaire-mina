@@ -34,15 +34,19 @@ def entree(m):
     c, l = abrev(m["cat"]) if m.get("cat") else ("", "")
     acc = m.get("acceptions") or [{"sens": m["sens"], "exemples": [{"mina": m["exemple"], "trad": m.get("trad"), "ref": m.get("ref")}] if m.get("exemple") else []}]
     s = f'<div class="entree"><span class="mot">{e(m.get("nom") or m["mot"])}</span>'
+    if m.get("num"): s += f'<sup class="num">{m["num"]}</sup>'
     if m.get("verbe"): s += f' <span class="verbe">({e(m["verbe"])} –{" " + e(m["suite"]) if m.get("suite") else ""})</span>'
     if c: s += f' · <abbr class="cat" title="{e(l)}" data-long="{e(l)}">{e(c)}</abbr>'
-    if m["statut"] == "confirmé": s += ' <span class="badge">confirmé</span>'
+    par_sens = any(a.get("statut") for a in acc)  # article par mot : un statut par sens
+    if par_sens: pass
+    elif m["statut"] == "confirmé": s += ' <span class="badge">confirmé</span>'
     elif m["statut"] == "proposé": s += ' <span class="badge prop">proposé</span>'
     if m.get("litt"): s += f' <span class="litt">({e(m["litt"])})</span>'
     for i, a in enumerate(acc, 1):
         s += '<div class="sens">' + (f'<b>{i}</b> ' if len(acc) > 1 else "") + e(a["sens"])
         if a.get("var"): s += f' <span class="var">(var. {e(a["var"])})</span>'
         if a.get("lome"): s += f' <span class="var">(à Lomé : {e(a["lome"])})</span>'
+        if a.get("statut") in ("confirmé", "attesté"): s += f' <span class="badge{" att" if a["statut"] == "attesté" else ""}">{a["statut"]}</span>'
         s += '</div>'
         if a["exemples"]:
             s += '<ul class="ex">'
@@ -53,6 +57,12 @@ def entree(m):
                 s += '</li>'
             s += '</ul>'
     if not any(a["exemples"] for a in acc): s += f'<div class="ref">Source : {e(m["ref"])}</div>'
+    if m.get("locutions"):
+        n = sum(len(g["mots"]) for g in m["locutions"])
+        s += f'<details class="locs"><summary>Expressions ({n})</summary>'
+        for g in m["locutions"]:
+            s += '<p>' + (f'<b>{e(g["titre"])} :</b> ' if g["titre"] else "") + " · ".join(f'<button type="button" class="loc" data-mot="{e(x["mot"])}">{e(x["mot"])}</button> {e(x["sens"])}' for x in g["mots"]) + '</p>'
+        s += '</details>'
     return s + '</div>'
 liste = "".join(f'<h2 id="l-{l}">{maj(l)}</h2>' + "".join(entree(m) for m in groupes[l]) for l in ordre)
 boutons = "".join(f'<a href="#l-{l}">{maj(l)}</a>' for l in ordre)

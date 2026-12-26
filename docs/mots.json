@@ -4540,39 +4540,439 @@
  {
   "mot": "do",
   "cat": "verbe",
-  "sens": "poser, mettre, arriver, tomber, sortir, planter, semer",
-  "exemple": "Yòhanɛ̀s dona",
-  "trad": "Jean portait",
-  "ref": "Marc 1:6",
+  "sens": "mettre, poser, porter, mettre sur soi (vêtement, chaussures), planter, semer, tomber, arriver (en parlant de la nuit), produire (des feuilles)",
+  "exemple": "Mì do àlɔ̀gàvi àlɔ̀ na ɛ̀",
+  "trad": "mettez-lui une bague à la main",
+  "ref": "Luc 15:22",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "poser, mettre, arriver, tomber, sortir",
+    "sens": "mettre, poser",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 2:8",
+     "Luc 15:22"
+    ],
     "exemples": [
      {
-      "mina": "Yòhanɛ̀s dona",
-      "trad": "Jean portait",
-      "ref": "Marc 1:6"
+      "mina": "Mì do àlɔ̀gàvi àlɔ̀ na ɛ̀",
+      "trad": "mettez-lui une bague à la main",
+      "ref": "Luc 15:22"
+     },
+     {
+      "mina": "do e mè",
+      "trad": "le mit dedans",
+      "ref": "Genèse 2:8"
      }
     ]
    },
    {
-    "sens": "planter",
+    "sens": "porter, mettre sur soi (vêtement, chaussures)",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:6",
+     "Marc 6:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì do àfɔ̀kpa",
+      "trad": "mettez des sandales",
+      "ref": "Marc 6:9"
+     }
+    ]
+   },
+   {
+    "sens": "planter, semer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 9:20",
+     "Genèse 21:33",
+     "Luc 13:6",
+     "Luc 19:21"
+    ],
     "exemples": [
      {
       "mina": "Àmè ɖe do vòti ɖo yebe vɛ̰-gble mè",
       "trad": "quelqu'un avait planté un figuier dans sa vigne",
       "ref": "Luc 13:6"
-     }
-    ]
-   },
-   {
-    "sens": "semer",
-    "exemples": [
+     },
      {
       "mina": "wò mu do ènu ɖo òa",
       "trad": "tu n'as rien semé",
       "ref": "Luc 19:21"
+     }
+    ]
+   },
+   {
+    "sens": "tomber, arriver (en parlant de la nuit)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:5",
+     "Marc 4:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye èza̰ do",
+      "trad": "et la nuit tomba",
+      "ref": "Genèse 1:5"
+     }
+    ]
+   },
+   {
+    "sens": "produire (des feuilles)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:11",
+     "Genèse 13:10"
+    ],
+    "exemples": [
+     {
+      "mina": "funua do àmà",
+      "trad": "c'était verdoyant",
+      "ref": "Genèse 13:10"
+     }
+    ]
+   }
+  ],
+  "num": 1,
+  "article": "2026-12-26",
+  "locutions": [
+   {
+    "titre": "Parler",
+    "mots": [
+     {
+      "mot": "do àpa",
+      "sens": "crier"
+     },
+     {
+      "mot": "do ha",
+      "sens": "chanter"
+     },
+     {
+      "mot": "do èlo",
+      "sens": "dire un proverbe, une parabole"
+     },
+     {
+      "mot": "do ègbè",
+      "sens": "parler une langue"
+     },
+     {
+      "mot": "do ègbè na",
+      "sens": "saluer"
+     },
+     {
+      "mot": "do àkpe na",
+      "sens": "remercier"
+     },
+     {
+      "mot": "do àŋɛ̀",
+      "sens": "annoncer"
+     },
+     {
+      "mot": "do àŋɛ̀nyuɛ̰",
+      "sens": "annoncer la bonne nouvelle"
+     },
+     {
+      "mot": "do èse na",
+      "sens": "ordonner"
+     },
+     {
+      "mot": "do ègbè àsi na",
+      "sens": "ordonner"
+     },
+     {
+      "mot": "do tàflatsɛ",
+      "sens": "présenter des excuses"
+     }
+    ]
+   },
+   {
+    "titre": "Sentiments, attitude",
+    "mots": [
+     {
+      "mot": "do àdɔ̀mèze",
+      "sens": "se fâcher"
+     },
+     {
+      "mot": "do àɖìka",
+      "sens": "douter"
+     },
+     {
+      "mot": "do vìvi",
+      "sens": "se réjouir, faire la fête"
+     },
+     {
+      "mot": "do djìdjɔɛ na",
+      "sens": "réjouir"
+     },
+     {
+      "mot": "do vɔ̰vɔ̰ na",
+      "sens": "faire peur à"
+     },
+     {
+      "mot": "do èdjì",
+      "sens": "prendre courage"
+     },
+     {
+      "mot": "do veve ènu",
+      "sens": "persévérer"
+     },
+     {
+      "mot": "do hèhè",
+      "sens": "sangloter"
+     },
+     {
+      "mot": "do bùbu … ŋuti",
+      "sens": "respecter"
+     },
+     {
+      "mot": "do èta gṵ",
+      "sens": "s'incliner"
+     }
+    ]
+   },
+   {
+    "titre": "Aider, nuire",
+    "mots": [
+     {
+      "mot": "do àlɔ̀",
+      "sens": "aider"
+     },
+     {
+      "mot": "do ŋusɛ̰",
+      "sens": "fortifier, encourager"
+     },
+     {
+      "mot": "do àyà na",
+      "sens": "faire souffrir"
+     },
+     {
+      "mot": "do fùnya-fùnya",
+      "sens": "maltraiter"
+     },
+     {
+      "mot": "do àbì",
+      "sens": "blesser"
+     },
+     {
+      "mot": "do èdɔ̀",
+      "sens": "rendre malade"
+     },
+     {
+      "mot": "do ŋùkpɛ̰",
+      "sens": "faire honte"
+     },
+     {
+      "mot": "do nupo na",
+      "sens": "tourmenter"
+     },
+     {
+      "mot": "do ŋùklɛ̰ na",
+      "sens": "menacer"
+     },
+     {
+      "mot": "do ègà",
+      "sens": "emprisonner"
+     }
+    ]
+   },
+   {
+    "titre": "Mettre, donner",
+    "mots": [
+     {
+      "mot": "do àwù",
+      "sens": "porter un vêtement"
+     },
+     {
+      "mot": "do àwù na",
+      "sens": "habiller"
+     },
+     {
+      "mot": "do … mè",
+      "sens": "mettre dans"
+     },
+     {
+      "mot": "do … dji",
+      "sens": "ajouter à"
+     },
+     {
+      "mot": "do àsi na",
+      "sens": "confier à"
+     },
+     {
+      "mot": "do … àsi",
+      "sens": "livrer"
+     },
+     {
+      "mot": "do èkà … ɖo … ŋuti",
+      "sens": "attacher à"
+     },
+     {
+      "mot": "do àgba̰ na",
+      "sens": "charger (une bête)"
+     }
+    ]
+   },
+   {
+    "titre": "Autres",
+    "mots": [
+     {
+      "mot": "do ènu",
+      "sens": "semer"
+     },
+     {
+      "mot": "do àdjɔ",
+      "sens": "faire du commerce"
+     },
+     {
+      "mot": "do èha ku",
+      "sens": "fréquenter"
+     },
+     {
+      "mot": "do … djèsi",
+      "sens": "reconnaître"
+     },
+     {
+      "mot": "do … kpɔ",
+      "sens": "mettre à l'épreuve"
+     },
+     {
+      "mot": "do vìvìti",
+      "sens": "devenir sombre"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do",
+  "cat": "particule ?",
+  "num": 2,
+  "sens": "après un verbe : derrière, avec (suivre, accompagner), après un verbe : contre, envers, après un verbe : autour de, après un verbe : à, de (cacher à, se cacher de)",
+  "exemple": "eye Lɔt kplɔ̀ ɛ̀ do",
+  "trad": "et Loth le suivit",
+  "ref": "Genèse 12:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "après un verbe : derrière, avec (suivre, accompagner)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 12:4",
+     "Marc 14:51"
+    ],
+    "exemples": [
+     {
+      "mina": "eye Lɔt kplɔ̀ ɛ̀ do",
+      "trad": "et Loth le suivit",
+      "ref": "Genèse 12:4"
+     },
+     {
+      "mina": "kpàsà Yesù do",
+      "trad": "suivait Jésus",
+      "ref": "Marc 14:51"
+     }
+    ]
+   },
+   {
+    "sens": "après un verbe : contre, envers",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:41",
+     "Marc 4:39"
+    ],
+    "exemples": [
+     {
+      "mina": "wo bidjì do wo",
+      "trad": "ils s'indignèrent contre eux",
+      "ref": "Marc 10:41"
+     },
+     {
+      "mina": "e wɔ̀ àda̰ do àyaa",
+      "trad": "il se fâcha contre le vent",
+      "ref": "Marc 4:39"
+     }
+    ]
+   },
+   {
+    "sens": "après un verbe : autour de",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 3:34",
+     "Genèse 37:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Mìa tɔ̀awo va trɔ do è",
+      "trad": "les vôtres vinrent l'entourer",
+      "ref": "Genèse 37:7"
+     }
+    ]
+   },
+   {
+    "sens": "après un verbe : à, de (cacher à, se cacher de)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 4:14",
+     "Genèse 18:17"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la wla do wò",
+      "trad": "je me cacherai de toi",
+      "ref": "Genèse 4:14"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "locutions": [
+   {
+    "titre": "",
+    "mots": [
+     {
+      "mot": "kplɔ̀ … do",
+      "sens": "suivre, accompagner"
+     },
+     {
+      "mot": "kpàsà … do",
+      "sens": "accompagner"
+     },
+     {
+      "mot": "trɔ do",
+      "sens": "entourer"
+     },
+     {
+      "mot": "pòxla do",
+      "sens": "entourer"
+     },
+     {
+      "mot": "wla … do",
+      "sens": "cacher à"
+     },
+     {
+      "mot": "wɔ̀ àda̰ do",
+      "sens": "se fâcher contre"
+     },
+     {
+      "mot": "bidjì do",
+      "sens": "s'indigner contre"
+     },
+     {
+      "mot": "blù do",
+      "sens": "gronder"
+     },
+     {
+      "mot": "dohùɛ do",
+      "sens": "accuser"
+     },
+     {
+      "mot": "gblehùɛ do",
+      "sens": "condamner"
+     },
+     {
+      "mot": "ze do",
+      "sens": "apparaître à"
      }
     ]
    }
@@ -18072,11 +18472,261 @@
  {
   "mot": "kpɔ",
   "cat": "verbe",
-  "sens": "voir, trouver, insistance, vois, regarde",
+  "sens": "voir, regarder, trouver, obtenir, recevoir",
   "exemple": "Mawu kpɔ",
   "trad": "Dieu vit",
   "ref": "Genèse 1:31",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "num": 1,
+  "acceptions": [
+   {
+    "sens": "voir, regarder",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:31",
+     "Marc 11:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu kpɔ",
+      "trad": "Dieu vit",
+      "ref": "Genèse 1:31"
+     },
+     {
+      "mina": "E kpɔ vòti ɖe",
+      "trad": "il vit un figuier",
+      "ref": "Marc 11:13"
+     }
+    ]
+   },
+   {
+    "sens": "trouver",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 2:45",
+     "Luc 11:9",
+     "Genèse 2:20"
+    ],
+    "exemples": [
+     {
+      "mina": "mì dji ne mìa kpɔ",
+      "trad": "cherchez, et vous trouverez",
+      "ref": "Luc 11:9"
+     },
+     {
+      "mina": "Vɔ̀a, wo mu kpɔ ɛ̀ ò",
+      "trad": "mais ils ne le trouvèrent pas",
+      "ref": "Luc 2:45"
+     }
+    ]
+   },
+   {
+    "sens": "obtenir, recevoir",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 14:14",
+     "Genèse 26:4",
+     "Actes 9:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò la kpɔ sìtu …",
+      "trad": "tu recevras une bénédiction …",
+      "ref": "Luc 14:14"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "locutions": [
+   {
+    "titre": "Regarder, faire attention",
+    "mots": [
+     {
+      "mot": "kpɔ ènu",
+      "sens": "voir"
+     },
+     {
+      "mot": "kpɔ … dṵṵ",
+      "sens": "regarder fixement"
+     },
+     {
+      "mot": "kpɔ … dji",
+      "sens": "veiller sur"
+     },
+     {
+      "mot": "kpɔ ɖokoe … dji",
+      "sens": "prendre garde à soi"
+     },
+     {
+      "mot": "kpɔ nyuɛ̰ ɖe",
+      "sens": "faire bien attention"
+     },
+     {
+      "mot": "kpɔ tèpe",
+      "sens": "être témoin"
+     },
+     {
+      "mot": "kpɔ … djèsi",
+      "sens": "reconnaître, remarquer"
+     },
+     {
+      "mot": "nya kpɔ",
+      "sens": "beau à voir"
+     },
+     {
+      "mot": "trɔ kpɔ ŋùgbe",
+      "sens": "regarder derrière soi"
+     }
+    ]
+   },
+   {
+    "titre": "Trouver, obtenir",
+    "mots": [
+     {
+      "mot": "kpɔ djìdjɔɛ",
+      "sens": "se réjouir"
+     },
+     {
+      "mot": "kpɔ ŋusɛ̰",
+      "sens": "prendre des forces"
+     },
+     {
+      "mot": "kpɔ la̰mèsɛ̰",
+      "sens": "retrouver la santé"
+     },
+     {
+      "mot": "kpɔ èmɔ̰",
+      "sens": "trouver le moyen"
+     },
+     {
+      "mot": "kpɔ màdje",
+      "sens": "trouver grâce"
+     },
+     {
+      "mot": "kpɔ sìtu",
+      "sens": "recevoir la bénédiction"
+     },
+     {
+      "mot": "gbà kpɔ",
+      "sens": "retrouver"
+     }
+    ]
+   },
+   {
+    "titre": "Autres",
+    "mots": [
+     {
+      "mot": "kpɔ ɖo e mè na",
+      "sens": "avoir égard à, épargner"
+     },
+     {
+      "mot": "va kpɔ",
+      "sens": "venir voir"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ",
+  "cat": "particule ?",
+  "num": 2,
+  "sens": "après un verbe : déjà, une fois, avec mu … ò : jamais, avec mu la … ò : pas du tout (insistance), après un verbe : pour voir, à l’essai",
+  "exemple": "mi va kpɔ va plè àgblèmènukuwo",
+  "trad": "nous sommes déjà venus une fois acheter des céréales",
+  "ref": "Genèse 43:20",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "après un verbe : déjà, une fois",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 43:20",
+     "Luc 20:33"
+    ],
+    "exemples": [
+     {
+      "mina": "mi va kpɔ va plè àgblèmènukuwo",
+      "trad": "nous sommes déjà venus une fois acheter des céréales",
+      "ref": "Genèse 43:20"
+     }
+    ]
+   },
+   {
+    "sens": "avec mu … ò : jamais",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:38",
+     "Marc 11:2",
+     "Luc 15:29"
+    ],
+    "exemples": [
+     {
+      "mina": "Nyè mu wù ègbɔ wò ɖe ɖù kpɔ ò",
+      "trad": "je n'ai jamais tué un de tes boucs pour le manger",
+      "ref": "Genèse 31:38"
+     }
+    ]
+   },
+   {
+    "sens": "avec mu la … ò : pas du tout (insistance)",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 3:4"
+    ],
+    "exemples": [
+     {
+      "mina": "mì mu la ku kpɔ ò",
+      "trad": "vous ne mourrez pas du tout",
+      "ref": "Genèse 3:4"
+     }
+    ]
+   },
+   {
+    "sens": "après un verbe : pour voir, à l'essai",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 4:2",
+     "Genèse 22:1"
+    ],
+    "exemples": [
+     {
+      "mina": "eye Àbòsam tè è kpɔ",
+      "trad": "et le diable le mit à l'épreuve",
+      "ref": "Luc 4:2"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "locutions": [
+   {
+    "titre": "",
+    "mots": [
+     {
+      "mot": "tè … kpɔ",
+      "sens": "éprouver"
+     },
+     {
+      "mot": "do … kpɔ",
+      "sens": "mettre à l'épreuve"
+     },
+     {
+      "mot": "bù … ŋuti kpɔ",
+      "sens": "réfléchir à"
+     },
+     {
+      "mot": "mu … kpɔ … ò",
+      "sens": "jamais encore"
+     },
+     {
+      "mot": "mu kpɔ … hàɖe ò",
+      "sens": "pas encore"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpɔkpɔmè",

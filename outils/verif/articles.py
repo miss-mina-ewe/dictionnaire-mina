@@ -1,0 +1,25 @@
+"""Contrôle des articles rédigés par mot (champ `article`) :
+statut de chaque sens, preuves retrouvées dans Projetmina, expressions reliées à une fiche.
+Usage : python3 outils/verif/articles.py"""
+import sys,pathlib; sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent)); from chemins import ICI,MOTS,PROJET
+import io,contextlib
+with contextlib.redirect_stdout(io.StringIO()): exec(open(ICI+'exemples.py',encoding='utf-8').read())
+mots={U.normalize('NFC',e['mot']) for e in L}; err=0; n=0
+def dire(*a):
+    global err; err+=1; print('!',*a)
+for e in L:
+    if not e.get('article'): continue
+    n+=1; q=no(conv(e['mot']))
+    for a in e['acceptions']:
+        p=a.get('preuves') or []
+        if a.get('statut') not in ('confirmé','attesté','usage','proposé','grammaire'): dire(e['mot'],a['sens'],': statut manquant')
+        if a.get('statut')=='confirmé' and len(set(p))<2: dire(e['mot'],a['sens'],': confirmé avec moins de deux preuves')
+        if not a['exemples']: dire(e['mot'],a['sens'],': pas d\'exemple')
+        for r in p:
+            m=re.match(r'(.+?) (\d+):(\d+)$',r); b=m and B.get(m[1]); f=f'{b}-{int(m[2]):02d}' if b else m and O.get(m[1],m[1])
+            t=VV.get((f,int(m[3])),'') if m else ''
+            if not re.search(rf'(?<!\w){re.escape(q)}(na|a|wo|woa)?(?!\w)',no(t)): dire(e['mot'],a['sens'],': mot introuvable en',r)
+    for g in e.get('locutions',[]):
+        for x in g['mots']:
+            if U.normalize('NFC',x['mot']) not in mots: dire(e['mot'],': expression sans fiche :',x['mot'])
+print(n,'articles contrôlés,',err,'erreur(s)')

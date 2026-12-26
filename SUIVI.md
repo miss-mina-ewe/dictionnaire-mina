@@ -1,27 +1,50 @@
-# Suivi de la vérification
+# Suivi du dictionnaire
 
 À lire en premier, avec le `README.md`, pour reprendre le travail dans une nouvelle conversation. Pas besoin des anciens échanges.
 
 ## Où on en est (26 décembre 2026)
-- Marc 1-16 et Luc 1-18 vérifiés, appliqués et envoyés. **Prochain chapitre : Luc 19.**
-- 3241 fiches.
-- Paires qui ne diffèrent que par la voyelle du début : triées et appliquées (voir plus bas).
+- Nouvelle méthode : **par mot**. Articles faits : *do* (1 et 2), *kpɔ* (1 et 2). **La suite : `LISTE-300.md`, verbes d'abord.**
+- 3243 fiches.
+- Ancienne vérification par chapitre : arrêtée à Luc 18.
 
-## Méthode, chapitre par chapitre
-1. Lire l'alignement du chapitre ligne par ligne (`Projetmina/BFC/luc-19.md`, dépôt privé, en lecture seule) et comparer chaque fiche.
-2. Montrer à l'autrice les corrections proposées, en français (tableau ou listes courtes), **sans rien modifier**, et finir par une seule question d'accord.
-3. Seulement après son « oui » : appliquer, lancer `python3 outils/generer.py`, recontrôler, envoyer sur `main`, mettre à jour la dernière ligne du README et ce fichier.
-4. Court compte rendu, puis proposer le chapitre suivant.
+## Le rôle de chaque dépôt
+- **`Projetmina` (privé, lecture seule ici) : la source.** `BFC/` = les mots, leurs sens et leurs versets ; *Remarques* des chapitres et `README.md` = les règles de la langue ; `sources/` et `outils/tons-ako-de-barros.md` = la grammaire et les tons ; `INCERTITUDES.md` = les lignes « (?) » par fichier.
+- **`dictionnaire-mina` (public) : le résultat.** `docs/mots.json` = les articles ; le site = ce que les gens lisent.
 
-Avant l'envoi, relire aussi les règles du README pour chaque ajout : exemple de moins de 10 mots, verbe + nom = `syntagme verbal`, `confirmé` seulement si le mot lui-même est vu dans deux passages.
+**Règle :** aucun sens tiré de la Bible n'entre ici s'il n'est pas dans `Projetmina`. Une erreur se corrige d'abord dans `Projetmina`, puis ici. Les mots de Lomé (`usage`), de la grammaire (`grammaire`) et des contributeurs (`proposé`) gardent leur propre statut.
 
-Ne jamais tirer un sens d'une ligne marquée « (?) ». Avant d'annoncer un mot absent, toujours le chercher avec `cherche.py` (des doublons ont été créés autrefois faute de l'avoir fait).
+## Le trajet d'un mot
+1. **Choisir** le mot suivant de `LISTE-300.md`. S'il a des homographes, les traiter ensemble.
+2. **Chercher** tous ses passages : `mot.py`, puis les remarques des chapitres et la grammaire.
+3. **Trier les sens**, un numéro par sens, du plus courant au plus rare. Une forme conjuguée n'est pas un sens. Le sens d'une expression n'est pas un sens du mot.
+4. **Classer chaque sens** : vu dans deux passages = `confirmé` ; vu une fois = `attesté` ; marqué « (?) » = il reste dans `Projetmina`. Noter les versets dans `preuves`.
+5. **Rédiger** : un ou deux exemples courts et traduits par sens (moins de 10 mots) ; expressions reliées dans `locutions`. La fiche complète d'une expression verbe + nom reste sous le nom.
+6. **Contrôler** : `articles.py`, `exemples.py`, `traductions.py`, `doublons.py`.
+7. **Publier** le vendredi, quand l'autrice lance la mise à jour : `generer.py`, `frequence.py`, envoi sur `main`, mise à jour de ce fichier.
+
+## Nouveau chapitre aligné
+- **Sens nouveau et sûr d'un mot existant :** ajouter une acception à son article, en `attesté`. Pas de nouvelle fiche.
+- **Sens déjà là, vu une seule fois :** ajouter le verset aux `preuves` et passer en `confirmé`.
+- **Sens marqué « (?) » :** il reste dans `Projetmina`.
+- **Passage qui contredit un sens :** corriger `Projetmina`, puis l'article, et le dire dans le résumé.
+- **Sens sans aucun lien avec les autres :** c'est sans doute un homographe (*ènu* bouche / *ènu* chose) : article à part.
+- **Mot nouveau :** fiche simple, puis article complet s'il devient fréquent.
+
+Un article « fait » est à jour avec les chapitres déjà alignés ; il n'est jamais fermé.
+
+## Accord de l'autrice
+- **Pas de relecture avant publication** : elle apprend aussi le mina avec ce dictionnaire. Ce sont les preuves qui garantissent les sens, pas elle.
+- Après chaque publication : un court résumé (mots faits, sens douteux mis de côté, contradictions).
+- **Demander son accord** seulement pour supprimer ou fusionner des fiches existantes, ou pour changer une règle (écriture, tons, statuts).
 
 ## Outils (`outils/verif/`)
 Cloner `Projetmina` à côté de ce dépôt (ou définir la variable `PROJETMINA`). Lancer depuis la racine du dépôt :
 
 | Commande | Rôle |
 |---|---|
+| `python3 outils/verif/mot.py kpɔ` | **tous les passages d'un mot** dans Projetmina, et ses fiches |
+| `python3 outils/verif/articles.py` | contrôle des articles : statuts, preuves, expressions reliées |
+| `python3 outils/verif/frequence.py` | refait `LISTE-300.md` |
 | `python3 outils/verif/fiches.py Luc 19` | fiches qui citent le chapitre |
 | `python3 outils/verif/compare.py Luc 19` | gloses absentes du dictionnaire ; sens et statuts comparés |
 | `python3 outils/verif/cherche.py 'mot1\|mot2'` | un mot existe-t-il déjà (sans tenir compte des tons et des espaces) ? |
@@ -48,6 +71,10 @@ Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle
 ## Questions pour l'autrice
 - Dit-on *ŋlɔ̀ àba* pour « rouler la natte » (Marc 2:9, Luc 5:24, marqué « (?) ») ?
 - *kpo* existe-t-il pour « regarder » (Marc 8:33), ou est-ce *kpɔ* ?
+
+- *do* veut-il dire « sortir » quand il est seul ? Seul *do àmà* (produire des feuilles) l'appuyait : sens retiré de l'article.
+- « Reconnaître » a quatre fiches (*do … djèsi*, *do … djèsìdo*, *kpɔ … djèsi*, *kpɔ … do djèsi*) : les réunir sous *kpɔ … djèsi* ?
+- *do²* et *kpɔ²* (employés après un verbe) : catégorie « particule ? » à confirmer.
 
 ## À revoir plus tard
 - *-nɔ̀* (propriétaire) : fiche à revoir à Genèse 16.

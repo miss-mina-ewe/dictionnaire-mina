@@ -11,12 +11,18 @@ Site : https://miss-mina-ewe.github.io/dictionnaire-mina/
 - En envoyant, le contributeur accepte que sa proposition soit publiée sous CC BY-NC-SA 4.0 et que Miss Mina Éwé puisse l'utiliser librement, y compris dans une future édition.
 - Une proposition retenue entre avec `statut` = `proposé`, `ref` = « Proposé par NOM » (ou « Proposition d'un locuteur » sans nom). Elle passe en `attesté` ou `confirmé` quand une autre source (Bible, grammaire, autre locuteur) la vérifie.
 
+## Méthode : par mot (depuis le 26 décembre 2026)
+**`Projetmina` est la source, ce dépôt est le résultat.** On rédige le dictionnaire mot par mot, à partir de tous les passages alignés dans `Projetmina`, et non plus chapitre par chapitre. La méthode complète est dans `SUIVI.md`, la liste de travail dans `LISTE-300.md`, et le retour à l'ancienne méthode dans `RETOUR.md`.
+
 ## Fichiers
 - `SUIVI.md` : où en est la vérification, méthode, outils, points en attente. **À lire en premier pour reprendre le travail.**
 - `outils/verif/` : outils de contrôle contre les alignements.
+- `LISTE-300.md` : les 300 mots les plus fréquents et ceux qui sont faits (écrit par `outils/verif/frequence.py`).
+- `RETOUR.md`, `outils/retour.py`, `archives/` : revenir à l'ancienne version, en tout ou en partie.
 - `docs/index.html` : la page (recherche mina / français, tri alphabétique).
 - `docs/mots.json` : les entrées. Une entrée = `mot`, `cat`, `sens`, `exemple`, `trad` (traduction française de l'exemple, tirée de l'alignement), `ref`, `statut`.
 - Mot à plusieurs sens ou à plusieurs exemples : champ facultatif `acceptions`, une liste de `{ "sens", "var" (facultatif), "exemples": [{ "mina", "trad", "ref" }] }`. La page numérote les sens et range chaque exemple sous le sien. La page met d'elle-même une majuscule au début et un point à la fin de chaque exemple et de sa traduction (pas de guillemets autour de la traduction). Un extrait coupé en cours de phrase se termine par « … », sans point. `sens` garde tous les sens (pour la recherche). Homographes d'origine différente (ex. *èto* montagne / *èto* oreille) : une entrée chacun.
+- **Article rédigé par mot** : champ `article` = date de rédaction. Chaque acception a alors son propre `statut` et ses `preuves` (liste de versets, au moins deux pour `confirmé` ; elles ne s'affichent pas). `num` (1, 2…) distingue deux emplois ou deux mots de même forme (*do¹* verbe, *do²* après un verbe). `locutions` = liste de groupes `{ "titre", "mots": [{ "mot", "sens" }] }` : chaque `mot` doit avoir sa propre fiche, que la page ouvre quand on touche l'expression.
 - Expression verbe + nom : `cat` = `syntagme verbal` (s.v.), `mot` = l'expression entière (*ɖù àgbè*), `nom` = *àgbè*, `verbe` = *ɖù*. La page l'affiche et la classe sous le nom : **àgbè (ɖù –)**. Avec un *na* final, ajouter `suite` = *na* : **èse (do – na)**. `litt` (facultatif) = mot à mot « verbe/nom », seulement si les deux mots ont ce sens, sûr, dans le dictionnaire. Les tournures avec « … » ou adverbiales (*ku ŋusɛ̰*, « avec force ») restent en `expression`.
 
 ## Mettre à jour le site
@@ -34,7 +40,7 @@ Site : https://miss-mina-ewe.github.io/dictionnaire-mina/
 - Phrases d'exemple écrites pour le dictionnaire (pour remplacer peu à peu la Bible) : `ref` est vide (la page n'affiche alors aucune référence) ; la note « Sources » de la page couvre ces phrases.
 - Exemples : courts extraits (moins de 10 mots) de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014), avec leur référence. Jamais de verset complet.
 - Graphie : *j* et *c* n'existent pas en mina. Là où la Bible Gɛ̃gbe écrit *j* et *c*, on écrit *dj* et *ts* (dans `mot`, `exemple` et les mots mina cités dans `sens`). Le *o* nasal s'écrit *ɔ̰* (comme la Bible), jamais *o̰* : le *õ* de la grammaire devient *ɔ̰*. Tons en **écriture pédagogique** : accent grave = bas, aigu = haut, *ǎ* = montant, *â* = descendant ; **une voyelle sans accent a un ton non vérifié** (la Bible ne note que les bas).
-- Après chaque nouveau chapitre aligné : ajouter les nouveaux mots sûrs, passer en `confirmé` ceux qui le deviennent.
+- Après chaque nouveau chapitre aligné : compléter les articles existants, ajouter les mots nouveaux et sûrs, passer en `confirmé` ce qui le devient (voir « Nouveau chapitre » dans `SUIVI.md`).
 - `cat` : sur la page, la catégorie est abrégée ; la liste « Abréviations » donne leur sens complet, et toucher une abréviation l'affiche. Valeurs : nom, verbe, adjectif, adverbe, pronom, numéral, conjonction, postposition, particule, interjection, idéophone ou expression (tournure de plusieurs mots) ; pronoms, déterminants et particules précisés (ex. `pronom possessif`, `déterminant démonstratif`, `particule de négation`). Sur la page, affichées en abrégé : n., v., a., adv., pr., num., conj., postp., part., intj., id., loc. Suivre l'emploi vu dans l'exemple ; ajouter « ? » en cas de doute (ex. `verbe ?`).
 - `ref` : un seul verset (ex. `Marc 4:41`), pas une plage ; pour un titre de section, `Genèse 32:23-33 (titre)`.
 - L'exemple doit contenir tous les éléments d'une tournure en plusieurs morceaux (ex. pour *dà ɖo … dji*, l'exemple va jusqu'au *dji*).
@@ -49,4 +55,4 @@ La Bible Gɛ̃gbe ne met aucun accent sur les voyelles nasales : une nasale sans
 
 Alignements versés : Marc 1-16, Genèse 1-50, Luc 1-24, Actes 1-10 et passages isolés. Prochaine mise à jour : à partir d'Actes 11.
 
-Chapitres vérifiés (fiches du dictionnaire relues une à une contre l'alignement) : Marc 1-16 (évangile complet), Luc 1-18. Prochain : Luc 19.
+Ancienne vérification chapitre par chapitre : arrêtée à Luc 18 (Marc 1-16, Luc 1-18). Suite : par mot, voir `SUIVI.md`.
