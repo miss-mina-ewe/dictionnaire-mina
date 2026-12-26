@@ -2,8 +2,9 @@
 
 Travail du 26 décembre 2026, branche `expressions-sous-mot-principal`. **Aucune fiche n'a été supprimée ni fusionnée** : tout ce qui suit attend l'accord de l'autrice.
 
-- 1122 expressions rangées sous leur mot principal (champ `sous`).
+- Expressions et syntagmes verbaux rangés sous leur mot principal (champ `sous`) : voir `outils/verif/sous.py`.
 - 85 expressions laissées seules (partie 3).
+- En attendant la décision : les fiches de la partie 1 sont seulement masquées (`masque`), et la plupart de celles de la partie 2 sont affichées comme variantes (`variante_de`). On revient en arrière en retirant le champ.
 
 ## Règle de rangement
 1. Verbe + nom : sous le **nom** (*xe èmɔ* → *èmɔ́*), comme les syntagmes verbaux.
