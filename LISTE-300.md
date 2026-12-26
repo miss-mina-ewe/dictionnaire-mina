@@ -39,8 +39,8 @@ Fichier écrit par `python3 outils/verif/frequence.py` : ne pas le modifier à l
 | ✅ | djo | partir | 209 |
 | ✅ | xɔ̀ | recevoir, accueillir, prendre, saisir, envahir, durer, valoi | 209 |
 | ✅ | ɖù | manger, mordre, fêter, célébrer | 199 |
-| ✅ | djì | engendrer, enfanter, mettre bas | 198 |
-| ✅ | tɔ | commencer, se mettre à ; toucher | 196 |
+| ✅ | djì | engendrer, enfanter, mettre bas, produire, rapporter (de l'a | 198 |
+| ✅ | tɔ | commencer, se mettre à (le verbe qui suit est redoublé) ; toucher | 196 |
 | ✅ | teŋu | pouvoir | 196 |
 | ✅ | nya | savoir, connaître | 170 |
 | ✅ | ma | partager, diviser, répartir | 159 |

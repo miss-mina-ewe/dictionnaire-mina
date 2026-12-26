@@ -7,11 +7,11 @@
 - **Les 300 mots les plus fréquents** ont leur article (360 fiches, 528 sens). *do* et *kpɔ* ont été rédigés à la main ; pour les autres, les sens ont été séparés à la main, et les preuves et une partie des exemples ont été choisis par script dans `Projetmina`, puis relus.
 - **Tous les autres mots** gardent leur fiche ; leurs expressions sont reliées automatiquement (fonction `relier`).
 - **La suite : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants).
-- 3255 fiches.
+- 3258 fiches.
 - Ancienne vérification par chapitre : arrêtée à Luc 18.
 
 ## Méthode mélangée : le chapitre pour trouver, le mot pour rédiger (26 décembre 2026)
-Elle complète la méthode par mot, elle ne la remplace pas. La lecture par chapitre reprend à **Luc 19**, pour ne pas manquer de mots.
+Elle complète la méthode par mot, elle ne la remplace pas. La lecture par chapitre reprend à **Luc 20** (Luc 19 fait), pour ne pas manquer de mots.
 1. **Lire un chapitre** ligne par ligne et comparer chaque fiche (`fiches.py`, `compare.py`, `cherche.py`).
 2. **Classer ce qu'on trouve** : mot nouveau et simple = petite fiche ; sens vu une 2ᵉ fois = verset ajouté aux `preuves` et `confirmé` ; mot important à plusieurs sens = son article est perfectionné, à partir de tous les chapitres (2 ou 3 par chapitre, pas plus).
 3. **Montrer les changements du chapitre à l'autrice en une fois**, sans rien modifier, et attendre son « oui » avant de les envoyer.

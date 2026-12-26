@@ -9498,6 +9498,33 @@
   ]
  },
  {
+  "mot": "ɖùfìɔ lè … nu",
+  "cat": "expression",
+  "sens": "régner sur",
+  "exemple": "E la ɖùfìɔ lè Yakɔb be àxuea nu",
+  "trad": "il régnera sur la maison de Jacob",
+  "ref": "Luc 1:33",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "régner sur",
+    "var": "ɖùfìɔ ɖo … nu",
+    "exemples": [
+     {
+      "mina": "E la ɖùfìɔ lè Yakɔb be àxuea nu",
+      "trad": "il régnera sur la maison de Jacob",
+      "ref": "Luc 1:33"
+     },
+     {
+      "mina": "ŋusù kèa ne ɖùfìɔ ɖo mia nu ò",
+      "trad": "que cet homme règne sur nous",
+      "ref": "Luc 19:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "ɖù kpɔ̀tɔ̀",
   "cat": "expression",
   "sens": "laisser après avoir mangé",
@@ -10123,7 +10150,7 @@
  {
   "mot": "djì",
   "cat": "verbe",
-  "sens": "engendrer, enfanter, mettre bas",
+  "sens": "engendrer, enfanter, mettre bas, produire, rapporter (de l'argent)",
   "exemple": "Mì djì",
   "trad": "enfantez",
   "ref": "Genèse 1:22",
@@ -10162,6 +10189,20 @@
       "mina": "eye mù ɖo àlɛ̰nɔ ku ènyìnɔ kèwo djì èviawo",
       "trad": "et que j'ai des brebis et des vaches qui ont mis bas",
       "ref": "Genèse 33:13"
+     }
+    ]
+   },
+   {
+    "sens": "produire, rapporter (de l'argent)",
+    "statut": "attesté",
+    "preuves": [
+     "Luc 19:16"
+    ],
+    "exemples": [
+     {
+      "mina": "sìka-ga wòa, djì sìka-ga èwo",
+      "trad": "ta pièce d'or a produit dix pièces d'or",
+      "ref": "Luc 19:16"
      }
     ]
    }
@@ -11755,8 +11796,14 @@
       "mina": "Vɔ̀a, Sinèa be èfìɔ Àmàràfɛ̀l be hùenua",
       "trad": "au temps d'Amrafel, roi de Chinéar",
       "ref": "Genèse 14:1-2"
+     },
+     {
+      "mina": "fìɔdu ɖe",
+      "trad": "un royaume",
+      "ref": "Marc 3:24"
      }
-    ]
+    ],
+    "var": "fìɔ"
    }
   ],
   "article": "2026-12-26"
@@ -16700,15 +16747,6 @@
    }
   ],
   "article": "2026-12-26"
- },
- {
-  "mot": "fìɔ",
-  "cat": "nom",
-  "sens": "roi",
-  "exemple": "fìɔdu ɖe",
-  "trad": "un royaume",
-  "ref": "Marc 3:24",
-  "statut": "confirmé"
  },
  {
   "mot": "fiɔ̰",
@@ -23500,6 +23538,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kpɔ èdji",
+  "cat": "expression",
+  "sens": "regarder en haut",
+  "exemple": "e kpɔ èdji, to na ɛ̀ be …",
+  "trad": "il regarda en haut et lui dit …",
+  "ref": "Luc 19:5",
+  "statut": "attesté"
+ },
+ {
   "mot": "dji kpɔkpɔ",
   "cat": "expression",
   "sens": "surveillance, gestion",
@@ -30114,6 +30161,24 @@
   "statut": "confirmé"
  },
  {
+  "mot": "sìka-ga",
+  "cat": "nom",
+  "sens": "pièce d'or",
+  "exemple": "sɔ sìka-ga ɖèka ɖo àlɔ̀ mè na …",
+  "trad": "mit une pièce d'or dans la main de …",
+  "ref": "Luc 19:13",
+  "statut": "attesté"
+ },
+ {
+  "mot": "ènu mè-nya",
+  "cat": "nom",
+  "sens": "parole de la bouche",
+  "exemple": "wò ŋutɔ àpo ènu mè-nya mù la sɔ …",
+  "trad": "je me servirai des paroles de ta propre bouche …",
+  "ref": "Luc 19:22",
+  "statut": "attesté"
+ },
+ {
   "mot": "sìkánú",
   "cat": "nom",
   "sens": "objet en or",
@@ -32306,22 +32371,28 @@
  {
   "mot": "tɔ",
   "cat": "verbe",
-  "sens": "commencer, se mettre à",
-  "exemple": "tɔ miɔ̰-miɔ̰",
-  "trad": "commença à se retirer peu à peu",
-  "ref": "Genèse 8:3",
+  "sens": "commencer, se mettre à (le verbe qui suit est redoublé)",
+  "exemple": "tɔ zɔ̰zɔ̰",
+  "trad": "se mit à marcher",
+  "ref": "Actes 3:8",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "commencer, se mettre à",
+    "sens": "commencer, se mettre à (le verbe qui suit est redoublé)",
     "statut": "confirmé",
     "preuves": [
      "Genèse 18:12",
      "Marc 14:65",
      "Marc 14:71",
-     "Marc 2:23"
+     "Marc 2:23",
+     "Actes 3:8"
     ],
     "exemples": [
+     {
+      "mina": "tɔ zɔ̰zɔ̰",
+      "trad": "se mit à marcher",
+      "ref": "Actes 3:8"
+     },
      {
       "mina": "tɔ miɔ̰-miɔ̰",
       "trad": "commença à se retirer peu à peu",
@@ -32720,7 +32791,25 @@
   "exemple": "Àmè kɛ tɔ̀ ye nyi èla̰ha kè …",
   "trad": "à qui est le troupeau qui …",
   "ref": "Genèse 32:18",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "c'est à … qu'appartient",
+    "var": "tɔ̀ ye be nyi",
+    "exemples": [
+     {
+      "mina": "Àmè kɛ tɔ̀ ye nyi èla̰ha kè …",
+      "trad": "à qui est le troupeau qui …",
+      "ref": "Genèse 32:18"
+     },
+     {
+      "mina": "àmè kèwo tɔ̀ ye be nyiawo …",
+      "trad": "ceux à qui il appartenait …",
+      "ref": "Luc 19:33"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tɔ̀ wò",
@@ -33387,15 +33476,6 @@
   "verbe": "tù",
   "nom": "èxɔ̀",
   "litt": "construire/maison"
- },
- {
-  "mot": "tu èkà",
-  "cat": "expression",
-  "sens": "détacher (litt. défaire la corde)",
-  "exemple": "Mì tu èkà na ɛ̀",
-  "trad": "détachez-le",
-  "ref": "Marc 11:2",
-  "statut": "confirmé"
  },
  {
   "mot": "ɖè èkà",
@@ -41331,6 +41411,15 @@
   "nom": "àkɔ̰ŋùta"
  },
  {
+  "mot": "ɖo àkɔ̰ŋùta na",
+  "cat": "expression",
+  "sens": "informer, rendre compte",
+  "exemple": "gbɔ̀ va ɖo àkɔ̰ŋùta na ɛ̀",
+  "trad": "revinrent lui apporter des nouvelles",
+  "ref": "Genèse 26:32",
+  "statut": "attesté"
+ },
+ {
   "mot": "wɔ̀ àkɔ̰ŋùta",
   "cat": "syntagme verbal",
   "sens": "rendre compte",
@@ -41802,12 +41891,25 @@
   "sens": "détacher, délier",
   "exemple": "Mì tu èkà na ɛ̀",
   "trad": "détachez-le",
-  "ref": "Luc 19:30",
-  "statut": "attesté",
+  "ref": "Marc 11:2",
+  "statut": "confirmé",
   "verbe": "tu",
   "nom": "èkà",
   "suite": "na",
-  "litt": "délier/corde"
+  "litt": "délier/corde",
+  "acceptions": [
+   {
+    "sens": "détacher, délier",
+    "var": "tu èkà",
+    "exemples": [
+     {
+      "mina": "Mì tu èkà na ɛ̀",
+      "trad": "détachez-le",
+      "ref": "Marc 11:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tu ètatsi",
@@ -42059,11 +42161,33 @@
  {
   "mot": "xixa",
   "cat": "adjectif",
-  "sens": "étroit",
+  "sens": "étroit, mettre à l'étroit",
   "exemple": "ne mìa to àgbo kè xixaa nu …",
   "trad": "pour passer par la porte étroite …",
   "ref": "Luc 13:24",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "étroit",
+    "exemples": [
+     {
+      "mina": "ne mìa to àgbo kè xixaa nu …",
+      "trad": "pour passer par la porte étroite …",
+      "ref": "Luc 13:24"
+     }
+    ]
+   },
+   {
+    "sens": "mettre à l'étroit",
+    "exemples": [
+     {
+      "mina": "eye wo la xixa wò",
+      "trad": "et ils te mettront à l'étroit",
+      "ref": "Luc 19:43"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "xixe mè le tsɔ̰",
@@ -42117,7 +42241,7 @@
   "exemple": "wò yànà ènu lè àfi …",
   "trad": "tu récoltes là …",
   "ref": "Luc 19:21",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "yà",
   "nom": "ènu",
   "litt": "cueillir/chose"
@@ -42300,7 +42424,7 @@
   "exemple": "Wàlɛbɛ kè be le gogo àmìti-to be àbù a",
   "trad": "comme il approchait de la descente du mont des Oliviers",
   "ref": "Luc 19:37",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "àbùi",
@@ -43374,7 +43498,7 @@
   "exemple": "ne woa ɖo è èfìɔ lè funu …",
   "trad": "pour qu'on l'y établisse roi …",
   "ref": "Luc 19:12",
-  "statut": "attesté"
+  "statut": "confirmé"
  },
  {
   "mot": "ɖo hɔ̰hlɔ̰ ɖo … dji",
