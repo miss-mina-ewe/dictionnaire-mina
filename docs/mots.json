@@ -267,7 +267,25 @@
   "exemple": "Ekè e sɔ àpetɔa be àdɔ̀kùnuwoa",
   "trad": "il prit les richesses de son maître",
   "ref": "Genèse 24:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "biens, richesses",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 25:5",
+     "Genèse 24:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè e sɔ àpetɔa be àdɔ̀kùnuwoa",
+      "trad": "il prit les richesses de son maître",
+      "ref": "Genèse 24:10"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àdɔ̀mè",
@@ -339,7 +357,27 @@
   "exemple": "lè ŋùkèkè adrɛ̰gɔ̰ a gbè",
   "trad": "le septième jour",
   "ref": "Genèse 2:2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sept, 7",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 6:3",
+     "Marc 16:9",
+     "Marc 12:20",
+     "Genèse 46:25"
+    ],
+    "exemples": [
+     {
+      "mina": "lè ŋùkèkè adrɛ̰gɔ̰ a gbè",
+      "trad": "le septième jour",
+      "ref": "Genèse 2:2"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àɖàbà pòpo",
@@ -510,7 +548,25 @@
   "exemple": "so àfi dìdi",
   "trad": "viennent de loin",
   "ref": "Marc 8:3",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lieu, endroit",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:1",
+     "Marc 8:3"
+    ],
+    "exemples": [
+     {
+      "mina": "so àfi dìdi",
+      "trad": "viennent de loin",
+      "ref": "Marc 8:3"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àfḭ̀",
@@ -591,7 +647,27 @@
   "exemple": "yebe àfɔ̀kpawo",
   "trad": "ses sandales",
   "ref": "Marc 1:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pied",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:4",
+     "Luc 24:39",
+     "Luc 21:24",
+     "Luc 1:79"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe àfɔ̀kpawo",
+      "trad": "ses sandales",
+      "ref": "Marc 1:7"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àfɔ̀nu",
@@ -1034,7 +1110,27 @@
   "exemple": "àgblèdàtɔa",
   "trad": "le cultivateur",
   "ref": "Marc 4:29",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "champ",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:5",
+     "Genèse 45:19",
+     "Genèse 4:8",
+     "Genèse 4:14"
+    ],
+    "exemples": [
+     {
+      "mina": "àgblèdàtɔa",
+      "trad": "le cultivateur",
+      "ref": "Marc 4:29"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "dà àgblè",
@@ -1325,6 +1421,10 @@
   "acceptions": [
    {
     "sens": "maisonnée",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 12:1"
+    ],
     "exemples": [
      {
       "mina": "ku lè ètɔ wò be àxomè",
@@ -1335,7 +1435,19 @@
    },
    {
     "sens": "maison, chez soi",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:2",
+     "Genèse 43:16",
+     "Luc 14:1",
+     "Luc 1:23"
+    ],
     "exemples": [
+     {
+      "mina": "ku lè ètɔ wò be àxomè",
+      "trad": "et de la maison de ton père",
+      "ref": "Genèse 12:1"
+     },
      {
       "mina": "eye be ɖo è ɖoɖa àxomè",
       "trad": "et il le renvoya chez lui",
@@ -1343,7 +1455,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àxɔmè",
@@ -1361,7 +1474,27 @@
   "exemple": "àxuea mè",
   "trad": "dans la maison",
   "ref": "Marc 1:30",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "maison",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 3:25",
+     "Genèse 4:16",
+     "Marc 1:30",
+     "Genèse 33:17"
+    ],
+    "exemples": [
+     {
+      "mina": "àxuea mè",
+      "trad": "dans la maison",
+      "ref": "Marc 1:30"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àxue kɔ̀",
@@ -1723,7 +1856,26 @@
   "exemple": "Élèɖù nú àló élèlé dɔ̀.",
   "trad": "Il mange, ou il est malade.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ou",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 4:7",
+     "Genèse 44:8",
+     "Luc 3:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Élèɖù nú àló élèlé dɔ̀.",
+      "trad": "Il mange, ou il est malade.",
+      "ref": ""
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àlòfá̰",
@@ -1763,6 +1915,13 @@
   "acceptions": [
    {
     "sens": "main",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:3",
+     "Marc 14:58",
+     "Luc 24:39",
+     "Genèse 45:22"
+    ],
     "exemples": [
      {
       "mina": "Petrò le yebe àlɔ̀",
@@ -1773,6 +1932,11 @@
    },
    {
     "sens": "bras",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 24:39",
+     "Luc 2:28"
+    ],
     "exemples": [
      {
       "mina": "Simeɔ̀n xɔ̀ ɖèvia ɖo àlɔ̀ mè",
@@ -1781,7 +1945,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àlɔ̀lépé",
@@ -2176,6 +2341,10 @@
   "acceptions": [
    {
     "sens": "groupe de personnes",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 33:14"
+    ],
     "exemples": [
      {
       "mina": "ku àmèha kè kplɔ̀ mù do a",
@@ -2186,6 +2355,12 @@
    },
    {
     "sens": "foule",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 3:12",
+     "Luc 3:7",
+     "Luc 22:6"
+    ],
     "exemples": [
      {
       "mina": "àmèha a mu la nya òa …",
@@ -2194,7 +2369,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àmékè",
@@ -2622,7 +2798,26 @@
   "exemple": "àpadodo",
   "trad": "supplication",
   "ref": "Psaumes 142:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cri",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 8:7",
+     "Luc 23:23",
+     "Psaumes 142:7"
+    ],
+    "exemples": [
+     {
+      "mina": "àpadodo",
+      "trad": "supplication",
+      "ref": "Psaumes 142:7"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àpe",
@@ -2730,7 +2925,27 @@
   "exemple": "àpo èdɔ̀a",
   "trad": "ta maladie",
   "ref": "Marc 1:41",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ton, ta",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:5",
+     "Marc 1:41",
+     "Genèse 3:10",
+     "Marc 9:38"
+    ],
+    "exemples": [
+     {
+      "mina": "àpo èdɔ̀a",
+      "trad": "ta maladie",
+      "ref": "Marc 1:41"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àpo àmèwo",
@@ -2869,7 +3084,27 @@
   "exemple": "Nɔà drɛ̰ àsi ɖoɖa",
   "trad": "Noé tendit la main",
   "ref": "Genèse 8:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "main",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 22:2",
+     "Genèse 9:27",
+     "Marc 7:2",
+     "Genèse 8:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Nɔà drɛ̰ àsi ɖoɖa",
+      "trad": "Noé tendit la main",
+      "ref": "Genèse 8:9"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àsàmè",
@@ -3107,7 +3342,27 @@
   "exemple": "àtia yìnà èdji",
   "trad": "l'arbre grandit",
   "ref": "Marc 4:32",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "arbre, bois",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:11",
+     "Genèse 2:5",
+     "Marc 4:32",
+     "Genèse 40:10"
+    ],
+    "exemples": [
+     {
+      "mina": "àtia yìnà èdji",
+      "trad": "l'arbre grandit",
+      "ref": "Marc 4:32"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àtíkèsàpé",
@@ -3152,7 +3407,27 @@
   "exemple": "Tɔhonɔ̀ be àtikplɔtɔ",
   "trad": "l'ange du Seigneur",
   "ref": "Genèse 16:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ange",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 5:19",
+     "Genèse 48:16",
+     "Luc 12:8",
+     "Genèse 16:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ be àtikplɔtɔ",
+      "trad": "l'ange du Seigneur",
+      "ref": "Genèse 16:7"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àtikpo",
@@ -3170,7 +3445,27 @@
   "exemple": "ne sɔ yebe àtisòga",
   "trad": "qu'il prenne sa croix",
   "ref": "Marc 8:34",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "croix",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 23:21",
+     "Luc 9:23",
+     "Luc 14:27",
+     "Marc 15:13"
+    ],
+    "exemples": [
+     {
+      "mina": "ne sɔ yebe àtisòga",
+      "trad": "qu'il prenne sa croix",
+      "ref": "Marc 8:34"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àti ga̰",
@@ -3206,7 +3501,27 @@
   "exemple": "ekèa nyi ŋùkèkè àtɔ̰gɔ̰a",
   "trad": "ce fut le cinquième jour",
   "ref": "Genèse 1:23",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "5, cinq",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 19:18",
+     "Genèse 5:6",
+     "Genèse 1:23"
+    ],
+    "exemples": [
+     {
+      "mina": "ekèa nyi ŋùkèkè àtɔ̰gɔ̰a",
+      "trad": "ce fut le cinquième jour",
+      "ref": "Genèse 1:23"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "àtɔ̰gɔ̰",
@@ -3449,7 +3764,27 @@
   "exemple": "wɔ̀ àwù",
   "trad": "fit des vêtements",
   "ref": "Genèse 3:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vêtement",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:12",
+     "Marc 14:63",
+     "Genèse 24:53",
+     "Luc 3:11"
+    ],
+    "exemples": [
+     {
+      "mina": "wɔ̀ àwù",
+      "trad": "fit des vêtements",
+      "ref": "Genèse 3:21"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àwùga̰",
@@ -3570,6 +3905,13 @@
   "acceptions": [
    {
     "sens": "fête",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:1",
+     "Genèse 1:14",
+     "Luc 13:29",
+     "Actes 2:1"
+    ],
     "exemples": [
      {
       "mina": "ne àza̰wo",
@@ -3585,6 +3927,13 @@
    },
    {
     "sens": "jour",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:7",
+     "Genèse 17:21",
+     "Marc 14:1",
+     "Luc 11:31"
+    ],
     "exemples": [
      {
       "mina": "Lè àza̰ ŋuawo djia",
@@ -3600,9 +3949,20 @@
    },
    {
     "sens": "délai",
-    "exemples": []
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 29:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Àza̰ nyèa sù",
+      "trad": "mon temps est arrivé",
+      "ref": "Genèse 29:21"
+     }
+    ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àza̰-nuɖùpe",
@@ -3846,7 +4206,25 @@
   "exemple": "bèa kpe èfṵ sùgbɔ",
   "trad": "souffre beaucoup",
   "ref": "Marc 8:31",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "qu'il, qu'elle (souhait, ordre)",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 8:31"
+    ],
+    "exemples": [
+     {
+      "mina": "bèa kpe èfṵ sùgbɔ",
+      "trad": "souffre beaucoup",
+      "ref": "Marc 8:31"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "bèběmè",
@@ -4414,6 +4792,11 @@
   "acceptions": [
    {
     "sens": "lieu de rassemblement",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 4:15",
+     "Marc 12:38"
+    ],
     "exemples": [
      {
       "mina": "… ne nɔ do ègbè na wo lè bɔ̀bɔ̀pewo",
@@ -4424,6 +4807,13 @@
    },
    {
     "sens": "synagogue",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:43",
+     "Actes 6:9",
+     "Luc 4:15",
+     "Luc 13:10"
+    ],
     "exemples": [
      {
       "mina": "e ɖo bɔ̀bɔ̀pea mè",
@@ -4432,7 +4822,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "bɔ̀ɖodu",
@@ -4530,7 +4921,28 @@
   "exemple": "Abràham gbà ɖè nyɔ̰nù bu",
   "trad": "Abraham épousa encore une autre femme",
   "ref": "Genèse 25:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "autre",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:11",
+     "Marc 14:25",
+     "Marc 14:56",
+     "Genèse 25:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Abràham gbà ɖè nyɔ̰nù bu",
+      "trad": "Abraham épousa encore une autre femme",
+      "ref": "Genèse 25:1"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "bu",
@@ -4543,6 +4955,13 @@
   "acceptions": [
    {
     "sens": "disparaître, se perdre",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 24:31",
+     "Genèse 7:3",
+     "Genèse 7:19",
+     "Genèse 7:20"
+    ],
     "exemples": [
      {
       "mina": "e bu",
@@ -4553,6 +4972,12 @@
    },
    {
     "sens": "perdre",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 23:45",
+     "Luc 9:24",
+     "Luc 9:25"
+    ],
     "exemples": [
      {
       "mina": "àmè ɖekpekpe kè la bu yebe àgbè",
@@ -4561,7 +4986,9 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "bubu",
@@ -5565,7 +5992,27 @@
   "exemple": "Àmèdjroawo dòmètɔ ɖèka gblɔ̰ be",
   "trad": "l'un des hôtes dit",
   "ref": "Genèse 18:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "l'un d'entre, parmi",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:10",
+     "Marc 14:43",
+     "Luc 4:26",
+     "Marc 9:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmèdjroawo dòmètɔ ɖèka gblɔ̰ be",
+      "trad": "l'un des hôtes dit",
+      "ref": "Genèse 18:10"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "dòmètɔ ɖèka",
@@ -6393,7 +6840,27 @@
   "exemple": "wo ma̰ dùkɔ̰awo",
   "trad": "les nations se répartirent",
   "ref": "Genèse 10:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "peuple, nation",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:42",
+     "Genèse 17:4",
+     "Actes 4:1",
+     "Genèse 48:4"
+    ],
+    "exemples": [
+     {
+      "mina": "wo ma̰ dùkɔ̰awo",
+      "trad": "les nations se répartirent",
+      "ref": "Genèse 10:5"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "dùkɔ̰ mèvi",
@@ -6468,7 +6935,26 @@
   "exemple": "Ègbè ɖe",
   "trad": "une voix",
   "ref": "Marc 1:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "un, une (indéfini)",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:3",
+     "Marc 1:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Ègbè ɖe",
+      "trad": "une voix",
+      "ref": "Marc 1:3"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "ɖe",
@@ -6477,7 +6963,26 @@
   "exemple": "Sarà èsrɔ̰ wòa ɖe ?",
   "trad": "où est Sara, ta femme ?",
   "ref": "Genèse 18:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "où est … ?",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 17:17",
+     "Genèse 18:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Sarà èsrɔ̰ wòa ɖe ?",
+      "trad": "où est Sara, ta femme ?",
+      "ref": "Genèse 18:9"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "ɖè",
@@ -6585,7 +7090,28 @@
   "exemple": "ne ye ku yebe nukplaviwo ɖèɖe kpɔ̀tɔ̀a",
   "trad": "quand lui et ses disciples restaient seuls",
   "ref": "Marc 4:34",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "seul",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 9:10",
+     "Luc 10:23",
+     "Marc 4:34",
+     "Luc 1:45"
+    ],
+    "exemples": [
+     {
+      "mina": "ne ye ku yebe nukplaviwo ɖèɖe kpɔ̀tɔ̀a",
+      "trad": "quand lui et ses disciples restaient seuls",
+      "ref": "Marc 4:34"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "ɖèɖe",
@@ -6594,7 +7120,25 @@
   "exemple": "na Raxɛ̀l be ɖèɖe",
   "trad": "pour épouser Rachel",
   "ref": "Genèse 29:20",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "le fait d'épouser",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 29:20"
+    ],
+    "exemples": [
+     {
+      "mina": "na Raxɛ̀l be ɖèɖe",
+      "trad": "pour épouser Rachel",
+      "ref": "Genèse 29:20"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "ɖèɖě",
@@ -6603,7 +7147,16 @@
   "exemple": "",
   "trad": "",
   "ref": "Grammaire Ako & de Barros (1969), § 110",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "seulement",
+    "statut": "grammaire",
+    "preuves": [],
+    "exemples": []
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ɖèɖe kpò",
@@ -6770,7 +7323,26 @@
   "exemple": "mì mu gbà wɔ̀ èvuɛ̰ ɖekpe ò",
   "trad": "ne faites aucun mal",
   "ref": "Genèse 19:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "aucun",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 19:7",
+     "Genèse 3:1",
+     "Marc 15:4"
+    ],
+    "exemples": [
+     {
+      "mina": "mì mu gbà wɔ̀ èvuɛ̰ ɖekpe ò",
+      "trad": "ne faites aucun mal",
+      "ref": "Genèse 19:7"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ɖekpekpe",
@@ -6779,7 +7351,27 @@
   "exemple": "gà ɖekpekpe gàmèa",
   "trad": "à n'importe quel moment",
   "ref": "Marc 3:11",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chaque, tout, quelconque, n'importe quel",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:22",
+     "Luc 12:15",
+     "Genèse 1:11",
+     "Marc 3:11"
+    ],
+    "exemples": [
+     {
+      "mina": "gà ɖekpekpe gàmèa",
+      "trad": "à n'importe quel moment",
+      "ref": "Marc 3:11"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ɖekpe ŋutɔ",
@@ -6856,7 +7448,25 @@
   "exemple": "ɖèvi ɖe ɖo àpe pòpo tèpe",
   "trad": "un enfant, un jeune homme pour un coup reçu",
   "ref": "Genèse 4:23",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "enfant",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 5:40",
+     "Genèse 4:23"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖèvi ɖe ɖo àpe pòpo tèpe",
+      "trad": "un enfant, un jeune homme pour un coup reçu",
+      "ref": "Genèse 4:23"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ɖèvímè",
@@ -6892,7 +7502,25 @@
   "exemple": "Ŋùkèkè ɖewo yomè a",
   "trad": "quelques jours après",
   "ref": "Marc 2:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "quelques",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:7",
+     "Marc 2:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Ŋùkèkè ɖewo yomè a",
+      "trad": "quelques jours après",
+      "ref": "Marc 2:1"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ɖè àlɔmè lè … ŋuti",
@@ -7378,7 +8006,25 @@
   "exemple": "wo gble … ɖɛ",
   "trad": "ils laissèrent là",
   "ref": "Marc 1:18",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "là, au loin",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:18",
+     "Marc 6:11"
+    ],
+    "exemples": [
+     {
+      "mina": "wo gble … ɖɛ",
+      "trad": "ils laissèrent là",
+      "ref": "Marc 1:18"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ɖi",
@@ -7396,7 +8042,28 @@
   "exemple": "ne bèa ɖì mi",
   "trad": "qu'il nous ressemble",
   "ref": "Genèse 1:26",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ressembler",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:26",
+     "Luc 6:47",
+     "Luc 7:31",
+     "Luc 13:18"
+    ],
+    "exemples": [
+     {
+      "mina": "ne bèa ɖì mi",
+      "trad": "qu'il nous ressemble",
+      "ref": "Genèse 1:26"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "ɖia",
@@ -7659,7 +8326,27 @@
   "exemple": "eye e kpɔ tèpea ɖoɖa lè dìdìpe boo",
   "trad": "et il vit l'endroit là-bas, très loin",
   "ref": "Genèse 22:4",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "au loin, là-bas",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 25:6",
+     "Genèse 37:18",
+     "Marc 1:2",
+     "Genèse 22:4"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e kpɔ tèpea ɖoɖa lè dìdìpe boo",
+      "trad": "et il vit l'endroit là-bas, très loin",
+      "ref": "Genèse 22:4"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ɖoɖo",
@@ -7695,7 +8382,25 @@
   "exemple": "Hlùɛ̰ ɖokoe wò ga̰",
   "trad": "sauve-toi toi-même",
   "ref": "Marc 15:30",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "soi, soi-même",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 15:30",
+     "Marc 8:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Hlùɛ̰ ɖokoe wò ga̰",
+      "trad": "sauve-toi toi-même",
+      "ref": "Marc 15:30"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ɖokoewo",
@@ -8587,7 +9292,25 @@
   "exemple": "ènu ɖekpekpe kè nyi ɖùɖua",
   "trad": "toute chose qui se mange",
   "ref": "Genèse 6:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le fait de manger, nourriture, repas, « manger » = régner",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:7",
+     "Genèse 6:21"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu ɖekpekpe kè nyi ɖùɖua",
+      "trad": "toute chose qui se mange",
+      "ref": "Genèse 6:21"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ɖùgbe",
@@ -9582,7 +10305,27 @@
   "exemple": "àpo djìdjimèviwo ku nyɔ̰nù be djìdjimèviwo dòmè",
   "trad": "entre ta descendance et la descendance de la femme",
   "ref": "Genèse 3:15",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "descendant",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 48:4",
+     "Genèse 36:16",
+     "Actes 3:25",
+     "Luc 13:16"
+    ],
+    "exemples": [
+     {
+      "mina": "àpo djìdjimèviwo ku nyɔ̰nù be djìdjimèviwo dòmè",
+      "trad": "entre ta descendance et la descendance de la femme",
+      "ref": "Genèse 3:15"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "djìdjɔɛ",
@@ -9591,7 +10334,27 @@
   "exemple": "ku èhàwo lè djìdjɔɛ mè",
   "trad": "avec des chants, dans la joie",
   "ref": "Genèse 31:27",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "joie",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 24:32",
+     "Genèse 43:34",
+     "Luc 10:17",
+     "Genèse 31:27"
+    ],
+    "exemples": [
+     {
+      "mina": "ku èhàwo lè djìdjɔɛ mè",
+      "trad": "avec des chants, dans la joie",
+      "ref": "Genèse 31:27"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "djìfáfá",
@@ -9636,7 +10399,26 @@
   "exemple": "Hozanà na Mawu lè djiŋùkusi",
   "trad": "Hosanna à Dieu dans le ciel",
   "ref": "Marc 11:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ciel, hauteurs",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:2",
+     "Marc 11:10",
+     "Marc 13:31"
+    ],
+    "exemples": [
+     {
+      "mina": "Hozanà na Mawu lè djiŋùkusi",
+      "trad": "Hosanna à Dieu dans le ciel",
+      "ref": "Marc 11:10"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "djiŋùkusi be gɔ̰mè",
@@ -9741,7 +10523,27 @@
   "exemple": "djo lè e dji",
   "trad": "la quitta",
   "ref": "Marc 1:31",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "partir",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:12",
+     "Genèse 17:22",
+     "Marc 14:42",
+     "Marc 14:50"
+    ],
+    "exemples": [
+     {
+      "mina": "djo lè e dji",
+      "trad": "la quitta",
+      "ref": "Marc 1:31"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "Djóɖá",
@@ -9968,7 +10770,27 @@
   "exemple": "Nɔà àmè djɔ̀djɔɛ",
   "trad": "Noé était un homme juste",
   "ref": "Genèse 6:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "droit, juste",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 17:1",
+     "Genèse 18:19",
+     "Luc 23:47",
+     "Actes 9:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Nɔà àmè djɔ̀djɔɛ",
+      "trad": "Noé était un homme juste",
+      "ref": "Genèse 6:9"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "djɔ̀djɔɛ wɔ̀wɔ",
@@ -10112,7 +10934,24 @@
   "exemple": "ku woabe emènuwo kpata",
   "trad": "et tout ce qu'ils contiennent",
   "ref": "Genèse 2:1",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "il",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 2:1"
+    ],
+    "exemples": [
+     {
+      "mina": "ku woabe emènuwo kpata",
+      "trad": "et tout ce qu'ils contiennent",
+      "ref": "Genèse 2:1"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "e !",
@@ -10130,7 +10969,25 @@
   "exemple": "le ɖo èto è",
   "trad": "l'écoutaient",
   "ref": "Marc 1:22",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le, la",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:22",
+     "Marc 1:30"
+    ],
+    "exemples": [
+     {
+      "mina": "le ɖo èto è",
+      "trad": "l'écoutaient",
+      "ref": "Marc 1:22"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èbè",
@@ -10258,7 +11115,26 @@
   "exemple": "do èdɔ̀",
   "trad": "rendre malade",
   "ref": "Cantique des cantiques 5:8",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "maladie",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 5:16",
+     "Luc 4:39",
+     "Cantique des cantiques 5:8"
+    ],
+    "exemples": [
+     {
+      "mina": "do èdɔ̀",
+      "trad": "rendre malade",
+      "ref": "Cantique des cantiques 5:8"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èdɔ̀ vɔ̀ na",
@@ -10276,7 +11152,27 @@
   "exemple": "èdɔ djiŋɔ kèawo",
   "trad": "ces œuvres merveilleuses",
   "ref": "Marc 6:2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "travail, œuvre",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:11",
+     "Genèse 2:3",
+     "Genèse 29:15",
+     "Genèse 40:13"
+    ],
+    "exemples": [
+     {
+      "mina": "èdɔ djiŋɔ kèawo",
+      "trad": "ces œuvres merveilleuses",
+      "ref": "Marc 6:2"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èdɔ̌gàmè",
@@ -10587,6 +11483,13 @@
   "acceptions": [
    {
     "sens": "pluie",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 4:25",
+     "Genèse 2:5",
+     "Genèse 8:2",
+     "Genèse 8:22"
+    ],
     "exemples": [
      {
       "mina": "èdjia tɔtè djàdja",
@@ -10597,6 +11500,13 @@
    },
    {
     "sens": "haut, ciel",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 7:11",
+     "Marc 5:7",
+     "Marc 11:20",
+     "Marc 3:17"
+    ],
     "exemples": [
      {
       "mina": "Mawu kè lè èdji",
@@ -10605,7 +11515,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èdjì",
@@ -10614,7 +11525,27 @@
   "exemple": "ye àgbètɔ be èdjìmè",
   "trad": "et que le cœur de l'homme",
   "ref": "Genèse 6:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cœur",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:5",
+     "Actes 4:29",
+     "Actes 5:3",
+     "Luc 11:39"
+    ],
+    "exemples": [
+     {
+      "mina": "ye àgbètɔ be èdjìmè",
+      "trad": "et que le cœur de l'homme",
+      "ref": "Genèse 6:5"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "édjíédjí",
@@ -10808,7 +11739,27 @@
   "exemple": "Vɔ̀a, Sinèa be èfìɔ Àmàràfɛ̀l be hùenua",
   "trad": "au temps d'Amrafel, roi de Chinéar",
   "ref": "Genèse 14:1-2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "roi",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 8:27",
+     "Luc 11:15",
+     "Luc 14:31",
+     "Marc 15:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Vɔ̀a, Sinèa be èfìɔ Àmàràfɛ̀l be hùenua",
+      "trad": "au temps d'Amrafel, roi de Chinéar",
+      "ref": "Genèse 14:1-2"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èfiɔ",
@@ -10880,7 +11831,26 @@
   "exemple": "èsɔ-kponɔ̀ be èfu",
   "trad": "les poils de chameau",
   "ref": "Marc 1:6",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "poil, plume",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 25:25",
+     "Marc 1:6"
+    ],
+    "exemples": [
+     {
+      "mina": "èsɔ-kponɔ̀ be èfu",
+      "trad": "les poils de chameau",
+      "ref": "Marc 1:6"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "èfu",
@@ -10889,7 +11859,26 @@
   "exemple": "nyɔ̰nù kèwo si èfu lèa",
   "trad": "les femmes enceintes",
   "ref": "Marc 13:17",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ventre, grossesse",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 16:4",
+     "Marc 13:17"
+    ],
+    "exemples": [
+     {
+      "mina": "nyɔ̰nù kèwo si èfu lèa",
+      "trad": "les femmes enceintes",
+      "ref": "Marc 13:17"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "èfṵ",
@@ -11007,7 +11996,27 @@
   "exemple": "Wòa nyi èga na nɔ̀viwo",
   "trad": "sois le chef de tes frères",
   "ref": "Genèse 27:29",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chef, maître",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:1",
+     "Genèse 39:21",
+     "Marc 5:22",
+     "Genèse 45:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Wòa nyi èga na nɔ̀viwo",
+      "trad": "sois le chef de tes frères",
+      "ref": "Genèse 27:29"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ègàdjɔ̀pe",
@@ -11203,7 +12212,27 @@
   "exemple": "àmè kè nyi Mòabviwo be tɔgbe egbèa",
   "trad": "celui qui est l'ancêtre des Moabites aujourd'hui",
   "ref": "Genèse 19:37",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "aujourd'hui",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 3:22",
+     "Luc 13:32",
+     "Genèse 19:37",
+     "Genèse 40:7"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kè nyi Mòabviwo be tɔgbe egbèa",
+      "trad": "celui qui est l'ancêtre des Moabites aujourd'hui",
+      "ref": "Genèse 19:37"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ègbèdjinɔ̀nɔ",
@@ -11424,7 +12453,28 @@
   "exemple": "Ekèa ye nyi àpe èhṵ",
   "trad": "ceci est mon sang",
   "ref": "Marc 14:24",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sang",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:24",
+     "Marc 5:25",
+     "Genèse 4:10",
+     "Genèse 37:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekèa ye nyi àpe èhṵ",
+      "trad": "ceci est mon sang",
+      "ref": "Marc 14:24"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "èhṵ",
@@ -11433,7 +12483,26 @@
   "exemple": "àsrɔ̀kewo le ŋɛ̰ kɔ̀ ɖo èhṵa mè",
   "trad": "les vagues se déversaient dans la barque",
   "ref": "Marc 4:37",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "barque, embarcation",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 4:37"
+    ],
+    "exemples": [
+     {
+      "mina": "àsrɔ̀kewo le ŋɛ̰ kɔ̀ ɖo èhṵa mè",
+      "trad": "les vagues se déversaient dans la barque",
+      "ref": "Marc 4:37"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "èhṵ",
@@ -11442,7 +12511,25 @@
   "exemple": "e sè wo le pò èhṵ, le ɖu èwè",
   "trad": "il entendit qu'on battait le tambour et qu'on dansait",
   "ref": "Luc 15:25",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tambour",
+    "statut": "attesté",
+    "preuves": [
+     "Luc 15:25"
+    ],
+    "exemples": [
+     {
+      "mina": "e sè wo le pò èhṵ, le ɖu èwè",
+      "trad": "il entendit qu'on battait le tambour et qu'on dansait",
+      "ref": "Luc 15:25"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 3
  },
  {
   "mot": "èhua̰vi",
@@ -11899,7 +12986,25 @@
   "exemple": "Nukɛ ye nyi ekèa ò ?",
   "trad": "qu'est-ce que c'est que ceci ? qu'est-ce que cela ? que se passe-t-il ?",
   "ref": "Marc 1:27",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cela, ceci",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:5",
+     "Marc 1:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Nukɛ ye nyi ekèa ò ?",
+      "trad": "qu'est-ce que c'est que ceci ? qu'est-ce que cela ? que se passe-t-il ?",
+      "ref": "Marc 1:27"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èkè dji",
@@ -12106,7 +13211,26 @@
   "exemple": "sɛ̰ èku nyuɛ̰ ɖe",
   "trad": "portèrent de bons fruits",
   "ref": "Marc 4:8",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fruit, grain, graine",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 4:8"
+    ],
+    "exemples": [
+     {
+      "mina": "sɛ̰ èku nyuɛ̰ ɖe",
+      "trad": "portèrent de bons fruits",
+      "ref": "Marc 4:8"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "èkú",
@@ -12115,7 +13239,27 @@
   "exemple": "ye fɔ̰ so èku",
   "trad": "il est ressuscité, il s'est relevé de la mort",
   "ref": "Marc 6:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mort",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 1:79",
+     "Genèse 46:4",
+     "Marc 6:16"
+    ],
+    "exemples": [
+     {
+      "mina": "ye fɔ̰ so èku",
+      "trad": "il est ressuscité, il s'est relevé de la mort",
+      "ref": "Marc 6:16"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "èkudonu",
@@ -12187,7 +13331,27 @@
   "exemple": "djè èkpe nyigba̰ dji",
   "trad": "tombèrent sur un sol rocheux",
   "ref": "Marc 4:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pierre, brique",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 3:8",
+     "Marc 4:5",
+     "Genèse 49:24",
+     "Marc 12:10"
+    ],
+    "exemples": [
+     {
+      "mina": "djè èkpe nyigba̰ dji",
+      "trad": "tombèrent sur un sol rocheux",
+      "ref": "Marc 4:5"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "dà èkpe",
@@ -12675,7 +13839,28 @@
   "exemple": "le kafu mù ku ènu kpò",
   "trad": "me loue seulement des lèvres",
   "ref": "Marc 7:6",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bouche",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:18",
+     "Genèse 45:12",
+     "Luc 4:22",
+     "Marc 3:28"
+    ],
+    "exemples": [
+     {
+      "mina": "le kafu mù ku ènu kpò",
+      "trad": "me loue seulement des lèvres",
+      "ref": "Marc 7:6"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "ènu kè ŋuti",
@@ -12693,7 +13878,27 @@
   "exemple": "Yesù fiɔ ènu sùgbɔ àmèha a",
   "trad": "Jésus enseigna beaucoup de choses à la foule",
   "ref": "Marc 4:2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chose",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:20",
+     "Marc 1:21",
+     "Marc 4:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Yesù fiɔ ènu sùgbɔ àmèha a",
+      "trad": "Jésus enseigna beaucoup de choses à la foule",
+      "ref": "Marc 4:2"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "ènu vi",
@@ -12954,7 +14159,24 @@
   "exemple": "la hlà yebe ènuwo",
   "trad": "pour piller ses biens",
   "ref": "Marc 3:27",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "biens",
+    "statut": "attesté",
+    "preuves": [
+     "Marc 3:27"
+    ],
+    "exemples": [
+     {
+      "mina": "la hlà yebe ènuwo",
+      "trad": "pour piller ses biens",
+      "ref": "Marc 3:27"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ènuwɔ̀wɔ",
@@ -13152,7 +14374,26 @@
   "exemple": "djè ànyigba̰ nyuɛ̰ dji",
   "trad": "tombèrent dans la bonne terre",
   "ref": "Marc 4:8",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bon, beau",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:21",
+     "Actes 3:2",
+     "Marc 4:8"
+    ],
+    "exemples": [
+     {
+      "mina": "djè ànyigba̰ nyuɛ̰ dji",
+      "trad": "tombèrent dans la bonne terre",
+      "ref": "Marc 4:8"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èŋù",
@@ -13161,7 +14402,25 @@
   "exemple": "èŋù ɖewo",
   "trad": "des jours",
   "ref": "Marc 2:20",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jour",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:20",
+     "Marc 4:27"
+    ],
+    "exemples": [
+     {
+      "mina": "èŋù ɖewo",
+      "trad": "des jours",
+      "ref": "Marc 2:20"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "eŋua̰",
@@ -13170,7 +14429,27 @@
   "exemple": "eŋua̰a",
   "trad": "alors",
   "ref": "Marc 11:29",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "alors, donc, à ce moment-là",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 11:29",
+     "Genèse 4:12",
+     "Luc 6:35",
+     "Luc 7:11"
+    ],
+    "exemples": [
+     {
+      "mina": "eŋua̰a",
+      "trad": "alors",
+      "ref": "Marc 11:29"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èŋù kè",
@@ -13197,7 +14476,27 @@
   "exemple": "ŋùkèkè ku èpèwo",
   "trad": "les jours et les années",
   "ref": "Genèse 1:14",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "année",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:19",
+     "Genèse 1:14",
+     "Marc 5:25",
+     "Luc 4:19"
+    ],
+    "exemples": [
+     {
+      "mina": "ŋùkèkè ku èpèwo",
+      "trad": "les jours et les années",
+      "ref": "Genèse 1:14"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èpè èwo",
@@ -13233,7 +14532,28 @@
   "exemple": "Mosè be èse",
   "trad": "la loi de Moïse",
   "ref": "Marc 1:44",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "loi, ordre, règle",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:2",
+     "Actes 6:13",
+     "Genèse 2:16",
+     "Luc 16:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Mosè be èse",
+      "trad": "la loi de Moïse",
+      "ref": "Marc 1:44"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "èse",
@@ -13242,7 +14562,26 @@
   "exemple": "e pò èse",
   "trad": "il se couvrit de fleurs",
   "ref": "Genèse 40:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fleur",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 40:10"
+    ],
+    "exemples": [
+     {
+      "mina": "e pò èse",
+      "trad": "il se couvrit de fleurs",
+      "ref": "Genèse 40:10"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "èsefiɔtɔ",
@@ -13260,7 +14599,27 @@
   "exemple": "èsìɖɔɖɔ èdùgbàdjà",
   "trad": "le grand déluge",
   "ref": "Genèse 7:6",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "eau",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:2",
+     "Luc 3:16",
+     "Marc 9:41",
+     "Genèse 7:6"
+    ],
+    "exemples": [
+     {
+      "mina": "èsìɖɔɖɔ èdùgbàdjà",
+      "trad": "le grand déluge",
+      "ref": "Genèse 7:6"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èsìɖɔɖɔ",
@@ -13323,7 +14682,26 @@
   "exemple": "èsɔ-kponɔ̀",
   "trad": "chameau",
   "ref": "Marc 1:6",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cheval",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 11:2",
+     "Marc 1:6",
+     "Genèse 47:17"
+    ],
+    "exemples": [
+     {
+      "mina": "èsɔ-kponɔ̀",
+      "trad": "chameau",
+      "ref": "Marc 1:6"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èsɔ̀",
@@ -13577,6 +14955,13 @@
   "acceptions": [
    {
     "sens": "montagne, colline",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:26",
+     "Genèse 7:19",
+     "Genèse 7:20",
+     "Marc 5:5"
+    ],
     "exemples": [
      {
       "mina": "eye e sò àxue ɖo èto mè",
@@ -13590,19 +14975,28 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "èto",
   "cat": "nom",
   "sens": "oreille",
-  "exemple": "ètokunɔ̀ ɖe",
-  "trad": "un sourd",
-  "ref": "Marc 7:32",
+  "exemple": "èto sènu",
+  "trad": "des oreilles pour entendre",
+  "ref": "Marc 4:23",
   "statut": "confirmé",
   "acceptions": [
    {
     "sens": "oreille",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:47",
+     "Luc 1:44",
+     "Luc 22:50",
+     "Marc 4:23"
+    ],
     "exemples": [
      {
       "mina": "èto sènu",
@@ -13616,7 +15010,9 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "ètó",
@@ -13625,7 +15021,24 @@
   "exemple": "Ètónyè múvá ò.",
   "trad": "Mon beau-père n'est pas venu.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "beau-père",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 38:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ètónyè múvá ò.",
+      "trad": "Mon beau-père n'est pas venu.",
+      "ref": ""
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ètokunɔ̀",
@@ -13724,7 +15137,26 @@
   "exemple": "Ekèa nyi ŋùkèkè ètɔ̰gɔ̰a",
   "trad": "ce fut le troisième jour",
   "ref": "Genèse 1:13",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "trois",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 45:22",
+     "Marc 8:2",
+     "Genèse 1:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekèa nyi ŋùkèkè ètɔ̰gɔ̰a",
+      "trad": "ce fut le troisième jour",
+      "ref": "Genèse 1:13"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ètɔ̀",
@@ -13982,7 +15414,26 @@
   "exemple": "tɔ̀mèla̰ èvè",
   "trad": "deux poissons",
   "ref": "Marc 6:38",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "deux",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:16",
+     "Marc 1:19",
+     "Marc 6:38"
+    ],
+    "exemples": [
+     {
+      "mina": "tɔ̀mèla̰ èvè",
+      "trad": "deux poissons",
+      "ref": "Marc 6:38"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èvègo",
@@ -14018,7 +15469,22 @@
   "exemple": "Kofí nyí èvègɔ̰́á.",
   "trad": "Kofi est le deuxième.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "deuxième, deuxièmement",
+    "statut": "grammaire",
+    "preuves": [],
+    "exemples": [
+     {
+      "mina": "Kofí nyí èvègɔ̰́á.",
+      "trad": "Kofi est le deuxième.",
+      "ref": ""
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èvègɔ̰",
@@ -14072,7 +15538,25 @@
   "exemple": "lè èvidjìdji be gàmè",
   "trad": "au moment d'enfanter",
   "ref": "Genèse 3:16",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "enfant",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 5:23",
+     "Genèse 3:16"
+    ],
+    "exemples": [
+     {
+      "mina": "lè èvidjìdji be gàmè",
+      "trad": "au moment d'enfanter",
+      "ref": "Genèse 3:16"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èvidjìdji",
@@ -14220,6 +15704,13 @@
   "acceptions": [
    {
     "sens": "le mal, mal",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 44:4",
+     "Marc 3:4",
+     "Marc 15:14",
+     "Actes 2:38"
+    ],
     "exemples": [
      {
       "mina": "woa wɔ̀ èvuɛ̰",
@@ -14230,6 +15721,11 @@
    },
    {
     "sens": "péché",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:4",
+     "Actes 2:38"
+    ],
     "exemples": [
      {
       "mina": "Sɔ miabe èvuɛ̰wo kè mi",
@@ -14238,7 +15734,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èvuɛ̰wɔ̀tɔ",
@@ -14323,7 +15820,25 @@
   "exemple": "Fikɛ èwò ɖe ?",
   "trad": "où es-tu ?",
   "ref": "Genèse 3:9",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "toi, forme appuyée",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:11",
+     "Genèse 3:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Fikɛ èwò ɖe ?",
+      "trad": "où es-tu ?",
+      "ref": "Genèse 3:9"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èwo",
@@ -14332,7 +15847,27 @@
   "exemple": "lè èdù èwoawo mè",
   "trad": "dans les Dix Villes",
   "ref": "Marc 5:20",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "10, dix",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:41",
+     "Genèse 18:32",
+     "Luc 14:19",
+     "Genèse 5:3"
+    ],
+    "exemples": [
+     {
+      "mina": "lè èdù èwoawo mè",
+      "trad": "dans les Dix Villes",
+      "ref": "Marc 5:20"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èwógɔ̰́á",
@@ -14418,6 +15953,13 @@
    {
     "sens": "tombe, tombeau",
     "var": "yɔ̀dó, èyɔ̀do",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:44",
+     "Luc 23:53",
+     "Genèse 23:6",
+     "Marc 16:2"
+    ],
     "exemples": [
      {
       "mina": "Yɔ̀dóá lè gòglò.",
@@ -14431,7 +15973,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èzǎ̰",
@@ -14440,7 +15983,27 @@
   "exemple": "Ne èza̰ do a",
   "trad": "quand la nuit tombe",
   "ref": "Marc 4:27",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nuit",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:30",
+     "Actes 5:19",
+     "Luc 12:3",
+     "Genèse 1:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne èza̰ do a",
+      "trad": "quand la nuit tombe",
+      "ref": "Marc 4:27"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èza̰ ŋua mè",
@@ -14503,7 +16066,27 @@
   "exemple": "ɖo èzò mè",
   "trad": "dans le feu",
   "ref": "Marc 9:22",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "feu",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:54",
+     "Genèse 11:3",
+     "Marc 9:22",
+     "Actes 2:3"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo èzò mè",
+      "trad": "dans le feu",
+      "ref": "Marc 9:22"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "èzò màvɔ",
@@ -14739,7 +16322,27 @@
   "exemple": "fa̰kue na ɛ̀",
   "trad": "le pria",
   "ref": "Marc 5:18",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prier",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:32",
+     "Luc 11:2",
+     "Marc 5:18",
+     "Marc 11:25"
+    ],
+    "exemples": [
+     {
+      "mina": "fa̰kue na ɛ̀",
+      "trad": "le pria",
+      "ref": "Marc 5:18"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "fa̰kue ɖo … ta",
@@ -14907,7 +16510,27 @@
   "exemple": "fifì djɛ̰",
   "trad": "tout de suite",
   "ref": "Marc 6:25",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "maintenant",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:12",
+     "Luc 16:3",
+     "Marc 9:1",
+     "Genèse 21:23"
+    ],
+    "exemples": [
+     {
+      "mina": "fifì djɛ̰",
+      "trad": "tout de suite",
+      "ref": "Marc 6:25"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "fifì djɛ̰",
@@ -14961,7 +16584,25 @@
   "exemple": "Fifìa, sɔ ŋusù kèa be èsrɔ̰a na ɛ̀",
   "trad": "maintenant, rends à cet homme sa femme",
   "ref": "Genèse 20:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "maintenant, à présent",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 20:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Fifìa, sɔ ŋusù kèa be èsrɔ̰a na ɛ̀",
+      "trad": "maintenant, rends à cet homme sa femme",
+      "ref": "Genèse 20:7"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "figì",
@@ -14979,7 +16620,26 @@
   "exemple": "lè fikèa fifì",
   "trad": "ici maintenant",
   "ref": "Marc 9:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ici",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 16:13",
+     "Marc 9:1",
+     "Genèse 12:19"
+    ],
+    "exemples": [
+     {
+      "mina": "lè fikèa fifì",
+      "trad": "ici maintenant",
+      "ref": "Marc 9:1"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "fíkɛ́",
@@ -15361,7 +17021,27 @@
   "exemple": "eye so funua",
   "trad": "et de là",
   "ref": "Genèse 2:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "là",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:9",
+     "Luc 9:4",
+     "Genèse 2:10",
+     "Luc 17:21"
+    ],
+    "exemples": [
+     {
+      "mina": "eye so funua",
+      "trad": "et de là",
+      "ref": "Genèse 2:10"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "funua",
@@ -15370,7 +17050,27 @@
   "exemple": "E nɔ̀ funua",
   "trad": "il resta là-bas",
   "ref": "Marc 1:13",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "là, là-bas",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:13",
+     "Marc 1:27",
+     "Genèse 31:28",
+     "Marc 9:2"
+    ],
+    "exemples": [
+     {
+      "mina": "E nɔ̀ funua",
+      "trad": "il resta là-bas",
+      "ref": "Marc 1:13"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "funu funua ke",
@@ -16246,7 +17946,27 @@
   "exemple": "gbàkudo èvi wòwo be èsrɔ̰wo",
   "trad": "et aussi les femmes de tes fils",
   "ref": "Genèse 6:18",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "et aussi",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 10:27",
+     "Genèse 31:49",
+     "Luc 20:1",
+     "Genèse 6:18"
+    ],
+    "exemples": [
+     {
+      "mina": "gbàkudo èvi wòwo be èsrɔ̰wo",
+      "trad": "et aussi les femmes de tes fils",
+      "ref": "Genèse 6:18"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "gba̰kpe",
@@ -16348,7 +18068,27 @@
   "exemple": "Lè … gbèa …",
   "trad": "le jour de …",
   "ref": "Marc 1:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jour",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:10",
+     "Marc 11:12",
+     "Genèse 2:2",
+     "Marc 1:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè … gbèa …",
+      "trad": "le jour de …",
+      "ref": "Marc 1:21"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "gbe",
@@ -16434,7 +18174,27 @@
   "exemple": "kè mu tsina gbèɖe òa",
   "trad": "qui ne s'éteint jamais",
   "ref": "Marc 9:43",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jamais",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:31",
+     "Marc 2:12",
+     "Luc 3:17",
+     "Genèse 50:21"
+    ],
+    "exemples": [
+     {
+      "mina": "kè mu tsina gbèɖe òa",
+      "trad": "qui ne s'éteint jamais",
+      "ref": "Marc 9:43"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "gbèɖe … ò",
@@ -16712,7 +18472,26 @@
   "exemple": "ɖo Mawu be gblɔ̰ɖɛtɔ … ye be nyi",
   "trad": "car c'est un prophète de Dieu",
   "ref": "Genèse 20:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prophète",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 20:7",
+     "Luc 1:76",
+     "Luc 20:6"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo Mawu be gblɔ̰ɖɛtɔ … ye be nyi",
+      "trad": "car c'est un prophète de Dieu",
+      "ref": "Genèse 20:7"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "gblɔ̰ɖɛtɔ-nyɔ̰nù",
@@ -16829,7 +18608,26 @@
   "exemple": "àlo àgbètɔwo gbɔ ye ?",
   "trad": "ou des hommes ?",
   "ref": "Marc 11:30",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "auprès, vers, auprès de, chez",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 17:22",
+     "Marc 11:30",
+     "Genèse 16:8"
+    ],
+    "exemples": [
+     {
+      "mina": "àlo àgbètɔwo gbɔ ye ?",
+      "trad": "ou des hommes ?",
+      "ref": "Marc 11:30"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "gbɔ̀",
@@ -16838,7 +18636,27 @@
   "exemple": "àlɔ̀ a gbɔ̀ àgbè",
   "trad": "la main revint à la vie",
   "ref": "Marc 3:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "revenir",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 25:29",
+     "Luc 12:36",
+     "Luc 12:45",
+     "Marc 3:5"
+    ],
+    "exemples": [
+     {
+      "mina": "àlɔ̀ a gbɔ̀ àgbè",
+      "trad": "la main revint à la vie",
+      "ref": "Marc 3:5"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "gbɔ̰djɛ̰",
@@ -17996,7 +19814,27 @@
   "exemple": "lè àpe èdù mè lè àpe xòmè mè",
   "trad": "dans mon pays, dans ma famille",
   "ref": "Genèse 24:4",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "famille, clan",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 25:12",
+     "Genèse 24:4",
+     "Genèse 36:1",
+     "Genèse 43:7"
+    ],
+    "exemples": [
+     {
+      "mina": "lè àpe èdù mè lè àpe xòmè mè",
+      "trad": "dans mon pays, dans ma famille",
+      "ref": "Genèse 24:4"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "xòmètɔ",
@@ -18422,7 +20260,24 @@
   "exemple": "wò la dù ìa",
   "trad": "tu en mangeras",
   "ref": "Genèse 2:17",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "le",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 2:17"
+    ],
+    "exemples": [
+     {
+      "mina": "wò la dù ìa",
+      "trad": "tu en mangeras",
+      "ref": "Genèse 2:17"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "Ismàɛlvi",
@@ -18440,7 +20295,28 @@
   "exemple": "e ka̰ kpɔ̰nɔawo",
   "trad": "il rompit les pains",
   "ref": "Marc 6:41",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rompre, casser, se briser",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:22",
+     "Marc 14:27",
+     "Luc 24:30",
+     "Luc 9:16"
+    ],
+    "exemples": [
+     {
+      "mina": "e ka̰ kpɔ̰nɔawo",
+      "trad": "il rompit les pains",
+      "ref": "Marc 6:41"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "kábá",
@@ -18494,7 +20370,27 @@
   "exemple": "Èsìa sùgbɔ kaka",
   "trad": "l'eau augmenta tellement",
   "ref": "Genèse 7:17",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jusqu'à, jusqu'à ce que, au point que",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:16",
+     "Marc 14:34",
+     "Marc 2:4",
+     "Genèse 7:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Èsìa sùgbɔ kaka",
+      "trad": "l'eau augmenta tellement",
+      "ref": "Genèse 7:17"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ka̰ka̰",
@@ -18958,7 +20854,25 @@
   "exemple": "lè ŋusù kèa mè",
   "trad": "de cet homme",
   "ref": "Marc 1:25",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ce…-ci",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:25"
+    ],
+    "exemples": [
+     {
+      "mina": "lè ŋusù kèa mè",
+      "trad": "de cet homme",
+      "ref": "Marc 1:25"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "kèawo",
@@ -18967,7 +20881,25 @@
   "exemple": "ènu kèawo",
   "trad": "ces choses-ci",
   "ref": "Marc 2:8",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ces…-ci",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:8"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu kèawo",
+      "trad": "ces choses-ci",
+      "ref": "Marc 2:8"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "kèke",
@@ -19131,7 +21063,26 @@
   "exemple": "Bùsu-nya kɛ",
   "trad": "quelle parole de blasphème",
   "ref": "Marc 2:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "quel",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 4:7",
+     "Marc 2:7",
+     "Marc 8:36"
+    ],
+    "exemples": [
+     {
+      "mina": "Bùsu-nya kɛ",
+      "trad": "quelle parole de blasphème",
+      "ref": "Marc 2:7"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "kɛwo",
@@ -19587,7 +21538,28 @@
   "exemple": "gbà kɔ̀ àmì ɖoa",
   "trad": "et il y versa aussi de l'huile",
   "ref": "Genèse 35:14",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "verser",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:34",
+     "Marc 14:24",
+     "Luc 7:38",
+     "Genèse 37:22"
+    ],
+    "exemples": [
+     {
+      "mina": "gbà kɔ̀ àmì ɖoa",
+      "trad": "et il y versa aussi de l'huile",
+      "ref": "Genèse 35:14"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "kɔ̀",
@@ -19596,7 +21568,17 @@
   "exemple": "",
   "trad": "",
   "ref": "Grammaire Ako & de Barros (1969), § 62",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "être haut",
+    "statut": "grammaire",
+    "preuves": [],
+    "exemples": []
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "kɔ̀kɔ",
@@ -19650,7 +21632,28 @@
   "exemple": "Mawu be àmè Kɔ̀kɔ̀ɛ a",
   "trad": "le Saint de Dieu",
   "ref": "Marc 1:24",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "saint, pur",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 20:5",
+     "Marc 1:8",
+     "Marc 1:24",
+     "Genèse 50:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu be àmè Kɔ̀kɔ̀ɛ a",
+      "trad": "le Saint de Dieu",
+      "ref": "Marc 1:24"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "kɔ̀kɔ̀ɛ",
@@ -19659,7 +21662,28 @@
   "exemple": "kɔ̀kɔ̀ɛ nu",
   "trad": "à la lumière",
   "ref": "Marc 4:22",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lumière, clarté",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:35",
+     "Luc 16:8",
+     "Marc 4:22",
+     "Luc 2:32"
+    ],
+    "exemples": [
+     {
+      "mina": "kɔ̀kɔ̀ɛ nu",
+      "trad": "à la lumière",
+      "ref": "Marc 4:22"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "kɔ̀kɔ̀ɛpe",
@@ -20095,6 +22119,13 @@
    {
     "sens": "et, avec",
     "var": "ku do",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:29",
+     "Luc 17:20",
+     "Genèse 47:1",
+     "Luc 22:71"
+    ],
     "exemples": [
      {
       "mina": "Sɛm, Tsam kudo Djafɛ̀t",
@@ -20108,7 +22139,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "kúdógbè",
@@ -20180,7 +22212,25 @@
   "exemple": "kè wo yɔna be àpù 'kukua'",
   "trad": "qu'on appelle la « mer Morte »",
   "ref": "Genèse 14:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mort",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 9:60",
+     "Genèse 14:3"
+    ],
+    "exemples": [
+     {
+      "mina": "kè wo yɔna be àpù 'kukua'",
+      "trad": "qu'on appelle la « mer Morte »",
+      "ref": "Genèse 14:3"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "kúkú",
@@ -20189,7 +22239,22 @@
   "exemple": "Kúkú l'àsínyè (ou : Kúkú lè àsí nyè).",
   "trad": "J'ai un chapeau.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "chapeau",
+    "statut": "grammaire",
+    "preuves": [],
+    "exemples": [
+     {
+      "mina": "Kúkú l'àsínyè (ou : Kúkú lè àsí nyè).",
+      "trad": "J'ai un chapeau.",
+      "ref": ""
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "kuku ɖèɖe",
@@ -20330,7 +22395,25 @@
   "exemple": "ènu kèwo kpata be wɔ̀a",
   "trad": "toutes les choses qu'il avait faites",
   "ref": "Genèse 1:31",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "toutes",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:31"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu kèwo kpata be wɔ̀a",
+      "trad": "toutes les choses qu'il avait faites",
+      "ref": "Genèse 1:31"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "kpatsa",
@@ -20701,7 +22784,26 @@
   "exemple": "Wàlɛbɛ kè Leà kpɔ be yè kpò èvia",
   "trad": "quand Léa vit qu'elle avait cessé d'avoir des enfants",
   "ref": "Genèse 30:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cesser",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:11",
+     "Genèse 30:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Wàlɛbɛ kè Leà kpɔ be yè kpò èvia",
+      "trad": "quand Léa vit qu'elle avait cessé d'avoir des enfants",
+      "ref": "Genèse 30:9"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "kpò",
@@ -20710,7 +22812,28 @@
   "exemple": "mawunɔwo kpò ye teŋu ɖù ènu ɖùɖu ŋua",
   "trad": "seuls les prêtres peuvent manger cette nourriture",
   "ref": "Marc 2:26",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "seulement",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:29",
+     "Genèse 18:31",
+     "Marc 14:51",
+     "Marc 14:70"
+    ],
+    "exemples": [
+     {
+      "mina": "mawunɔwo kpò ye teŋu ɖù ènu ɖùɖu ŋua",
+      "trad": "seuls les prêtres peuvent manger cette nourriture",
+      "ref": "Marc 2:26"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "kpòtɛ̰",
@@ -21041,7 +23164,27 @@
   "exemple": "plè kpɔ̰nɔ",
   "trad": "acheter du pain",
   "ref": "Marc 6:37",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pain",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:5",
+     "Marc 14:1",
+     "Luc 4:3",
+     "Genèse 14:18"
+    ],
+    "exemples": [
+     {
+      "mina": "plè kpɔ̰nɔ",
+      "trad": "acheter du pain",
+      "ref": "Marc 6:37"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "kpɔ̰nɔ àkpiti",
@@ -22367,7 +24510,24 @@
   "exemple": "wo sɔ àŋùdja lɔ̰ fìɔkuku ɖe",
   "trad": "ils tressèrent une couronne d'épines",
   "ref": "Marc 15:17",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tresser",
+    "statut": "attesté",
+    "preuves": [
+     "Marc 15:17"
+    ],
+    "exemples": [
+     {
+      "mina": "wo sɔ àŋùdja lɔ̰ fìɔkuku ɖe",
+      "trad": "ils tressèrent une couronne d'épines",
+      "ref": "Marc 15:17"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "lɔ̀gàvi",
@@ -22444,6 +24604,13 @@
    {
     "sens": "partager, diviser, répartir",
     "var": "ma̰",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:21",
+     "Actes 4:35",
+     "Marc 14:5",
+     "Luc 11:22"
+    ],
     "exemples": [
      {
       "mina": "E ma àmè kèwo … ɖo àkpa èvè",
@@ -22457,7 +24624,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "… dòmè ma",
@@ -22722,7 +24890,25 @@
   "exemple": "Mawusilènamètɔa",
   "trad": "le Baptiste",
   "ref": "Marc 1:4",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "Dieu",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawusilènamètɔa",
+      "trad": "le Baptiste",
+      "ref": "Marc 1:4"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "mawuxɔ",
@@ -22731,7 +24917,27 @@
   "exemple": "ɖo mawuxɔa mè",
   "trad": "et entra dans le temple",
   "ref": "Marc 11:11",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "maison de Dieu, temple",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 11:11",
+     "Actes 3:1",
+     "Luc 18:10",
+     "Actes 2:46"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo mawuxɔa mè",
+      "trad": "et entra dans le temple",
+      "ref": "Marc 11:11"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "mawunɔ",
@@ -22740,7 +24946,27 @@
   "exemple": "mawunɔ ga̰ Àbiatà",
   "trad": "le grand prêtre Abiatar",
   "ref": "Marc 2:26",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prêtre",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:26",
+     "Actes 6:7",
+     "Luc 17:14",
+     "Luc 1:5"
+    ],
+    "exemples": [
+     {
+      "mina": "mawunɔ ga̰ Àbiatà",
+      "trad": "le grand prêtre Abiatar",
+      "ref": "Marc 2:26"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "mawunɔ ga̰",
@@ -22807,6 +25033,13 @@
   "acceptions": [
    {
     "sens": "sans, ne pas",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 17:14",
+     "Genèse 45:9",
+     "Actes 9:9",
+     "Actes 9:28"
+    ],
     "exemples": [
      {
       "mina": "vɔ̀a èvo mà-sòtɔa",
@@ -22820,7 +25053,9 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26",
+  "lie": true
  },
  {
   "mot": "màsɛ̰ku",
@@ -23065,7 +25300,26 @@
   "exemple": "Mì ɖo èto mù",
   "trad": "écoutez-moi",
   "ref": "Marc 4:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vous",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 4:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì ɖo èto mù",
+      "trad": "écoutez-moi",
+      "ref": "Marc 4:3"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "mì na mia",
@@ -23083,7 +25337,26 @@
   "exemple": "fɔ̀ èlùtikpe lòlòawo sɔ mì",
   "trad": "ramassèrent les gros épis et les avalèrent",
   "ref": "Genèse 41:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "avaler",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 8:5",
+     "Genèse 41:7"
+    ],
+    "exemples": [
+     {
+      "mina": "fɔ̀ èlùtikpe lòlòawo sɔ mì",
+      "trad": "ramassèrent les gros épis et les avalèrent",
+      "ref": "Genèse 41:7"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "mi",
@@ -23092,7 +25365,27 @@
   "exemple": "la tsrɔ̰ mi",
   "trad": "pour nous détruire",
   "ref": "Marc 1:24",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nous (complément)",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:15",
+     "Marc 2:12",
+     "Marc 1:24",
+     "Genèse 3:2"
+    ],
+    "exemples": [
+     {
+      "mina": "la tsrɔ̰ mi",
+      "trad": "pour nous détruire",
+      "ref": "Marc 1:24"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "mia",
@@ -23101,7 +25394,25 @@
   "exemple": "mia fìa̰ àdjɔ̀gbè",
   "trad": "que nous promettions",
   "ref": "Cantique des cantiques 5:9",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nous, notre",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:4",
+     "Cantique des cantiques 5:9"
+    ],
+    "exemples": [
+     {
+      "mina": "mia fìa̰ àdjɔ̀gbè",
+      "trad": "que nous promettions",
+      "ref": "Cantique des cantiques 5:9"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "mìa",
@@ -23110,7 +25421,24 @@
   "exemple": "Mù kpɔ be mìa tɔ",
   "trad": "je vois que votre père",
   "ref": "Genèse 31:5",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "votre",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 31:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù kpɔ be mìa tɔ",
+      "trad": "je vois que votre père",
+      "ref": "Genèse 31:5"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "miabe",
@@ -23119,7 +25447,26 @@
   "exemple": "ɖo miabe nɔ̀nɔmè mè",
   "trad": "à notre image",
   "ref": "Genèse 1:26",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "notre",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:2",
+     "Marc 2:26",
+     "Genèse 1:26"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo miabe nɔ̀nɔmè mè",
+      "trad": "à notre image",
+      "ref": "Genèse 1:26"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "mìabe",
@@ -23128,7 +25475,25 @@
   "exemple": "èkɔ kè lè mìabe àfɔ̀ gɔ̰mèa",
   "trad": "la poussière qui est sous vos pieds",
   "ref": "Marc 6:11",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "votre",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 6:11"
+    ],
+    "exemples": [
+     {
+      "mina": "èkɔ kè lè mìabe àfɔ̀ gɔ̰mèa",
+      "trad": "la poussière qui est sous vos pieds",
+      "ref": "Marc 6:11"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "mìawo",
@@ -23137,7 +25502,25 @@
   "exemple": "mìawo ya",
   "trad": "à vous",
   "ref": "Marc 4:11",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vous, forme appuyée",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 4:11"
+    ],
+    "exemples": [
+     {
+      "mina": "mìawo ya",
+      "trad": "à vous",
+      "ref": "Marc 4:11"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "mìawo ŋutɔ",
@@ -24015,7 +26398,26 @@
   "exemple": "E sù nène !",
   "trad": "ça suffit !",
   "ref": "Marc 14:41",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ainsi, comme",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:41",
+     "Genèse 2:1",
+     "Genèse 46:6"
+    ],
+    "exemples": [
+     {
+      "mina": "E sù nène !",
+      "trad": "ça suffit !",
+      "ref": "Marc 14:41"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ne nène ye",
@@ -24042,7 +26444,25 @@
   "exemple": "la teŋu wɔ bèa ɣe nènea ò",
   "trad": "ne pourrait les rendre aussi blancs",
   "ref": "Marc 9:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ainsi",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 9:3",
+     "Marc 9:21"
+    ],
+    "exemples": [
+     {
+      "mina": "la teŋu wɔ bèa ɣe nènea ò",
+      "trad": "ne pourrait les rendre aussi blancs",
+      "ref": "Marc 9:3"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "nènea ke",
@@ -24295,7 +26715,22 @@
   "exemple": "Mílɔ̰̀nà míànɔ̀nɔ̌.",
   "trad": "Nous nous aimons les uns les autres.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "l'un l'autre (réciproque)",
+    "statut": "grammaire",
+    "preuves": [],
+    "exemples": [
+     {
+      "mina": "Mílɔ̰̀nà míànɔ̀nɔ̌.",
+      "trad": "Nous nous aimons les uns les autres.",
+      "ref": ""
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "nɔ̀nɔmè",
@@ -24671,7 +27106,27 @@
   "exemple": "eye e nù vɛ̰a",
   "trad": "et il but le vin",
   "ref": "Genèse 9:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "boire",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:38",
+     "Marc 14:23",
+     "Luc 12:29",
+     "Genèse 4:11"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e nù vɛ̰a",
+      "trad": "et il but le vin",
+      "ref": "Genèse 9:21"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "nù èsì",
@@ -24746,7 +27201,25 @@
   "exemple": "nukɛ ye …",
   "trad": "qu'est-ce que …",
   "ref": "Cantique des cantiques 5:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "quoi",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 3:13",
+     "Cantique des cantiques 5:9"
+    ],
+    "exemples": [
+     {
+      "mina": "nukɛ ye …",
+      "trad": "qu'est-ce que …",
+      "ref": "Cantique des cantiques 5:9"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "núkɛ́ŋtí",
@@ -24937,7 +27410,27 @@
   "exemple": "Yesù nya be …",
   "trad": "Jésus sut que …",
   "ref": "Marc 2:8",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "savoir, connaître",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:68",
+     "Marc 2:8",
+     "Marc 5:33",
+     "Genèse 42:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Yesù nya be …",
+      "trad": "Jésus sut que …",
+      "ref": "Marc 2:8"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "nyà",
@@ -24946,7 +27439,27 @@
   "exemple": "nyànà … to",
   "trad": "chassait dehors",
   "ref": "Marc 1:39",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chasser, poursuivre",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 9:1",
+     "Marc 3:15",
+     "Luc 7:21",
+     "Marc 1:34"
+    ],
+    "exemples": [
+     {
+      "mina": "nyànà … to",
+      "trad": "chassait dehors",
+      "ref": "Marc 1:39"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "nyà … lè èdɔ mè",
@@ -25006,13 +27519,20 @@
   "mot": "nyàwo",
   "cat": "nom",
   "sens": "vérité, vrai, vraiment",
-  "exemple": "gblɔ̰ɖɛtɔ nyàwo",
-  "trad": "un vrai prophète",
-  "ref": "Marc 11:32",
+  "exemple": "to nyàwo na ɛ̀",
+  "trad": "et lui dit la vérité",
+  "ref": "Marc 5:33",
   "statut": "confirmé",
   "acceptions": [
    {
     "sens": "vérité",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:39",
+     "Genèse 18:13",
+     "Genèse 18:21",
+     "Marc 14:70"
+    ],
     "exemples": [
      {
       "mina": "to nyàwo na ɛ̀",
@@ -25023,25 +27543,45 @@
    },
    {
     "sens": "vrai",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:39",
+     "Actes 4:33",
+     "Luc 23:35",
+     "Marc 11:32"
+    ],
     "exemples": [
      {
       "mina": "gblɔ̰ɖɛtɔ nyàwo",
       "trad": "un vrai prophète",
       "ref": "Marc 11:32"
-     }
-    ]
-   },
-   {
-    "sens": "vraiment",
-    "exemples": [
+     },
      {
       "mina": "la gbà lè mawusi kè mù la lèa nyàwo",
       "trad": "et vous recevrez vraiment le baptême que je vais recevoir",
       "ref": "Marc 10:39"
      }
     ]
+   },
+   {
+    "sens": "vraiment",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:39",
+     "Actes 4:33",
+     "Luc 23:35",
+     "Luc 4:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye, e so nyàwo, yì ètɔa gbɔ",
+      "trad": "et il partit vraiment chez son père",
+      "ref": "Luc 15:20"
+     }
+    ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "nyàwo be nyi",
@@ -25140,7 +27680,24 @@
   "exemple": "ŋutila̰ nyè be ŋutila̰",
   "trad": "la chair de ma chair",
   "ref": "Genèse 2:23",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mon",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 2:23"
+    ],
+    "exemples": [
+     {
+      "mina": "ŋutila̰ nyè be ŋutila̰",
+      "trad": "la chair de ma chair",
+      "ref": "Genèse 2:23"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "nyè tsa̰",
@@ -25196,7 +27753,27 @@
   "exemple": "Yesù be nyikɔ",
   "trad": "le nom de Jésus",
   "ref": "Marc 1:28",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nom",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 48:16",
+     "Marc 3:16",
+     "Genèse 2:11",
+     "Marc 1:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Yesù be nyikɔ",
+      "trad": "le nom de Jésus",
+      "ref": "Marc 1:28"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "nyikɔ mè",
@@ -25306,7 +27883,25 @@
   "exemple": "nɔ̀vi nyè nyɔ̰nù",
   "trad": "ma sœur",
   "ref": "Marc 3:35",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "femme",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:27",
+     "Marc 3:35"
+    ],
+    "exemples": [
+     {
+      "mina": "nɔ̀vi nyè nyɔ̰nù",
+      "trad": "ma sœur",
+      "ref": "Marc 3:35"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "nyɔ̰nùkpetɔ",
@@ -25324,7 +27919,25 @@
   "exemple": "Èvi nyè nyɔ̰nùvia",
   "trad": "ma petite fille",
   "ref": "Marc 5:23",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fille",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 5:23",
+     "Genèse 6:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Èvi nyè nyɔ̰nùvia",
+      "trad": "ma petite fille",
+      "ref": "Marc 5:23"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "nyɔ̰nùwo tɔ̀",
@@ -25495,7 +28108,26 @@
   "exemple": "Vɔ̀a, nukɛ ŋuti ye wo ŋlɔ̀ ɖɛ be …",
   "trad": "mais pourquoi est-il écrit que …",
   "ref": "Marc 9:12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "écrire (se dit aussi ŋlɔ̰̀)",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 10:20",
+     "Marc 9:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Vɔ̀a, nukɛ ŋuti ye wo ŋlɔ̀ ɖɛ be …",
+      "trad": "mais pourquoi est-il écrit que …",
+      "ref": "Marc 9:12"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "ŋlɔ̀be",
@@ -25603,7 +28235,27 @@
   "exemple": "Gà ŋua mèa",
   "trad": "à ce moment-là",
   "ref": "Marc 1:23",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ce…-là, ce… -là, -là, celui-là",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:6",
+     "Marc 1:23",
+     "Genèse 38:1",
+     "Luc 10:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Gà ŋua mèa",
+      "trad": "à ce moment-là",
+      "ref": "Marc 1:23"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ŋùa̰lì",
@@ -25621,7 +28273,25 @@
   "exemple": "Lè àza̰ ŋuawo djia",
   "trad": "en ces jours-là",
   "ref": "Marc 1:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ces…-là",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:31",
+     "Marc 1:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè àza̰ ŋuawo djia",
+      "trad": "en ces jours-là",
+      "ref": "Marc 1:9"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ŋùda̰",
@@ -25729,7 +28399,27 @@
   "exemple": "yì ŋùkɔ̀",
   "trad": "en avant",
   "ref": "Marc 1:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "devant",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:8",
+     "Genèse 18:22",
+     "Marc 14:35",
+     "Marc 1:2"
+    ],
+    "exemples": [
+     {
+      "mina": "yì ŋùkɔ̀",
+      "trad": "en avant",
+      "ref": "Marc 1:19"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ŋùkɔ̀gbe",
@@ -25765,7 +28455,27 @@
   "exemple": "Ŋùvìnɔ̀a hṵ ŋùku",
   "trad": "l'aveugle ouvrit les yeux",
   "ref": "Marc 8:24",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "œil",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:7",
+     "Genèse 45:12",
+     "Marc 3:5",
+     "Genèse 19:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Ŋùvìnɔ̀a hṵ ŋùku",
+      "trad": "l'aveugle ouvrit les yeux",
+      "ref": "Marc 8:24"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ŋùkumè",
@@ -25833,7 +28543,27 @@
   "exemple": "Yesù kɔ ŋùkuvi yì èdji",
   "trad": "Jésus leva les yeux vers le haut",
   "ref": "Marc 7:34",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "yeux, œil",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 4:17",
+     "Luc 11:34",
+     "Luc 17:20",
+     "Marc 9:47"
+    ],
+    "exemples": [
+     {
+      "mina": "Yesù kɔ ŋùkuvi yì èdji",
+      "trad": "Jésus leva les yeux vers le haut",
+      "ref": "Marc 7:34"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ŋùku kpɔpe",
@@ -25860,7 +28590,27 @@
   "exemple": "kè gɔ̰mè ye nyi Mawu be ŋùmè",
   "trad": "ce qui veut dire « visage de Dieu »",
   "ref": "Genèse 32:31",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "visage, face",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:35",
+     "Marc 14:65",
+     "Actes 6:15",
+     "Luc 9:29"
+    ],
+    "exemples": [
+     {
+      "mina": "kè gɔ̰mè ye nyi Mawu be ŋùmè",
+      "trad": "ce qui veut dire « visage de Dieu »",
+      "ref": "Genèse 32:31"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ŋùmè ka̰ka̰",
@@ -25878,7 +28628,27 @@
   "exemple": "ɖo ŋusɛ̰",
   "trad": "a le pouvoir",
   "ref": "Marc 2:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "force, pouvoir",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:18",
+     "Luc 11:15",
+     "Marc 2:10",
+     "Genèse 16:6"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo ŋusɛ̰",
+      "trad": "a le pouvoir",
+      "ref": "Marc 2:10"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ŋusɛ̰dɔ",
@@ -25914,7 +28684,26 @@
   "exemple": "ŋusù ɖe",
   "trad": "un homme",
   "ref": "Marc 1:23",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "homme, mâle",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:27",
+     "Marc 3:35",
+     "Genèse 4:1"
+    ],
+    "exemples": [
+     {
+      "mina": "ŋusù ɖe",
+      "trad": "un homme",
+      "ref": "Marc 1:23"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ŋusùti",
@@ -26364,7 +29153,27 @@
   "exemple": "e plè àgblè nyigba̰",
   "trad": "il acheta le terrain",
   "ref": "Genèse 33:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "acheter",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:1",
+     "Genèse 17:12",
+     "Genèse 17:23",
+     "Genèse 25:10"
+    ],
+    "exemples": [
+     {
+      "mina": "e plè àgblè nyigba̰",
+      "trad": "il acheta le terrain",
+      "ref": "Genèse 33:19"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "plè ènu",
@@ -26755,7 +29564,27 @@
   "exemple": "Wo la teŋu sà àmì kèa",
   "trad": "on aurait pu vendre ce parfum",
   "ref": "Marc 14:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vendre",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:21",
+     "Actes 4:37",
+     "Marc 14:5",
+     "Actes 5:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo la teŋu sà àmì kèa",
+      "trad": "on aurait pu vendre ce parfum",
+      "ref": "Marc 14:5"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "sa̰",
@@ -26769,6 +29598,13 @@
    {
     "sens": "auparavant",
     "var": "sa̰a",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 43:18",
+     "Genèse 28:19",
+     "Genèse 31:2",
+     "Genèse 31:5"
+    ],
     "exemples": [
      {
       "mina": "kaka va ɖo tèpe kè e nɔ̀ sa̰",
@@ -26782,7 +29618,9 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "sàsra",
@@ -27057,7 +29895,28 @@
   "exemple": "ye wò ɖè mi àma … na èvuɛ̰ sɛ̰sɛ̰ kèa",
   "trad": "pour que tu nous exposes à ce grave péché",
   "ref": "Genèse 20:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dur, grave, fort",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 20:9",
+     "Genèse 49:24",
+     "Genèse 47:9",
+     "Marc 15:14"
+    ],
+    "exemples": [
+     {
+      "mina": "ye wò ɖè mi àma … na èvuɛ̰ sɛ̰sɛ̰ kèa",
+      "trad": "pour que tu nous exposes à ce grave péché",
+      "ref": "Genèse 20:9"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "sɛ̰sɛ̰ ɖe",
@@ -27102,7 +29961,27 @@
   "exemple": "si",
   "trad": "s'enfuirent",
   "ref": "Marc 5:14",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fuir, s'enfuir",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:12",
+     "Actes 8:1",
+     "Marc 14:50",
+     "Marc 5:14"
+    ],
+    "exemples": [
+     {
+      "mina": "si",
+      "trad": "s'enfuirent",
+      "ref": "Marc 5:14"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "sḭ",
@@ -27129,7 +30008,28 @@
   "exemple": "E pu dù yì sìa ètɔa",
   "trad": "elle courut l'annoncer à son père",
   "ref": "Genèse 29:12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "annoncer, prévenir",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 48:2",
+     "Genèse 29:12",
+     "Genèse 31:22",
+     "Genèse 31:27"
+    ],
+    "exemples": [
+     {
+      "mina": "E pu dù yì sìa ètɔa",
+      "trad": "elle courut l'annoncer à son père",
+      "ref": "Genèse 29:12"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "sia",
@@ -27138,7 +30038,26 @@
   "exemple": "Àmè sia àmè",
   "trad": "tout le monde",
   "ref": "Marc 1:37",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chaque",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:10",
+     "Genèse 43:9",
+     "Marc 1:37"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè sia àmè",
+      "trad": "tout le monde",
+      "ref": "Marc 1:37"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "sidù",
@@ -27156,7 +30075,16 @@
   "exemple": "",
   "trad": "",
   "ref": "Grammaire Ako & de Barros (1969), § 38",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "comme",
+    "statut": "grammaire",
+    "preuves": [],
+    "exemples": []
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "sìgbè àlekè … nène",
@@ -27228,7 +30156,27 @@
   "exemple": "sɔ ɛ̀ sitè",
   "trad": "la fit lever",
   "ref": "Marc 1:31",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se lever, se dresser",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:16",
+     "Marc 14:42",
+     "Luc 11:8",
+     "Luc 23:1"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ ɛ̀ sitè",
+      "trad": "la fit lever",
+      "ref": "Marc 1:31"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "sitè ɖo … ŋuti",
@@ -27246,7 +30194,27 @@
   "exemple": "la kpɔ sìtu xɔ̀",
   "trad": "recevront la bénédiction",
   "ref": "Genèse 12:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "béni, loué, bénédiction, bénir, louer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:5",
+     "Marc 14:61",
+     "Genèse 24:35",
+     "Genèse 49:25"
+    ],
+    "exemples": [
+     {
+      "mina": "la kpɔ sìtu xɔ̀",
+      "trad": "recevront la bénédiction",
+      "ref": "Genèse 12:3"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "sìtuɖèɖe",
@@ -28626,7 +31594,27 @@
   "exemple": "èkà èvè takpo",
   "trad": "cent",
   "ref": "Marc 4:8",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "20, + 20",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 7:24",
+     "Genèse 9:28",
+     "Genèse 5:16",
+     "Genèse 5:32"
+    ],
+    "exemples": [
+     {
+      "mina": "èkà èvè takpo",
+      "trad": "cent",
+      "ref": "Marc 4:8"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "tǎmè",
@@ -28761,7 +31749,27 @@
   "exemple": "kaka be wo mu la teŋu hlɛ̰ ɛ̀ ò",
   "trad": "au point qu'on ne pourra pas la compter",
   "ref": "Genèse 16:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pouvoir",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:9",
+     "Genèse 16:10",
+     "Luc 9:40",
+     "Luc 13:24"
+    ],
+    "exemples": [
+     {
+      "mina": "kaka be wo mu la teŋu hlɛ̰ ɛ̀ ò",
+      "trad": "au point qu'on ne pourra pas la compter",
+      "ref": "Genèse 16:10"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "tèpé",
@@ -29361,7 +32369,27 @@
   "exemple": "eye vifɛ̰a tɔ̀nà Raxɛ̀l",
   "trad": "et la cadette s'appelait Rachel",
   "ref": "Genèse 29:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'appeler",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 4:17",
+     "Genèse 4:19",
+     "Genèse 4:22",
+     "Genèse 2:13"
+    ],
+    "exemples": [
+     {
+      "mina": "eye vifɛ̰a tɔ̀nà Raxɛ̀l",
+      "trad": "et la cadette s'appelait Rachel",
+      "ref": "Genèse 29:16"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "tɔ̀a",
@@ -29370,7 +32398,24 @@
   "exemple": "Nɔà ye nyi àgblèdàtɔ tsutsugba̰ tɔ̀a",
   "trad": "Noé fut le premier cultivateur",
   "ref": "Genèse 9:20",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "celui",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 9:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Nɔà ye nyi àgblèdàtɔ tsutsugba̰ tɔ̀a",
+      "trad": "Noé fut le premier cultivateur",
+      "ref": "Genèse 9:20"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "tɔ́gbé",
@@ -29453,7 +32498,24 @@
   "exemple": "ɖo Tɔhonɔ̀ Mawu",
   "trad": "car le Seigneur Dieu",
   "ref": "Genèse 2:5",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "Seigneur",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 2:5"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo Tɔhonɔ̀ Mawu",
+      "trad": "car le Seigneur Dieu",
+      "ref": "Genèse 2:5"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "tɔ̀xɛ",
@@ -29743,17 +32805,28 @@
   "acceptions": [
    {
     "sens": "aussitôt",
+    "var": "troloa",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 13:13",
+     "Luc 18:43",
+     "Genèse 27:30",
+     "Luc 21:9"
+    ],
     "exemples": [
      {
       "mina": "la gbà sitè trolo",
       "trad": "et se lèvera aussitôt après",
       "ref": "Marc 9:39"
      }
-    ],
-    "var": "troloa"
+    ]
    },
    {
     "sens": "soudain",
+    "statut": "attesté",
+    "preuves": [
+     "Luc 9:30"
+    ],
     "exemples": [
      {
       "mina": "Troloa, àmè èvè le pò nupo kudo è",
@@ -29762,7 +32835,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "trɔ̌",
@@ -30628,7 +33702,27 @@
   "exemple": "ne tsɔ̰ ànyigba̰",
   "trad": "qu'elles couvrent la terre",
   "ref": "Genèse 1:11",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "couvrir, poser sur",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:35",
+     "Marc 14:65",
+     "Genèse 1:11",
+     "Genèse 38:14"
+    ],
+    "exemples": [
+     {
+      "mina": "ne tsɔ̰ ànyigba̰",
+      "trad": "qu'elles couvrent la terre",
+      "ref": "Genèse 1:11"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "tsɔ̰ ànyi",
@@ -30714,6 +33808,13 @@
   "acceptions": [
    {
     "sens": "premier, en premier",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:11",
+     "Marc 14:12",
+     "Genèse 25:25",
+     "Genèse 1:5"
+    ],
     "exemples": [
      {
       "mina": "ŋùkèkè tsutsugba̰a",
@@ -30724,6 +33825,12 @@
    },
    {
     "sens": "d'abord",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:1",
+     "Luc 6:42",
+     "Luc 21:9"
+    ],
     "exemples": [
      {
       "mina": "Yesù pò nupo na yebe nukplaviwo tsutsugba̰ …",
@@ -30732,7 +33839,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "tsutsugba̰tɔ̀",
@@ -30984,16 +34092,25 @@
   "acceptions": [
    {
     "sens": "douleur, force",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:25"
+    ],
     "exemples": [
      {
       "mina": "veve ɖe",
       "trad": "sévèrement",
       "ref": "Marc 1:25"
      }
-    ]
+    ],
+    "repris": true
    },
    {
     "sens": "goût (salé)",
+    "statut": "attesté",
+    "preuves": [
+     "Luc 14:34"
+    ],
     "exemples": [
      {
       "mina": "ne èdjè bu yebe vevea",
@@ -31002,7 +34119,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "do … veve",
@@ -31516,7 +34634,25 @@
   "exemple": "Mù xɔ̀sè vɔ̀a",
   "trad": "je crois, mais",
   "ref": "Marc 9:24",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mais, cependant",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 9:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù xɔ̀sè vɔ̀a",
+      "trad": "je crois, mais",
+      "ref": "Marc 9:24"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "vɔ̰na",
@@ -31624,7 +34760,26 @@
   "exemple": "djìdjimè vuɛ̰, gbòlòwɔ̀tɔ kèa",
   "trad": "cette génération mauvaise et pécheresse",
   "ref": "Marc 8:38",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mauvais, mal, péché",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:20",
+     "Luc 1:77",
+     "Marc 8:38"
+    ],
+    "exemples": [
+     {
+      "mina": "djìdjimè vuɛ̰, gbòlòwɔ̀tɔ kèa",
+      "trad": "cette génération mauvaise et pécheresse",
+      "ref": "Marc 8:38"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "wàlɛbɛ",
@@ -31633,7 +34788,25 @@
   "exemple": "wàlɛbɛ kè ye Raxɛ̀l yì fḭ",
   "trad": "pendant que Rachel alla voler",
   "ref": "Genèse 31:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pendant que, quand",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:19"
+    ],
+    "exemples": [
+     {
+      "mina": "wàlɛbɛ kè ye Raxɛ̀l yì fḭ",
+      "trad": "pendant que Rachel alla voler",
+      "ref": "Genèse 31:19"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "wàlɛbɛ kè",
@@ -31931,7 +35104,25 @@
   "exemple": "woabe nuvuɛ̰wo",
   "trad": "leurs péchés",
   "ref": "Marc 1:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "leur",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:5"
+    ],
+    "exemples": [
+     {
+      "mina": "woabe nuvuɛ̰wo",
+      "trad": "leurs péchés",
+      "ref": "Marc 1:5"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "wóámèvè",
@@ -31949,7 +35140,25 @@
   "exemple": "eye woawo tsa̰ wo ɖù ì",
   "trad": "et eux aussi en mangèrent",
   "ref": "Marc 2:26",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "eux, forme appuyée",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:26"
+    ],
+    "exemples": [
+     {
+      "mina": "eye woawo tsa̰ wo ɖù ì",
+      "trad": "et eux aussi en mangèrent",
+      "ref": "Marc 2:26"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "woa de",
@@ -32489,7 +35698,27 @@
   "exemple": "sɔ wù",
   "trad": "et le tua",
   "ref": "Genèse 4:8",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tuer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:25",
+     "Actes 5:30",
+     "Genèse 25:29",
+     "Marc 11:12"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ wù",
+      "trad": "et le tua",
+      "ref": "Genèse 4:8"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "wu",
@@ -32660,7 +35889,27 @@
   "exemple": "Wò ya",
   "trad": "toi",
   "ref": "Genèse 17:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "quant à, quant à lui",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:27",
+     "Genèse 17:9",
+     "Genèse 44:17",
+     "Genèse 36:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò ya",
+      "trad": "toi",
+      "ref": "Genèse 17:9"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "yà",
@@ -32678,7 +35927,27 @@
   "exemple": "Nukɛ ŋuti ye mìawo yaa",
   "trad": "pourquoi nous, quant à nous",
   "ref": "Marc 9:28",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "quant à",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 4:20",
+     "Luc 11:48",
+     "Luc 3:16",
+     "Marc 1:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Nukɛ ŋuti ye mìawo yaa",
+      "trad": "pourquoi nous, quant à nous",
+      "ref": "Marc 9:28"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "yàkà",
@@ -32743,7 +36012,27 @@
   "exemple": "ɖè yè sia",
   "trad": "le faire connaître",
   "ref": "Marc 3:12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lui, elle (celui ou celle qui parle ou pense)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:10",
+     "Marc 14:14",
+     "Marc 14:30",
+     "Actes 5:36"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖè yè sia",
+      "trad": "le faire connaître",
+      "ref": "Marc 3:12"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "yèa",
@@ -32752,7 +36041,25 @@
   "exemple": "… lè mìa dòmè dji be yèa nyi àmèga̰a",
   "trad": "… si quelqu'un parmi vous veut être grand",
   "ref": "Marc 10:43",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "qu'il, qu'elle (celui ou celle qui parle ou qui veut)",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:43"
+    ],
+    "exemples": [
+     {
+      "mina": "… lè mìa dòmè dji be yèa nyi àmèga̰a",
+      "trad": "… si quelqu'un parmi vous veut être grand",
+      "ref": "Marc 10:43"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "yèbe",
@@ -32806,7 +36113,27 @@
   "exemple": "nyà yèwo djo",
   "trad": "les chasser au loin",
   "ref": "Marc 5:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "eux, elles (ceux qui parlent ou pensent)",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:11",
+     "Actes 5:26",
+     "Luc 24:23",
+     "Marc 2:4"
+    ],
+    "exemples": [
+     {
+      "mina": "nyà yèwo djo",
+      "trad": "les chasser au loin",
+      "ref": "Marc 5:10"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "yèwo be",
@@ -33282,7 +36609,26 @@
   "exemple": "Yudàviwo be bɔ̀bɔ̀pe",
   "trad": "la synagogue des Juifs",
   "ref": "Marc 3:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "Juif, « enfant de Juda »",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 3:1",
+     "Luc 18:18",
+     "Marc 15:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Yudàviwo be bɔ̀bɔ̀pe",
+      "trad": "la synagogue des Juifs",
+      "ref": "Marc 3:1"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "za̰",
@@ -33354,7 +36700,27 @@
   "exemple": "zè ɖèkaa",
   "trad": "aussitôt",
   "ref": "Marc 1:18",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fois",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:30",
+     "Marc 14:41",
+     "Marc 1:18",
+     "Genèse 22:15"
+    ],
+    "exemples": [
+     {
+      "mina": "zè ɖèkaa",
+      "trad": "aussitôt",
+      "ref": "Marc 1:18"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ze",
@@ -33708,7 +37074,28 @@
   "exemple": "zṵnà ɛ̀",
   "trad": "l'insultaient",
   "ref": "Marc 15:29",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "injurier, insulter",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:45",
+     "Luc 23:39",
+     "Genèse 16:5",
+     "Luc 6:22"
+    ],
+    "exemples": [
+     {
+      "mina": "zṵnà ɛ̀",
+      "trad": "l'insultaient",
+      "ref": "Marc 15:29"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
  },
  {
   "mot": "zṵ",
@@ -33717,7 +37104,28 @@
   "exemple": "mì zṵ ɖàsèfowo",
   "trad": "vous êtes devenus des témoins",
   "ref": "Luc 11:48",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "devenir",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 8:23",
+     "Luc 11:48",
+     "Luc 23:12",
+     "Marc 9:50"
+    ],
+    "exemples": [
+     {
+      "mina": "mì zṵ ɖàsèfowo",
+      "trad": "vous êtes devenus des témoins",
+      "ref": "Luc 11:48"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "èdùmèmèga̰",
@@ -34310,7 +37718,16 @@
   "exemple": "",
   "trad": "",
   "ref": "usage de Lomé",
-  "statut": "usage"
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "voiture",
+    "statut": "usage",
+    "preuves": [],
+    "exemples": []
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "núɖùpé",
@@ -34364,7 +37781,16 @@
   "exemple": "",
   "trad": "",
   "ref": "usage de Lomé",
-  "statut": "usage"
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "thé",
+    "statut": "usage",
+    "preuves": [],
+    "exemples": []
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "tɔ̀gbà",
@@ -34454,7 +37880,17 @@
   "exemple": "",
   "trad": "",
   "ref": "usage de Lomé",
-  "statut": "usage"
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "plier",
+    "statut": "usage",
+    "preuves": [],
+    "exemples": []
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "djǐdjì",
@@ -35228,7 +38664,25 @@
   "exemple": "ne mìa yì plè àgblèmènuku va",
   "trad": "pour aller acheter des céréales et revenir",
   "ref": "Genèse 43:2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "céréales (litt. « grain du champ »)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:29",
+     "Genèse 43:2"
+    ],
+    "exemples": [
+     {
+      "mina": "ne mìa yì plè àgblèmènuku va",
+      "trad": "pour aller acheter des céréales et revenir",
+      "ref": "Genèse 43:2"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àɖàŋù",
@@ -36078,7 +39532,27 @@
   "exemple": "eye kpɔɖa fifìa",
   "trad": "et voici que maintenant",
   "ref": "Genèse 48:11",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "voici",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 8:36",
+     "Luc 11:31",
+     "Genèse 48:11",
+     "Luc 9:38"
+    ],
+    "exemples": [
+     {
+      "mina": "eye kpɔɖa fifìa",
+      "trad": "et voici que maintenant",
+      "ref": "Genèse 48:11"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "kpɔ … ɖa",
@@ -39011,6 +42485,13 @@
    {
     "sens": "comment, la manière dont",
     "var": "lekè",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:19",
+     "Luc 13:1",
+     "Luc 22:4",
+     "Marc 11:18"
+    ],
     "exemples": [
      {
       "mina": "gblɔ̰ àlekè Pilatò wù Galileatɔ ɖewo",
@@ -39024,7 +42505,8 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àleke wɔ̀ ye … ɖo",
@@ -39798,7 +43280,26 @@
   "exemple": "wo la sè è lè ŋùkèkè mè",
   "trad": "on l'entendra en plein jour",
   "ref": "Luc 12:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jour, journée",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:3",
+     "Luc 21:37",
+     "Genèse 40:12"
+    ],
+    "exemples": [
+     {
+      "mina": "wo la sè è lè ŋùkèkè mè",
+      "trad": "on l'entendra en plein jour",
+      "ref": "Luc 12:3"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "ŋùkɔ̀gbetɔ",
@@ -40044,7 +43545,26 @@
   "exemple": "àyamè xèviwo ɖo woabe àtɔ̰wo",
   "trad": "les oiseaux ont leurs nids",
   "ref": "Luc 9:58",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nid",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 9:58",
+     "Luc 13:19"
+    ],
+    "exemples": [
+     {
+      "mina": "àyamè xèviwo ɖo woabe àtɔ̰wo",
+      "trad": "les oiseaux ont leurs nids",
+      "ref": "Luc 9:58"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "djɛ̰",
@@ -40174,7 +43694,27 @@
   "exemple": "mù sa̰ ɛ̀ ɖo dukù to …",
   "trad": "je l'ai nouée au bord d'un foulard …",
   "ref": "Luc 19:20",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "attacher, nouer",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:37",
+     "Luc 19:20",
+     "Marc 9:42"
+    ],
+    "exemples": [
+     {
+      "mina": "mù sa̰ ɛ̀ ɖo dukù to …",
+      "trad": "je l'ai nouée au bord d'un foulard …",
+      "ref": "Luc 19:20"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "sa̰ ŋùku gòdò",
@@ -40192,7 +43732,28 @@
   "exemple": "Zàkeo, ɖèbla ɖì …",
   "trad": "Zachée, dépêche-toi de descendre …",
   "ref": "Luc 19:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "descendre",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:21",
+     "Marc 1:10",
+     "Marc 1:11",
+     "Genèse 11:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Zàkeo, ɖèbla ɖì …",
+      "trad": "Zachée, dépêche-toi de descendre …",
+      "ref": "Luc 19:5"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "ɖì",
@@ -40201,7 +43762,28 @@
   "exemple": "Na ne ma yì ɖì ètɔ nyè gbɔ̀xue",
   "trad": "laisse-moi d'abord aller enterrer mon père",
   "ref": "Luc 9:59",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "enterrer",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 8:2",
+     "Actes 5:6",
+     "Genèse 25:8",
+     "Luc 9:59"
+    ],
+    "exemples": [
+     {
+      "mina": "Na ne ma yì ɖì ètɔ nyè gbɔ̀xue",
+      "trad": "laisse-moi d'abord aller enterrer mon père",
+      "ref": "Luc 9:59"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 3
  },
  {
   "mot": "ɖì",
@@ -40210,7 +43792,28 @@
   "exemple": "Ègbè ɖe ɖì so lilia mè …",
   "trad": "une voix se fit entendre du nuage …",
   "ref": "Luc 9:35",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "résonner, se faire entendre",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:2",
+     "Genèse 45:16",
+     "Luc 9:35",
+     "Luc 7:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Ègbè ɖe ɖì so lilia mè …",
+      "trad": "une voix se fit entendre du nuage …",
+      "ref": "Luc 9:35"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 4
  },
  {
   "mot": "fiɔ̰",
@@ -40346,6 +43949,11 @@
   "acceptions": [
    {
     "sens": "être clair, être pur",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 8:21",
+     "Luc 11:34"
+    ],
     "exemples": [
      {
       "mina": "àpo àmèti bliboa mè la kɔ̀",
@@ -40356,6 +43964,13 @@
    },
    {
     "sens": "briller",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:15",
+     "Genèse 1:17",
+     "Genèse 4:7",
+     "Marc 1:35"
+    ],
     "exemples": [
      {
       "mina": "wètri mu la gbà kɔ̀ ò",
@@ -40364,7 +43979,9 @@
      }
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26",
+  "num": 3
  },
  {
   "mot": "zɛ̰",
@@ -40391,7 +44008,26 @@
   "exemple": "sa̰ ɛ̀ ɖo dukù to …",
   "trad": "nouée au bord d'un foulard …",
   "ref": "Luc 19:20",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bord",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 10:11",
+     "Luc 19:20"
+    ],
+    "exemples": [
+     {
+      "mina": "sa̰ ɛ̀ ɖo dukù to …",
+      "trad": "nouée au bord d'un foulard …",
+      "ref": "Luc 19:20"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 3
  },
  {
   "mot": "xɔ̀sètɔ",
@@ -41497,7 +45133,25 @@
   "exemple": "dona veve ènu lè Mawu sɛ̰sɛ̰ mè",
   "trad": "était assidu dans l'adoration de Dieu",
   "ref": "Actes 10:2",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "adoration, religion",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 10:2"
+    ],
+    "exemples": [
+     {
+      "mina": "dona veve ènu lè Mawu sɛ̰sɛ̰ mè",
+      "trad": "était assidu dans l'adoration de Dieu",
+      "ref": "Actes 10:2"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "sì",
@@ -41506,7 +45160,26 @@
   "exemple": "e sina Mawu",
   "trad": "il craint Dieu",
   "ref": "Actes 10:22",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "craindre, respecter",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 10:22"
+    ],
+    "exemples": [
+     {
+      "mina": "e sina Mawu",
+      "trad": "il craint Dieu",
+      "ref": "Actes 10:22"
+     }
+    ],
+    "repris": true
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "ɖo sìsi na",
@@ -41723,7 +45396,26 @@
   "exemple": "mu ka̰ wò lè ènyà kèa mè ò",
   "trad": "ne te concerne pas dans cette affaire",
   "ref": "Actes 8:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "concerner, revenir à",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 14:24",
+     "Actes 8:21"
+    ],
+    "exemples": [
+     {
+      "mina": "mu ka̰ wò lè ènyà kèa mè ò",
+      "trad": "ne te concerne pas dans cette affaire",
+      "ref": "Actes 8:21"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 2
  },
  {
   "mot": "-wo",

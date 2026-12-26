@@ -4,7 +4,7 @@
 
 ## Où on en est (26 décembre 2026)
 - Nouvelle méthode : **par mot**, appliquée à tout le dictionnaire à la demande de l'autrice.
-- **Les 300 mots les plus fréquents** ont leur article (158 fiches, 311 sens). *do* et *kpɔ* ont été rédigés à la main ; pour les autres, les sens ont été séparés à la main, et les preuves et une partie des exemples ont été choisis par script dans `Projetmina`, puis relus.
+- **Les 300 mots les plus fréquents** ont leur article (360 fiches, 528 sens). *do* et *kpɔ* ont été rédigés à la main ; pour les autres, les sens ont été séparés à la main, et les preuves et une partie des exemples ont été choisis par script dans `Projetmina`, puis relus.
 - **Tous les autres mots** gardent leur fiche ; leurs expressions sont reliées automatiquement (fonction `relier`).
 - **La suite : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants).
 - 3255 fiches.
