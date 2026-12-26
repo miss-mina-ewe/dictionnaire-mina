@@ -51,7 +51,7 @@
       <button class="gros non" id="non">Non</button>
     </div>
     <div id="corriger" hidden>
-      <label for="texte">Comment dirais-tu ? (facultatif)</label>
+      <label for="texte" id="consigne">Comment dirais-tu ? (facultatif)</label>
       <textarea id="texte" rows="2" autocapitalize="off" autocorrect="off" spellcheck="false"></textarea>
       <button class="plein" id="suivant">Suivante</button>
     </div>
@@ -75,26 +75,28 @@ let lot, P, R = {}, i = 0, cle;
 const garder = () => { try { localStorage.setItem(cle, JSON.stringify(R)); } catch (e) {} };
 const vide = k => P.findIndex((p, n) => n >= k && !R[p.n]);
 function montrer() {
-  const fait = P.filter(p => R[p.n]).length, oui = P.filter(p => R[p.n] && R[p.n].r === 'oui').length;
+  const fait = P.filter(p => R[p.n]).length, nb = x => P.filter(p => R[p.n] && R[p.n].r === x).length, oui = nb('oui'), non = nb('non'), dit = nb('dit');
   $('barre').max = P.length; $('barre').value = fait;
   const fini = i >= P.length;
   $('question').hidden = fini;
   $('fin').hidden = !fait && !fini;
-  $('bilan').textContent = fait + ' réponse' + (fait > 1 ? 's' : '') + ' sur ' + P.length + ' : ' + oui + ' oui, ' + (fait - oui) + ' non.';
+  $('bilan').textContent = fait + ' réponse' + (fait > 1 ? 's' : '') + ' sur ' + P.length + ' : ' + oui + ' oui, ' + non + ' non' + (dit ? ', ' + dit + ' écrite' + (dit > 1 ? 's' : '') : '') + '.';
   $('reprendre').hidden = !(fini && fait < P.length);
   $('resultat').hidden = true;
   $('etat').textContent = 'Colle-les ensuite dans la conversation avec Claude.';
   if (fini) return;
   const p = P[i], r = R[p.n];
-  $('num').textContent = 'Phrase ' + (i + 1) + ' sur ' + P.length + (r ? ' · ta réponse : ' + r.r : '');
-  $('mina').textContent = p.mina; $('trad').textContent = p.trad;
+  $('num').textContent = 'Phrase ' + (i + 1) + ' sur ' + P.length + (r ? ' · ta réponse : ' + (r.r === 'dit' ? 'écrite' : r.r) : '');
+  $('mina').textContent = p.q ? p.trad : p.mina; $('mina').lang = p.q ? 'fr' : 'gej'; $('trad').textContent = p.q ? 'Écris-la en mina, même sans les tons.' : p.trad;
   $('mot').textContent = 'Pour le mot ' + p.mot + (p.sens ? ' (' + p.sens + ')' : '');
   $('retour').disabled = i === 0;
-  $('corriger').hidden = true; $('choix').hidden = false;
+  $('corriger').hidden = !p.q; $('choix').hidden = !!p.q; $('passer').hidden = !!p.q;
+  $('consigne').textContent = p.q ? 'Comment le dis-tu ?' : 'Comment dirais-tu ? (facultatif)';
+  if (p.q) $('texte').value = (r && r.c) || '';
 }
 function resultat() {
   return 'Lot ' + lot + ' – mes réponses\n' + P.filter(p => R[p.n]).map(p => {
-    const r = R[p.n]; return p.n + '. ' + r.r.toUpperCase() + ' | ' + p.mina + (r.c ? ' → ' + r.c : '');
+    const r = R[p.n]; return p.n + '. ' + r.r.toUpperCase() + ' | ' + (p.mina || p.trad) + (r.c ? ' → ' + r.c : '');
   }).join('\n');
 }
 $('oui').onclick = () => { R[P[i].n] = { r: 'oui' }; garder(); i++; montrer(); };
@@ -102,7 +104,10 @@ $('non').onclick = () => {
   const a = R[P[i].n]; R[P[i].n] = { r: 'non', c: (a && a.c) || '' }; garder();
   $('texte').value = R[P[i].n].c || P[i].mina; $('choix').hidden = true; $('fin').hidden = true; $('corriger').hidden = false;
 };
-$('texte').oninput = () => { const t = $('texte').value.trim().replace(/\s+/g, ' '); R[P[i].n].c = t === P[i].mina ? '' : t; garder(); };
+$('texte').oninput = () => { const t = $('texte').value.trim().replace(/\s+/g, ' '); const p = P[i];
+  if (p.q) { if (t) R[p.n] = { r: 'dit', c: t }; else delete R[p.n]; }
+  else R[p.n].c = t === p.mina ? '' : t;
+  garder(); };
 $('suivant').onclick = $('passer').onclick = () => { i++; montrer(); };
 $('retour').onclick = () => { if (i) i--; montrer(); };
 $('reprendre').onclick = () => { i = vide(0); montrer(); };

@@ -123,6 +123,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
   - *èsɔ̀à* au sens de « hier » : passé 3 fois sur 3 ; demander comment elle dit « hier ».
 - 26 déc. 2026 : lot 5, 40 phrases : 31 oui (versées), 9 passées (« Àmè èvè lè àhómè. », « Àmè sùgbɔ̌ lè àsìmè. », « Èzòá kú. », « Kofí vá gbà. », « Ɖì só àtíá djí. », « Mùkpé kú Kofí lè àsìmè. », « Àmà lè lɔ̰́ ɖà. », « Àzǎ̰á nyó. », « Kofí bé pàpá nyí ŋkúgbà̰. »).
   - Fiche ajoutée : *ŋ́kɔ́* « nom », employée dans deux phrases validées mais absente du dictionnaire (il n'y avait que *nyikɔ*).
-- 26 déc. 2026 : lot 6, 37 phrases (1 à 8 : refaites), en attente de ses réponses.
+- 26 déc. 2026 : lot 6, 37 phrases (1 à 8 : refaites) : 32 oui (versées), 5 passées (« Àmèwó sùgbɔ̌ lè àsìmè. », « Àmà lɔ̰́ tǎ. », « Kofí nyí ŋkúgbà̰. », « Kofí ɖèɖě vá. », « Pàpá dɔ̰́m àsìmè. »).
+- 26 déc. 2026 : lot 7, 32 entrées (1 à 8 : questions « Comment le dis-tu ? » sur ce qui a été refusé ou passé plusieurs fois ; 9 à 32 : phrases), en attente de ses réponses.
 - Pour préparer un lot : `python3 outils/verif/lot.py NUMÉRO phrases.txt`.
 - Pour verser des réponses : les coller dans un fichier, puis `python3 outils/verif/verser.py fichier.txt` et `python3 outils/generer.py`.

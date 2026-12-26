@@ -3903,14 +3903,19 @@
   "mot": "àvìvɔ",
   "cat": "nom",
   "sens": "froid, fièvre",
-  "exemple": "eye àvìvɔ wɔ̀nà mù lè èza̰ mè",
-  "trad": "et le froid me tourmentait la nuit",
-  "ref": "Genèse 31:40",
+  "exemple": "Àvìvɔ̌ lè wɔ̀m.",
+  "trad": "J'ai froid.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
     "sens": "froid",
     "exemples": [
+     {
+      "mina": "Àvìvɔ̌ lè wɔ̀m.",
+      "trad": "J'ai froid.",
+      "ref": ""
+     },
      {
       "mina": "eye àvìvɔ wɔ̀nà mù lè èza̰ mè",
       "trad": "et le froid me tourmentait la nuit",
@@ -4266,9 +4271,9 @@
   "mot": "àzǎ̰",
   "cat": "nom",
   "sens": "fête, jour, délai",
-  "exemple": "ne àza̰wo",
-  "trad": "pour les fêtes",
-  "ref": "Genèse 1:14",
+  "exemple": "Àzǎ̰á víví.",
+  "trad": "La fête était agréable.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -4281,6 +4286,11 @@
      "Actes 2:1"
     ],
     "exemples": [
+     {
+      "mina": "Àzǎ̰á víví.",
+      "trad": "La fête était agréable.",
+      "ref": ""
+     },
      {
       "mina": "ne àza̰wo",
       "trad": "pour les fêtes",
@@ -10255,12 +10265,30 @@
   "mot": "ɖù èwè",
   "cat": "syntagme verbal",
   "sens": "danser",
-  "exemple": "tɔ èwè ɖùɖu",
-  "trad": "se mit à danser",
-  "ref": "Marc 6:22",
+  "exemple": "Ɖèvíwó lè ɖù wè.",
+  "trad": "Les enfants dansent.",
+  "ref": "",
   "statut": "confirmé",
   "verbe": "ɖù",
-  "nom": "èwè"
+  "nom": "èwè",
+  "acceptions": [
+   {
+    "sens": "danser",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Ɖèvíwó lè ɖù wè.",
+      "trad": "Les enfants dansent.",
+      "ref": ""
+     },
+     {
+      "mina": "tɔ èwè ɖùɖu",
+      "trad": "se mit à danser",
+      "ref": "Marc 6:22"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖù fìɔ̀",
@@ -10456,9 +10484,9 @@
   "mot": "djèsi",
   "cat": "verbe",
   "sens": "connaître, reconnaître",
-  "exemple": "sɔ djèsi ènyuɛ̰ ku èvuɛ̰",
-  "trad": "pour connaître le bien et le mal",
-  "ref": "Genèse 3:5",
+  "exemple": "Mùdjèsí Kofí.",
+  "trad": "Je connais Kofi.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -10471,6 +10499,11 @@
      "Actes 3:16"
     ],
     "exemples": [
+     {
+      "mina": "Mùdjèsí Kofí.",
+      "trad": "Je connais Kofi.",
+      "ref": ""
+     },
      {
       "mina": "sɔ djèsi ènyuɛ̰ ku èvuɛ̰",
       "trad": "pour connaître le bien et le mal",
@@ -11334,12 +11367,30 @@
   "mot": "djì èhà",
   "cat": "syntagme verbal",
   "sens": "chanter",
-  "exemple": "sɔna kàsa̰ŋùgu ku èkpɛ̰wo djìnà èhà",
-  "trad": "prennent la lyre et la flûte pour chanter",
-  "ref": "Genèse 4:21",
+  "exemple": "Àmà lè djì hà.",
+  "trad": "Ama chante.",
+  "ref": "",
   "statut": "confirmé",
   "verbe": "djì",
-  "nom": "èhà"
+  "nom": "èhà",
+  "acceptions": [
+   {
+    "sens": "chanter",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Àmà lè djì hà.",
+      "trad": "Ama chante.",
+      "ref": ""
+     },
+     {
+      "mina": "sɔna kàsa̰ŋùgu ku èkpɛ̰wo djìnà èhà",
+      "trad": "prennent la lyre et la flûte pour chanter",
+      "ref": "Genèse 4:21"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dji èmɔ",
@@ -12151,9 +12202,9 @@
   "mot": "èdù",
   "cat": "nom",
   "sens": "ville, pays",
-  "exemple": "Wo to lè èdùa mè",
-  "trad": "ils sortirent de la ville",
-  "ref": "Genèse 44:4",
+  "exemple": "Lomé nyí èdù gá̰ɖé.",
+  "trad": "Lomé est une grande ville.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -12166,6 +12217,11 @@
      "Marc 15:33"
     ],
     "exemples": [
+     {
+      "mina": "Lomé nyí èdù gá̰ɖé.",
+      "trad": "Lomé est une grande ville.",
+      "ref": ""
+     },
      {
       "mina": "Wo to lè èdùa mè",
       "trad": "ils sortirent de la ville",
@@ -14532,14 +14588,19 @@
   "mot": "èlà̰",
   "cat": "nom",
   "sens": "animal, chair, viande, bête, muscle, poisson",
-  "exemple": "lè èla̰ha gomè",
-  "trad": "en troupeaux",
-  "ref": "Genèse 13:2",
+  "exemple": "Mùplè èlà̰ víɖé.",
+  "trad": "J'ai acheté un peu de viande.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
     "sens": "animal, chair, viande, bête, muscle",
     "exemples": [
+     {
+      "mina": "Mùplè èlà̰ víɖé.",
+      "trad": "J'ai acheté un peu de viande.",
+      "ref": ""
+     },
      {
       "mina": "lè èla̰ha gomè",
       "trad": "en troupeaux",
@@ -17777,10 +17838,28 @@
   "mot": "fìɛ̰si",
   "cat": "nom",
   "sens": "soir",
-  "exemple": "Kè fìɛ̰si ɖoa",
-  "trad": "quand le soir arriva",
-  "ref": "Genèse 29:23",
-  "statut": "confirmé"
+  "exemple": "Mǎvá fìɛ̰̀sì.",
+  "trad": "Je viendrai ce soir.",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "soir",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Mǎvá fìɛ̰̀sì.",
+      "trad": "Je viendrai ce soir.",
+      "ref": ""
+     },
+     {
+      "mina": "Kè fìɛ̰si ɖoa",
+      "trad": "quand le soir arriva",
+      "ref": "Genèse 29:23"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fifì",
@@ -18244,6 +18323,11 @@
     ],
     "exemples": [
      {
+      "mina": "Fɔ̰̌ ɖèvíá.",
+      "trad": "Réveille l'enfant.",
+      "ref": ""
+     },
+     {
       "mina": "wo le fɔ̰ àmè kukuwo",
       "trad": "on relève les morts",
       "ref": "Luc 7:22"
@@ -18673,8 +18757,8 @@
   "mot": "gàkɛ́mè",
   "cat": "adverbe",
   "sens": "quand ?, à quel moment",
-  "exemple": "Gàkɛ́mè òlàɖù nú ò ?",
-  "trad": "Quand mangeras-tu ?",
+  "exemple": "Gàkɛ́mè òlátrɔ́ vá ò ?",
+  "trad": "Quand reviendras-tu ?",
   "ref": "",
   "statut": "confirmé",
   "acceptions": [
@@ -18682,6 +18766,11 @@
     "sens": "quand ?, à quel moment",
     "var": "gàkɛ mè, gà kɛ mè",
     "exemples": [
+     {
+      "mina": "Gàkɛ́mè òlátrɔ́ vá ò ?",
+      "trad": "Quand reviendras-tu ?",
+      "ref": ""
+     },
      {
       "mina": "Gàkɛ́mè òlàɖù nú ò ?",
       "trad": "Quand mangeras-tu ?",
@@ -19305,9 +19394,9 @@
   "mot": "gbà",
   "cat": "adverbe",
   "sens": "encore, de nouveau, aussi, et",
-  "exemple": "Evà gbà djì Abɛ̀l",
-  "trad": "Ève enfanta encore Abel",
-  "ref": "Genèse 4:2",
+  "exemple": "Ɖèvíá gbàlè dɔ̰́ àlɔ̰̀.",
+  "trad": "L'enfant dort encore.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -19320,6 +19409,11 @@
      "Actes 5:25"
     ],
     "exemples": [
+     {
+      "mina": "Ɖèvíá gbàlè dɔ̰́ àlɔ̰̀.",
+      "trad": "L'enfant dort encore.",
+      "ref": ""
+     },
      {
       "mina": "Evà gbà djì Abɛ̀l",
       "trad": "Ève enfanta encore Abel",
@@ -19879,9 +19973,9 @@
   "mot": "gble",
   "cat": "verbe",
   "sens": "laisser, abandonner, jouer, plaisanter, se gâter, gâter, corrompre",
-  "exemple": "Ɖo e gble zòɖùɖu nyèa",
-  "trad": "car il a abandonné mon alliance",
-  "ref": "Genèse 17:14",
+  "exemple": "Mùgblé sáflɛ̀á ɖó àhómè.",
+  "trad": "J'ai laissé la clé à la maison.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -19894,6 +19988,11 @@
      "Actes 2:27"
     ],
     "exemples": [
+     {
+      "mina": "Mùgblé sáflɛ̀á ɖó àhómè.",
+      "trad": "J'ai laissé la clé à la maison.",
+      "ref": ""
+     },
      {
       "mina": "Ɖo e gble zòɖùɖu nyèa",
       "trad": "car il a abandonné mon alliance",
@@ -20765,9 +20864,9 @@
   "mot": "hlɛ̰",
   "cat": "verbe",
   "sens": "compter, lire",
-  "exemple": "hlɛ̰ wètriviwo",
-  "trad": "compte les étoiles",
-  "ref": "Genèse 15:5",
+  "exemple": "Hlɛ̰̌ ègáá.",
+  "trad": "Compte l'argent.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -20780,6 +20879,11 @@
      "Genèse 13:16"
     ],
     "exemples": [
+     {
+      "mina": "Hlɛ̰̌ ègáá.",
+      "trad": "Compte l'argent.",
+      "ref": ""
+     },
      {
       "mina": "hlɛ̰ wètriviwo",
       "trad": "compte les étoiles",
@@ -21715,13 +21819,31 @@
   "mot": "xɔ̀ àsì",
   "cat": "syntagme verbal",
   "sens": "avoir de la valeur, valoir cher",
-  "exemple": "xɔ̀ àsì ɖe",
-  "trad": "qui coûtait cher",
-  "ref": "Marc 14:3",
+  "exemple": "Àfɔ̀kpá yàwó xɔ̀ àsì.",
+  "trad": "Ces chaussures sont chères.",
+  "ref": "",
   "statut": "confirmé",
   "verbe": "xɔ̀",
   "nom": "àsì",
-  "litt": "prendre/prix"
+  "litt": "prendre/prix",
+  "acceptions": [
+   {
+    "sens": "avoir de la valeur, valoir cher",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Àfɔ̀kpá yàwó xɔ̀ àsì.",
+      "trad": "Ces chaussures sont chères.",
+      "ref": ""
+     },
+     {
+      "mina": "xɔ̀ àsì ɖe",
+      "trad": "qui coûtait cher",
+      "ref": "Marc 14:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "xɔ̀ ègbè",
@@ -23108,8 +23230,8 @@
   "mot": "klɔ",
   "cat": "verbe",
   "sens": "laver",
-  "exemple": "Klɔ̌ àsí gbɔ̀ɛ̌ ǎɖù nú !",
-  "trad": "Lave-toi les mains avant de manger !",
+  "exemple": "Klɔ̌ àgba̰wó.",
+  "trad": "Lave les assiettes.",
   "ref": "",
   "statut": "confirmé",
   "acceptions": [
@@ -23117,6 +23239,11 @@
     "sens": "laver",
     "statut": "confirmé",
     "exemples": [
+     {
+      "mina": "Klɔ̌ àgba̰wó.",
+      "trad": "Lave les assiettes.",
+      "ref": ""
+     },
      {
       "mina": "Klɔ̌ àsí gbɔ̀ɛ̌ ǎɖù nú !",
       "trad": "Lave-toi les mains avant de manger !",
@@ -23859,9 +23986,9 @@
   "mot": "ku",
   "cat": "conjonction",
   "sens": "avec, et",
-  "exemple": "Yesù ku yebe nukplaviwo djo lè funua",
-  "trad": "Jésus et ses disciples partirent de là",
-  "ref": "Marc 3:7",
+  "exemple": "Kofí kú Àmà vá.",
+  "trad": "Kofi et Ama sont venus.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -23874,6 +24001,11 @@
      "Genèse 2:22"
     ],
     "exemples": [
+     {
+      "mina": "Kofí kú Àmà vá.",
+      "trad": "Kofi et Ama sont venus.",
+      "ref": ""
+     },
      {
       "mina": "Yesù ku yebe nukplaviwo djo lè funua",
       "trad": "Jésus et ses disciples partirent de là",
@@ -23889,9 +24021,9 @@
   "mot": "kù",
   "cat": "verbe",
   "sens": "puiser, creuser, conduire (une barque)",
-  "exemple": "E yì kù èsìa, ɖɔ èla̰gbàzegoa",
-  "trad": "elle alla puiser l'eau et remplit l'outre",
-  "ref": "Genèse 21:19",
+  "exemple": "Àmà yì kù sì.",
+  "trad": "Ama est allée puiser de l'eau.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -23902,6 +24034,11 @@
      "Genèse 21:19"
     ],
     "exemples": [
+     {
+      "mina": "Àmà yì kù sì.",
+      "trad": "Ama est allée puiser de l'eau.",
+      "ref": ""
+     },
      {
       "mina": "E yì kù èsìa, ɖɔ èla̰gbàzegoa",
       "trad": "elle alla puiser l'eau et remplit l'outre",
@@ -24413,6 +24550,11 @@
      "Actes 10:25"
     ],
     "exemples": [
+     {
+      "mina": "Mùkpé Kofí lè àsìmè.",
+      "trad": "J'ai rencontré Kofi au marché.",
+      "ref": ""
+     },
      {
       "mina": "be woa yì kpe è …",
       "trad": "pour qu'ils aillent à sa rencontre …",
@@ -28439,9 +28581,9 @@
   "mot": "ne",
   "cat": "conjonction",
   "sens": "si, quand, que, pour que",
-  "exemple": "Ne wò djro a",
-  "trad": "si tu veux",
-  "ref": "Marc 1:40",
+  "exemple": "N'èdjǐ lè djàà, nyè máyì ò.",
+  "trad": "S'il pleut, je n'irai pas.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -28454,6 +28596,11 @@
      "Genèse 44:30"
     ],
     "exemples": [
+     {
+      "mina": "N'èdjǐ lè djàà, nyè máyì ò.",
+      "trad": "S'il pleut, je n'irai pas.",
+      "ref": ""
+     },
      {
       "mina": "Ne wò djro a",
       "trad": "si tu veux",
@@ -29456,9 +29603,9 @@
   "mot": "núpó",
   "cat": "nom",
   "sens": "parole, discours, affaire",
-  "exemple": "kè be le pò nupoa",
-  "trad": "où il parlait",
-  "ref": "Cantique des cantiques 5:6",
+  "exemple": "Núpó sùgbɔ̌ múnyó ò.",
+  "trad": "Trop parler n'est pas bon.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -29471,6 +29618,11 @@
      "Cantique des cantiques 5:6"
     ],
     "exemples": [
+     {
+      "mina": "Núpó sùgbɔ̌ múnyó ò.",
+      "trad": "Trop parler n'est pas bon.",
+      "ref": ""
+     },
      {
       "mina": "kè be le pò nupoa",
       "trad": "où il parlait",
@@ -29719,9 +29871,9 @@
   "mot": "nyàwo",
   "cat": "nom",
   "sens": "vérité, vrai, vraiment",
-  "exemple": "to nyàwo na ɛ̀",
-  "trad": "et lui dit la vérité",
-  "ref": "Marc 5:33",
+  "exemple": "Kofí gblɔ̰̀ nyàwó.",
+  "trad": "Kofi a dit la vérité.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -29734,6 +29886,11 @@
      "Marc 14:70"
     ],
     "exemples": [
+     {
+      "mina": "Kofí gblɔ̰̀ nyàwó.",
+      "trad": "Kofi a dit la vérité.",
+      "ref": ""
+     },
      {
       "mina": "to nyàwo na ɛ̀",
       "trad": "et lui dit la vérité",
@@ -30293,10 +30450,28 @@
   "mot": "ŋ́kɔ́",
   "cat": "nom",
   "sens": "nom (voir aussi nyikɔ)",
-  "exemple": "Mùŋlɔ̰̀ ŋ́kɔ́wò.",
-  "trad": "J'ai écrit ton nom.",
+  "exemple": "Ŋ́kɔ́nyè nyí Àmà.",
+  "trad": "Je m'appelle Ama.",
   "ref": "",
-  "statut": "usage"
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "nom (voir aussi nyikɔ)",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Ŋ́kɔ́nyè nyí Àmà.",
+      "trad": "Je m'appelle Ama.",
+      "ref": ""
+     },
+     {
+      "mina": "Mùŋlɔ̰̀ ŋ́kɔ́wò.",
+      "trad": "J'ai écrit ton nom.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ŋkúmè",
@@ -33993,6 +34168,11 @@
     ],
     "exemples": [
      {
+      "mina": "Mùsúsú bé Kofí lává.",
+      "trad": "Je pense que Kofi viendra.",
+      "ref": ""
+     },
+     {
       "mina": "wo le susu nène",
       "trad": "ils pensaient ainsi",
       "ref": "Marc 2:8"
@@ -36391,6 +36571,11 @@
      "Marc 9:43"
     ],
     "exemples": [
+     {
+      "mina": "Èzòá tsí.",
+      "trad": "Le feu s'est éteint.",
+      "ref": ""
+     },
      {
       "mina": "èzò kè mu tsina gbèɖe òa",
       "trad": "un feu qui ne s'éteint jamais",
@@ -38914,9 +39099,9 @@
   "mot": "ye",
   "cat": "particule de focalisation",
   "sens": "c'est … qui, c'est … que (mise en relief)",
-  "exemple": "Èsì ye …",
-  "trad": "c'est de l'eau que …",
-  "ref": "Marc 1:8",
+  "exemple": "Kofí yé vá.",
+  "trad": "C'est Kofi qui est venu.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -38929,6 +39114,11 @@
      "Genèse 2:1"
     ],
     "exemples": [
+     {
+      "mina": "Kofí yé vá.",
+      "trad": "C'est Kofi qui est venu.",
+      "ref": ""
+     },
      {
       "mina": "Èsì ye …",
       "trad": "c'est de l'eau que …",
@@ -39246,8 +39436,8 @@
   "mot": "yì",
   "cat": "verbe",
   "sens": "aller",
-  "exemple": "Mùlèyì àsìmè.",
-  "trad": "Je vais au marché.",
+  "exemple": "Nyè múyì Paris kpɔ́ ò.",
+  "trad": "Je ne suis jamais allée à Paris.",
   "ref": "",
   "statut": "confirmé",
   "acceptions": [
@@ -39260,6 +39450,11 @@
      "Actes 11:25"
     ],
     "exemples": [
+     {
+      "mina": "Nyè múyì Paris kpɔ́ ò.",
+      "trad": "Je ne suis jamais allée à Paris.",
+      "ref": ""
+     },
      {
       "mina": "Mùlèyì àsìmè.",
       "trad": "Je vais au marché.",
@@ -39408,9 +39603,9 @@
   "mot": "yómè",
   "cat": "postposition",
   "sens": "après, derrière",
-  "exemple": "Eŋua̰ yomè a",
-  "trad": "après cela",
-  "ref": "Marc 1:12",
+  "exemple": "Vǎ lè núɖùɖǔá yómè.",
+  "trad": "Viens après le repas.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -39424,6 +39619,11 @@
      "Genèse 33:2"
     ],
     "exemples": [
+     {
+      "mina": "Vǎ lè núɖùɖǔá yómè.",
+      "trad": "Viens après le repas.",
+      "ref": ""
+     },
      {
       "mina": "Eŋua̰ yomè a",
       "trad": "après cela",
@@ -39970,10 +40170,28 @@
   "mot": "zòzo",
   "cat": "nom",
   "sens": "chaleur, saison chaude",
-  "exemple": "zòzo be gàmè gogo",
-  "trad": "le temps de la saison chaude approche",
-  "ref": "Marc 13:28",
-  "statut": "confirmé"
+  "exemple": "Zòzǒ lè wɔ̀m.",
+  "trad": "J'ai chaud.",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chaleur, saison chaude",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Zòzǒ lè wɔ̀m.",
+      "trad": "J'ai chaud.",
+      "ref": ""
+     },
+     {
+      "mina": "zòzo be gàmè gogo",
+      "trad": "le temps de la saison chaude approche",
+      "ref": "Marc 13:28"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "zòzro",
@@ -42510,12 +42728,30 @@
   "mot": "tu èfɛ̰",
   "cat": "syntagme verbal",
   "sens": "payer, dédommager",
-  "exemple": "eye wòa sɔ àgblèmènukuwo sɔ tu èfɛ̰a",
-  "trad": "et paie avec les céréales",
-  "ref": "Genèse 47:19",
+  "exemple": "Mùtú fɛ̰̀á.",
+  "trad": "J'ai payé la dette.",
+  "ref": "",
   "statut": "confirmé",
   "verbe": "tu",
-  "nom": "èfɛ̰"
+  "nom": "èfɛ̰",
+  "acceptions": [
+   {
+    "sens": "payer, dédommager",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Mùtú fɛ̰̀á.",
+      "trad": "J'ai payé la dette.",
+      "ref": ""
+     },
+     {
+      "mina": "eye wòa sɔ àgblèmènukuwo sɔ tu èfɛ̰a",
+      "trad": "et paie avec les céréales",
+      "ref": "Genèse 47:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè … gɔ̰mè",
@@ -43482,9 +43718,9 @@
   "mot": "ènyìnɔ́sí",
   "cat": "nom",
   "sens": "lait",
-  "exemple": "eye yebe àɖuwo ɣe sìgbè ènyìnɔsi nène",
-  "trad": "et ses dents sont blanches comme le lait",
-  "ref": "Genèse 49:12",
+  "exemple": "Ɖèvíá nù ènyìnɔ́sí.",
+  "trad": "L'enfant a bu du lait.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -43492,6 +43728,11 @@
     "var": "ènyìnɔsi",
     "lome": "nyìnɔ́sí",
     "exemples": [
+     {
+      "mina": "Ɖèvíá nù ènyìnɔ́sí.",
+      "trad": "L'enfant a bu du lait.",
+      "ref": ""
+     },
      {
       "mina": "eye yebe àɖuwo ɣe sìgbè ènyìnɔsi nène",
       "trad": "et ses dents sont blanches comme le lait",
@@ -46514,9 +46755,9 @@
   "mot": "àlekè",
   "cat": "conjonction",
   "sens": "comment, la manière dont",
-  "exemple": "gblɔ̰ àlekè Pilatò wù Galileatɔ ɖewo",
-  "trad": "raconter comment Pilate avait tué des Galiléens",
-  "ref": "Luc 13:1",
+  "exemple": "Àlékè òwɔ̀ɛ̀ ò ?",
+  "trad": "Comment l'as-tu fait ?",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -46530,6 +46771,11 @@
      "Marc 11:18"
     ],
     "exemples": [
+     {
+      "mina": "Àlékè òwɔ̀ɛ̀ ò ?",
+      "trad": "Comment l'as-tu fait ?",
+      "ref": ""
+     },
      {
       "mina": "gblɔ̰ àlekè Pilatò wù Galileatɔ ɖewo",
       "trad": "raconter comment Pilate avait tué des Galiléens",
@@ -47902,9 +48148,9 @@
   "mot": "ɖì",
   "cat": "verbe",
   "sens": "descendre",
-  "exemple": "Zàkeo, ɖèbla ɖì …",
-  "trad": "Zachée, dépêche-toi de descendre …",
-  "ref": "Luc 19:5",
+  "exemple": "Ɖì vá ànyí.",
+  "trad": "Descends.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -47917,6 +48163,11 @@
      "Genèse 11:5"
     ],
     "exemples": [
+     {
+      "mina": "Ɖì vá ànyí.",
+      "trad": "Descends.",
+      "ref": ""
+     },
      {
       "mina": "Zàkeo, ɖèbla ɖì …",
       "trad": "Zachée, dépêche-toi de descendre …",
