@@ -11,8 +11,8 @@ Site : https://miss-mina-ewe.github.io/dictionnaire-mina/
 - En envoyant, le contributeur accepte que sa proposition soit publiée sous CC BY-NC-SA 4.0 et que Miss Mina Éwé puisse l'utiliser librement, y compris dans une future édition.
 - Une proposition retenue entre avec `statut` = `proposé`, `ref` = « Proposé par NOM » (ou « Proposition d'un locuteur » sans nom). Elle passe en `attesté` ou `confirmé` quand une autre source (Bible, grammaire, autre locuteur) la vérifie.
 
-## Méthode : par mot (depuis le 26 décembre 2026)
-**`Projetmina` est la source, ce dépôt est le résultat.** On rédige le dictionnaire mot par mot, à partir de tous les passages alignés dans `Projetmina`, et non plus chapitre par chapitre. La méthode complète est dans `SUIVI.md`, la liste de travail dans `LISTE-300.md`, et le retour à l'ancienne méthode dans `RETOUR.md`.
+## Méthode (depuis le 26 décembre 2026)
+**`Projetmina` est la source, ce dépôt est le résultat.** Une seule méthode : on lit un chapitre pour trouver les mots, et on rédige les mots importants à partir de tous les passages alignés dans `Projetmina`. La méthode complète est dans `SUIVI.md`, la liste de travail dans `LISTE-300.md`, et le retour à l'ancienne méthode dans `RETOUR.md`.
 
 ## Fichiers
 - `SUIVI.md` : où en est la vérification, méthode, outils, points en attente. **À lire en premier pour reprendre le travail.**
