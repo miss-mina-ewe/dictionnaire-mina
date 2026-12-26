@@ -345,10 +345,28 @@
   "mot": "àdɔ̀ wù",
   "cat": "expression",
   "sens": "avoir faim",
-  "exemple": "àdɔ̀ wù Yesù",
-  "trad": "Jésus eut faim",
-  "ref": "Marc 11:12",
-  "statut": "confirmé"
+  "exemple": "Àdɔ̀ lè wù ɖèvíá.",
+  "trad": "L'enfant a faim.",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "avoir faim",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Àdɔ̀ lè wù ɖèvíá.",
+      "trad": "L'enfant a faim.",
+      "ref": ""
+     },
+     {
+      "mina": "àdɔ̀ wù Yesù",
+      "trad": "Jésus eut faim",
+      "ref": "Marc 11:12"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "adrɛ̰",
@@ -1725,10 +1743,28 @@
   "mot": "àkpé",
   "cat": "nom",
   "sens": "merci, remerciement",
-  "exemple": "do àkpe na Mawu",
-  "trad": "rendit grâce à Dieu",
-  "ref": "Marc 8:6",
-  "statut": "confirmé"
+  "exemple": "Àkpé ná wò !",
+  "trad": "Merci à toi !",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "merci, remerciement",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Àkpé ná wò !",
+      "trad": "Merci à toi !",
+      "ref": ""
+     },
+     {
+      "mina": "do àkpe na Mawu",
+      "trad": "rendit grâce à Dieu",
+      "ref": "Marc 8:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àkpé àkpéwó",
@@ -3992,9 +4028,9 @@
   "mot": "àwù",
   "cat": "nom",
   "sens": "vêtement",
-  "exemple": "wɔ̀ àwù",
-  "trad": "fit des vêtements",
-  "ref": "Genèse 3:21",
+  "exemple": "Àwù yà nyó.",
+  "trad": "Ce vêtement est beau.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -4007,6 +4043,11 @@
      "Luc 3:11"
     ],
     "exemples": [
+     {
+      "mina": "Àwù yà nyó.",
+      "trad": "Ce vêtement est beau.",
+      "ref": ""
+     },
      {
       "mina": "wɔ̀ àwù",
       "trad": "fit des vêtements",
@@ -5795,6 +5836,11 @@
      "Marc 6:9"
     ],
     "exemples": [
+     {
+      "mina": "Kofí dó àfɔ̀kpá.",
+      "trad": "Kofi porte des chaussures.",
+      "ref": ""
+     },
      {
       "mina": "Mì do àfɔ̀kpa",
       "trad": "mettez des sandales",
@@ -12204,10 +12250,28 @@
   "mot": "èdjè",
   "cat": "nom",
   "sens": "sel",
-  "exemple": "Ɖo èzò ye nyi èdjè",
-  "trad": "car c'est le feu qui est le sel",
-  "ref": "Marc 9:49",
-  "statut": "confirmé"
+  "exemple": "Èdjè sùgbɔ̌ lè désìà mè.",
+  "trad": "Il y a beaucoup de sel dans la sauce.",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sel",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Èdjè sùgbɔ̌ lè désìà mè.",
+      "trad": "Il y a beaucoup de sel dans la sauce.",
+      "ref": ""
+     },
+     {
+      "mina": "Ɖo èzò ye nyi èdjè",
+      "trad": "car c'est le feu qui est le sel",
+      "ref": "Marc 9:49"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èdjègànúví",
@@ -12708,9 +12772,9 @@
   "mot": "ègà",
   "cat": "nom",
   "sens": "argent, fer, métal",
-  "exemple": "ègà ɖɔ̀lìtɔwo be èkplɔ̰wo",
-  "trad": "les tables des changeurs d'argent",
-  "ref": "Marc 11:15",
+  "exemple": "Ègá múl'àsínyè ò.",
+  "trad": "Je n'ai pas d'argent.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -12723,6 +12787,11 @@
      "Marc 11:15"
     ],
     "exemples": [
+     {
+      "mina": "Ègá múl'àsínyè ò.",
+      "trad": "Je n'ai pas d'argent.",
+      "ref": ""
+     },
      {
       "mina": "ègà ɖɔ̀lìtɔwo be èkplɔ̰wo",
       "trad": "les tables des changeurs d'argent",
@@ -15769,9 +15838,9 @@
   "mot": "ètǎ",
   "cat": "nom",
   "sens": "tête, sommet, dessus, haut, chapitre (des Psaumes)",
-  "exemple": "kaka zɛ̰ èta na ɛ̀",
-  "trad": "au point de lui fendre la tête",
-  "ref": "Marc 12:4",
+  "exemple": "Ètǎ lè ɖùm.",
+  "trad": "J'ai mal à la tête.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -15784,6 +15853,11 @@
      "Genèse 3:15"
     ],
     "exemples": [
+     {
+      "mina": "Ètǎ lè ɖùm.",
+      "trad": "J'ai mal à la tête.",
+      "ref": ""
+     },
      {
       "mina": "kaka zɛ̰ èta na ɛ̀",
       "trad": "au point de lui fendre la tête",
@@ -17412,9 +17486,9 @@
   "mot": "fa̰ àvi",
   "cat": "syntagme verbal",
   "sens": "pleurer",
-  "exemple": "le fa̰ àvi",
-  "trad": "pleuraient",
-  "ref": "Marc 5:38",
+  "exemple": "Ɖèvíá lè fá̰ àvǐ.",
+  "trad": "L'enfant pleure.",
+  "ref": "",
   "statut": "confirmé",
   "verbe": "fa̰",
   "nom": "àvi",
@@ -17424,6 +17498,11 @@
     "sens": "pleurer",
     "var": "fa̰vi",
     "exemples": [
+     {
+      "mina": "Ɖèvíá lè fá̰ àvǐ.",
+      "trad": "L'enfant pleure.",
+      "ref": ""
+     },
      {
       "mina": "le fa̰ àvi",
       "trad": "pleuraient",
@@ -17571,9 +17650,9 @@
   "mot": "fifì",
   "cat": "adverbe",
   "sens": "maintenant",
-  "exemple": "fifì djɛ̰",
-  "trad": "tout de suite",
-  "ref": "Marc 6:25",
+  "exemple": "Òlèyì fífì à ?",
+  "trad": "Tu pars maintenant ?",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -17586,6 +17665,11 @@
      "Genèse 21:23"
     ],
     "exemples": [
+     {
+      "mina": "Òlèyì fífì à ?",
+      "trad": "Tu pars maintenant ?",
+      "ref": ""
+     },
      {
       "mina": "fifì djɛ̰",
       "trad": "tout de suite",
@@ -17718,9 +17802,9 @@
   "mot": "fiɔ",
   "cat": "verbe",
   "sens": "montrer, enseigner",
-  "exemple": "Mawu fiɔ ɛ̀a",
-  "trad": "Dieu le lui avait montré",
-  "ref": "Genèse 6:22",
+  "exemple": "Fìɔ̌m èmɔ́á.",
+  "trad": "Montre-moi le chemin.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -17734,6 +17818,11 @@
      "Genèse 6:22"
     ],
     "exemples": [
+     {
+      "mina": "Fìɔ̌m èmɔ́á.",
+      "trad": "Montre-moi le chemin.",
+      "ref": ""
+     },
      {
       "mina": "Mawu fiɔ ɛ̀a",
       "trad": "Dieu le lui avait montré",
@@ -19644,6 +19733,11 @@
     ],
     "exemples": [
      {
+      "mina": "Ɖèvíá lè gblé kú àséá.",
+      "trad": "L'enfant joue avec le chat.",
+      "ref": ""
+     },
+     {
       "mina": "le gble ku Izàk yèbe èvia",
       "trad": "jouait avec Isaac",
       "ref": "Genèse 21:9"
@@ -19658,6 +19752,11 @@
      "Actes 13:10"
     ],
     "exemples": [
+     {
+      "mina": "Èhṵ́á gblé.",
+      "trad": "La voiture est en panne.",
+      "ref": ""
+     },
      {
       "mina": "gàkòtòku kèwo mu gblena òa",
       "trad": "des bourses qui ne s'abîment pas",
@@ -19978,9 +20077,9 @@
   "mot": "gbɔ̀",
   "cat": "verbe",
   "sens": "revenir",
-  "exemple": "àlɔ̀ a gbɔ̀ àgbè",
-  "trad": "la main revint à la vie",
-  "ref": "Marc 3:5",
+  "exemple": "Kofí gbɔ̀ só sùkúlù.",
+  "trad": "Kofi est rentré de l'école.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -19993,6 +20092,16 @@
      "Marc 3:5"
     ],
     "exemples": [
+     {
+      "mina": "Kofí gbɔ̀ só sùkúlù.",
+      "trad": "Kofi est rentré de l'école.",
+      "ref": ""
+     },
+     {
+      "mina": "Pàpá nyè múgbɔ̀ só dɔ̌mè hàɖé ò.",
+      "trad": "Mon père n'est pas encore rentré du travail.",
+      "ref": ""
+     },
      {
       "mina": "àlɔ̀ a gbɔ̀ àgbè",
       "trad": "la main revint à la vie",
@@ -22804,10 +22913,33 @@
   "mot": "klɔ",
   "cat": "verbe",
   "sens": "laver",
-  "exemple": "ne mìa klɔ àfɔ̀wo",
-  "trad": "pour que vous vous laviez les pieds",
-  "ref": "Genèse 18:4",
-  "statut": "confirmé"
+  "exemple": "Klɔ̌ àsí gbɔ̀ɛ̌ ǎɖù nú !",
+  "trad": "Lave-toi les mains avant de manger !",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "laver",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Klɔ̌ àsí gbɔ̀ɛ̌ ǎɖù nú !",
+      "trad": "Lave-toi les mains avant de manger !",
+      "ref": ""
+     },
+     {
+      "mina": "Klɔ̌ àlɔ̀wò gbɔ̀ɛ̌ !",
+      "trad": "Lave-toi d'abord les mains !",
+      "ref": ""
+     },
+     {
+      "mina": "ne mìa klɔ àfɔ̀wo",
+      "trad": "pour que vous vous laviez les pieds",
+      "ref": "Genèse 18:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kɔklɔ",
@@ -24130,10 +24262,28 @@
   "mot": "kpe ɖo … ŋuti",
   "cat": "expression",
   "sens": "aider",
-  "exemple": "kpe ɖo yè ŋuti",
-  "trad": "qu'il l'aide",
-  "ref": "Marc 1:40",
-  "statut": "confirmé"
+  "exemple": "Kpé ɖó ŋ́tí nyè.",
+  "trad": "Aide-moi.",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "aider",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Kpé ɖó ŋ́tí nyè.",
+      "trad": "Aide-moi.",
+      "ref": ""
+     },
+     {
+      "mina": "kpe ɖo yè ŋuti",
+      "trad": "qu'il l'aide",
+      "ref": "Marc 1:40"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpe è",
@@ -24795,9 +24945,9 @@
   "mot": "kpɔ̀tɔ̀",
   "cat": "verbe",
   "sens": "rester, demeurer, encore, continuer à",
-  "exemple": "wo ye kpɔ̀tɔ̀",
-  "trad": "ce sont eux qui restèrent",
-  "ref": "Genèse 7:23",
+  "exemple": "Mɔ́lú víɖé kpɔ̀tɔ̀.",
+  "trad": "Il reste un peu de riz.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -24811,6 +24961,11 @@
      "Genèse 7:23"
     ],
     "exemples": [
+     {
+      "mina": "Mɔ́lú víɖé kpɔ̀tɔ̀.",
+      "trad": "Il reste un peu de riz.",
+      "ref": ""
+     },
      {
       "mina": "wo ye kpɔ̀tɔ̀",
       "trad": "ce sont eux qui restèrent",
@@ -25236,9 +25391,9 @@
   "mot": "lè",
   "cat": "verbe",
   "sens": "être, se trouver",
-  "exemple": "Ànyigba̰ lè nyàmà",
-  "trad": "la terre était informe",
-  "ref": "Genèse 1:2",
+  "exemple": "Fíkɛ́ òlè ò ?",
+  "trad": "Où es-tu ?",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -25251,6 +25406,11 @@
      "Genèse 39:11"
     ],
     "exemples": [
+     {
+      "mina": "Fíkɛ́ òlè ò ?",
+      "trad": "Où es-tu ?",
+      "ref": ""
+     },
      {
       "mina": "Ànyigba̰ lè nyàmà",
       "trad": "la terre était informe",
@@ -29194,9 +29354,9 @@
   "mot": "nya",
   "cat": "verbe",
   "sens": "savoir, connaître",
-  "exemple": "Yesù nya be …",
-  "trad": "Jésus sut que …",
-  "ref": "Marc 2:8",
+  "exemple": "Nyè múnyá ò.",
+  "trad": "Je ne sais pas.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -29209,6 +29369,11 @@
      "Genèse 42:8"
     ],
     "exemples": [
+     {
+      "mina": "Nyè múnyá ò.",
+      "trad": "Je ne sais pas.",
+      "ref": ""
+     },
      {
       "mina": "Yesù nya be …",
       "trad": "Jésus sut que …",
@@ -29892,9 +30057,9 @@
   "mot": "ŋlɔ̀",
   "cat": "verbe",
   "sens": "écrire (se dit aussi ŋlɔ̰̀)",
-  "exemple": "Vɔ̀a, nukɛ ŋuti ye wo ŋlɔ̀ ɖɛ be …",
-  "trad": "mais pourquoi est-il écrit que …",
-  "ref": "Marc 9:12",
+  "exemple": "Mùŋlɔ̰̀ ŋ́kɔ́wò.",
+  "trad": "J'ai écrit ton nom.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -29905,6 +30070,11 @@
      "Marc 9:12"
     ],
     "exemples": [
+     {
+      "mina": "Mùŋlɔ̰̀ ŋ́kɔ́wò.",
+      "trad": "J'ai écrit ton nom.",
+      "ref": ""
+     },
      {
       "mina": "Vɔ̀a, nukɛ ŋuti ye wo ŋlɔ̀ ɖɛ be …",
       "trad": "mais pourquoi est-il écrit que …",
@@ -31868,9 +32038,9 @@
   "mot": "si",
   "cat": "verbe",
   "sens": "fuir, s'enfuir",
-  "exemple": "si",
-  "trad": "s'enfuirent",
-  "ref": "Marc 5:14",
+  "exemple": "Àséá sí.",
+  "trad": "Le chat s'est enfui.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -31883,6 +32053,11 @@
      "Marc 5:14"
     ],
     "exemples": [
+     {
+      "mina": "Àséá sí.",
+      "trad": "Le chat s'est enfui.",
+      "ref": ""
+     },
      {
       "mina": "si",
       "trad": "s'enfuirent",
@@ -32298,9 +32473,9 @@
   "mot": "só",
   "cat": "verbe",
   "sens": "depuis, venir de, se lever, se mettre en route, partir",
-  "exemple": "Yesù so …",
-  "trad": "Jésus vint de …",
-  "ref": "Marc 1:9",
+  "exemple": "Mùsó àsìmè.",
+  "trad": "Je viens du marché.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -32314,6 +32489,11 @@
      "Marc 1:9"
     ],
     "exemples": [
+     {
+      "mina": "Mùsó àsìmè.",
+      "trad": "Je viens du marché.",
+      "ref": ""
+     },
      {
       "mina": "Yesù so …",
       "trad": "Jésus vint de …",
@@ -32590,9 +32770,9 @@
   "mot": "sɔ",
   "cat": "verbe",
   "sens": "prendre, au moyen de, utiliser",
-  "exemple": "nukɛ ye àgbètɔ la teŋu sɔ …",
-  "trad": "qu'est-ce que l'homme pourra prendre …",
-  "ref": "Marc 8:37",
+  "exemple": "Sɔ̌ sì vá nâm.",
+  "trad": "Apporte-moi de l'eau.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -32606,6 +32786,16 @@
      "Marc 8:37"
     ],
     "exemples": [
+     {
+      "mina": "Sɔ̌ sì vá nâm.",
+      "trad": "Apporte-moi de l'eau.",
+      "ref": ""
+     },
+     {
+      "mina": "Sɔ̌ àwù nyè vá nâm.",
+      "trad": "Apporte-moi mon vêtement.",
+      "ref": ""
+     },
      {
       "mina": "nukɛ ye àgbètɔ la teŋu sɔ …",
       "trad": "qu'est-ce que l'homme pourra prendre …",
@@ -33263,6 +33453,11 @@
      "Luc 14:28"
     ],
     "exemples": [
+     {
+      "mina": "Núɖùɖǔá sù.",
+      "trad": "La nourriture suffit.",
+      "ref": ""
+     },
      {
       "mina": "E sù vɔ̀",
       "trad": "cela suffit",
@@ -35387,9 +35582,9 @@
   "mot": "tù",
   "cat": "verbe",
   "sens": "construire, bâtir, dresser, moudre, piler, tomber sur, rencontrer",
-  "exemple": "kè àgbètɔwo tùa",
-  "trad": "que les hommes ont construit",
-  "ref": "Marc 14:58",
+  "exemple": "Pàpá nyè lè tù xɔ̀.",
+  "trad": "Mon père construit une maison.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -35403,6 +35598,11 @@
      "Luc 7:5"
     ],
     "exemples": [
+     {
+      "mina": "Pàpá nyè lè tù xɔ̀.",
+      "trad": "Mon père construit une maison.",
+      "ref": ""
+     },
      {
       "mina": "kè àgbètɔwo tùa",
       "trad": "que les hommes ont construit",
@@ -36915,9 +37115,9 @@
   "mot": "vɔ̰",
   "cat": "verbe",
   "sens": "avoir peur, craindre",
-  "exemple": "ɖo e le vɔ̰",
-  "trad": "car elle avait peur",
-  "ref": "Genèse 18:15",
+  "exemple": "Ɖèvíá lè vɔ̰́ àvṵ̌á.",
+  "trad": "L'enfant a peur du chien.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -36930,6 +37130,11 @@
      "Genèse 42:18"
     ],
     "exemples": [
+     {
+      "mina": "Ɖèvíá lè vɔ̰́ àvṵ̌á.",
+      "trad": "L'enfant a peur du chien.",
+      "ref": ""
+     },
      {
       "mina": "ɖo e le vɔ̰",
       "trad": "car elle avait peur",
@@ -39694,10 +39899,23 @@
   "mot": "kɔ̰́djí",
   "cat": "nom",
   "sens": "hôpital",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Dàdà nyè yì kɔ̰́djí.",
+  "trad": "Ma mère est allée à l'hôpital.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "hôpital",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Dàdà nyè yì kɔ̰́djí.",
+      "trad": "Ma mère est allée à l'hôpital.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tsɔ́tsì",
@@ -39792,10 +40010,23 @@
   "mot": "ɖɔ́kítà",
   "cat": "nom",
   "sens": "médecin",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Ɖɔ́kítàá vá.",
+  "trad": "Le médecin est arrivé.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "médecin",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Ɖɔ́kítàá vá.",
+      "trad": "Le médecin est arrivé.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dɔ̀létɔ́",
@@ -40124,10 +40355,23 @@
   "mot": "kábákábá",
   "cat": "adverbe",
   "sens": "vite, rapidement",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Vǎ kábákábá !",
+  "trad": "Viens vite !",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "vite, rapidement",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Vǎ kábákábá !",
+      "trad": "Viens vite !",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ŋkúgbà̰",
@@ -40331,10 +40575,23 @@
   "mot": "ŋ́dékɛ̰́",
   "cat": "nom",
   "sens": "matin",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Mǎvá ŋ́dékɛ̰́.",
+  "trad": "Je viendrai le matin.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "matin",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Mǎvá ŋ́dékɛ̰́.",
+      "trad": "Je viendrai le matin.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dɔ̰̀",
@@ -42793,10 +43050,28 @@
   "mot": "bɔ̀bɔ̀ nɔ̀ ànyi",
   "cat": "expression",
   "sens": "s'asseoir",
-  "exemple": "bɔ̀bɔ̀ nɔ̀ ànyi, le pu èzò lè xixenu",
-  "trad": "assis dehors, ils se chauffaient au feu",
-  "ref": "Luc 22:55",
-  "statut": "confirmé"
+  "exemple": "Bɔ̀bɔ̀ nɔ̀ ànyí.",
+  "trad": "Assieds-toi.",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'asseoir",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Bɔ̀bɔ̀ nɔ̀ ànyí.",
+      "trad": "Assieds-toi.",
+      "ref": ""
+     },
+     {
+      "mina": "bɔ̀bɔ̀ nɔ̀ ànyi, le pu èzò lè xixenu",
+      "trad": "assis dehors, ils se chauffaient au feu",
+      "ref": "Luc 22:55"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "bɔ̀bɔ̀ … ɖo ànyi",
@@ -46856,9 +47131,9 @@
   "mot": "kplɔ̀",
   "cat": "verbe",
   "sens": "balayer",
-  "exemple": "la kplɔ̀ yebe àxomè …",
-  "trad": "balayer sa maison …",
-  "ref": "Luc 15:8",
+  "exemple": "Kplɔ̀ xɔ̀á mè.",
+  "trad": "Balaie la chambre.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -46869,6 +47144,11 @@
      "Luc 15:8"
     ],
     "exemples": [
+     {
+      "mina": "Kplɔ̀ xɔ̀á mè.",
+      "trad": "Balaie la chambre.",
+      "ref": ""
+     },
      {
       "mina": "la kplɔ̀ yebe àxomè …",
       "trad": "balayer sa maison …",
@@ -50397,10 +50677,28 @@
   "mot": "nyà",
   "cat": "verbe",
   "sens": "laver (un vêtement)",
-  "exemple": "e nyà yebe àwù lè vɛ̰ si mè",
-  "trad": "il lave son vêtement dans le vin",
-  "ref": "Genèse 49:11",
-  "statut": "attesté"
+  "exemple": "Àmà lè nyà àwùwó.",
+  "trad": "Ama lave les vêtements.",
+  "ref": "",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "laver (un vêtement)",
+    "statut": "attesté",
+    "exemples": [
+     {
+      "mina": "Àmà lè nyà àwùwó.",
+      "trad": "Ama lave les vêtements.",
+      "ref": ""
+     },
+     {
+      "mina": "e nyà yebe àwù lè vɛ̰ si mè",
+      "trad": "il lave son vêtement dans le vin",
+      "ref": "Genèse 49:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ta",

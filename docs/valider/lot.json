@@ -1,285 +1,285 @@
 {
- "lot": 2,
+ "lot": 3,
  "phrases": [
   {
    "n": 1,
-   "mot": "sɔ",
-   "sens": "prendre",
-   "mina": "Sɔ̌ àwù nyè vá nâm.",
-   "trad": "Apporte-moi mon vêtement."
+   "mot": "do",
+   "sens": "porter, mettre sur soi (vêtement, chaussures)",
+   "mina": "Àmà dó àwù yìbɔ̀.",
+   "trad": "Ama porte un vêtement noir."
   },
   {
    "n": 2,
-   "mot": "sɔ",
-   "sens": "prendre",
-   "mina": "Sɔ̌ sì vá nâm.",
-   "trad": "Apporte-moi de l'eau."
+   "mot": "yì",
+   "sens": "aller",
+   "mina": "Míáyì, gà sù.",
+   "trad": "Allons-y, c'est l'heure."
   },
   {
    "n": 3,
-   "mot": "do",
-   "sens": "porter, mettre sur soi (vêtement, chaussures)",
-   "mina": "Àmà dó àwù nyúíé.",
-   "trad": "Ama porte un beau vêtement."
-  },
-  {
-   "n": 4,
-   "mot": "do",
-   "sens": "porter, mettre sur soi (vêtement, chaussures)",
-   "mina": "Kofí dó àfɔ̀kpá.",
-   "trad": "Kofi porte des chaussures."
-  },
-  {
-   "n": 5,
-   "mot": "djo",
-   "sens": "partir",
-   "mina": "Míádjó, gà sù.",
-   "trad": "Partons, c'est l'heure."
-  },
-  {
-   "n": 6,
-   "mot": "djo",
-   "sens": "partir",
-   "mina": "Vǎ míádjó !",
-   "trad": "Viens, on part !"
-  },
-  {
-   "n": 7,
-   "mot": "klɔ",
-   "sens": "laver",
-   "mina": "Klɔ̌ àlɔ̀wò gbɔ̀ɛ̌ !",
-   "trad": "Lave-toi d'abord les mains !"
-  },
-  {
-   "n": 8,
-   "mot": "klɔ",
-   "sens": "laver",
-   "mina": "Klɔ̌ àsí gbɔ̀ɛ̌ ǎɖù nú !",
-   "trad": "Lave-toi les mains avant de manger !"
-  },
-  {
-   "n": 9,
-   "mot": "gbɔ̀",
-   "sens": "revenir",
-   "mina": "Pàpá nyè múgbɔ̀ só dɔ̌mè hàɖé ò.",
-   "trad": "Mon père n'est pas encore rentré du travail."
-  },
-  {
-   "n": 10,
-   "mot": "gbɔ̀",
-   "sens": "revenir",
-   "mina": "Kofí gbɔ̀ só sùkúlù.",
-   "trad": "Kofi est rentré de l'école."
-  },
-  {
-   "n": 11,
    "mot": "do àlɔ̀",
    "sens": "aider",
-   "mina": "Dó àlɔ̀m víɖé.",
-   "trad": "Aide-moi un peu."
-  },
-  {
-   "n": 12,
-   "mot": "kpe ɖo … ŋuti",
-   "sens": "aider",
-   "mina": "Kpé ɖó ŋ́tí nyè.",
+   "mina": "Dǒm àlɔ̀.",
    "trad": "Aide-moi."
   },
   {
+   "n": 4,
+   "mot": "do àlɔ̀",
+   "sens": "aider",
+   "mina": "Kofí dó dàdà nyè àlɔ̀.",
+   "trad": "Kofi a aidé ma mère."
+  },
+  {
+   "n": 5,
+   "mot": "to",
+   "sens": "passer, passer par",
+   "mina": "Kofí tó fíè égbè.",
+   "trad": "Kofi est passé par ici aujourd'hui."
+  },
+  {
+   "n": 6,
+   "mot": "pìpà̰",
+   "sens": "train",
+   "mina": "Pìpà̰á djó vɔ̀.",
+   "trad": "Le train est déjà parti."
+  },
+  {
+   "n": 7,
+   "mot": "àyàmèhṵ́",
+   "sens": "avion",
+   "mina": "Àyàmèhṵ́á vá.",
+   "trad": "L'avion est arrivé."
+  },
+  {
+   "n": 8,
+   "mot": "kěké",
+   "sens": "bicyclette",
+   "mina": "Kěké lè Kofí sí.",
+   "trad": "Kofi a un vélo."
+  },
+  {
+   "n": 9,
+   "mot": "àsìmè",
+   "sens": "marché",
+   "mina": "Mùyìnà àsìmè Mémléɖá.",
+   "trad": "Je vais au marché le samedi."
+  },
+  {
+   "n": 10,
+   "mot": "núsàpé",
+   "sens": "magasin",
+   "mina": "Núsàpéá lè dìdìpé.",
+   "trad": "Le magasin est loin."
+  },
+  {
+   "n": 11,
+   "mot": "tsɔ́tsì",
+   "sens": "église",
+   "mina": "Dàdà nyè yì tsɔ́tsì.",
+   "trad": "Ma mère est allée à l'église."
+  },
+  {
+   "n": 12,
+   "mot": "sùkùlùví",
+   "sens": "élève, étudiant",
+   "mina": "Kofí nyí sùkùlùví.",
+   "trad": "Kofi est élève."
+  },
+  {
    "n": 13,
-   "mot": "àwù",
-   "sens": "vêtement",
-   "mina": "Àwù yà nyó.",
-   "trad": "Ce vêtement est beau."
+   "mot": "tsîtsà",
+   "sens": "enseignant",
+   "mina": "Tsîtsàá múvá égbè ò.",
+   "trad": "Le professeur n'est pas venu aujourd'hui."
   },
   {
    "n": 14,
-   "mot": "nya",
-   "sens": "savoir, connaître",
-   "mina": "Nyè múnyá ò.",
-   "trad": "Je ne sais pas."
+   "mot": "dɔ̀létɔ́",
+   "sens": "patient, malade",
+   "mina": "Dɔ̀létɔ́á lè dɔ̰́ àlɔ̰̀.",
+   "trad": "Le malade dort."
   },
   {
    "n": 15,
-   "mot": "lè",
-   "sens": "être, se trouver",
-   "mina": "Fíkɛ́ òlè ò ?",
-   "trad": "Où es-tu ?"
+   "mot": "sɔ́djà",
+   "sens": "soldat",
+   "mina": "Nɔ̀vínyè nyí sɔ́djà.",
+   "trad": "Mon frère est soldat."
   },
   {
    "n": 16,
-   "mot": "fiɔ",
-   "sens": "montrer",
-   "mina": "Fìɔ̌m èmɔ́á.",
-   "trad": "Montre-moi le chemin."
+   "mot": "bɔ́lù",
+   "sens": "balle, ballon",
+   "mina": "Ɖèvíwó lè pò bɔ́lù.",
+   "trad": "Les enfants jouent au ballon."
   },
   {
    "n": 17,
-   "mot": "si",
-   "sens": "fuir, s'enfuir",
-   "mina": "Àséá sí.",
-   "trad": "Le chat s'est enfui."
+   "mot": "fìm̀",
+   "sens": "film",
+   "mina": "Mùkpɔ́ fìm̀ɖé èsɔ̀à.",
+   "trad": "J'ai regardé un film hier."
   },
   {
    "n": 18,
-   "mot": "só",
-   "sens": "depuis, venir de",
-   "mina": "Mùsó àsìmè.",
-   "trad": "Je viens du marché."
+   "mot": "gàtò",
+   "sens": "gâteau",
+   "mina": "Mùlèdjí gàtò víɖé.",
+   "trad": "Je voudrais un peu de gâteau."
   },
   {
    "n": 19,
-   "mot": "to",
-   "sens": "passer, passer par",
-   "mina": "Mùtó fíè èsɔ̀à.",
-   "trad": "Je suis passée par ici hier."
+   "mot": "klǒklò",
+   "sens": "poulet",
+   "mina": "Mùɖù mɔ́lú kú klǒklò.",
+   "trad": "J'ai mangé du riz avec du poulet."
   },
   {
    "n": 20,
-   "mot": "kpɔ̀tɔ̀",
-   "sens": "rester, demeurer",
-   "mina": "Mɔ́lú víɖé kpɔ̀tɔ̀.",
-   "trad": "Il reste un peu de riz."
+   "mot": "ŋ̀tí",
+   "sens": "orange (fruit)",
+   "mina": "Ŋ̀tíá víví.",
+   "trad": "L'orange est sucrée."
   },
   {
    "n": 21,
-   "mot": "sù",
-   "sens": "suffire",
-   "mina": "Núɖùɖǔá sù.",
-   "trad": "La nourriture suffit."
+   "mot": "gàtí",
+   "sens": "cuillère",
+   "mina": "Sɔ̌ gàtí vá nâm.",
+   "trad": "Apporte-moi une cuillère."
   },
   {
    "n": 22,
-   "mot": "vɔ̰",
-   "sens": "avoir peur, craindre",
-   "mina": "Ɖèvíá lè vɔ̰́ àvṵ̌á.",
-   "trad": "L'enfant a peur du chien."
+   "mot": "gáfò",
+   "sens": "fourchette",
+   "mina": "Gáfòá lè kplɔ̰̌á djí.",
+   "trad": "La fourchette est sur la table."
   },
   {
    "n": 23,
-   "mot": "ŋlɔ̀",
-   "sens": "écrire (se dit aussi ŋlɔ̰̀)",
-   "mina": "Mùŋlɔ̰̀ ŋ́kɔ́wò.",
-   "trad": "J'ai écrit ton nom."
+   "mot": "súklè",
+   "sens": "sucre",
+   "mina": "Súklè lè tsíá mè à ?",
+   "trad": "Y a-t-il du sucre dans le thé ?"
   },
   {
    "n": 24,
-   "mot": "tù",
-   "sens": "construire, bâtir, dresser",
-   "mina": "Pàpá nyè lè tù xɔ̀.",
-   "trad": "Mon père construit une maison."
+   "mot": "tsí",
+   "sens": "thé",
+   "mina": "Mùnùnà tsí ŋ́dékɛ̰́.",
+   "trad": "Je bois du thé le matin."
   },
   {
    "n": 25,
-   "mot": "nyà",
-   "sens": "laver (un vêtement)",
-   "mina": "Àmà lè nyà àwùwó.",
-   "trad": "Ama lave les vêtements."
+   "mot": "xɔ́gá̰mè",
+   "sens": "chambre à coucher",
+   "mina": "Dàdà nyè lè xɔ́gá̰mè.",
+   "trad": "Ma mère est dans la chambre à coucher."
   },
   {
    "n": 26,
-   "mot": "kplɔ̀",
-   "sens": "balayer",
-   "mina": "Kplɔ̀ xɔ̀á mè.",
-   "trad": "Balaie la chambre."
+   "mot": "sìlèpé",
+   "sens": "salle de bain",
+   "mina": "Kofí lè sìlèpé.",
+   "trad": "Kofi est à la salle de bain."
   },
   {
    "n": 27,
-   "mot": "gble",
-   "sens": "jouer, plaisanter",
-   "mina": "Ɖèvíá lè gblé kú àséá.",
-   "trad": "L'enfant joue avec le chat."
+   "mot": "sáflɛ̀",
+   "sens": "clé",
+   "mina": "Fíkɛ́ sáflɛ̀á lè ò ?",
+   "trad": "Où est la clé ?"
   },
   {
    "n": 28,
-   "mot": "gble",
-   "sens": "se gâter",
-   "mina": "Èhṵ́á gblé.",
-   "trad": "La voiture est en panne."
+   "mot": "àtsùkpá̰",
+   "sens": "verre",
+   "mina": "Àtsùkpá̰á gbḛ̀.",
+   "trad": "Le verre est cassé."
   },
   {
    "n": 29,
-   "mot": "fa̰ àvi",
-   "sens": "pleurer",
-   "mina": "Ɖèvíá lè fá̰ àvǐ.",
-   "trad": "L'enfant pleure."
+   "mot": "mù ɖèkúkú",
+   "sens": "s'il te plaît ; pardon",
+   "mina": "Mù ɖèkúkú, sɔ̌ sì vá nâm.",
+   "trad": "S'il te plaît, apporte-moi de l'eau."
   },
   {
    "n": 30,
-   "mot": "àdɔ̀ wù",
-   "sens": "avoir faim",
-   "mina": "Àdɔ̀ lè wù ɖèvíá.",
-   "trad": "L'enfant a faim."
+   "mot": "núɖùpé",
+   "sens": "restaurant",
+   "mina": "Míɖù nú lè núɖùpé.",
+   "trad": "Nous avons mangé au restaurant."
   },
   {
    "n": 31,
-   "mot": "kábákábá",
-   "sens": "vite, rapidement",
-   "mina": "Vǎ kábákábá !",
-   "trad": "Viens vite !"
+   "mot": "dɔ̀wɔ̀pé",
+   "sens": "bureau, lieu de travail",
+   "mina": "Pàpá nyè lè dɔ̀wɔ̀pé.",
+   "trad": "Mon père est au travail."
   },
   {
    "n": 32,
-   "mot": "fifì",
-   "sens": "maintenant",
-   "mina": "Òlèyì fífì à ?",
-   "trad": "Tu pars maintenant ?"
+   "mot": "ègǒ",
+   "sens": "poche",
+   "mina": "Sáflɛ̀á lè ègǒ nyè mè.",
+   "trad": "La clé est dans ma poche."
   },
   {
    "n": 33,
-   "mot": "ŋ́dékɛ̰́",
-   "sens": "matin",
-   "mina": "Mǎvá ŋ́dékɛ̰́.",
-   "trad": "Je viendrai le matin."
+   "mot": "ègó",
+   "sens": "boîte",
+   "mina": "Súklèá lè ègó mè.",
+   "trad": "Le sucre est dans une boîte."
   },
   {
    "n": 34,
-   "mot": "àkpé",
-   "sens": "merci, remerciement",
-   "mina": "Àkpé ná wò !",
-   "trad": "Merci à toi !"
+   "mot": "àɖí",
+   "sens": "savon",
+   "mina": "Klɔ̌ àlɔ̀wò kú àɖí.",
+   "trad": "Lave-toi les mains avec du savon."
   },
   {
    "n": 35,
-   "mot": "kɔ̰́djí",
-   "sens": "hôpital",
-   "mina": "Dàdà nyè yì kɔ̰́djí.",
-   "trad": "Ma mère est allée à l'hôpital."
+   "mot": "miniti",
+   "sens": "minute",
+   "mina": "Nɔ̀tè kpɔ̂m miniti ɖèká.",
+   "trad": "Attends-moi une minute."
   },
   {
    "n": 36,
-   "mot": "ɖɔ́kítà",
-   "sens": "médecin",
-   "mina": "Ɖɔ́kítàá vá.",
-   "trad": "Le médecin est arrivé."
+   "mot": "púsì",
+   "sens": "nager",
+   "mina": "Nyè múnyá púsì ò.",
+   "trad": "Je ne sais pas nager."
   },
   {
    "n": 37,
-   "mot": "èdjè",
-   "sens": "sel",
-   "mina": "Èdjè sùgbɔ̌ lè désìà mè.",
-   "trad": "Il y a beaucoup de sel dans la sauce."
+   "mot": "kpɔ̰́",
+   "sens": "bon marché",
+   "mina": "Tɔ̀mèlà̰á kpɔ̰́.",
+   "trad": "Le poisson est bon marché."
   },
   {
    "n": 38,
-   "mot": "ètǎ",
-   "sens": "tête",
-   "mina": "Ètǎ lè ɖùm.",
-   "trad": "J'ai mal à la tête."
+   "mot": "gàtɔ́",
+   "sens": "riche",
+   "mina": "Kofí nyí gàtɔ́.",
+   "trad": "Kofi est riche."
   },
   {
    "n": 39,
-   "mot": "bɔ̀bɔ̀ nɔ̀ ànyi",
-   "sens": "s'asseoir",
-   "mina": "Bɔ̀bɔ̀ nɔ̀ ànyí.",
-   "trad": "Assieds-toi."
+   "mot": "gblɔ̀",
+   "sens": "tiède",
+   "mina": "Èsìà gblɔ̀.",
+   "trad": "L'eau est tiède."
   },
   {
    "n": 40,
-   "mot": "ègà",
-   "sens": "argent",
-   "mina": "Ègá múl'àsínyè ò.",
-   "trad": "Je n'ai pas d'argent."
+   "mot": "xlḛ̀",
+   "sens": "lire",
+   "mina": "Ɖèvíá lè xlḛ̀ xómá.",
+   "trad": "L'enfant lit un livre."
   }
  ]
 }

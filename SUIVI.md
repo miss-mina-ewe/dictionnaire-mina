@@ -115,4 +115,6 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - 26 déc. 2026 : lot 1, 40 phrases : 34 oui (versées au dictionnaire), 4 non, 2 passées.
   - Non, à ne pas publier : « Sɔ̌ àwù nyè vá. », « Àmà dó àwù nyúíéɖé. », « Mídjó, gà sù. », « Klɔ̌ àsíwò gbɔ̀ɛ̌ ! ».
   - Passées : « Pàpá nyè múgbɔ̀ hàɖé ò. », « Dǒ àlɔ̀m. ».
-- 26 déc. 2026 : lot 2, 40 phrases (1 à 12 : les six à refaire, deux façons chacune ; 13 à 40 : nouvelles), en attente de ses réponses.
+- 26 déc. 2026 : lot 2, 40 phrases (1 à 12 : les six à refaire, deux façons chacune ; 13 à 40 : nouvelles) : 35 oui (versées), 5 passées (« Àmà dó àwù nyúíé. », « Míádjó, gà sù. », « Vǎ míádjó ! », « Dó àlɔ̀m víɖé. », « Mùtó fíè èsɔ̀à. »).
+- 26 déc. 2026 : lot 3, 40 phrases (1 à 5 : passées, refaites ; 6 à 40 : mots courants de Lomé sans phrase), en attente de ses réponses.
+- Pour verser des réponses : les coller dans un fichier, puis `python3 outils/verif/verser.py fichier.txt` et `python3 outils/generer.py`.
