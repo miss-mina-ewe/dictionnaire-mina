@@ -3247,7 +3247,8 @@
   "exemple": "e ɖè Rebekà, Betùɛl Aràmvi be èvi nyɔ̰nù",
   "trad": "il épousa Rébecca, fille de Betouel l'Araméen",
   "ref": "Genèse 25:19-20",
-  "statut": "attesté"
+  "statut": "attesté",
+  "partie": "biblique"
  },
  {
   "mot": "àsàɖa",
@@ -18383,7 +18384,8 @@
   "exemple": "ɖo Galileatɔ ye wò tsa̰ wò nyi",
   "trad": "car toi aussi tu es Galiléen",
   "ref": "Marc 14:70",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "partie": "biblique"
  },
  {
   "mot": "gàmè",
@@ -20186,7 +20188,8 @@
   "exemple": "va ɖè ènyà a na Abràm Hebrùvi a",
   "trad": "vint raconter l'affaire à Abram l'Hébreu",
   "ref": "Genèse 14:13",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "partie": "biblique"
  },
  {
   "mot": "hélíhélí",
@@ -20341,7 +20344,8 @@
   "exemple": "eye Efrɔ̀n, Hitìtɔa ɖo e ŋuti na Abràham",
   "trad": "et Éfron le Hittite répondit à Abraham",
   "ref": "Genèse 23:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "partie": "biblique"
  },
  {
   "mot": "Hitìvi",
@@ -20350,7 +20354,8 @@
   "exemple": "Àgbèa tìkɔ̀ na mù ɖo Hitìvi-nyɔ̰nù èvè kèawo ŋuti",
   "trad": "je suis lasse de vivre à cause de ces deux femmes hittites",
   "ref": "Genèse 27:46",
-  "statut": "attesté"
+  "statut": "attesté",
+  "partie": "biblique"
  },
  {
   "mot": "hlà",
@@ -21525,7 +21530,8 @@
   "exemple": "Ismàɛlviwo sò kɔpe ɖo Havilà lè Sur nyigba̰ dji",
   "trad": "les Ismaélites fondèrent des villages de Havila au pays de Chour",
   "ref": "Genèse 25:18",
-  "statut": "attesté"
+  "statut": "attesté",
+  "partie": "biblique"
  },
  {
   "mot": "ka̰",
@@ -21817,7 +21823,8 @@
   "exemple": "kè gbà le nyi Kaldeatɔwo be èdù Urà mè",
   "trad": "qui était aussi la ville d'Our des Chaldéens",
   "ref": "Genèse 11:28",
-  "statut": "attesté"
+  "statut": "attesté",
+  "partie": "biblique"
  },
  {
   "mot": "ka̰ligbɛ̰",
@@ -21907,7 +21914,8 @@
   "exemple": "Romà fìɔga̰ Kayizarò tɔ̀ ye",
   "trad": "c'est celui de l'empereur romain César",
   "ref": "Marc 12:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "partie": "biblique"
  },
  {
   "mot": "ka̰ àta̰ŋu",
@@ -22467,7 +22475,8 @@
     ],
     "statut": "confirmé"
    }
-  ]
+  ],
+  "partie": "biblique"
  },
  {
   "mot": "Kipròtɔ",
@@ -27261,7 +27270,8 @@
   "exemple": "àmè kè nyi Mòabviwo be tɔgbe egbèa",
   "trad": "celui qui est l'ancêtre des Moabites aujourd'hui",
   "ref": "Genèse 19:37",
-  "statut": "attesté"
+  "statut": "attesté",
+  "partie": "biblique"
  },
  {
   "mot": "mɔ́lú",
@@ -31833,7 +31843,8 @@
      }
     ]
    }
-  ]
+  ],
+  "partie": "biblique"
  },
  {
   "mot": "sìgbè",
@@ -40519,7 +40530,8 @@
   "exemple": "Kanàntɔ kè wo yɔna be Tsuà",
   "trad": "un Cananéen qu'on appelait Choua",
   "ref": "Genèse 38:2",
-  "statut": "attesté"
+  "statut": "attesté",
+  "partie": "biblique"
  },
  {
   "mot": "lè funu",
@@ -44063,7 +44075,8 @@
   "exemple": "Vɔ̀ Sàmarìatɔ ɖe, kè le zɔ̰ èmɔa",
   "trad": "mais un Samaritain, qui était en voyage",
   "ref": "Luc 10:33",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "partie": "biblique"
  },
  {
   "mot": "sò kòdjo",
@@ -48702,7 +48715,8 @@
   "exemple": "e trɔ yì Filistìtɔwo be ànyigba̰ dji",
   "trad": "et retourna au pays des Philistins",
   "ref": "Genèse 21:32",
-  "statut": "attesté"
+  "statut": "attesté",
+  "partie": "biblique"
  },
  {
   "mot": "àtikusɛ̰sɛ̰",
@@ -48967,7 +48981,8 @@
   "exemple": "edɔ̀mtɔ kèwo lè Seyirà be ètoa djia",
   "trad": "les Édomites qui sont sur la montagne de Séir",
   "ref": "Genèse 36:9",
-  "statut": "attesté"
+  "statut": "attesté",
+  "partie": "biblique"
  },
  {
   "mot": "Hòritìtɔ",
@@ -48976,7 +48991,8 @@
   "exemple": "Hòritìtɔ kèwo lè Seyirà be ànyigba̰ djia …",
   "trad": "les Horites qui étaient au pays de Séir …",
   "ref": "Genèse 36:20",
-  "statut": "attesté"
+  "statut": "attesté",
+  "partie": "biblique"
  },
  {
   "mot": "àda̰",
@@ -51063,7 +51079,8 @@
   "exemple": "Yesù Nazarɛttɔ̀!",
   "trad": "Jésus de Nazareth !",
   "ref": "Luc 4:34",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "partie": "biblique"
  },
  {
   "mot": "klo ènu lè … dji",
@@ -51135,6 +51152,7 @@
   "exemple": "Yonà nyi djèsì na Ninivètɔwoa",
   "trad": "Jonas a été un signe pour les gens de Ninive",
   "ref": "Luc 11:30",
-  "statut": "attesté"
+  "statut": "attesté",
+  "partie": "biblique"
  }
 ]

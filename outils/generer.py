@@ -84,8 +84,14 @@ def entree(m):
             s += '<p>' + (f'<b>{e(g["titre"])} :</b> ' if g["titre"] else "") + " · ".join(f'<button type="button" class="loc" data-mot="{e(x["mot"])}">{e(x["mot"])}</button> {e(x["sens"])}' for x in g["mots"]) + '</p>'
         s += '</details>'
     return s + '</div>'
+bibliques = [m for m in mots if m.get("partie") == "biblique"]  # partie séparée, en bas du site
+for l in list(groupes): groupes[l] = [m for m in groupes[l] if m.get("partie") != "biblique"]
+ordre = [l for l in ordre if groupes[l]]
 liste = "".join(f'<h2 id="l-{l}">{maj(l)}</h2>' + "".join(entree(m) for m in groupes[l]) for l in ordre)
 boutons = "".join(f'<a href="#l-{l}">{maj(l)}</a>' for l in ordre)
+if bibliques:
+    liste += '<h2 id="l-noms-bibliques">Noms bibliques</h2>' + "".join(entree(m) for m in bibliques)
+    boutons += '<a href="#l-noms-bibliques">Noms bibliques</a>'
 n = len(mots); nb = f"{n:,}".replace(",", " ")
 page = re.sub(r'<div class="compte" id="compte">.*?</div>', f'<div class="compte" id="compte">{n} mots dans le dictionnaire</div>', page, flags=re.S)
 page = re.sub(r'<div class="lettres" id="lettres">.*?</div>\n', f'<div class="lettres" id="lettres">{boutons}</div>\n', page, flags=re.S)
