@@ -23117,7 +23117,7 @@
   "acceptions": [
    {
     "sens": "avoir autorité sur",
-    "var": "kpàtsɛ̀ na",
+    "var": "kpàtsɛ̀ na, kpàtsɛ̀",
     "exemples": [
      {
       "mina": "kpà àtsɛ̀ na djɛ̰gbɔ̰za̰a",
@@ -23128,6 +23128,11 @@
       "mina": "mù kpàtsɛ̀ na gba̰da̰gba̰ ɖewo",
       "trad": "j'ai autorité sur des soldats",
       "ref": "Luc 7:8"
+     },
+     {
+      "mina": "àgo kè dji Herod kpàtsɛ̀ lèa",
+      "trad": "la région sur laquelle Hérode avait autorité",
+      "ref": "Luc 23:7"
      }
     ]
    }
@@ -24173,11 +24178,33 @@
  {
   "mot": "kpɔ … dji",
   "cat": "expression",
-  "sens": "veiller sur, garder, surveiller",
+  "sens": "veiller sur, garder, surveiller, prendre soin de, s'occuper de",
   "exemple": "gbà kpɔ e dji",
   "trad": "et le garde aussi",
   "ref": "Genèse 2:15",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "veiller sur, garder, surveiller",
+    "exemples": [
+     {
+      "mina": "gbà kpɔ e dji",
+      "trad": "et le garde aussi",
+      "ref": "Genèse 2:15"
+     }
+    ]
+   },
+   {
+    "sens": "prendre soin de, s'occuper de",
+    "exemples": [
+     {
+      "mina": "eye e kpɔ ɛ̀ dji",
+      "trad": "et prit soin de lui",
+      "ref": "Luc 10:34"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpɔ èdji",
@@ -48536,15 +48563,6 @@
   "statut": "attesté"
  },
  {
-  "mot": "kpàtsɛ̀",
-  "cat": "verbe",
-  "sens": "avoir autorité",
-  "exemple": "àgo kè dji Herod kpàtsɛ̀ lèa",
-  "trad": "la région sur laquelle Hérode avait autorité",
-  "ref": "Luc 23:7",
-  "statut": "attesté"
- },
- {
   "mot": "gba",
   "cat": "verbe",
   "sens": "couvrir d'un toit",
@@ -49443,5 +49461,164 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "dàzò",
+  "cat": "verbe",
+  "sens": "briller",
+  "exemple": "do àwù ɖe kè le dàzòa",
+  "trad": "portant un vêtement qui brillait",
+  "ref": "Actes 10:30",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "sa̰",
+  "cat": "verbe",
+  "sens": "parcourir, fouiller",
+  "exemple": "Labàn sa̰ gòxɔa mè",
+  "trad": "Laban fouilla la tente",
+  "ref": "Genèse 31:35",
+  "statut": "confirmé",
+  "num": 3,
+  "article": "2026-12-26",
+  "acceptions": [
+   {
+    "sens": "parcourir, fouiller",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:35",
+     "Genèse 41:45",
+     "Marc 3:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Labàn sa̰ gòxɔa mè",
+      "trad": "Laban fouilla la tente",
+      "ref": "Genèse 31:35"
+     },
+     {
+      "mina": "Yosɛ̀f yì sa̰ lè Edjiptè-nyigba̰ a kpata dji",
+      "trad": "Joseph parcourut tout le pays d'Égypte",
+      "ref": "Genèse 41:45"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "-nɔ̀",
+  "cat": "particule",
+  "sens": "suffixe : qui a, qui est atteint de",
+  "exemple": "Èkpònɔ̀ ɖe",
+  "trad": "un lépreux (litt. qui a la lèpre)",
+  "ref": "Marc 1:40",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "suffixe : qui a, qui est atteint de",
+    "exemples": [
+     {
+      "mina": "Èkpònɔ̀ ɖe",
+      "trad": "un lépreux (litt. qui a la lèpre)",
+      "ref": "Marc 1:40"
+     },
+     {
+      "mina": "ŋùvìnɔ̀ ɖe",
+      "trad": "un aveugle",
+      "ref": "Marc 8:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsɔ̰ ènu … dji",
+  "cat": "expression",
+  "sens": "couvrir",
+  "exemple": "àlo tsɔ̰na ènu e dji ò",
+  "trad": "ou pour la couvrir avec quelque chose",
+  "ref": "Luc 11:33",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "Nazarɛttɔ̀",
+  "cat": "nom",
+  "sens": "habitant de Nazareth",
+  "exemple": "Yesù Nazarɛttɔ̀!",
+  "trad": "Jésus de Nazareth !",
+  "ref": "Luc 4:34",
+  "statut": "confirmé"
+ },
+ {
+  "mot": "klo ènu lè … dji",
+  "cat": "expression",
+  "sens": "découvrir (litt. ôter la chose de dessus)",
+  "exemple": "wo la klo ènu lè e dji",
+  "trad": "on le découvrira",
+  "ref": "Luc 12:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "djo èta na",
+  "cat": "expression",
+  "sens": "se soumettre à",
+  "exemple": "be gbɔ̰gbɔ̰ vuɛ̰wo djo èta na mì ò",
+  "trad": "de ce que les esprits mauvais se soumettent à vous",
+  "ref": "Luc 10:20",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kpɔ ènu gblɔ̰",
+  "cat": "expression",
+  "sens": "trouver à redire",
+  "exemple": "eye àmè ɖe mu kpɔ ènu ɖe gblɔ̰nà …",
+  "trad": "et personne ne trouvait rien à dire …",
+  "ref": "Luc 1:6",
+  "statut": "attesté"
+ },
+ {
+  "mot": "wɔ̀ ènuku",
+  "cat": "expression",
+  "sens": "produire une récolte",
+  "exemple": "ànyigba̰ wɔ̀ ènuku sùgbɔ na ɛ̀",
+  "trad": "la terre lui produisit beaucoup de grain",
+  "ref": "Luc 12:16",
+  "statut": "attesté"
+ },
+ {
+  "mot": "tìtri",
+  "cat": "nom",
+  "sens": "dureté",
+  "exemple": "Mìabe èdjì tìtri ŋuti",
+  "trad": "à cause de la dureté de votre cœur",
+  "ref": "Marc 10:5",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kòdjoɖoɖo-za̰",
+  "cat": "nom",
+  "sens": "jour du jugement",
+  "exemple": "Ninivètɔwo la sitè, lè kòdjoɖoɖo-za̰ gbè …",
+  "trad": "les gens de Ninive se dresseront, au jour du jugement …",
+  "ref": "Luc 11:32",
+  "statut": "attesté"
+ },
+ {
+  "mot": "Sirìatɔ",
+  "cat": "nom",
+  "sens": "Syrien",
+  "exemple": "Namàn, Sirìatɔa ɖèka kpò …",
+  "trad": "seulement Naaman le Syrien …",
+  "ref": "Luc 4:27",
+  "statut": "attesté"
+ },
+ {
+  "mot": "Ninivètɔ",
+  "cat": "nom",
+  "sens": "habitant de Ninive",
+  "exemple": "Yonà nyi djèsì na Ninivètɔwoa",
+  "trad": "Jonas a été un signe pour les gens de Ninive",
+  "ref": "Luc 11:30",
+  "statut": "attesté"
  }
 ]

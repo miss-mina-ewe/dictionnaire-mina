@@ -2,23 +2,20 @@
 
 À lire en premier, avec le `README.md`, pour reprendre le travail dans une nouvelle conversation. Pas besoin des anciens échanges.
 
+## Une seule conversation
+Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
+
 ## Où on en est (26 décembre 2026)
-- Nouvelle méthode : **par mot**, appliquée à tout le dictionnaire à la demande de l'autrice.
-- **Les 300 mots les plus fréquents** ont leur article (360 fiches, 528 sens). *do* et *kpɔ* ont été rédigés à la main ; pour les autres, les sens ont été séparés à la main, et les preuves et une partie des exemples ont été choisis par script dans `Projetmina`, puis relus.
-- **Tous les autres mots** gardent leur fiche ; leurs expressions sont reliées automatiquement (fonction `relier`).
-- **La suite : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants).
-- 3496 fiches.
-- **Actes 11 et 12** : premiers chapitres faits en entier avec la méthode mélangée. **Prochain chapitre : Actes 13**, quand il sera aligné.
-- **Relevé complet du 26 décembre 2026** : toutes les gloses sûres de tous les alignements (Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés) comparées au dictionnaire par `restes.py` et `statuts.py`. Ces chapitres n'ont pas été relus ligne par ligne comme Marc et Luc 1-19 : les mots et tournures utiles ont été choisis à la main dans le relevé, chaque exemple ajouté est contrôlé contre son verset.
-- Ancienne vérification par chapitre : arrêtée à Luc 18.
+- **3508 fiches**, dont 425 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-12 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
+- **Prochain chapitre : Actes 13**, quand il sera aligné dans `Projetmina`.
+- **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
-## Méthode mélangée : le chapitre pour trouver, le mot pour rédiger (26 décembre 2026)
-Elle complète la méthode par mot, elle ne la remplace pas. Elle sert pour chaque **nouveau chapitre aligné** (prochain : Actes 13). Les chapitres déjà alignés sont tous passés au relevé.
+## La méthode : le chapitre pour trouver, le mot pour rédiger
 1. **Lire un chapitre** ligne par ligne et comparer chaque fiche (`fiches.py`, `compare.py`, `cherche.py`).
-2. **Classer ce qu'on trouve** : mot nouveau et simple = petite fiche ; sens vu une 2ᵉ fois = verset ajouté aux `preuves` et `confirmé` ; mot important à plusieurs sens = son article est perfectionné, à partir de tous les chapitres (2 ou 3 par chapitre, pas plus).
-3. **Montrer les changements du chapitre à l'autrice en une fois**, sans rien modifier, et attendre son « oui » avant de les envoyer.
-
-**Plusieurs conversations :** `git pull` avant de commencer et juste avant d'envoyer. Ne jamais écraser ni refaire ce qu'une autre a envoyé, ne jamais utiliser `push --force`.
+2. **Classer ce qu'on trouve** : mot nouveau et simple = petite fiche ; sens vu une 2ᵉ fois = verset ajouté aux `preuves` et `confirmé` ; mot important à plusieurs sens = son article est perfectionné, à partir de tous les chapitres (2 ou 3 par chapitre, pas plus), en suivant « Le trajet d'un mot ».
+3. **Montrer les changements à l'autrice en une fois**, sans rien modifier, et attendre son « oui ».
+4. **Appliquer, contrôler, publier**, puis un court compte rendu.
 
 ## Le rôle de chaque dépôt
 - **`Projetmina` (privé, lecture seule ici) : la source.** `BFC/` = les mots, leurs sens et leurs versets ; *Remarques* des chapitres et `README.md` = les règles de la langue ; `sources/` et `outils/tons-ako-de-barros.md` = la grammaire et les tons ; `INCERTITUDES.md` = les lignes « (?) » par fichier.
@@ -33,7 +30,7 @@ Elle complète la méthode par mot, elle ne la remplace pas. Elle sert pour chaq
 4. **Classer chaque sens** : vu dans deux passages = `confirmé` ; vu une fois = `attesté` ; marqué « (?) » = il reste dans `Projetmina`. Noter les versets dans `preuves`.
 5. **Rédiger** : un ou deux exemples courts et traduits par sens (moins de 10 mots) ; expressions reliées dans `locutions`. La fiche complète d'une expression verbe + nom reste sous le nom.
 6. **Contrôler** : `articles.py`, `exemples.py`, `traductions.py`, `doublons.py`.
-7. **Publier** le vendredi, quand l'autrice lance la mise à jour : `generer.py`, `frequence.py`, envoi sur `main`, mise à jour de ce fichier.
+7. **Publier** après l'accord de l'autrice : `generer.py`, `frequence.py`, envoi sur `main`, mise à jour de ce fichier.
 
 ## Nouveau chapitre aligné
 - **Sens nouveau et sûr d'un mot existant :** ajouter une acception à son article, en `attesté`. Pas de nouvelle fiche.
@@ -46,9 +43,9 @@ Elle complète la méthode par mot, elle ne la remplace pas. Elle sert pour chaq
 Un article « fait » est à jour avec les chapitres déjà alignés ; il n'est jamais fermé.
 
 ## Accord de l'autrice
-- **Pas de relecture avant publication** : elle apprend aussi le mina avec ce dictionnaire. Ce sont les preuves qui garantissent les sens, pas elle.
+- **Lui montrer les changements avant l'envoi** et attendre son « oui ». Elle apprend aussi le mina avec ce dictionnaire : ce sont les preuves qui garantissent les sens, pas elle.
 - Après chaque publication : un court résumé (mots faits, sens douteux mis de côté, contradictions).
-- **Demander son accord** seulement pour supprimer ou fusionner des fiches existantes, ou pour changer une règle (écriture, tons, statuts).
+- **Signaler à part, dans la proposition,** toute fiche à supprimer ou à fusionner et tout changement de règle (écriture, tons, statuts).
 
 ## Outils (`outils/verif/`)
 Cloner `Projetmina` à côté de ce dépôt (ou définir la variable `PROJETMINA`). Lancer depuis la racine du dépôt :
@@ -98,9 +95,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 `repris: true` dans une acception : statut `confirmé` repris de l'ancienne vérification, mais une seule preuve (ou aucune) retrouvée par script. À compléter.
 
 ## À revoir plus tard
-- *-nɔ̀* (propriétaire) : fiche à revoir à Genèse 16.
 - *ɖo*, Genèse 1:1 : traduction de l'exemple.
-- *xe* « rattraper » : à Genèse 44.
 - *àgɔ̀sɔ* « fiancée » : à Cantique 1.
 - Luc 11, laissés de côté car « (?) » : *ɖo ènutè*, *va tù*, *da̰ to*, *djɔ̀ vuɛ̰*, *ɖèti mu … ò*, *ɖè èkɔ̀ lè … ŋuti*, *nɔ̀ èxa mè na*.
 - Luc 12, laissés de côté car « (?) » : *ɖèkpa*, *àgṵ tòpò*, *vlo*, *ɖì ɖo e mè*, *ɖe xòmèku*, *gbèsɔ̀sɔɛ*, *hɔ̰nuvi*.

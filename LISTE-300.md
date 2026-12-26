@@ -310,7 +310,7 @@ Fichier écrit par `python3 outils/verif/frequence.py` : ne pas le modifier à l
 | ✅ | gbèɖe | jamais | 39 |
 | ✅ | egbè | aujourd'hui | 39 |
 | ✅ | mà- | sans, ne pas | 38 |
-| ✅ | sa̰ | auparavant ; attacher, nouer | 38 |
+| ✅ | sa̰ | auparavant ; attacher, nouer ; parcourir, fouiller | 38 |
 | ✅ | ɖèɖe / ɖèɖě | seul ; le fait d'épouser ; seulement | 36 |
 | ✅ | yaa | quant à | 35 |
 | ✅ | sɛ̰sɛ̰ | dur, grave, fort ; adoration, religion | 35 |
