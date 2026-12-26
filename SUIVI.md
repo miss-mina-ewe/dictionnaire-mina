@@ -6,9 +6,9 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (26 décembre 2026)
-- **3508 fiches**, dont 425 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
-- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-12 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Prochain chapitre : Actes 13**, quand il sera aligné dans `Projetmina`.
+- **3542 fiches**, dont 484 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-14 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
+- **Prochain chapitre : Actes 15**, quand il sera aligné dans `Projetmina`.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
 ## La méthode : le chapitre pour trouver, le mot pour rédiger
@@ -81,6 +81,8 @@ Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle
 *fa / fà / fǎ*, *kɔ̀* (homographes), *màma / mama̰*, *fɔ / fɔ̰*, *vɔ / vɔ̀*, *ye tɔ̀ / yè tɔ̀*, *ɖo tèpe / ɖo … tèpe*, *doŋùkpɛ̰ / do ŋùkpɛ̰*, *ènɔ̀ / ènɔ*, *àwà / àwàda* (aile), *màdje / màdjè* (grâce / indigne).
 
 ## Questions pour l'autrice
+- *yìbɔ* « noir » (Cantique 5:11, *Àmèyìbɔ* Actes 13:1) : la Bible ne note pas le ton bas de *bɔ*, la grammaire écrit *yìbɔ̀*. Quel ton garder ?
+- *nyɔna* « bienfait » (Genèse 33:11, Actes 13:34) et *nyɔ̃na* « chance » (Genèse 30:11, « (?) ») : est-ce le même mot ?
 - Dit-on *ŋlɔ̀ àba* pour « rouler la natte » (Marc 2:9, Luc 5:24, marqué « (?) ») ?
 - *kpo* existe-t-il pour « regarder » (Marc 8:33), ou est-ce *kpɔ* ?
 
@@ -95,6 +97,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 `repris: true` dans une acception : statut `confirmé` repris de l'ancienne vérification, mais une seule preuve (ou aucune) retrouvée par script. À compléter.
 
 ## À revoir plus tard
+- Actes 13:8 : rôle de *ɖo* après *Elimàs kè wo yɔna be ŋùdãdɔwɔ̀tɔa* (« (?) »).
 - *ɖo*, Genèse 1:1 : traduction de l'exemple.
 - *àgɔ̀sɔ* « fiancée » : à Cantique 1.
 - Luc 11, laissés de côté car « (?) » : *ɖo ènutè*, *va tù*, *da̰ to*, *djɔ̀ vuɛ̰*, *ɖèti mu … ò*, *ɖè èkɔ̀ lè … ŋuti*, *nɔ̀ èxa mè na*.

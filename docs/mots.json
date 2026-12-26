@@ -1584,34 +1584,38 @@
  {
   "mot": "àkpa",
   "cat": "nom",
-  "sens": "partie, groupe, part, côté",
-  "exemple": "ɖo àkpa èvè",
-  "trad": "en deux groupes",
-  "ref": "Genèse 32:8",
+  "sens": "partie, morceau, côté, part (qui revient à quelqu'un), groupe, camp, passage (d'un texte)",
+  "exemple": "eye be sò àxue ɖo Edjiptè-nyigba̰ be àkpa nyuɛ̰tɔa",
+  "trad": "il les établit dans la meilleure partie de l'Égypte",
+  "ref": "Genèse 47:11",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "partie, groupe",
+    "sens": "partie, morceau",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 2:10",
+     "Genèse 47:11",
+     "Actes 7:5",
+     "Marc 2:4"
+    ],
     "exemples": [
      {
-      "mina": "ɖo àkpa èvè",
-      "trad": "en deux groupes",
-      "ref": "Genèse 32:8"
-     }
-    ]
-   },
-   {
-    "sens": "part",
-    "exemples": [
-     {
-      "mina": "Maria tsa̰ àkpa nyuɛ̰",
-      "trad": "Marie a choisi la bonne part",
-      "ref": "Luc 10:42"
+      "mina": "eye be sò àxue ɖo Edjiptè-nyigba̰ be àkpa nyuɛ̰tɔa",
+      "trad": "il les établit dans la meilleure partie de l'Égypte",
+      "ref": "Genèse 47:11"
      }
     ]
    },
    {
     "sens": "côté",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 6:16",
+     "Genèse 30:40",
+     "Luc 17:24",
+     "Genèse 25:11"
+    ],
     "exemples": [
      {
       "mina": "so djiŋùkusi be àkpa ɖe yìnà àkpa bua",
@@ -1625,8 +1629,61 @@
      }
     ],
     "var": "kpa"
+   },
+   {
+    "sens": "part (qui revient à quelqu'un)",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 10:42",
+     "Marc 12:2",
+     "Luc 20:10",
+     "Genèse 47:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Maria tsa̰ àkpa nyuɛ̰",
+      "trad": "Marie a choisi la bonne part",
+      "ref": "Luc 10:42"
+     }
+    ]
+   },
+   {
+    "sens": "groupe, camp",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 32:8",
+     "Genèse 32:9",
+     "Actes 14:4"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo àkpa èvè",
+      "trad": "en deux groupes",
+      "ref": "Genèse 32:8"
+     },
+     {
+      "mina": "àkpa ɖèka lè Yudàviwo dji",
+      "trad": "un camp était pour les Juifs",
+      "ref": "Actes 14:4"
+     }
+    ]
+   },
+   {
+    "sens": "passage (d'un texte)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:35"
+    ],
+    "exemples": [
+     {
+      "mina": "be gbà gblɔ̰ lè àkpa bu tsa̰ be …",
+      "trad": "il dit encore, dans un autre passage …",
+      "ref": "Actes 13:35"
+     }
+    ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "àkpa̰",
@@ -2524,6 +2581,81 @@
   "trad": "ils jetèrent son corps",
   "ref": "Marc 12:8",
   "statut": "confirmé"
+ },
+ {
+  "mot": "àmè màɖì àmè",
+  "cat": "expression",
+  "sens": "personne indigne, moins que rien (« personne qui ne ressemble pas à une personne »)",
+  "exemple": "yɔ àmè ɖekpe be àmè màɖì àmè",
+  "trad": "traiter quelqu'un de personne indigne",
+  "ref": "Actes 10:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "personne indigne, moins que rien (« personne qui ne ressemble pas à une personne »)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 10:28"
+    ],
+    "exemples": [
+     {
+      "mina": "yɔ àmè ɖekpe be àmè màɖì àmè",
+      "trad": "traiter quelqu'un de personne indigne",
+      "ref": "Actes 10:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu màɖì ènu",
+  "cat": "expression",
+  "sens": "chose sans valeur (« chose qui ne ressemble pas à une chose »)",
+  "exemple": "trɔ djo lè ènu màɖì ènu kèawo gbɔ",
+  "trad": "vous détourner de ces choses sans valeur",
+  "ref": "Actes 14:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chose sans valeur (« chose qui ne ressemble pas à une chose »)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 14:15"
+    ],
+    "exemples": [
+     {
+      "mina": "trɔ djo lè ènu màɖì ènu kèawo gbɔ",
+      "trad": "vous détourner de ces choses sans valeur",
+      "ref": "Actes 14:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Àmèyìbɔ",
+  "cat": "nom",
+  "sens": "personne noire",
+  "exemple": "Simeɔ̀n kè wo yɔna be Àmèyìbɔa",
+  "trad": "Siméon, qu'on appelle le Noir",
+  "ref": "Actes 13:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "personne noire",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Simeɔ̀n kè wo yɔna be Àmèyìbɔa",
+      "trad": "Siméon, qu'on appelle le Noir",
+      "ref": "Actes 13:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àmè ɖe djè àmè ɖe yomè",
@@ -3973,6 +4105,31 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àyètɔ",
+  "cat": "nom",
+  "sens": "homme intelligent, avisé",
+  "exemple": "àmè kè nyi ŋusù àyètɔa",
+  "trad": "qui était un homme intelligent",
+  "ref": "Actes 13:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "homme intelligent, avisé",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:7"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kè nyi ŋusù àyètɔa",
+      "trad": "qui était un homme intelligent",
+      "ref": "Actes 13:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "àyèdjètɔ",
   "cat": "nom",
   "sens": "personne habile, rusée",
@@ -4458,6 +4615,32 @@
    }
   ],
   "article": "2026-12-26"
+ },
+ {
+  "mot": "biɔ so … si",
+  "cat": "expression",
+  "sens": "demander à",
+  "exemple": "àmèwo biɔ so woa si be …",
+  "trad": "les gens leur demandèrent de …",
+  "ref": "Actes 13:42",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "demander à",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 1:4",
+     "Actes 13:42"
+    ],
+    "exemples": [
+     {
+      "mina": "àmèwo biɔ so woa si be …",
+      "trad": "les gens leur demandèrent de …",
+      "ref": "Actes 13:42"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "bìzò",
@@ -5125,19 +5308,63 @@
  {
   "mot": "bù",
   "cat": "verbe",
-  "sens": "penser, honorer, respecter, compter, calculer",
+  "sens": "penser, croire, considérer comme, juger, honorer, respecter, compter, calculer",
   "exemple": "wo bù be …",
   "trad": "ils pensèrent que …",
   "ref": "Marc 6:49",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "penser, honorer, respecter",
+    "sens": "penser, croire",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 6:49",
+     "Luc 7:43",
+     "Luc 12:51",
+     "Actes 13:25"
+    ],
     "exemples": [
      {
       "mina": "wo bù be …",
       "trad": "ils pensèrent que …",
       "ref": "Marc 6:49"
+     },
+     {
+      "mina": "Àmè kɛ ye mì bù be mù nyi ò?",
+      "trad": "qui croyez-vous que je suis ?",
+      "ref": "Actes 13:25"
+     }
+    ]
+   },
+   {
+    "sens": "considérer comme, juger",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 5:41",
+     "Actes 13:46"
+    ],
+    "exemples": [
+     {
+      "mina": "bù mìa ɖokoe be yèwo mu djè ne …",
+      "trad": "vous vous jugez indignes de …",
+      "ref": "Actes 13:46"
+     }
+    ]
+   },
+   {
+    "sens": "honorer, respecter",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 7:10",
+     "Luc 18:20",
+     "Actes 5:13",
+     "Actes 5:34"
+    ],
+    "exemples": [
+     {
+      "mina": "bù ètɔ wò ku ènɔ̀ wò!",
+      "trad": "honore ton père et ta mère !",
+      "ref": "Luc 18:20"
      }
     ]
    },
@@ -5149,9 +5376,14 @@
       "trad": "calculera combien il dépensera",
       "ref": "Luc 14:28"
      }
+    ],
+    "statut": "attesté",
+    "preuves": [
+     "Luc 14:28"
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "bùbǔ",
@@ -5661,6 +5893,10 @@
      {
       "mot": "do tàflatsɛ",
       "sens": "présenter des excuses"
+     },
+     {
+      "mot": "do àŋɛ̀ ɖoɖa",
+      "sens": "envoyer un message à"
      }
     ]
    },
@@ -6174,6 +6410,57 @@
   "statut": "confirmé"
  },
  {
+  "mot": "èvlodotɔ",
+  "cat": "nom",
+  "sens": "celui qui méprise",
+  "exemple": "Kpɔɖa, mìa èvlodotɔwo",
+  "trad": "regardez, vous qui méprisez",
+  "ref": "Actes 13:41",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "celui qui méprise",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:41"
+    ],
+    "exemples": [
+     {
+      "mina": "Kpɔɖa, mìa èvlodotɔwo",
+      "trad": "regardez, vous qui méprisez",
+      "ref": "Actes 13:41"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vlo",
+  "cat": "adjectif",
+  "sens": "méprisant, insultant",
+  "exemple": "Àmè kè la gblɔ̰ ènyà vlo ɖe",
+  "trad": "celui qui dira une parole insultante",
+  "ref": "Luc 12:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "méprisant, insultant",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:10",
+     "Actes 13:41"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè kè la gblɔ̰ ènyà vlo ɖe",
+      "trad": "celui qui dira une parole insultante",
+      "ref": "Luc 12:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "do àbì",
   "cat": "syntagme verbal",
   "sens": "blesser",
@@ -6274,6 +6561,33 @@
   "statut": "confirmé",
   "verbe": "do",
   "nom": "àŋɛ̀"
+ },
+ {
+  "mot": "do àŋɛ̀ ɖoɖa",
+  "cat": "expression",
+  "sens": "envoyer un message à",
+  "exemple": "Mawu do yebe àŋɛ̀a ɖoɖa Izràɛl be dùkɔ̰a",
+  "trad": "Dieu a envoyé son message au peuple d'Israël",
+  "ref": "Actes 10:36",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "envoyer un message à",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 10:36",
+     "Actes 13:26",
+     "Genèse 50:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu do yebe àŋɛ̀a ɖoɖa Izràɛl be dùkɔ̰a",
+      "trad": "Dieu a envoyé son message au peuple d'Israël",
+      "ref": "Actes 10:36"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do àpa",
@@ -8320,6 +8634,32 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ɖì … ŋuti",
+  "cat": "expression",
+  "sens": "retomber sur, arriver à (en parlant d'un malheur)",
+  "exemple": "Ne ɖì èwò ku ègà wòa ŋuti!",
+  "trad": "que cela retombe sur toi et ton argent !",
+  "ref": "Actes 8:20",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "retomber sur, arriver à (en parlant d'un malheur)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 8:20",
+     "Actes 13:40"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne ɖì èwò ku ègà wòa ŋuti!",
+      "trad": "que cela retombe sur toi et ton argent !",
+      "ref": "Actes 8:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "ɖìsà",
   "cat": "verbe",
   "sens": "parcourir, se promener ; ɖìnàsà : planer, se mouvoir",
@@ -8936,6 +9276,31 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ɖo èku kòdjo na",
+  "cat": "expression",
+  "sens": "condamner à mort",
+  "exemple": "ènu kè ŋuti wo la ɖo èku kòdjo na ɛ̀ ɖo",
+  "trad": "une raison de le condamner à mort",
+  "ref": "Actes 13:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "condamner à mort",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:28"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu kè ŋuti wo la ɖo èku kòdjo na ɛ̀ ɖo",
+      "trad": "une raison de le condamner à mort",
+      "ref": "Actes 13:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "ɖo la",
   "cat": "expression",
   "sens": "devoir",
@@ -9208,7 +9573,7 @@
  {
   "mot": "ɖo … nu",
   "cat": "expression",
-  "sens": "en échange de, selon",
+  "sens": "en échange de, selon, sur, à la tête de",
   "exemple": "ɖo èdɔ kè wò la gbà wɔ̀ … nu",
   "trad": "en échange du travail que tu feras …",
   "ref": "Genèse 29:27",
@@ -9222,7 +9587,12 @@
       "trad": "en échange du travail que tu feras …",
       "ref": "Genèse 29:27"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 29:27",
+     "Genèse 30:15"
+    ],
+    "statut": "confirmé"
    },
    {
     "sens": "selon",
@@ -9231,6 +9601,27 @@
       "mina": "ɖo Yudàviwo be ɖoɖo nu …",
       "trad": "selon la règle des Juifs …",
       "ref": "Luc 11:38"
+     }
+    ],
+    "preuves": [
+     "Luc 11:38",
+     "Actes 2:45"
+    ],
+    "statut": "confirmé"
+   },
+   {
+    "sens": "sur, à la tête de",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 7:27",
+     "Actes 13:20",
+     "Actes 14:23"
+    ],
+    "exemples": [
+     {
+      "mina": "e ɖo kòdjoɖotɔwo ɖo woa nu",
+      "trad": "il établit des juges sur eux",
+      "ref": "Actes 13:20"
      }
     ]
    }
@@ -11196,7 +11587,8 @@
     "statut": "confirmé",
     "preuves": [
      "Genèse 31:30",
-     "Luc 15:16"
+     "Luc 15:16",
+     "Actes 14:16"
     ],
     "exemples": [
      {
@@ -13335,6 +13727,31 @@
   "statut": "confirmé"
  },
  {
+  "mot": "èkà woeɖèka tsi èwo",
+  "cat": "numéral",
+  "sens": "quatre cent cinquante (40 × 11 + 10)",
+  "exemple": "sìgbè èpè èkà woeɖèka tsi èwo nène",
+  "trad": "environ quatre cent cinquante ans",
+  "ref": "Actes 13:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "quatre cent cinquante (40 × 11 + 10)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:20"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè èpè èkà woeɖèka tsi èwo nène",
+      "trad": "environ quatre cent cinquante ans",
+      "ref": "Actes 13:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "èkà woeàsiɖèkɛ",
   "cat": "numéral",
   "sens": "19 × 40 = 760",
@@ -15261,7 +15678,7 @@
  {
   "mot": "ètǎ",
   "cat": "nom",
-  "sens": "tête, sommet, dessus, haut",
+  "sens": "tête, sommet, dessus, haut, chapitre (des Psaumes)",
   "exemple": "kaka zɛ̰ èta na ɛ̀",
   "trad": "au point de lui fendre la tête",
   "ref": "Marc 12:4",
@@ -15295,6 +15712,20 @@
       "mina": "eye e bu èta na wo",
       "trad": "et elle en fit disparaître les sommets",
       "ref": "Genèse 7:19"
+     }
+    ]
+   },
+   {
+    "sens": "chapitre (des Psaumes)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:33"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo Salmɔ̀wo be èta èvègɔ̰a mè",
+      "trad": "au deuxième chapitre des Psaumes",
+      "ref": "Actes 13:33"
      }
     ]
    }
@@ -15665,13 +16096,14 @@
   "exemple": "èdù kè lè ètɔ̀dòmèkɔ̰ɛ̰ kè wo yɔna be Kipròa …",
   "trad": "le pays situé sur l'île qu'on appelle Chypre …",
   "ref": "Actes 11:19",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "île",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 11:19"
+     "Actes 11:19",
+     "Actes 13:4"
     ],
     "exemples": [
      {
@@ -15788,11 +16220,72 @@
  {
   "mot": "ètɔ̀djihṵ",
   "cat": "nom",
-  "sens": "barque",
+  "sens": "barque, bateau",
   "exemple": "E kpɔ ètɔ̀djihṵ èvè lè ètɔ̀a to",
   "trad": "il vit deux barques au bord du lac",
   "ref": "Luc 5:2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "barque",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 5:2",
+     "Luc 5:3",
+     "Luc 8:37"
+    ],
+    "exemples": [
+     {
+      "mina": "E kpɔ ètɔ̀djihṵ èvè lè ètɔ̀a to",
+      "trad": "il vit deux barques au bord du lac",
+      "ref": "Luc 5:2"
+     }
+    ]
+   },
+   {
+    "sens": "bateau",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 13:4",
+     "Actes 13:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo ɖo ètɔ̀djihṵ so funua",
+      "trad": "ils prirent là un bateau",
+      "ref": "Actes 13:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo ètɔ̀djihṵ",
+  "cat": "syntagme verbal",
+  "sens": "prendre le bateau, embarquer",
+  "exemple": "Paolò ku ye tɔ̀wo ɖo ètɔ̀djihṵ so Pafɔ̀s",
+  "trad": "Paul et ses compagnons prirent le bateau à Paphos",
+  "ref": "Actes 13:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prendre le bateau, embarquer",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 13:4",
+     "Actes 13:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Paolò ku ye tɔ̀wo ɖo ètɔ̀djihṵ so Pafɔ̀s",
+      "trad": "Paul et ses compagnons prirent le bateau à Paphos",
+      "ref": "Actes 13:13"
+     }
+    ]
+   }
+  ],
+  "verbe": "ɖo",
+  "nom": "ètɔ̀djihṵ"
  },
  {
   "mot": "ètɔ̰gɔ̰",
@@ -17183,6 +17676,31 @@
   "article": "2026-12-26"
  },
  {
+  "mot": "pòfiɔ",
+  "cat": "verbe",
+  "sens": "conseiller, exhorter",
+  "exemple": "eye wo pòfiɔ wo be …",
+  "trad": "et ils les exhortèrent à …",
+  "ref": "Actes 14:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "conseiller, exhorter",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 14:22"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo pòfiɔ wo be …",
+      "trad": "et ils les exhortèrent à …",
+      "ref": "Actes 14:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "fiɔ̰",
   "cat": "verbe",
   "sens": "presser",
@@ -17261,11 +17779,68 @@
  {
   "mot": "flù",
   "cat": "verbe",
-  "sens": "tromper",
+  "sens": "tromper, errer, s'égarer",
   "exemple": "eye wo la flù àmè sùgbɔ",
   "trad": "et ils tromperont beaucoup de gens",
   "ref": "Marc 13:6",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tromper",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 13:5",
+     "Marc 13:6",
+     "Luc 21:8"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo la flù àmè sùgbɔ",
+      "trad": "et ils tromperont beaucoup de gens",
+      "ref": "Marc 13:6"
+     }
+    ]
+   },
+   {
+    "sens": "errer, s'égarer",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:11"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be le flù",
+      "trad": "et il allait à tâtons",
+      "ref": "Actes 13:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmèflùtɔ",
+  "cat": "nom",
+  "sens": "trompeur",
+  "exemple": "àmèflùtɔ ye wò nyi",
+  "trad": "tu es un trompeur",
+  "ref": "Actes 13:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "trompeur",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:10"
+    ],
+    "exemples": [
+     {
+      "mina": "àmèflùtɔ ye wò nyi",
+      "trad": "tu es un trompeur",
+      "ref": "Actes 13:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "flù àyè na",
@@ -18174,13 +18749,14 @@
   "exemple": "wo tɔ … àŋɛ̀a dodo na Grikwo tsa̰",
   "trad": "ils se mirent à annoncer la nouvelle aux Grecs aussi",
   "ref": "Actes 11:20",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "Grec",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 11:20"
+     "Actes 11:20",
+     "Actes 14:1"
     ],
     "exemples": [
      {
@@ -18561,9 +19137,10 @@
    },
    {
     "sens": "à venir, prochain",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Genèse 41:35"
+     "Genèse 41:35",
+     "Actes 13:42"
     ],
     "exemples": [
      {
@@ -18870,6 +19447,32 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gbìgbɔ̀ va",
+  "cat": "expression",
+  "sens": "revenir",
+  "exemple": "gbìgbɔ̀ va A̰tiokìa lè Sirìa",
+  "trad": "revinrent à Antioche, en Syrie",
+  "ref": "Actes 14:26",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "revenir",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 10:6",
+     "Actes 14:26"
+    ],
+    "exemples": [
+     {
+      "mina": "gbìgbɔ̀ va A̰tiokìa lè Sirìa",
+      "trad": "revinrent à Antioche, en Syrie",
+      "ref": "Actes 14:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "gbìgbɔ̀ kpɔ",
   "cat": "expression",
   "sens": "retrouver",
@@ -18908,7 +19511,7 @@
  {
   "mot": "gble",
   "cat": "verbe",
-  "sens": "laisser, abandonner, jouer, plaisanter, se gâter",
+  "sens": "laisser, abandonner, jouer, plaisanter, se gâter, gâter, corrompre",
   "exemple": "Ɖo e gble zòɖùɖu nyèa",
   "trad": "car il a abandonné mon alliance",
   "ref": "Genèse 17:14",
@@ -18948,9 +19551,10 @@
    },
    {
     "sens": "se gâter",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Luc 12:33"
+     "Luc 12:33",
+     "Actes 13:10"
     ],
     "exemples": [
      {
@@ -18959,9 +19563,74 @@
       "ref": "Luc 12:33"
      }
     ]
+   },
+   {
+    "sens": "gâter, corrompre",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 14:2"
+    ],
+    "exemples": [
+     {
+      "mina": "gble sùsu mè na àmè kèwo mu nyi Yudàvi òawo",
+      "trad": "gâtèrent l'esprit de ceux qui n'étaient pas juifs",
+      "ref": "Actes 14:2"
+     }
+    ]
    }
   ],
   "article": "2026-12-26"
+ },
+ {
+  "mot": "hɛ̰ … gble",
+  "cat": "expression",
+  "sens": "gâter, pervertir, fausser",
+  "exemple": "tɔtè Tɔhonɔ̀ be èmɔ djɔ̀djɔɛa hɛ̰hɛ̰ gble",
+  "trad": "cesser de fausser le chemin droit du Seigneur",
+  "ref": "Actes 13:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "gâter, pervertir, fausser",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:10"
+    ],
+    "exemples": [
+     {
+      "mina": "tɔtè Tɔhonɔ̀ be èmɔ djɔ̀djɔɛa hɛ̰hɛ̰ gble",
+      "trad": "cesser de fausser le chemin droit du Seigneur",
+      "ref": "Actes 13:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gɛdɛ",
+  "cat": "adverbe ?",
+  "sens": "beaucoup, plein de",
+  "exemple": "Àyè gɛdɛ gɛdɛme … ye wò nyi",
+  "trad": "tu es un homme plein de ruse",
+  "ref": "Actes 13:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "beaucoup, plein de",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 3:1",
+     "Actes 13:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Àyè gɛdɛ gɛdɛme … ye wò nyi",
+      "trad": "tu es un homme plein de ruse",
+      "ref": "Actes 13:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gblěgblégàmè",
@@ -20861,7 +21530,7 @@
  {
   "mot": "ka̰",
   "cat": "verbe",
-  "sens": "rompre, casser, se briser",
+  "sens": "rompre, casser, se briser, se disperser",
   "exemple": "e ka̰ kpɔ̰nɔawo",
   "trad": "il rompit les pains",
   "ref": "Marc 6:41",
@@ -20881,6 +21550,20 @@
       "mina": "e ka̰ kpɔ̰nɔawo",
       "trad": "il rompit les pains",
       "ref": "Marc 6:41"
+     }
+    ]
+   },
+   {
+    "sens": "se disperser",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:43"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè àgṵa ka̰ vɔ̀a",
+      "trad": "quand l'assemblée se fut dispersée",
+      "ref": "Actes 13:43"
      }
     ]
    }
@@ -20961,6 +21644,31 @@
    }
   ],
   "article": "2026-12-26"
+ },
+ {
+  "mot": "kaka na gà kɛ mè",
+  "cat": "expression",
+  "sens": "jusqu'à quand",
+  "exemple": "Kaka na gà kɛ mè wò la va tɔtè …",
+  "trad": "jusqu'à quand … ? (quand cesseras-tu … ?)",
+  "ref": "Actes 13:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "jusqu'à quand",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Kaka na gà kɛ mè wò la va tɔtè …",
+      "trad": "jusqu'à quand … ? (quand cesseras-tu … ?)",
+      "ref": "Actes 13:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ka̰ka̰",
@@ -21911,10 +22619,27 @@
   "mot": "klóé",
   "cat": "adverbe",
   "sens": "presque",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 92",
-  "statut": "grammaire"
+  "exemple": "èdùa mè tɔwo keŋu kloe bɔ̀",
+  "trad": "presque tous les gens de la ville se rassemblèrent",
+  "ref": "Actes 13:44",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "presque",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 13:44",
+     "Grammaire Ako & de Barros (1969), § 92"
+    ],
+    "exemples": [
+     {
+      "mina": "èdùa mè tɔwo keŋu kloe bɔ̀",
+      "trad": "presque tous les gens de la ville se rassemblèrent",
+      "ref": "Actes 13:44"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "klòsalò",
@@ -22500,7 +23225,24 @@
   "exemple": "Àmè kè kɔ̀ àgbètɔ be èhṵ ɖo ànyi a",
   "trad": "celui qui verse le sang de l'homme à terre",
   "ref": "Genèse 9:6",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "verser par terre",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 9:6",
+     "Actes 13:51"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè kè kɔ̀ àgbètɔ be èhṵ ɖo ànyi a",
+      "trad": "celui qui verse le sang de l'homme à terre",
+      "ref": "Genèse 9:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kɔ̀ … ŋuti",
@@ -23061,11 +23803,29 @@
  {
   "mot": "kpàsà … do",
   "cat": "expression",
-  "sens": "accompagner",
+  "sens": "accompagner, suivre",
   "exemple": "kpàsà Yesù do",
   "trad": "suivait Jésus",
   "ref": "Marc 14:51",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "accompagner, suivre",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:51",
+     "Luc 5:11",
+     "Actes 13:43"
+    ],
+    "exemples": [
+     {
+      "mina": "kpàsà Yesù do",
+      "trad": "suivait Jésus",
+      "ref": "Marc 14:51"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpátá",
@@ -24679,11 +25439,28 @@
   "exemple": "Vɔ̀a ŋusù èvèawo le àlɔ̀ na Lɔt",
   "trad": "mais les deux hommes saisirent Loth par la main",
   "ref": "Genèse 19:10",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "le",
   "nom": "àlɔ̀",
   "suite": "na",
-  "litt": "saisir/main"
+  "litt": "saisir/main",
+  "acceptions": [
+   {
+    "sens": "prendre par la main",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 19:10",
+     "Actes 13:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Vɔ̀a ŋusù èvèawo le àlɔ̀ na Lɔt",
+      "trad": "mais les deux hommes saisirent Loth par la main",
+      "ref": "Genèse 19:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lè àsi",
@@ -25052,20 +25829,25 @@
  {
   "mot": "likè",
   "cat": "verbe",
-  "sens": "prendre racine, tenir ferme",
+  "sens": "prendre racine, s'enraciner, tenir ferme",
   "exemple": "ne bèa likè",
   "trad": "qu'elle s'enracine",
   "ref": "Marc 4:17",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "prendre racine",
+    "sens": "prendre racine, s'enraciner",
     "exemples": [
      {
       "mina": "ne bèa likè",
       "trad": "qu'elle s'enracine",
       "ref": "Marc 4:17"
      }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 4:17",
+     "Actes 9:31"
     ]
    },
    {
@@ -25075,10 +25857,22 @@
       "mina": "leke yebe fìɔdua la teŋu likè ɖo ò?",
       "trad": "comment son royaume pourra-t-il tenir ?",
       "ref": "Luc 11:18"
+     },
+     {
+      "mina": "do wo ŋusɛ̰ be woa likè",
+      "trad": "les encourageant à tenir ferme",
+      "ref": "Actes 13:43"
      }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:18",
+     "Actes 11:24",
+     "Actes 13:43"
     ]
    }
-  ]
+  ],
+  "article": "2026-12-26"
  },
  {
   "mot": "lili",
@@ -26259,6 +27053,32 @@
    }
   ],
   "article": "2026-12-26"
+ },
+ {
+  "mot": "miawo",
+  "cat": "pronom personnel",
+  "sens": "nous, forme appuyée",
+  "exemple": "Miawo tsa̰, mi va le do Àŋɛ̀nyuɛ̰ kèa na mì",
+  "trad": "nous aussi, nous venons vous annoncer cette Bonne Nouvelle",
+  "ref": "Actes 13:32",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nous, forme appuyée",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 10:47",
+     "Actes 13:32"
+    ],
+    "exemples": [
+     {
+      "mina": "Miawo tsa̰, mi va le do Àŋɛ̀nyuɛ̰ kèa na mì",
+      "trad": "nous aussi, nous venons vous annoncer cette Bonne Nouvelle",
+      "ref": "Actes 13:32"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "mìawo ŋutɔ",
@@ -27596,7 +28416,25 @@
   "exemple": "àmè kè nɔ̀nà ètè lè Mawu be ŋùkɔ̀a",
   "trad": "celui qui se tient devant Dieu",
   "ref": "Luc 1:19",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se tenir debout",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 1:19",
+     "Actes 14:8"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kè nɔ̀nà ètè lè Mawu be ŋùkɔ̀a",
+      "trad": "celui qui se tient devant Dieu",
+      "ref": "Luc 1:19"
+     }
+    ],
+    "var": "nɔ̀ ètè nu"
+   }
+  ]
  },
  {
   "mot": "nɔ̀tè kpɔ",
@@ -29369,6 +30207,31 @@
    }
   ],
   "article": "2026-12-26"
+ },
+ {
+  "mot": "ŋùkuvi gba̰",
+  "cat": "expression",
+  "sens": "devenir aveugle, « les yeux se brisent »",
+  "exemple": "Àpo ŋùkuviwo la gba̰",
+  "trad": "tes yeux seront crevés : tu seras aveugle",
+  "ref": "Actes 13:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "devenir aveugle, « les yeux se brisent »",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Àpo ŋùkuviwo la gba̰",
+      "trad": "tes yeux seront crevés : tu seras aveugle",
+      "ref": "Actes 13:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ŋùku kpɔpe",
@@ -31953,6 +32816,31 @@
   "statut": "confirmé"
  },
  {
+  "mot": "èvuɛ̰ sɔ kè",
+  "cat": "expression",
+  "sens": "pardon des péchés",
+  "exemple": "do èvuɛ̰ sɔ kè be àŋɛ̀a na mì",
+  "trad": "vous a annoncé la nouvelle du pardon des péchés",
+  "ref": "Actes 13:38",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pardon des péchés",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:38"
+    ],
+    "exemples": [
+     {
+      "mina": "do èvuɛ̰ sɔ kè be àŋɛ̀a na mì",
+      "trad": "vous a annoncé la nouvelle du pardon des péchés",
+      "ref": "Actes 13:38"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "sɔ … ɖo èdɔ",
   "cat": "expression",
   "sens": "entreprendre, mettre au travail",
@@ -32144,7 +33032,7 @@
  {
   "mot": "sù",
   "cat": "verbe",
-  "sens": "arriver, atteindre, suffire",
+  "sens": "arriver, atteindre, suffire, être digne de (sù la, « suffire pour »)",
   "exemple": "Ètɔ nyè be ètsɔwɔ̀wɔ be gàmè le sù",
   "trad": "le moment du deuil de mon père approche",
   "ref": "Genèse 27:41",
@@ -32181,6 +33069,20 @@
       "mina": "E sù vɔ̀",
       "trad": "cela suffit",
       "ref": "Luc 22:38"
+     }
+    ]
+   },
+   {
+    "sens": "être digne de (sù la, « suffire pour »)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:25"
+    ],
+    "exemples": [
+     {
+      "mina": "eye nyè mu sù la ɖè àfɔ̀kpa …",
+      "trad": "et je ne suis pas digne d'ôter les sandales …",
+      "ref": "Actes 13:25"
      }
     ]
    }
@@ -32414,6 +33316,84 @@
    }
   ],
   "article": "2026-12-26"
+ },
+ {
+  "mot": "gble sùsu mè na",
+  "cat": "expression",
+  "sens": "corrompre l'esprit de",
+  "exemple": "gble sùsu mè na àmè kèwo mu nyi Yudàvi òawo",
+  "trad": "gâtèrent l'esprit de ceux qui n'étaient pas juifs",
+  "ref": "Actes 14:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "corrompre l'esprit de",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 14:2"
+    ],
+    "exemples": [
+     {
+      "mina": "gble sùsu mè na àmè kèwo mu nyi Yudàvi òawo",
+      "trad": "gâtèrent l'esprit de ceux qui n'étaient pas juifs",
+      "ref": "Actes 14:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "susu vuɛ̰",
+  "cat": "expression",
+  "sens": "mauvaise pensée",
+  "exemple": "wo ɖo sùsu vuɛ̰",
+  "trad": "ils eurent de mauvaises pensées",
+  "ref": "Actes 14:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mauvaise pensée",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 8:22",
+     "Actes 14:2"
+    ],
+    "exemples": [
+     {
+      "mina": "wo ɖo sùsu vuɛ̰",
+      "trad": "ils eurent de mauvaises pensées",
+      "ref": "Actes 14:2"
+     }
+    ],
+    "var": "sùsu vuɛ̰"
+   }
+  ]
+ },
+ {
+  "mot": "trɔ … be susu",
+  "cat": "expression",
+  "sens": "faire changer d'avis",
+  "exemple": "Wo trɔ àmèha a be susu",
+  "trad": "ils firent changer la foule d'avis",
+  "ref": "Actes 14:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire changer d'avis",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 13:8",
+     "Actes 14:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo trɔ àmèha a be susu",
+      "trad": "ils firent changer la foule d'avis",
+      "ref": "Actes 14:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sù … si",
@@ -34577,11 +35557,43 @@
  {
   "mot": "tsa̰ … ɖɛ",
   "cat": "expression",
-  "sens": "ramasser, mettre de côté",
+  "sens": "ramasser, mettre de côté, choisir d'avance",
   "exemple": "ènu nana kè wo tsa̰ ɖɛ na Mawu a",
   "trad": "une offrande mise de côté pour Dieu",
   "ref": "Marc 7:11-12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ramasser, mettre de côté",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 7:11-12"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu nana kè wo tsa̰ ɖɛ na Mawu a",
+      "trad": "une offrande mise de côté pour Dieu",
+      "ref": "Marc 7:11-12"
+     }
+    ],
+    "repris": true
+   },
+   {
+    "sens": "choisir d'avance",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 10:41",
+     "Actes 13:48"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kèwo keŋu Mawu tsa̰ ɖɛ",
+      "trad": "tous ceux que Dieu avait choisis d'avance",
+      "ref": "Actes 13:48"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tsi",
@@ -35508,6 +36520,56 @@
       "mina": "Vòdu ɖe be ègbè ye",
       "trad": "c'est la voix d'un dieu",
       "ref": "Actes 12:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vevetɔ",
+  "cat": "adverbe",
+  "sens": "surtout",
+  "exemple": "vevetɔa, àlekè ye Mawu hṵ xɔ̀sè be àgbo …",
+  "trad": "surtout, comment Dieu avait ouvert la porte de la foi …",
+  "ref": "Actes 14:27",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "surtout",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 14:27"
+    ],
+    "exemples": [
+     {
+      "mina": "vevetɔa, àlekè ye Mawu hṵ xɔ̀sè be àgbo …",
+      "trad": "surtout, comment Dieu avait ouvert la porte de la foi …",
+      "ref": "Actes 14:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hṵnɔ̀",
+  "cat": "nom",
+  "sens": "prêtre (d'un vaudou)",
+  "exemple": "Vòdu Zeus … be hṵnɔ̀a",
+  "trad": "le prêtre du dieu Zeus",
+  "ref": "Actes 14:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "prêtre (d'un vaudou)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 14:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Vòdu Zeus … be hṵnɔ̀a",
+      "trad": "le prêtre du dieu Zeus",
+      "ref": "Actes 14:13"
      }
     ]
    }
@@ -37280,6 +38342,31 @@
   ]
  },
  {
+  "mot": "sɔ ye ɖokoe sɔ ɖo",
+  "cat": "expression",
+  "sens": "se faire passer pour",
+  "exemple": "e sɔ ye ɖokoe sɔ ɖo gblɔ̰ɖɛtɔ",
+  "trad": "il se faisait passer pour prophète",
+  "ref": "Actes 13:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se faire passer pour",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:6"
+    ],
+    "exemples": [
+     {
+      "mina": "e sɔ ye ɖokoe sɔ ɖo gblɔ̰ɖɛtɔ",
+      "trad": "il se faisait passer pour prophète",
+      "ref": "Actes 13:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "ye ŋutɔ",
   "cat": "expression",
   "sens": "lui-même",
@@ -37700,7 +38787,24 @@
   "exemple": "Mì yɔ ɛ̀ va na mù",
   "trad": "appelez-le pour moi",
   "ref": "Marc 10:49",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "appeler, faire venir",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:49",
+     "Actes 13:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì yɔ ɛ̀ va na mù",
+      "trad": "appelez-le pour moi",
+      "ref": "Marc 10:49"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "Yudàvi",
@@ -38099,14 +39203,46 @@
  {
   "mot": "zɔ̰ àzɔ̰lì",
   "cat": "syntagme verbal",
-  "sens": "faire route",
+  "sens": "faire route, marcher",
   "exemple": "E zɔ̰ àzɔ̰lì ŋùkèkè adrɛ̰",
   "trad": "il marcha sept jours",
   "ref": "Genèse 31:23",
   "statut": "confirmé",
   "verbe": "zɔ̰",
   "nom": "àzɔ̰lì",
-  "litt": "marcher/marche"
+  "litt": "marcher/marche",
+  "acceptions": [
+   {
+    "sens": "faire route",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:23",
+     "Luc 2:44"
+    ],
+    "exemples": [
+     {
+      "mina": "E zɔ̰ àzɔ̰lì ŋùkèkè adrɛ̰",
+      "trad": "il marcha sept jours",
+      "ref": "Genèse 31:23"
+     }
+    ]
+   },
+   {
+    "sens": "marcher",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 8:7",
+     "Actes 14:8"
+    ],
+    "exemples": [
+     {
+      "mina": "eye mu zɔ̰ àzɔ̰lì kpɔ ò",
+      "trad": "et il n'avait jamais marché",
+      "ref": "Actes 14:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "zɔ̰ ɖo",
@@ -40055,6 +41191,31 @@
   ]
  },
  {
+  "mot": "ka̰ka̰ ɖo e dji",
+  "cat": "expression",
+  "sens": "assurance",
+  "exemple": "Wo dona àŋɛ̀a ku ka̰ka̰ ɖo e dji",
+  "trad": "ils annonçaient la nouvelle avec assurance",
+  "ref": "Actes 14:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "assurance",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 14:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo dona àŋɛ̀a ku ka̰ka̰ ɖo e dji",
+      "trad": "ils annonçaient la nouvelle avec assurance",
+      "ref": "Actes 14:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "dɛ̰",
   "cat": "verbe",
   "sens": "disparaître, s'épuiser, manquer",
@@ -40611,9 +41772,52 @@
   "exemple": "eye e wɔ̀ vɔsa na ètɔa Izàk be Mawu",
   "trad": "et il offrit un sacrifice au Dieu de son père Isaac",
   "ref": "Genèse 46:1",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "wɔ̀",
-  "nom": "vɔsa"
+  "nom": "vɔsa",
+  "acceptions": [
+   {
+    "sens": "offrir un sacrifice",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 46:1",
+     "Actes 7:42",
+     "Actes 14:18"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e wɔ̀ vɔsa na ètɔa Izàk be Mawu",
+      "trad": "et il offrit un sacrifice au Dieu de son père Isaac",
+      "ref": "Genèse 46:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dji so … si",
+  "cat": "expression",
+  "sens": "demander à",
+  "exemple": "wo dji so Pilatò si be ne na woa wù ì",
+  "trad": "ils demandèrent à Pilate de le faire mourir",
+  "ref": "Actes 13:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "demander à",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:28"
+    ],
+    "exemples": [
+     {
+      "mina": "wo dji so Pilatò si be ne na woa wù ì",
+      "trad": "ils demandèrent à Pilate de le faire mourir",
+      "ref": "Actes 13:28"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "hɛ̰hlɛ̰",
@@ -40901,7 +42105,24 @@
   "exemple": "E ya, la bɔ̀ àpùdjihṵwo ɖo àgo",
   "trad": "lui, il rassemblera les bateaux sur la rive",
   "ref": "Genèse 49:13",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bateau",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 49:13",
+     "Actes 14:26"
+    ],
+    "exemples": [
+     {
+      "mina": "E ya, la bɔ̀ àpùdjihṵwo ɖo àgo",
+      "trad": "lui, il rassemblera les bateaux sur la rive",
+      "ref": "Genèse 49:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djɛ̰gbɔ̰gbɔ̰",
@@ -41469,7 +42690,25 @@
   "exemple": "E lè na Àgbètɔ be Èvia be ne kpe èfṵ sùgbɔ",
   "trad": "il faut que le Fils de l'homme souffre beaucoup",
   "ref": "Luc 9:22",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "il faut que (litt. il revient à)",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 9:22",
+     "Actes 14:22"
+    ],
+    "exemples": [
+     {
+      "mina": "E lè na Àgbètɔ be Èvia be ne kpe èfṵ sùgbɔ",
+      "trad": "il faut que le Fils de l'homme souffre beaucoup",
+      "ref": "Luc 9:22"
+     }
+    ],
+    "var": "e lè na … be"
+   }
+  ]
  },
  {
   "mot": "djè la",
@@ -41600,9 +42839,26 @@
   "exemple": "be le do àŋɛ̀nyuɛ̰ a na àmèwo …",
   "trad": "il annonçait la bonne nouvelle aux gens …",
   "ref": "Luc 20:1",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "do",
-  "nom": "àŋɛ̀nyuɛ̰"
+  "nom": "àŋɛ̀nyuɛ̰",
+  "acceptions": [
+   {
+    "sens": "annoncer la bonne nouvelle",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 20:1",
+     "Actes 14:7"
+    ],
+    "exemples": [
+     {
+      "mina": "be le do àŋɛ̀nyuɛ̰ a na àmèwo …",
+      "trad": "il annonçait la bonne nouvelle aux gens …",
+      "ref": "Luc 20:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do èzḭ tɔ̀tɔ",
@@ -43624,7 +44880,78 @@
   "exemple": "eye mìa hṵhṵ mìabe àfɔ̀kɔ kɔ̀ ɖɛ",
   "trad": "et secouez la poussière de vos pieds",
   "ref": "Luc 9:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "poussière des pieds",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 9:5",
+     "Actes 13:51"
+    ],
+    "exemples": [
+     {
+      "mina": "eye mìa hṵhṵ mìabe àfɔ̀kɔ kɔ̀ ɖɛ",
+      "trad": "et secouez la poussière de vos pieds",
+      "ref": "Luc 9:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mì àsi na",
+  "cat": "syntagme verbal",
+  "sens": "faire signe de la main à",
+  "exemple": "Paolò sitè, mì àsi na wo",
+  "trad": "Paul se leva et leur fit signe de la main",
+  "ref": "Actes 13:16",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire signe de la main à",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 5:7",
+     "Actes 13:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Paolò sitè, mì àsi na wo",
+      "trad": "Paul se leva et leur fit signe de la main",
+      "ref": "Actes 13:16"
+     }
+    ]
+   }
+  ],
+  "verbe": "mì",
+  "nom": "àsi",
+  "suite": "na"
+ },
+ {
+  "mot": "àgṵ",
+  "cat": "nom",
+  "sens": "assemblée, réunion",
+  "exemple": "Ekè àgṵa ka̰ vɔ̀a",
+  "trad": "quand l'assemblée se fut dispersée",
+  "ref": "Actes 13:43",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "assemblée, réunion",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 13:43"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè àgṵa ka̰ vɔ̀a",
+      "trad": "quand l'assemblée se fut dispersée",
+      "ref": "Actes 13:43"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àfɔ̀ɖodjinu",
@@ -43921,6 +45248,31 @@
   "trad": "cet homme était bon et fidèle",
   "ref": "Luc 23:50",
   "statut": "attesté"
+ },
+ {
+  "mot": "ànùkuaretɔ̀",
+  "cat": "adverbe",
+  "sens": "avec fidélité",
+  "exemple": "le xɔ̀sèa ɖo àsi ànùkuaretɔ̀",
+  "trad": "garder la foi avec fidélité",
+  "ref": "Actes 14:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avec fidélité",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 14:22"
+    ],
+    "exemples": [
+     {
+      "mina": "le xɔ̀sèa ɖo àsi ànùkuaretɔ̀",
+      "trad": "garder la foi avec fidélité",
+      "ref": "Actes 14:22"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àsrɔ̀ke",
@@ -44580,6 +45932,33 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ŋùda̰nuwɔ̀tɔ",
+  "cat": "nom",
+  "sens": "magicien",
+  "exemple": "Yudàvi ŋùda̰nuwɔ̀tɔ ɖe",
+  "trad": "un magicien juif",
+  "ref": "Actes 13:6",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "magicien",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 13:6",
+     "Actes 13:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Yudàvi ŋùda̰nuwɔ̀tɔ ɖe",
+      "trad": "un magicien juif",
+      "ref": "Actes 13:6"
+     }
+    ],
+    "var": "ŋùda̰dɔwɔ̀tɔ"
+   }
+  ]
+ },
+ {
   "mot": "ŋùkèkè",
   "cat": "nom",
   "sens": "jour, journée",
@@ -44641,7 +46020,25 @@
   "exemple": "ne bèa nyi ɖaseɖùɖu ɖo woa ŋuti",
   "trad": "pour que ce soit un témoignage contre eux",
   "ref": "Luc 9:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "témoignage",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 9:5",
+     "Actes 14:17"
+    ],
+    "exemples": [
+     {
+      "mina": "ne bèa nyi ɖaseɖùɖu ɖo woa ŋuti",
+      "trad": "pour que ce soit un témoignage contre eux",
+      "ref": "Luc 9:5"
+     }
+    ],
+    "var": "ɖase ɖùɖu"
+   }
+  ]
  },
  {
   "mot": "ɖiki … ku àfɔ̀",
@@ -44668,10 +46065,27 @@
   "exemple": "ɖo àtsɔ na mawuxɔa kudo èkpe xɔ̀asìwo …",
   "trad": "orné le temple de pierres précieuses …",
   "ref": "Luc 21:5",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "ɖo",
   "nom": "àtsɔ",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "orner, parer",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 21:5",
+     "Actes 14:13"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo àtsɔ na mawuxɔa kudo èkpe xɔ̀asìwo …",
+      "trad": "orné le temple de pierres précieuses …",
+      "ref": "Luc 21:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖo … èfìɔ",
@@ -45593,7 +47007,52 @@
   "exemple": "yebe ŋutila̰ mu nyì nyɔ̀ lè èyɔ̀do mè ò",
   "trad": "son corps n'a pas pourri dans le tombeau",
   "ref": "Actes 2:31",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pourrir",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 2:31",
+     "Actes 2:27",
+     "Actes 13:35"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe ŋutila̰ mu nyì nyɔ̀ lè èyɔ̀do mè ò",
+      "trad": "son corps n'a pas pourri dans le tombeau",
+      "ref": "Actes 2:31"
+     }
+    ],
+    "var": "nyìnyɔ̀"
+   }
+  ]
+ },
+ {
+  "mot": "nyɔna",
+  "cat": "nom",
+  "sens": "bienfait, bénédiction",
+  "exemple": "Mù la na mì nyɔna kɔ̀kɔ̀ɛ",
+  "trad": "je vous donnerai des bienfaits saints",
+  "ref": "Actes 13:34",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bienfait, bénédiction",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 33:11",
+     "Actes 13:34"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù la na mì nyɔna kɔ̀kɔ̀ɛ",
+      "trad": "je vous donnerai des bienfaits saints",
+      "ref": "Actes 13:34"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àgbè-mɔ",
@@ -45629,13 +47088,14 @@
   "exemple": "wo sɔ ɛ̀ ɖoɖa èhamèmèga̰wo",
   "trad": "ils l'envoyèrent aux anciens de l'Église",
   "ref": "Actes 11:30",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "ancien, responsable de l'Église",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 11:30"
+     "Actes 11:30",
+     "Actes 14:23"
     ],
     "exemples": [
      {
@@ -45734,7 +47194,24 @@
   "exemple": "mì gbe àmè kè nyi àɖèsa̰me",
   "trad": "vous avez refusé celui qui est un saint",
   "ref": "Actes 3:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "homme saint",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 3:14",
+     "Actes 13:35"
+    ],
+    "exemples": [
+     {
+      "mina": "mì gbe àmè kè nyi àɖèsa̰me",
+      "trad": "vous avez refusé celui qui est un saint",
+      "ref": "Actes 3:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èfìɔvi",
@@ -45912,7 +47389,24 @@
   "exemple": "wo gblɔ̰ Mawu be ènyàa ku èdjì ɖèɖe",
   "trad": "ils dirent la parole de Dieu avec assurance",
   "ref": "Actes 4:31",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "assurance, courage",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 4:31",
+     "Actes 4:29"
+    ],
+    "exemples": [
+     {
+      "mina": "wo gblɔ̰ Mawu be ènyàa ku èdjì ɖèɖe",
+      "trad": "ils dirent la parole de Dieu avec assurance",
+      "ref": "Actes 4:31"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ŋusɛ̰doamètɔ",
@@ -46534,13 +48028,14 @@
   "exemple": "dona veve ènu lè Mawu sɛ̰sɛ̰ mè",
   "trad": "était assidu dans l'adoration de Dieu",
   "ref": "Actes 10:2",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "adoration, religion",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 10:2"
+     "Actes 10:2",
+     "Actes 13:43"
     ],
     "exemples": [
      {
@@ -48083,7 +49578,24 @@
   "exemple": "eye wo savɔ na ɛ̀",
   "trad": "et ils lui offrirent un sacrifice",
   "ref": "Actes 7:41",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "offrir un sacrifice à",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 7:41",
+     "Actes 14:13"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo savɔ na ɛ̀",
+      "trad": "et ils lui offrirent un sacrifice",
+      "ref": "Actes 7:41"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "trì èdjì",
@@ -49067,7 +50579,9 @@
     "statut": "confirmé",
     "preuves": [
      "Actes 11:29",
-     "Actes 12:4"
+     "Actes 12:4",
+     "Actes 7:17",
+     "Actes 14:5"
     ],
     "exemples": [
      {
@@ -49075,7 +50589,8 @@
       "trad": "et les disciples décidèrent que …",
       "ref": "Actes 11:29"
      }
-    ]
+    ],
+    "var": "ɖo be"
    }
   ]
  },
@@ -49137,13 +50652,14 @@
   "exemple": "funua ye àmèwo yɔ xɔ̀sètɔwo lè tsutsugba̰ …",
   "trad": "c'est là que, pour la première fois, on appela les croyants …",
   "ref": "Actes 11:26",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "pour la première fois",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 11:26"
+     "Actes 11:26",
+     "Actes 14:26"
     ],
     "exemples": [
      {
