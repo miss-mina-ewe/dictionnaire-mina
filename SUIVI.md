@@ -6,7 +6,7 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (26 décembre 2026)
-- **3542 fiches**, dont 484 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **3543 fiches**, dont 484 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
 - **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-14 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
 - **Prochain chapitre : Actes 15**, quand il sera aligné dans `Projetmina`.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.

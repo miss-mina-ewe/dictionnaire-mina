@@ -1,26 +1,61 @@
 [
  {
   "mot": "à",
-  "cat": "particule",
-  "sens": "à la fin d'une question, après « ye » : est-ce … ? ; ferme un groupe commençant par « si » ou « quand » (ne se traduit pas)",
+  "cat": "particule interrogative",
+  "num": 1,
+  "sens": "est-ce que … ? (à la fin d'une question à laquelle on répond par oui ou non)",
   "exemple": "Ènyè ye à?",
   "trad": "est-ce moi ?",
   "ref": "Marc 14:19",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "à la fin d'une question, après « ye » : est-ce … ?",
+    "sens": "est-ce que … ? (à la fin d'une question à laquelle on répond par oui ou non)",
+    "var": "a",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:19",
+     "Genèse 29:6"
+    ],
     "exemples": [
      {
       "mina": "Ènyè ye à?",
       "trad": "est-ce moi ?",
       "ref": "Marc 14:19"
+     },
+     {
+      "mina": "E fɔ̰ nyuɛ̰ ɖe a ?",
+      "trad": "va-t-il bien ?",
+      "ref": "Genèse 29:6"
      }
     ]
-   },
+   }
+  ]
+ },
+ {
+  "mot": "à",
+  "cat": "particule",
+  "num": 2,
+  "sens": "marque la fin d'un groupe commençant par « si » ou « quand » (ne se traduit pas)",
+  "exemple": "Ne wò sɔ èvègo a, mù la yì àpùgo",
+  "trad": "si tu prends le nord, j'irai au sud",
+  "ref": "Genèse 13:9",
+  "statut": "confirmé",
+  "acceptions": [
    {
-    "sens": "ferme un groupe commençant par « si » ou « quand » (ne se traduit pas)",
+    "sens": "marque la fin d'un groupe commençant par « si » ou « quand » (ne se traduit pas)",
+    "var": "a",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 13:9",
+     "Luc 18:26"
+    ],
     "exemples": [
+     {
+      "mina": "Ne wò sɔ èvègo a, mù la yì àpùgo",
+      "trad": "si tu prends le nord, j'irai au sud",
+      "ref": "Genèse 13:9"
+     },
      {
       "mina": "Ne nènea ye à, àmè kɛ teŋu ga̰ ò?",
       "trad": "s'il en est ainsi, qui peut être sauvé ?",
