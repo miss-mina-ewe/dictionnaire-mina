@@ -7,12 +7,13 @@
 - **Les 300 mots les plus fréquents** ont leur article (360 fiches, 528 sens). *do* et *kpɔ* ont été rédigés à la main ; pour les autres, les sens ont été séparés à la main, et les preuves et une partie des exemples ont été choisis par script dans `Projetmina`, puis relus.
 - **Tous les autres mots** gardent leur fiche ; leurs expressions sont reliées automatiquement (fonction `relier`).
 - **La suite : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants).
-- 3448 fiches.
+- 3496 fiches.
+- **Actes 11 et 12** : premiers chapitres faits en entier avec la méthode mélangée. **Prochain chapitre : Actes 13**, quand il sera aligné.
 - **Relevé complet du 26 décembre 2026** : toutes les gloses sûres de tous les alignements (Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés) comparées au dictionnaire par `restes.py` et `statuts.py`. Ces chapitres n'ont pas été relus ligne par ligne comme Marc et Luc 1-19 : les mots et tournures utiles ont été choisis à la main dans le relevé, chaque exemple ajouté est contrôlé contre son verset.
 - Ancienne vérification par chapitre : arrêtée à Luc 18.
 
 ## Méthode mélangée : le chapitre pour trouver, le mot pour rédiger (26 décembre 2026)
-Elle complète la méthode par mot, elle ne la remplace pas. Elle sert pour chaque **nouveau chapitre aligné** (prochain : Actes 11). Les chapitres déjà alignés sont tous passés au relevé.
+Elle complète la méthode par mot, elle ne la remplace pas. Elle sert pour chaque **nouveau chapitre aligné** (prochain : Actes 13). Les chapitres déjà alignés sont tous passés au relevé.
 1. **Lire un chapitre** ligne par ligne et comparer chaque fiche (`fiches.py`, `compare.py`, `cherche.py`).
 2. **Classer ce qu'on trouve** : mot nouveau et simple = petite fiche ; sens vu une 2ᵉ fois = verset ajouté aux `preuves` et `confirmé` ; mot important à plusieurs sens = son article est perfectionné, à partir de tous les chapitres (2 ou 3 par chapitre, pas plus).
 3. **Montrer les changements du chapitre à l'autrice en une fois**, sans rien modifier, et attendre son « oui » avant de les envoyer.
@@ -90,8 +91,9 @@ Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle
 - « Reconnaître » a quatre fiches (*do … djèsi*, *do … djèsìdo*, *kpɔ … djèsi*, *kpɔ … do djèsi*) : les réunir sous *kpɔ … djèsi* ?
 - *do²* et *kpɔ²* (employés après un verbe) : catégorie « particule ? » à confirmer.
 
-## Sens retirés des articles, faute de preuve claire (26 décembre 2026)
-À remettre dès qu'un passage de `Projetmina` ou l'usage de Lomé les confirme : *trɔ̌* « revenir » ; *wɔ̀* « passer du temps » ; *nɔ̀* « être » ; *ta* « bord » ; *dji* « haut » ; *nɔ* « sein » ; *èmɔ́* « manière, possibilité, place » ; *tɔ́gbé* « vieil homme » ; *àpe* « maison ».
+## Sens retirés puis remis (26 décembre 2026)
+Neuf sens avaient été retirés à tort, parce que le script cherchait le mot seul. Ils sont revenus avec leurs preuves, trouvées dans des expressions et des mots composés : *trɔ̌* « revenir » (*trɔ va*), *wɔ̀* « passer du temps » (*wɔ̀ èpè èwì*), *nɔ̀* « être », *ta* « bord » (*àpùta*), *dji* « haut », *nɔ* « sein » (*nyìnɔsi*), *èmɔ́* « place, possibilité », *tɔ́gbé* « vieil homme », *àpe* « maison » (*àpenɔ̀*).
+**Règles :** chercher le mot seul, puis dans ses expressions et ses composés ; ne jamais retirer un sens sans l'accord de l'autrice, mais le noter ici « à vérifier ».
 
 `repris: true` dans une acception : statut `confirmé` repris de l'ancienne vérification, mais une seule preuve (ou aucune) retrouvée par script. À compléter.
 

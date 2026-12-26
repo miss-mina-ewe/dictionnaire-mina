@@ -1739,11 +1739,42 @@
  {
   "mot": "àleke be",
   "cat": "expression",
-  "sens": "de sorte que, ainsi",
+  "sens": "de sorte que, ainsi, si … que, au point que",
   "exemple": "àleke be mù ɖo la ɖì va kpɔ",
   "trad": "si bien que je dois descendre voir",
   "ref": "Genèse 18:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "de sorte que, ainsi",
+    "exemples": [
+     {
+      "mina": "àleke be mù ɖo la ɖì va kpɔ",
+      "trad": "si bien que je dois descendre voir",
+      "ref": "Genèse 18:21"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:21"
+    ],
+    "repris": true
+   },
+   {
+    "sens": "si … que, au point que",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:14"
+    ],
+    "exemples": [
+     {
+      "mina": "eye èdjì djɔ̀ ɛ̀ àleke be …",
+      "trad": "et elle fut si heureuse que …",
+      "ref": "Actes 12:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àlekè … ɖo",
@@ -2261,7 +2292,7 @@
  {
   "mot": "àmègá̰",
   "cat": "nom",
-  "sens": "grand personnage, notable, chef",
+  "sens": "grand personnage, notable, chef, ancien (responsable d'une communauté)",
   "exemple": "Yudàviwo be àmèga̰wo",
   "trad": "les chefs des Juifs",
   "ref": "Marc 12:12",
@@ -2275,7 +2306,12 @@
       "trad": "les chefs des Juifs",
       "ref": "Marc 12:12"
      }
-    ]
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 12:12"
+    ],
+    "repris": true
    },
    {
     "sens": "notable, chef",
@@ -2284,6 +2320,25 @@
       "mina": "Yudàviwo be àmèga̰ ɖèka",
       "trad": "un notable des Juifs",
       "ref": "Luc 18:18"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 18:18"
+    ],
+    "repris": true
+   },
+   {
+    "sens": "ancien (responsable d'une communauté)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 5:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Izràɛl be àmèga̰wo",
+      "trad": "les anciens d'Israël",
+      "ref": "Actes 5:21"
      }
     ]
    }
@@ -2654,15 +2709,21 @@
    },
    {
     "sens": "pays",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Marc 1:9"
+     "Marc 1:9",
+     "Actes 12:20"
     ],
     "exemples": [
      {
       "mina": "Galilea nyigba̰",
       "trad": "le pays de Galilée",
       "ref": "Marc 1:9"
+     },
+     {
+      "mina": "ɖo yebe ànyigba̰ dji ye ènu ɖùɖu sona …",
+      "trad": "car c'est de son pays que vient la nourriture …",
+      "ref": "Actes 12:20"
      }
     ]
    }
@@ -2831,9 +2892,9 @@
   "mot": "àpe",
   "cat": "pronom possessif",
   "sens": "mon, ma",
-  "exemple": "yebe àpenɔ̀a",
-  "trad": "sa maîtresse",
-  "ref": "Genèse 16:4",
+  "exemple": "ekèa ye le nyi àpe ŋutila̰",
+  "trad": "ceci est mon corps",
+  "ref": "Marc 14:22",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -2843,18 +2904,47 @@
      "Marc 10:20",
      "Genèse 16:2",
      "Marc 1:2",
-     "Marc 9:39"
+     "Marc 9:39",
+     "Marc 14:22"
+    ],
+    "exemples": [
+     {
+      "mina": "ekèa ye le nyi àpe ŋutila̰",
+      "trad": "ceci est mon corps",
+      "ref": "Marc 14:22"
+     }
+    ]
+   }
+  ],
+  "article": "2026-12-26",
+  "num": 1
+ },
+ {
+  "mot": "àpe",
+  "cat": "nom",
+  "sens": "maison",
+  "exemple": "yebe àpenɔ̀a",
+  "trad": "sa maîtresse (litt. la maîtresse de sa maison)",
+  "ref": "Genèse 16:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "maison",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 16:4"
     ],
     "exemples": [
      {
       "mina": "yebe àpenɔ̀a",
-      "trad": "sa maîtresse",
+      "trad": "sa maîtresse (litt. la maîtresse de sa maison)",
       "ref": "Genèse 16:4"
      }
     ]
    }
   ],
-  "article": "2026-12-26"
+  "lie": true,
+  "num": 2
  },
  {
   "mot": "àpetɔ",
@@ -3838,6 +3928,31 @@
   "trad": "la souffrance",
   "ref": "Marc 4:17",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èye",
+  "cat": "nom",
+  "sens": "ver",
+  "exemple": "eye èyewo ɖù ì kaka be ku",
+  "trad": "et des vers le rongèrent jusqu'à ce qu'il meure",
+  "ref": "Actes 12:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ver",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:23"
+    ],
+    "exemples": [
+     {
+      "mina": "eye èyewo ɖù ì kaka be ku",
+      "trad": "et des vers le rongèrent jusqu'à ce qu'il meure",
+      "ref": "Actes 12:23"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àyàɖùɖu",
@@ -6716,11 +6831,34 @@
  {
   "mot": "dɔ̌wɔ̀wɔ̌",
   "cat": "nom",
-  "sens": "travail",
+  "sens": "travail, œuvre",
   "exemple": "Dɔ̌wɔ̀wɔ̌ nyó.",
   "trad": "Le travail, c'est bien.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "travail, œuvre",
+    "exemples": [
+     {
+      "mina": "Dɔ̌wɔ̀wɔ̌ nyó.",
+      "trad": "Le travail, c'est bien.",
+      "ref": ""
+     },
+     {
+      "mina": "Mawu be màdjea be èdɔwɔ̀wɔa",
+      "trad": "l'œuvre de la grâce de Dieu",
+      "ref": "Actes 11:23"
+     }
+    ],
+    "preuves": [
+     "Grammaire Ako & de Barros (1969)",
+     "Actes 11:23"
+    ],
+    "var": "èdɔwɔ̀wɔ",
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "dɔ̰ àlɔ̰",
@@ -8076,11 +8214,43 @@
  {
   "mot": "ɖia",
   "cat": "verbe",
-  "sens": "surveiller",
+  "sens": "surveiller, garder",
   "exemple": "le ɖia Yesù",
   "trad": "surveillaient Jésus",
   "ref": "Marc 3:2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "surveiller",
+    "exemples": [
+     {
+      "mina": "le ɖia Yesù",
+      "trad": "surveillaient Jésus",
+      "ref": "Marc 3:2"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 3:2"
+    ],
+    "repris": true
+   },
+   {
+    "sens": "garder",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:4",
+     "Actes 12:6"
+    ],
+    "exemples": [
+     {
+      "mina": "le ɖia ègàkpaa",
+      "trad": "gardaient la prison",
+      "ref": "Actes 12:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖiatɔ",
@@ -8206,7 +8376,7 @@
  {
   "mot": "ɖo",
   "cat": "verbe",
-  "sens": "poser, établir, avoir, arriver, atteindre, envoyer, renvoyer, créer",
+  "sens": "poser, établir, avoir, arriver, atteindre, envoyer, renvoyer, créer, fixer, décider",
   "exemple": "ɖo",
   "trad": "être posé",
   "ref": "Genèse 1:1",
@@ -8294,6 +8464,22 @@
       "mina": "ekè ɖo djiŋùkusi ku ànyigba̰",
       "trad": "qui a créé le ciel et la terre",
       "ref": "Genèse 14:19"
+     }
+    ]
+   },
+   {
+    "sens": "fixer, décider",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:21",
+     "Actes 11:29",
+     "Actes 12:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè àza̰ kè wo ɖoa sùa",
+      "trad": "quand arriva le jour fixé",
+      "ref": "Actes 12:21"
      }
     ]
    }
@@ -8524,7 +8710,30 @@
   "exemple": "Mawu ɖo àsitè na yebe èdɔa",
   "trad": "Dieu mit fin à son travail",
   "ref": "Genèse 2:2",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mettre fin à, arrêter",
+    "exemples": [
+     {
+      "mina": "Mawu ɖo àsitè na yebe èdɔa",
+      "trad": "Dieu mit fin à son travail",
+      "ref": "Genèse 2:2"
+     },
+     {
+      "mina": "wo ɖo àsi tè",
+      "trad": "ils s'arrêtèrent",
+      "ref": "Actes 12:25"
+     }
+    ],
+    "preuves": [
+     "Genèse 2:2",
+     "Actes 12:25"
+    ],
+    "var": "ɖo àsi tè",
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ɖo àtɔ̰",
@@ -10222,10 +10431,10 @@
  {
   "mot": "dji",
   "cat": "postposition",
-  "sens": "sur, dessus",
-  "exemple": "djiŋùkusi",
-  "trad": "le ciel",
-  "ref": "Genèse 1:1",
+  "sens": "sur, dessus, haut",
+  "exemple": "lè ànyigba̰ dji",
+  "trad": "sur la terre",
+  "ref": "Marc 9:3",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -10239,9 +10448,29 @@
     ],
     "exemples": [
      {
+      "mina": "lè ànyigba̰ dji",
+      "trad": "sur la terre",
+      "ref": "Marc 9:3"
+     }
+    ]
+   },
+   {
+    "sens": "haut",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:1",
+     "Luc 1:42"
+    ],
+    "exemples": [
+     {
       "mina": "djiŋùkusi",
       "trad": "le ciel",
       "ref": "Genèse 1:1"
+     },
+     {
+      "mina": "E kɔ ègbè yì djì",
+      "trad": "elle éleva la voix",
+      "ref": "Luc 1:42"
      }
     ]
    }
@@ -12096,6 +12325,56 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ègàgbo",
+  "cat": "nom",
+  "sens": "porte de fer",
+  "exemple": "yì djè ègàgbo kè lè èdùa nua nu",
+  "trad": "et arrivèrent à la porte de fer, à l'entrée de la ville",
+  "ref": "Actes 12:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "porte de fer",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:10"
+    ],
+    "exemples": [
+     {
+      "mina": "yì djè ègàgbo kè lè èdùa nua nu",
+      "trad": "et arrivèrent à la porte de fer, à l'entrée de la ville",
+      "ref": "Actes 12:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègàxɔ",
+  "cat": "nom",
+  "sens": "prison, cellule",
+  "exemple": "kɔ̀kɔ̀ɛ ɖe klɛ̰ ɖo ègàxɔa mè",
+  "trad": "une lumière brilla dans la cellule",
+  "ref": "Actes 12:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "prison, cellule",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:7"
+    ],
+    "exemples": [
+     {
+      "mina": "kɔ̀kɔ̀ɛ ɖe klɛ̰ ɖo ègàxɔa mè",
+      "trad": "une lumière brilla dans la cellule",
+      "ref": "Actes 12:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "ègḛ̀",
   "cat": "nom",
   "sens": "barbe",
@@ -12328,6 +12607,32 @@
   "trad": "les plantes de la brousse seront ta nourriture",
   "ref": "Genèse 3:18",
   "statut": "attesté"
+ },
+ {
+  "mot": "ègbemèla̰",
+  "cat": "nom",
+  "sens": "animal sauvage",
+  "exemple": "mù kpɔ … ègbemèla̰wo",
+  "trad": "je vis … des animaux sauvages",
+  "ref": "Actes 11:6",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "animal sauvage",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:6",
+     "Genèse 2:20"
+    ],
+    "exemples": [
+     {
+      "mina": "mù kpɔ … ègbemèla̰wo",
+      "trad": "je vis … des animaux sauvages",
+      "ref": "Actes 11:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ègbè dodo",
@@ -13768,7 +14073,7 @@
  {
   "mot": "èmɔ́",
   "cat": "nom",
-  "sens": "chemin, rue",
+  "sens": "chemin, rue, place, possibilité",
   "exemple": "wo sɔna èdɔ̀nɔ̀wo ɖo èmɔwo to",
   "trad": "on mettait les malades au bord des chemins",
   "ref": "Marc 6:56",
@@ -13793,6 +14098,21 @@
       "mina": "gbɔ̰djɛ̰ lè èmɔ̰a dji",
       "trad": "en faisant des haltes en chemin",
       "ref": "Genèse 13:3"
+     }
+    ]
+   },
+   {
+    "sens": "place, possibilité",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 24:25",
+     "Luc 21:13"
+    ],
+    "exemples": [
+     {
+      "mina": "eye èmɔ̰ tsa̰ lè na àmèdjrowo",
+      "trad": "et il y a aussi de la place pour les hôtes",
+      "ref": "Genèse 24:25"
      }
     ]
    }
@@ -15339,6 +15659,31 @@
   "article": "2026-12-26"
  },
  {
+  "mot": "ètɔ̀dòmèkɔ̰ɛ̰",
+  "cat": "nom",
+  "sens": "île",
+  "exemple": "èdù kè lè ètɔ̀dòmèkɔ̰ɛ̰ kè wo yɔna be Kipròa …",
+  "trad": "le pays situé sur l'île qu'on appelle Chypre …",
+  "ref": "Actes 11:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "île",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 11:19"
+    ],
+    "exemples": [
+     {
+      "mina": "èdù kè lè ètɔ̀dòmèkɔ̰ɛ̰ kè wo yɔna be Kipròa …",
+      "trad": "le pays situé sur l'île qu'on appelle Chypre …",
+      "ref": "Actes 11:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "ètɔ̀ sàsra",
   "cat": "expression",
   "sens": "fleuve, rivière (litt. eau qui coule)",
@@ -16726,7 +17071,8 @@
     "sens": "maintenant, à présent",
     "statut": "confirmé",
     "preuves": [
-     "Genèse 20:7"
+     "Genèse 20:7",
+     "Actes 12:11"
     ],
     "exemples": [
      {
@@ -16734,8 +17080,7 @@
       "trad": "maintenant, rends à cet homme sa femme",
       "ref": "Genèse 20:7"
      }
-    ],
-    "repris": true
+    ]
    }
   ],
   "article": "2026-12-26"
@@ -17823,6 +18168,58 @@
   "num": 2
  },
  {
+  "mot": "Grik",
+  "cat": "nom",
+  "sens": "Grec",
+  "exemple": "wo tɔ … àŋɛ̀a dodo na Grikwo tsa̰",
+  "trad": "ils se mirent à annoncer la nouvelle aux Grecs aussi",
+  "ref": "Actes 11:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "Grec",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 11:20"
+    ],
+    "exemples": [
+     {
+      "mina": "wo tɔ … àŋɛ̀a dodo na Grikwo tsa̰",
+      "trad": "ils se mirent à annoncer la nouvelle aux Grecs aussi",
+      "ref": "Actes 11:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "goŋu",
+  "cat": "idéophone",
+  "sens": "fermement",
+  "exemple": "woa nɔ̀ Tɔhonɔ̀ yomè goŋu-goŋu",
+  "trad": "rester fermement attachés au Seigneur",
+  "ref": "Actes 11:23",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fermement",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:23",
+     "Genèse 49:24"
+    ],
+    "exemples": [
+     {
+      "mina": "woa nɔ̀ Tɔhonɔ̀ yomè goŋu-goŋu",
+      "trad": "rester fermement attachés au Seigneur",
+      "ref": "Actes 11:23"
+     }
+    ],
+    "var": "goŋu-goŋu"
+   }
+  ]
+ },
+ {
   "mot": "gòyitɔ",
   "cat": "nom",
   "sens": "orgueilleux",
@@ -18280,7 +18677,35 @@
     ]
    }
   ],
-  "article": "2026-12-26"
+  "article": "2026-12-26",
+  "num": 1
+ },
+ {
+  "mot": "gbe",
+  "cat": "nom",
+  "sens": "mission, but d'un déplacement",
+  "exemple": "ènu kè gbe wo dɔ̰ wo ɖoɖaa",
+  "trad": "ce pour quoi on les avait envoyés",
+  "ref": "Actes 12:25",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mission, but d'un déplacement",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:25",
+     "Genèse 49:9"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu kè gbe wo dɔ̰ wo ɖoɖaa",
+      "trad": "ce pour quoi on les avait envoyés",
+      "ref": "Actes 12:25"
+     }
+    ]
+   }
+  ],
+  "num": 2
  },
  {
   "mot": "gbe èsrɔ̰",
@@ -21317,7 +21742,49 @@
   "exemple": "Ŋusù Kirenètɔ ɖe tɔ̀ Simɔ̀n",
   "trad": "un homme de Cyrène s'appelait Simon",
   "ref": "Marc 15:21",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "habitant de Cyrène",
+    "exemples": [
+     {
+      "mina": "Ŋusù Kirenètɔ ɖe tɔ̀ Simɔ̀n",
+      "trad": "un homme de Cyrène s'appelait Simon",
+      "ref": "Marc 15:21"
+     }
+    ],
+    "preuves": [
+     "Marc 15:21",
+     "Actes 11:20"
+    ],
+    "statut": "confirmé"
+   }
+  ]
+ },
+ {
+  "mot": "Kipròtɔ",
+  "cat": "nom",
+  "sens": "habitant de Chypre",
+  "exemple": "Kipròtɔ ku Kirenètɔ ɖewo",
+  "trad": "des gens de Chypre et de Cyrène",
+  "ref": "Actes 11:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "habitant de Chypre",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 11:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Kipròtɔ ku Kirenètɔ ɖewo",
+      "trad": "des gens de Chypre et de Cyrène",
+      "ref": "Actes 11:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "Romàtɔ",
@@ -22082,7 +22549,56 @@
   "exemple": "Mùnyí krístòtɔ́.",
   "trad": "Je suis chrétienne.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chrétien",
+    "exemples": [
+     {
+      "mina": "Mùnyí krístòtɔ́.",
+      "trad": "Je suis chrétienne.",
+      "ref": ""
+     },
+     {
+      "mina": "àmèwo yɔ xɔ̀sètɔwo … be Kristòtɔ̀wo",
+      "trad": "les gens appelèrent les croyants « chrétiens »",
+      "ref": "Actes 11:26"
+     }
+    ],
+    "preuves": [
+     "Grammaire Ako & de Barros (1969)",
+     "Actes 11:26"
+    ],
+    "var": "Kristòtɔ̀",
+    "statut": "confirmé"
+   }
+  ]
+ },
+ {
+  "mot": "Kristò",
+  "cat": "nom",
+  "sens": "Christ",
+  "exemple": "leke ye Kristò teŋu nyi David be èvi ɖo …",
+  "trad": "comment le Christ peut-il être fils de David …",
+  "ref": "Marc 12:37",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "Christ",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 12:37",
+     "Actes 2:31"
+    ],
+    "exemples": [
+     {
+      "mina": "leke ye Kristò teŋu nyi David be èvi ɖo …",
+      "trad": "comment le Christ peut-il être fils de David …",
+      "ref": "Marc 12:37"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kròà … ò",
@@ -24096,7 +24612,29 @@
   "exemple": "e le ŋùkuvi ɖo e ŋuti dṵu",
   "trad": "elle le fixa du regard",
   "ref": "Marc 14:67",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fixer du regard",
+    "exemples": [
+     {
+      "mina": "e le ŋùkuvi ɖo e ŋuti dṵu",
+      "trad": "elle le fixa du regard",
+      "ref": "Marc 14:67"
+     },
+     {
+      "mina": "mù le ŋùkuvi ɖo e ŋuti nyuɛ̰ ɖe a",
+      "trad": "j'y fixai bien les yeux",
+      "ref": "Actes 11:6"
+     }
+    ],
+    "preuves": [
+     "Marc 14:67",
+     "Actes 11:6"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "lè àlɔ̰ mè",
@@ -26788,7 +27326,7 @@
  {
   "mot": "nɔ̀",
   "cat": "verbe",
-  "sens": "rester, habiter",
+  "sens": "rester, habiter, être, se trouver",
   "exemple": "E nɔ̀ funua",
   "trad": "il resta là-bas",
   "ref": "Marc 1:13",
@@ -26807,6 +27345,20 @@
       "mina": "E nɔ̀ funua",
       "trad": "il resta là-bas",
       "ref": "Marc 1:13"
+     }
+    ]
+   },
+   {
+    "sens": "être, se trouver",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 39:4"
+    ],
+    "exemples": [
+     {
+      "mina": "ku yebe ènunɔ̀amèsiwo",
+      "trad": "et ses biens (litt. ce qui est dans sa main)",
+      "ref": "Genèse 39:4"
      }
     ]
    }
@@ -26834,7 +27386,7 @@
  {
   "mot": "nɔ",
   "cat": "nom",
-  "sens": "femelle",
+  "sens": "femelle, sein",
   "exemple": "ègbɔ nɔ ɖekpekpe kè ŋuti èflì àlo èfu …",
   "trad": "toute chèvre qui aura des taches ou des poils …",
   "ref": "Genèse 30:32",
@@ -26854,6 +27406,20 @@
       "mina": "ègbɔ nɔ ɖekpekpe kè ŋuti èflì àlo èfu …",
       "trad": "toute chèvre qui aura des taches ou des poils …",
       "ref": "Genèse 30:32"
+     }
+    ]
+   },
+   {
+    "sens": "sein",
+    "statut": "attesté",
+    "preuves": [
+     "Cantique des cantiques 5:1"
+    ],
+    "exemples": [
+     {
+      "mina": "nyìnɔsi",
+      "trad": "lait (litt. eau du sein de la vache)",
+      "ref": "Cantique des cantiques 5:1"
      }
     ]
    }
@@ -29679,7 +30245,29 @@
   "exemple": "Mì pò nupo na àpetɔ nyè Esaò àleke be",
   "trad": "parlez ainsi à mon seigneur Ésaü",
   "ref": "Genèse 32:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "parler à",
+    "exemples": [
+     {
+      "mina": "Mì pò nupo na àpetɔ nyè Esaò àleke be",
+      "trad": "parlez ainsi à mon seigneur Ésaü",
+      "ref": "Genèse 32:5"
+     },
+     {
+      "mina": "pò nupo na dùkɔ̰a",
+      "trad": "parla au peuple",
+      "ref": "Actes 12:21"
+     }
+    ],
+    "preuves": [
+     "Genèse 32:5",
+     "Actes 12:21"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "pò … ku àta̰ŋù",
@@ -30216,7 +30804,36 @@
     ]
    }
   ],
-  "article": "2026-12-26"
+  "article": "2026-12-26",
+  "num": 1
+ },
+ {
+  "mot": "si",
+  "cat": "nom",
+  "sens": "main, pouvoir",
+  "exemple": "hlùɛ̰ mù ga̰ lè Herod Agripà … si",
+  "trad": "me sauver de la main d'Hérode Agrippa …",
+  "ref": "Actes 12:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "main, pouvoir",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:11",
+     "Genèse 8:3",
+     "Actes 1:4"
+    ],
+    "exemples": [
+     {
+      "mina": "hlùɛ̰ mù ga̰ lè Herod Agripà … si",
+      "trad": "me sauver de la main d'Hérode Agrippa …",
+      "ref": "Actes 12:11"
+     }
+    ]
+   }
+  ],
+  "num": 2
  },
  {
   "mot": "sḭ",
@@ -30302,6 +30919,31 @@
   "trad": "et ils coururent",
   "ref": "Marc 6:33",
   "statut": "confirmé"
+ },
+ {
+  "mot": "Sidɔ̀ntɔ",
+  "cat": "nom",
+  "sens": "habitant de Sidon",
+  "exemple": "Herod Agripà bidjì do Tirò ku Sidɔ̀ntɔwo",
+  "trad": "Hérode Agrippa se fâcha contre les gens de Tyr et de Sidon",
+  "ref": "Actes 12:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "habitant de Sidon",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Herod Agripà bidjì do Tirò ku Sidɔ̀ntɔwo",
+      "trad": "Hérode Agrippa se fâcha contre les gens de Tyr et de Sidon",
+      "ref": "Actes 12:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sìgbè",
@@ -31758,7 +32400,7 @@
  {
   "mot": "ta",
   "cat": "nom",
-  "sens": "sommet, dessus",
+  "sens": "sommet, dessus, bord",
   "exemple": "wo lia … ta …",
   "trad": "ils montèrent sur …",
   "ref": "Marc 2:4",
@@ -31778,6 +32420,21 @@
      }
     ],
     "repris": true
+   },
+   {
+    "sens": "bord",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:49",
+     "Genèse 32:13"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè àpùta kɔ nène",
+      "trad": "comme le sable du bord de mer",
+      "ref": "Genèse 41:49"
+     }
+    ]
    }
   ],
   "article": "2026-12-26"
@@ -32067,15 +32724,21 @@
    },
    {
     "sens": "fois",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Genèse 7:2"
+     "Genèse 7:2",
+     "Actes 12:4"
     ],
     "exemples": [
      {
       "mina": "èvè-èvè tèpe adrɛ̰",
       "trad": "deux par deux, sept fois",
       "ref": "Genèse 7:2"
+     },
+     {
+      "mina": "gba̰da̰gba̰ èhasòso ènè-ènè tèpe ènè",
+      "trad": "quatre groupes de quatre soldats",
+      "ref": "Actes 12:4"
      }
     ]
    }
@@ -32679,16 +33342,17 @@
  {
   "mot": "tɔ́gbé",
   "cat": "nom",
-  "sens": "ancêtre, grand-père",
-  "exemple": "yebe tɔgbeyɔvi Lɔt",
-  "trad": "son petit-fils Loth",
-  "ref": "Genèse 11:31",
+  "sens": "ancêtre, grand-père, vieil homme",
+  "exemple": "woa tɔgbewo be èkɔ̀nu",
+  "trad": "la coutume de leurs ancêtres",
+  "ref": "Marc 7:3",
   "statut": "confirmé",
   "acceptions": [
    {
     "sens": "ancêtre, grand-père",
     "statut": "confirmé",
     "preuves": [
+     "Marc 7:3",
      "Luc 11:47",
      "Marc 11:10",
      "Genèse 43:23",
@@ -32696,9 +33360,23 @@
     ],
     "exemples": [
      {
-      "mina": "yebe tɔgbeyɔvi Lɔt",
-      "trad": "son petit-fils Loth",
-      "ref": "Genèse 11:31"
+      "mina": "woa tɔgbewo be èkɔ̀nu",
+      "trad": "la coutume de leurs ancêtres",
+      "ref": "Marc 7:3"
+     }
+    ]
+   },
+   {
+    "sens": "vieil homme",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 21:7"
+    ],
+    "exemples": [
+     {
+      "mina": "lè yebe tɔgbekuku mè",
+      "trad": "dans sa vieillesse",
+      "ref": "Genèse 21:7"
      }
     ]
    }
@@ -33118,7 +33796,7 @@
  {
   "mot": "trɔ̌",
   "cat": "verbe",
-  "sens": "tourner, se retourner, devenir, changer, de nouveau",
+  "sens": "tourner, se retourner, revenir, devenir, changer, de nouveau",
   "exemple": "Tɔhonɔ̀ trɔ kpɔ Petrò",
   "trad": "le Seigneur se retourna et regarda Pierre",
   "ref": "Luc 22:61",
@@ -33138,6 +33816,22 @@
       "mina": "Tɔhonɔ̀ trɔ kpɔ Petrò",
       "trad": "le Seigneur se retourna et regarda Pierre",
       "ref": "Luc 22:61"
+     }
+    ]
+   },
+   {
+    "sens": "revenir",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:21",
+     "Actes 3:19",
+     "Actes 5:22"
+    ],
+    "exemples": [
+     {
+      "mina": "trɔ va Tɔhonɔ̀ gbɔ",
+      "trad": "revinrent vers le Seigneur",
+      "ref": "Actes 11:21"
      }
     ]
    },
@@ -33257,7 +33951,24 @@
   "exemple": "mu gbà trɔva … ò",
   "trad": "qu'il ne revienne pas",
   "ref": "Marc 13:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "revenir",
+    "exemples": [
+     {
+      "mina": "mu gbà trɔva … ò",
+      "trad": "qu'il ne revienne pas",
+      "ref": "Marc 13:16"
+     }
+    ],
+    "preuves": [
+     "Marc 13:16",
+     "Marc 2:1"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "trɔyì",
@@ -34737,11 +35448,43 @@
  {
   "mot": "vòdu",
   "cat": "nom",
-  "sens": "divinité, fétiche, idole",
+  "sens": "divinité, fétiche, idole, dieu (en général)",
   "exemple": "nukɛ ŋuti wò fḭ vòdu nyèwo ɖo ò ?",
   "trad": "pourquoi as-tu volé mes dieux ?",
   "ref": "Genèse 31:30",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "divinité, fétiche, idole",
+    "exemples": [
+     {
+      "mina": "nukɛ ŋuti wò fḭ vòdu nyèwo ɖo ò ?",
+      "trad": "pourquoi as-tu volé mes dieux ?",
+      "ref": "Genèse 31:30"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:30"
+    ],
+    "repris": true
+   },
+   {
+    "sens": "dieu (en général)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:22",
+     "Actes 7:40"
+    ],
+    "exemples": [
+     {
+      "mina": "Vòdu ɖe be ègbè ye",
+      "trad": "c'est la voix d'un dieu",
+      "ref": "Actes 12:22"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "vòkla̰",
@@ -35557,7 +36300,7 @@
  {
   "mot": "wɔ̀",
   "cat": "verbe",
-  "sens": "faire",
+  "sens": "faire, passer du temps",
   "exemple": "Mawu wɔ̀ lilikpo",
   "trad": "Dieu fit la voûte du ciel",
   "ref": "Genèse 1:7",
@@ -35577,6 +36320,21 @@
       "mina": "Mawu wɔ̀ lilikpo",
       "trad": "Dieu fit la voûte du ciel",
       "ref": "Genèse 1:7"
+     }
+    ]
+   },
+   {
+    "sens": "passer du temps",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:38",
+     "Marc 4:17"
+    ],
+    "exemples": [
+     {
+      "mina": "E wɔ̀ èpè èwì ye mù nɔ̀ gbɔ wò",
+      "trad": "cela fait vingt ans que je suis chez toi",
+      "ref": "Genèse 31:38"
      }
     ]
    }
@@ -35728,11 +36486,33 @@
   "exemple": "wo wɔ̀ àlɔ̀ na ètɔa",
   "trad": "ils firent des signes au père",
   "ref": "Luc 1:62",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "wɔ̀",
   "nom": "àlɔ̀",
   "suite": "na",
-  "litt": "faire/main"
+  "litt": "faire/main",
+  "acceptions": [
+   {
+    "sens": "faire signe à",
+    "exemples": [
+     {
+      "mina": "wo wɔ̀ àlɔ̀ na ètɔa",
+      "trad": "ils firent des signes au père",
+      "ref": "Luc 1:62"
+     },
+     {
+      "mina": "E wɔ̀ àlɔ̀ na wo be woa nɔ̀ kpoo",
+      "trad": "il leur fit signe de la main de se taire",
+      "ref": "Actes 12:17"
+     }
+    ],
+    "preuves": [
+     "Luc 1:62",
+     "Actes 12:17"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "wɔ̀ àmè",
@@ -35798,7 +36578,31 @@
   "exemple": "… wɔ̀ ɖo àdjɔ̀gbè kè mù fìa̰ … a dji",
   "trad": "… j'agirai selon la promesse que j'ai faite …",
   "ref": "Genèse 26:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "agir selon",
+    "exemples": [
+     {
+      "mina": "… wɔ̀ ɖo àdjɔ̀gbè kè mù fìa̰ … a dji",
+      "trad": "… j'agirai selon la promesse que j'ai faite …",
+      "ref": "Genèse 26:3"
+     },
+     {
+      "mina": "Eye e wɔ̀ do e dji",
+      "trad": "et il fit ainsi",
+      "ref": "Actes 12:8"
+     }
+    ],
+    "preuves": [
+     "Genèse 26:3",
+     "Actes 12:8",
+     "Luc 8:21"
+    ],
+    "var": "wɔ̀ do … dji",
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "wɔ̀ èdɔ",
@@ -36564,7 +37368,9 @@
     "sens": "aller",
     "statut": "confirmé",
     "preuves": [
-     "Genèse 8:7"
+     "Genèse 8:7",
+     "Actes 12:12",
+     "Actes 11:25"
     ],
     "exemples": [
      {
@@ -36572,8 +37378,7 @@
       "trad": "il volait, allait et revenait",
       "ref": "Genèse 8:7"
      }
-    ],
-    "repris": true
+    ]
    }
   ],
   "article": "2026-12-26"
@@ -37011,11 +37816,42 @@
  {
   "mot": "zè ɖèka",
   "cat": "expression",
-  "sens": "aussitôt, à la fois, d'un coup",
+  "sens": "aussitôt, à la fois, d'un coup, soudain",
   "exemple": "zè ɖèkaa",
   "trad": "aussitôt",
   "ref": "Genèse 14:14",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "aussitôt, à la fois, d'un coup",
+    "exemples": [
+     {
+      "mina": "zè ɖèkaa",
+      "trad": "aussitôt",
+      "ref": "Genèse 14:14"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 14:14"
+    ],
+    "repris": true
+   },
+   {
+    "sens": "soudain",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Zè ɖèkaa, Tɔhonɔ̀ be àtikplɔtɔ ɖe ze ɖo e dji",
+      "trad": "soudain, un ange du Seigneur lui apparut",
+      "ref": "Actes 12:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ze ɖo X dji",
@@ -39027,6 +39863,31 @@
       "mina": "ne mìa nɔ̀ ànyi lè fìɔzìkpe dji",
       "trad": "pour que vous soyez assis sur un trône",
       "ref": "Luc 22:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èfìɔwu",
+  "cat": "nom",
+  "sens": "vêtement royal",
+  "exemple": "Herod Agripà do yebe èfìɔwua",
+  "trad": "Hérode Agrippa mit son vêtement royal",
+  "ref": "Actes 12:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vêtement royal",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Herod Agripà do yebe èfìɔwua",
+      "trad": "Hérode Agrippa mit son vêtement royal",
+      "ref": "Actes 12:21"
      }
     ]
    }
@@ -41113,6 +41974,37 @@
   "statut": "confirmé"
  },
  {
+  "mot": "kpoo",
+  "cat": "idéophone",
+  "sens": "silencieux, tranquille",
+  "exemple": "E wɔ̀ àlɔ̀ na wo be woa nɔ̀ kpoo",
+  "trad": "il leur fit signe de rester silencieux",
+  "ref": "Actes 12:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "silencieux, tranquille",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:17",
+     "Marc 14:6"
+    ],
+    "exemples": [
+     {
+      "mina": "E wɔ̀ àlɔ̀ na wo be woa nɔ̀ kpoo",
+      "trad": "il leur fit signe de rester silencieux",
+      "ref": "Actes 12:17"
+     },
+     {
+      "mina": "Mì tàsi ì ɖɛ kpoo",
+      "trad": "laissez-la tranquille",
+      "ref": "Marc 14:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "kpe àhùa kudo",
   "cat": "expression",
   "sens": "affronter à la guerre",
@@ -42361,7 +43253,29 @@
   "ref": "Luc 19:17",
   "statut": "confirmé",
   "verbe": "wɔ̀",
-  "nom": "ànùkua"
+  "nom": "ànùkua",
+  "acceptions": [
+   {
+    "sens": "agir avec fidélité",
+    "exemples": [
+     {
+      "mina": "Wò wɔ̀ ànùkua lè ènu vi ɖe mè",
+      "trad": "tu as été fidèle dans une petite chose",
+      "ref": "Luc 19:17"
+     },
+     {
+      "mina": "eye woa wɔ̀ ànùkua na ɛ̀",
+      "trad": "et à lui être fidèles",
+      "ref": "Actes 11:23"
+     }
+    ],
+    "preuves": [
+     "Luc 19:17",
+     "Actes 11:23"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "wɛ̀tɛ̀klɛ̀",
@@ -44082,6 +44996,32 @@
   "num": 2
  },
  {
+  "mot": "sa̰sa̰",
+  "cat": "adjectif",
+  "sens": "attaché",
+  "exemple": "eye yebe to ènèawo lè sa̰sa̰",
+  "trad": "et ses quatre coins étaient attachés",
+  "ref": "Actes 11:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "attaché",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:5",
+     "Actes 10:11"
+    ],
+    "exemples": [
+     {
+      "mina": "eye yebe to ènèawo lè sa̰sa̰",
+      "trad": "et ses quatre coins étaient attachés",
+      "ref": "Actes 11:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "sa̰ ŋùku gòdò",
   "cat": "expression",
   "sens": "promener son regard autour, regarder tout autour",
@@ -44654,6 +45594,57 @@
   "trad": "une grande peur tomba sur la communauté entière",
   "ref": "Actes 5:11",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èhamèmèga̰",
+  "cat": "nom",
+  "sens": "ancien, responsable de l'Église",
+  "exemple": "wo sɔ ɛ̀ ɖoɖa èhamèmèga̰wo",
+  "trad": "ils l'envoyèrent aux anciens de l'Église",
+  "ref": "Actes 11:30",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ancien, responsable de l'Église",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 11:30"
+    ],
+    "exemples": [
+     {
+      "mina": "wo sɔ ɛ̀ ɖoɖa èhamèmèga̰wo",
+      "trad": "ils l'envoyèrent aux anciens de l'Église",
+      "ref": "Actes 11:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhamètɔ",
+  "cat": "nom",
+  "sens": "membre d'un groupe, membre de l'Église",
+  "exemple": "èhamètɔwo le fa̰kue veve ɖe na Mawu",
+  "trad": "les membres de l'Église priaient Dieu avec ardeur",
+  "ref": "Actes 12:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "membre d'un groupe, membre de l'Église",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:5",
+     "Actes 12:1"
+    ],
+    "exemples": [
+     {
+      "mina": "èhamètɔwo le fa̰kue veve ɖe na Mawu",
+      "trad": "les membres de l'Église priaient Dieu avec ardeur",
+      "ref": "Actes 12:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nɔ̀vi wɔ̀wɔ",
@@ -46920,7 +47911,25 @@
   "exemple": "mù le ka̰ ɖo e dji na mì be",
   "trad": "je vous l'assure",
   "ref": "Luc 9:27",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "assurer, certifier à",
+    "exemples": [
+     {
+      "mina": "mù le ka̰ ɖo e dji na mì be",
+      "trad": "je vous l'assure",
+      "ref": "Luc 9:27"
+     }
+    ],
+    "preuves": [
+     "Luc 9:27",
+     "Actes 12:15",
+     "Actes 2:29"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "gble èto na",
@@ -47660,5 +48669,779 @@
   "trad": "Neftali est une gazelle en liberté",
   "ref": "Genèse 49:21",
   "statut": "attesté"
+ },
+ {
+  "mot": "djè àɖàhù",
+  "cat": "syntagme verbal",
+  "sens": "devenir fou",
+  "exemple": "Wò le djè àɖàhùa ye à?",
+  "trad": "es-tu en train de devenir folle ?",
+  "ref": "Actes 12:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "devenir fou",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò le djè àɖàhùa ye à?",
+      "trad": "es-tu en train de devenir folle ?",
+      "ref": "Actes 12:15"
+     }
+    ]
+   }
+  ],
+  "verbe": "djè",
+  "nom": "àɖàhù"
+ },
+ {
+  "mot": "wɔ̀ ɖèka",
+  "cat": "expression",
+  "sens": "se mettre d'accord (litt. faire un)",
+  "exemple": "Nène a àmèawo wɔ̀ ɖèka",
+  "trad": "alors ces gens se mirent d'accord",
+  "ref": "Actes 12:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se mettre d'accord (litt. faire un)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Nène a àmèawo wɔ̀ ɖèka",
+      "trad": "alors ces gens se mirent d'accord",
+      "ref": "Actes 12:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lètè kpɔ",
+  "cat": "expression",
+  "sens": "attendre",
+  "exemple": "ènu kèwo Yudàviwo lètè kpɔa",
+  "trad": "ce que les Juifs attendaient",
+  "ref": "Actes 12:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "attendre",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:11"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu kèwo Yudàviwo lètè kpɔa",
+      "trad": "ce que les Juifs attendaient",
+      "ref": "Actes 12:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ èdjì mè",
+  "cat": "expression",
+  "sens": "changer de cœur, se convertir",
+  "exemple": "àmè kèwo mu nyi Yudàvi òawo tsa̰ trɔ èdjì mè",
+  "trad": "ceux qui ne sont pas juifs changent de cœur, eux aussi",
+  "ref": "Actes 11:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "changer de cœur, se convertir",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 11:18"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kèwo mu nyi Yudàvi òawo tsa̰ trɔ èdjì mè",
+      "trad": "ceux qui ne sont pas juifs changent de cœur, eux aussi",
+      "ref": "Actes 11:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ gogo na",
+  "cat": "expression",
+  "sens": "rendre gloire à",
+  "exemple": "ɖo mu sɔ gogo na Mawu ò",
+  "trad": "parce qu'il n'avait pas rendu gloire à Dieu",
+  "ref": "Actes 12:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "rendre gloire à",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:23"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo mu sɔ gogo na Mawu ò",
+      "trad": "parce qu'il n'avait pas rendu gloire à Dieu",
+      "ref": "Actes 12:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "va djèsi ye ɖokoe",
+  "cat": "expression",
+  "sens": "revenir à soi, reprendre ses esprits",
+  "exemple": "Petrò va djèsi ye ɖokoe",
+  "trad": "Pierre revint à lui",
+  "ref": "Actes 12:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "revenir à soi, reprendre ses esprits",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Petrò va djèsi ye ɖokoe",
+      "trad": "Pierre revint à lui",
+      "ref": "Actes 12:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sò àyo",
+  "cat": "syntagme verbal",
+  "sens": "pousser des cris, acclamer",
+  "exemple": "woawo keŋu sò àyo",
+  "trad": "tous poussèrent des cris",
+  "ref": "Actes 12:22",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pousser des cris, acclamer",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:22",
+     "Actes 2:26"
+    ],
+    "exemples": [
+     {
+      "mina": "woawo keŋu sò àyo",
+      "trad": "tous poussèrent des cris",
+      "ref": "Actes 12:22"
+     },
+     {
+      "mina": "eye àɖe nyè sò àyo",
+      "trad": "et ma langue crie de joie",
+      "ref": "Actes 2:26"
+     }
+    ]
+   }
+  ],
+  "verbe": "sò",
+  "nom": "àyo"
+ },
+ {
+  "mot": "ɖè … mè na",
+  "cat": "expression",
+  "sens": "expliquer, raconter à",
+  "exemple": "ɖè lekè ènuwo yì ɖoa mè na wo",
+  "trad": "leur expliqua comment les choses s'étaient passées",
+  "ref": "Actes 11:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "expliquer, raconter à",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:4",
+     "Actes 11:13"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖè lekè ènuwo yì ɖoa mè na wo",
+      "trad": "leur expliqua comment les choses s'étaient passées",
+      "ref": "Actes 11:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hṵ yì",
+  "cat": "expression",
+  "sens": "partir, se déplacer",
+  "exemple": "hṵ yì tsi kaka Foenikè",
+  "trad": "partirent jusqu'en Phénicie",
+  "ref": "Actes 11:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "partir, se déplacer",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:19",
+     "Actes 7:2"
+    ],
+    "exemples": [
+     {
+      "mina": "hṵ yì tsi kaka Foenikè",
+      "trad": "partirent jusqu'en Phénicie",
+      "ref": "Actes 11:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsi kaka",
+  "cat": "expression",
+  "sens": "jusqu'à (un lieu)",
+  "exemple": "hṵ yì tsi kaka Foenikè",
+  "trad": "partirent jusqu'en Phénicie",
+  "ref": "Actes 11:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "jusqu'à (un lieu)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 11:19"
+    ],
+    "exemples": [
+     {
+      "mina": "hṵ yì tsi kaka Foenikè",
+      "trad": "partirent jusqu'en Phénicie",
+      "ref": "Actes 11:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yɔ … va",
+  "cat": "expression",
+  "sens": "faire venir",
+  "exemple": "ne woa yì yɔ Simɔ̀n … va",
+  "trad": "pour qu'ils aillent faire venir Simon …",
+  "ref": "Actes 11:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire venir",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:13",
+     "Actes 10:5"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa yì yɔ Simɔ̀n … va",
+      "trad": "pour qu'ils aillent faire venir Simon …",
+      "ref": "Actes 11:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bla ègo dji",
+  "cat": "expression",
+  "sens": "mettre sa ceinture",
+  "exemple": "Bla ègo dji",
+  "trad": "mets ta ceinture",
+  "ref": "Actes 12:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mettre sa ceinture",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:8",
+     "Marc 1:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Bla ègo dji",
+      "trad": "mets ta ceinture",
+      "ref": "Actes 12:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tu … ɖo … mè",
+  "cat": "expression",
+  "sens": "enfermer dans",
+  "exemple": "e tu ì ɖo ègàkpa mè",
+  "trad": "il l'enferma en prison",
+  "ref": "Actes 12:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "enfermer dans",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:4"
+    ],
+    "exemples": [
+     {
+      "mina": "e tu ì ɖo ègàkpa mè",
+      "trad": "il l'enferma en prison",
+      "ref": "Actes 12:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè ye ɖokoe si",
+  "cat": "expression",
+  "sens": "de soi-même, tout seul (litt. dans sa propre main)",
+  "exemple": "àgboa, hṵ lè ye ɖokoe si",
+  "trad": "la porte s'ouvrit d'elle-même",
+  "ref": "Actes 12:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "de soi-même, tout seul (litt. dans sa propre main)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:10",
+     "Genèse 8:3"
+    ],
+    "exemples": [
+     {
+      "mina": "àgboa, hṵ lè ye ɖokoe si",
+      "trad": "la porte s'ouvrit d'elle-même",
+      "ref": "Actes 12:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo è be",
+  "cat": "expression",
+  "sens": "décider que",
+  "exemple": "Eye nukplaviawo ɖo è be …",
+  "trad": "et les disciples décidèrent que …",
+  "ref": "Actes 11:29",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "décider que",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:29",
+     "Actes 12:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye nukplaviawo ɖo è be …",
+      "trad": "et les disciples décidèrent que …",
+      "ref": "Actes 11:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo e dji",
+  "cat": "expression",
+  "sens": "davantage, de plus en plus",
+  "exemple": "Mawu be ènyàa le sḭ, le gba̰kpe ɖo e dji",
+  "trad": "la parole de Dieu grandissait et se répandait de plus en plus",
+  "ref": "Actes 12:24",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "davantage, de plus en plus",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:24",
+     "Actes 4:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu be ènyàa le sḭ, le gba̰kpe ɖo e dji",
+      "trad": "la parole de Dieu grandissait et se répandait de plus en plus",
+      "ref": "Actes 12:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpe … dji",
+  "cat": "expression",
+  "sens": "être capable de, avoir les moyens de",
+  "exemple": "ne na ènu kè dji be kpea",
+  "trad": "qu'il donne ce qu'il peut",
+  "ref": "Actes 11:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être capable de, avoir les moyens de",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 11:29"
+    ],
+    "exemples": [
+     {
+      "mina": "ne na ènu kè dji be kpea",
+      "trad": "qu'il donne ce qu'il peut",
+      "ref": "Actes 11:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè tsútsúgbá̰",
+  "cat": "expression",
+  "sens": "pour la première fois",
+  "exemple": "funua ye àmèwo yɔ xɔ̀sètɔwo lè tsutsugba̰ …",
+  "trad": "c'est là que, pour la première fois, on appela les croyants …",
+  "ref": "Actes 11:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pour la première fois",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 11:26"
+    ],
+    "exemples": [
+     {
+      "mina": "funua ye àmèwo yɔ xɔ̀sètɔwo lè tsutsugba̰ …",
+      "trad": "c'est là que, pour la première fois, on appela les croyants …",
+      "ref": "Actes 11:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ … do … si",
+  "cat": "expression",
+  "sens": "confier à",
+  "exemple": "sɔ ɛ̀ do gba̰da̰gba̰ èhasòso … si",
+  "trad": "le confia à des groupes de soldats …",
+  "ref": "Actes 12:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "confier à",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:4"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ ɛ̀ do gba̰da̰gba̰ èhasòso … si",
+      "trad": "le confia à des groupes de soldats …",
+      "ref": "Actes 12:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɔ̀ djè … ŋuti",
+  "cat": "expression",
+  "sens": "frapper (litt. la main tombe sur)",
+  "exemple": "Tɔhonɔ̀ be àtikplɔtɔ be àlɔ̀ djè Herod ŋuti",
+  "trad": "la main d'un ange du Seigneur frappa Hérode",
+  "ref": "Actes 12:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "frapper (litt. la main tombe sur)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ be àtikplɔtɔ be àlɔ̀ djè Herod ŋuti",
+      "trad": "la main d'un ange du Seigneur frappa Hérode",
+      "ref": "Actes 12:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nɔ̀ … yómè",
+  "cat": "expression",
+  "sens": "suivre, rester attaché à (litt. rester derrière)",
+  "exemple": "woa nɔ̀ Tɔhonɔ̀ yomè goŋu-goŋu",
+  "trad": "rester fermement attachés au Seigneur",
+  "ref": "Actes 11:23",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "suivre, rester attaché à (litt. rester derrière)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:23",
+     "Actes 8:10"
+    ],
+    "exemples": [
+     {
+      "mina": "woa nɔ̀ Tɔhonɔ̀ yomè goŋu-goŋu",
+      "trad": "rester fermement attachés au Seigneur",
+      "ref": "Actes 11:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdjì djè e mè",
+  "cat": "expression",
+  "sens": "s'apaiser (litt. le cœur tombe dedans)",
+  "exemple": "woabe èdjì djè e mè",
+  "trad": "leur cœur s'apaisa",
+  "ref": "Actes 11:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'apaiser (litt. le cœur tombe dedans)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:18",
+     "Genèse 43:23"
+    ],
+    "exemples": [
+     {
+      "mina": "woabe èdjì djè e mè",
+      "trad": "leur cœur s'apaisa",
+      "ref": "Actes 11:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àyà do na àmè",
+  "cat": "expression",
+  "sens": "persécution (litt. souffrance faite aux gens)",
+  "exemple": "Àyà do na àmè kè djɔ̀ …",
+  "trad": "la persécution qui arriva …",
+  "ref": "Actes 11:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "persécution (litt. souffrance faite aux gens)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 11:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Àyà do na àmè kè djɔ̀ …",
+      "trad": "la persécution qui arriva …",
+      "ref": "Actes 11:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyuɛ̰ ɖe",
+  "cat": "expression",
+  "sens": "bien (manière)",
+  "exemple": "Mù sè e mè nyuɛ̰ ɖe fifìa be …",
+  "trad": "je comprends bien maintenant que …",
+  "ref": "Actes 12:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bien (manière)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:11",
+     "Actes 11:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù sè e mè nyuɛ̰ ɖe fifìa be …",
+      "trad": "je comprends bien maintenant que …",
+      "ref": "Actes 12:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "biɔ … ɖokoe",
+  "cat": "expression",
+  "sens": "se demander",
+  "exemple": "Wo le biɔ woa ɖokoewo be …",
+  "trad": "ils se demandaient …",
+  "ref": "Actes 12:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se demander",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo le biɔ woa ɖokoewo be …",
+      "trad": "ils se demandaient …",
+      "ref": "Actes 12:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bù be",
+  "cat": "expression",
+  "sens": "croire que, penser que",
+  "exemple": "e bù be àvìmènu ye yè le kpɔ",
+  "trad": "il croyait que c'était une vision",
+  "ref": "Actes 12:9",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "croire que, penser que",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 12:9",
+     "Actes 7:25"
+    ],
+    "exemples": [
+     {
+      "mina": "e bù be àvìmènu ye yè le kpɔ",
+      "trad": "il croyait que c'était une vision",
+      "ref": "Actes 12:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zè èvègɔ̰a",
+  "cat": "expression",
+  "sens": "la deuxième fois, pour la deuxième fois",
+  "exemple": "Ègbèa, gbà gblɔ̰ na mù, zè èvègɔ̰a",
+  "trad": "la voix me dit encore, pour la deuxième fois",
+  "ref": "Actes 11:9",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "la deuxième fois, pour la deuxième fois",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:9",
+     "Actes 7:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ègbèa, gbà gblɔ̰ na mù, zè èvègɔ̰a",
+      "trad": "la voix me dit encore, pour la deuxième fois",
+      "ref": "Actes 11:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "so … va",
+  "cat": "expression",
+  "sens": "venir de (un lieu) à (un autre)",
+  "exemple": "so Yèruzàlɛm va A̰tiokìa",
+  "trad": "vinrent de Jérusalem à Antioche",
+  "ref": "Actes 11:27",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "venir de (un lieu) à (un autre)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:27",
+     "Actes 2:5"
+    ],
+    "exemples": [
+     {
+      "mina": "so Yèruzàlɛm va A̰tiokìa",
+      "trad": "vinrent de Jérusalem à Antioche",
+      "ref": "Actes 11:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ va … gbɔ",
+  "cat": "expression",
+  "sens": "revenir auprès de, revenir vers",
+  "exemple": "eye mìa trɔ va Mawu gbɔ",
+  "trad": "et revenez à Dieu",
+  "ref": "Actes 3:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "revenir auprès de, revenir vers",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:21",
+     "Actes 3:19"
+    ],
+    "exemples": [
+     {
+      "mina": "eye mìa trɔ va Mawu gbɔ",
+      "trad": "et revenez à Dieu",
+      "ref": "Actes 3:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ … do",
+  "cat": "expression",
+  "sens": "mettre (un vêtement)",
+  "exemple": "Sɔ àwù ga̰ wòa do",
+  "trad": "mets ton grand vêtement",
+  "ref": "Actes 12:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mettre (un vêtement)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 12:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Sɔ àwù ga̰ wòa do",
+      "trad": "mets ton grand vêtement",
+      "ref": "Actes 12:8"
+     }
+    ]
+   }
+  ]
  }
 ]

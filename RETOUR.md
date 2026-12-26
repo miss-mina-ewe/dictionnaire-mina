@@ -18,3 +18,6 @@ Il suffit de demander à Claude « reviens à l'ancienne méthode » et de dire 
 Ne jamais effacer l'historique (`push --force`) : un retour est un nouveau commit, donc on peut aussi annuler le retour.
 
 Sans `--oui`, `retour.py` montre seulement ce qu'il ferait.
+
+## Point de retour avant Actes 11-12
+La branche **`avant-actes-11-12`** garde l'état du dictionnaire juste avant la récolte de ces deux chapitres (26 décembre 2026).

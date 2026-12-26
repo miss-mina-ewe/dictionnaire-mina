@@ -8,8 +8,8 @@ mots={U.normalize('NFC',e['mot']) for e in L}; err=0; n=0
 def dire(*a):
     global err; err+=1; print('!',*a)
 for e in L:
-    if not e.get('article'): continue
-    n+=1; q=no(conv(e['mot']))
+    if not e.get('article') and not any(a.get('preuves') for a in e.get('acceptions',[])): continue
+    n+=1; q=no(conv(e['mot'])); morceaux=[x for x in re.split(r'[ ]+',q) if x not in('x',)]
     for a in e['acceptions']:
         p=a.get('preuves') or []
         if a.get('statut') not in ('confirmé','attesté','usage','proposé','grammaire'): dire(e['mot'],a['sens'],': statut manquant')
@@ -19,6 +19,9 @@ for e in L:
             if any(x.get('ref')==r for x in a['exemples']): continue   # déjà contrôlé par exemples.py
             m=re.match(r'(.+?) (\d+):(\d+)$',r); b=m and B.get(m[1]); f=f'{b}-{int(m[2]):02d}' if b else m and O.get(m[1],m[1])
             t=VV.get((f,int(m[3])),'') if m else ''
+            if r.startswith(('Grammaire','Cantique')): continue
+            if len(morceaux)>1 and all(x in no(t) for x in morceaux): continue   # expression : tous ses morceaux
+            if any(a.get(c) and all(x in no(t) for x in no(conv(a[c])).split()) for c in('var','lome')): continue
             if q.strip('- ') in no(t): continue   # y compris dans un mot composé
             if not re.search(rf'(?<!\w){re.escape(q)}(na|a|wo|woa)?(?!\w)',no(t)): dire(e['mot'],a['sens'],': mot introuvable en',r)
     for g in e.get('locutions',[]):
