@@ -1,285 +1,285 @@
 {
- "lot": 4,
+ "lot": 5,
  "phrases": [
   {
    "n": 1,
-   "mot": "gàmè sù",
-   "sens": "le temps est arrivé",
-   "mina": "Gàmè sù, míáyì.",
-   "trad": "C'est l'heure, allons-y."
+   "mot": "èdɔ̌",
+   "sens": "travail, œuvre",
+   "mina": "Mùkpɔ́ dɔ̌.",
+   "trad": "J'ai trouvé du travail."
   },
   {
    "n": 2,
-   "mot": "yì",
-   "sens": "aller",
-   "mina": "Míáyì !",
-   "trad": "Allons-y !"
+   "mot": "kɔ",
+   "sens": "porter, soulever",
+   "mina": "Kofí kɔ́ ɖèvíá.",
+   "trad": "Kofi porte l'enfant."
   },
   {
    "n": 3,
-   "mot": "èsɔ̀",
-   "sens": "demain, hier",
-   "mina": "Kofí vá èsɔ̀à.",
-   "trad": "Kofi est venu hier."
+   "mot": "àfɔ̀",
+   "sens": "pied",
+   "mina": "Àfɔ̀ lè ɖùm.",
+   "trad": "J'ai mal au pied."
   },
   {
    "n": 4,
-   "mot": "fìm̀",
-   "sens": "film",
-   "mina": "Mùkpɔ́ fìm̀ɖé.",
-   "trad": "J'ai regardé un film."
+   "mot": "àlɔ̀",
+   "sens": "main",
+   "mina": "Àlɔ̀wò múkɔ̀ ò.",
+   "trad": "Ta main n'est pas propre."
   },
   {
    "n": 5,
-   "mot": "àtsùkpá̰",
-   "sens": "verre",
-   "mina": "Mùgbḛ̀ àtsùkpá̰á.",
-   "trad": "J'ai cassé le verre."
+   "mot": "àmè",
+   "sens": "personne, être humain",
+   "mina": "Àmè èvè lè àhómè.",
+   "trad": "Il y a deux personnes à la maison."
   },
   {
    "n": 6,
-   "mot": "púsì",
-   "sens": "nager",
-   "mina": "Ɖèvíá lè púsì.",
-   "trad": "L'enfant nage."
+   "mot": "sùgbɔ̌",
+   "sens": "beaucoup",
+   "mina": "Àmè sùgbɔ̌ lè àsìmè.",
+   "trad": "Il y a beaucoup de monde au marché."
   },
   {
    "n": 7,
-   "mot": "èsì",
-   "sens": "eau",
-   "mina": "Èsì múlè fíè ò.",
-   "trad": "Il n'y a pas d'eau ici."
+   "mot": "èkpé",
+   "sens": "pierre, brique",
+   "mina": "Èkpéá kpḛ̀.",
+   "trad": "La pierre est lourde."
   },
   {
    "n": 8,
-   "mot": "èxɔ̀",
-   "sens": "chambre, pièce",
-   "mina": "Èxɔ̀á lòlò.",
-   "trad": "La chambre est grande."
+   "mot": "èpè",
+   "sens": "année",
+   "mina": "Mùnɔ̀ Lomé èpè àtɔ̰́.",
+   "trad": "J'ai vécu cinq ans à Lomé."
   },
   {
    "n": 9,
-   "mot": "àgblè",
-   "sens": "champ",
-   "mina": "Àgblèà lè dìdìpé.",
-   "trad": "Le champ est loin."
+   "mot": "ètɔ̰",
+   "sens": "trois",
+   "mina": "Èvǐ ètɔ̰̀ lè dàdà nyè sí.",
+   "trad": "Ma mère a trois enfants."
   },
   {
    "n": 10,
-   "mot": "èdɔ̌",
-   "sens": "travail, œuvre",
-   "mina": "Èdɔ̌ sùgbɔ̌ l'àsínyè.",
-   "trad": "J'ai beaucoup de travail."
+   "mot": "èzò",
+   "sens": "feu",
+   "mina": "Èzòá kú.",
+   "trad": "Le feu s'est éteint."
   },
   {
    "n": 11,
-   "mot": "èmɔ́",
-   "sens": "chemin, rue",
-   "mina": "Èmɔ́á gblé.",
-   "trad": "La route est abîmée."
+   "mot": "èzǎ̰",
+   "sens": "nuit",
+   "mina": "Zǎ̰ dó.",
+   "trad": "La nuit est tombée."
   },
   {
    "n": 12,
-   "mot": "nɔ̀ví",
-   "sens": "frère, sœur",
-   "mina": "Nɔ̀ví èvè l'àsínyè.",
-   "trad": "J'ai deux frères et sœurs."
+   "mot": "gbà",
+   "sens": "encore, de nouveau",
+   "mina": "Kofí vá gbà.",
+   "trad": "Kofi est encore venu."
   },
   {
    "n": 13,
-   "mot": "nyɔ̰́nù",
-   "sens": "femme",
-   "mina": "Nyɔ́nùà lè sà tɔ̀mèlà̰.",
-   "trad": "La femme vend du poisson."
+   "mot": "gbe",
+   "sens": "refuser, rejeter",
+   "mina": "Kofí gbé vǎvá.",
+   "trad": "Kofi a refusé de venir."
   },
   {
    "n": 14,
-   "mot": "ŋúsùví",
-   "sens": "garçon",
-   "mina": "Ŋúsùvíá lè pò bɔ́lù.",
-   "trad": "Le garçon joue au ballon."
+   "mot": "gbɔ",
+   "sens": "auprès, vers, auprès de, chez",
+   "mina": "Vǎ gbɔ́nyè.",
+   "trad": "Viens chez moi."
   },
   {
    "n": 15,
-   "mot": "nyɔ̰́nùví",
-   "sens": "fille",
-   "mina": "Nyɔ́nùvíá lè kò nú.",
-   "trad": "La petite fille rit."
+   "mot": "nyi",
+   "sens": "être",
+   "mina": "Àmà nyí nɔ̀vínyè.",
+   "trad": "Ama est ma sœur."
   },
   {
    "n": 16,
-   "mot": "egbè",
-   "sens": "aujourd'hui",
-   "mina": "Égbè nyí Djóɖá.",
-   "trad": "Aujourd'hui, c'est lundi."
+   "mot": "sò",
+   "sens": "couper, rompre",
+   "mina": "Sò kpɔ̰́nɔ́á.",
+   "trad": "Coupe le pain."
   },
   {
    "n": 17,
-   "mot": "èvǐ",
-   "sens": "enfant",
-   "mina": "Èvǐ èvè lè Àmà sí.",
-   "trad": "Ama a deux enfants."
+   "mot": "ɖè",
+   "sens": "enlever, retirer, extraire",
+   "mina": "Ɖè àfɔ̀kpáwò.",
+   "trad": "Enlève tes chaussures."
   },
   {
    "n": 18,
-   "mot": "kpɔ̰nɔ",
-   "sens": "pain",
-   "mina": "Mùplè kpɔ̰́nɔ́.",
-   "trad": "J'ai acheté du pain."
+   "mot": "ɖì",
+   "sens": "descendre",
+   "mina": "Ɖì só àtíá djí.",
+   "trad": "Descends de l'arbre."
   },
   {
    "n": 19,
-   "mot": "kɔ̀",
-   "sens": "verser",
-   "mina": "Kɔ̀ sì ɖó àtsùkpá̰á mè.",
-   "trad": "Verse de l'eau dans le verre."
+   "mot": "lè",
+   "sens": "laver, se laver",
+   "mina": "Kofí lè lè sì.",
+   "trad": "Kofi se lave."
   },
   {
    "n": 20,
-   "mot": "bla",
-   "sens": "attacher, lier",
-   "mina": "Blǎ àfɔ̀kpáwò.",
-   "trad": "Attache tes chaussures."
+   "mot": "tsi",
+   "sens": "rester, demeurer",
+   "mina": "Kofí tsí àhómè.",
+   "trad": "Kofi est resté à la maison."
   },
   {
    "n": 21,
-   "mot": "ku",
-   "sens": "mourir",
-   "mina": "Àvṵ̌á kú.",
-   "trad": "Le chien est mort."
+   "mot": "sitè",
+   "sens": "se lever, se dresser",
+   "mina": "Sítè !",
+   "trad": "Lève-toi !"
   },
   {
    "n": 22,
-   "mot": "kɔ",
-   "sens": "porter, soulever",
-   "mina": "Kofí kɔ́ àɖǎkèà.",
-   "trad": "Kofi a soulevé la caisse."
+   "mot": "zè",
+   "sens": "fois",
+   "mina": "Mùyì Ánexɔ zè èvè.",
+   "trad": "Je suis allée deux fois à Aného."
   },
   {
    "n": 23,
-   "mot": "tsa̰",
-   "sens": "aussi, même",
-   "mina": "Nyè tsá̰ mǎvá.",
-   "trad": "Moi aussi, je viendrai."
+   "mot": "za̰",
+   "sens": "dépenser",
+   "mina": "Mùzá̰ ègá sùgbɔ̌.",
+   "trad": "J'ai dépensé beaucoup d'argent."
   },
   {
    "n": 24,
-   "mot": "wu",
-   "sens": "plus que, plus",
-   "mina": "Kofí kɔ́ wú Àmà.",
-   "trad": "Kofi est plus grand qu'Ama."
+   "mot": "zṵ",
+   "sens": "injurier, insulter",
+   "mina": "Mgbàzṵ̀ àmè ò.",
+   "trad": "N'insulte pas les gens."
   },
   {
    "n": 25,
-   "mot": "núkɛ́",
-   "sens": "quoi",
-   "mina": "Núkɛ́ òlèdjí ò ?",
-   "trad": "Que veux-tu ?"
+   "mot": "kpe",
+   "sens": "rencontrer",
+   "mina": "Mùkpé kú Kofí lè àsìmè.",
+   "trad": "J'ai rencontré Kofi au marché."
   },
   {
    "n": 26,
-   "mot": "fúnú",
-   "sens": "là",
-   "mina": "Mgbàyì fúnú ò.",
-   "trad": "Ne va pas là-bas."
+   "mot": "ɖɔ",
+   "sens": "remplir, être plein",
+   "mina": "Àtsùkpá̰á ɖɔ́.",
+   "trad": "Le verre est plein."
   },
   {
    "n": 27,
-   "mot": "vɔ̀a",
-   "sens": "mais, cependant",
-   "mina": "Mùvá, vɔ̀à òmúlè àhómè ò.",
-   "trad": "Je suis venue, mais tu n'étais pas chez toi."
+   "mot": "kpla ènu",
+   "sens": "apprendre",
+   "mina": "Ɖèvíá lè kplá nú.",
+   "trad": "L'enfant apprend."
   },
   {
    "n": 28,
-   "mot": "ɖe",
-   "sens": "où est … ?",
-   "mina": "Kofí ɖě ?",
-   "trad": "Où est Kofi ?"
+   "mot": "pu",
+   "sens": "sécher",
+   "mina": "Àwùwó pú.",
+   "trad": "Les vêtements sont secs."
   },
   {
    "n": 29,
-   "mot": "dji",
-   "sens": "chercher",
-   "mina": "Mùlè djí sáflɛ̀ nyè.",
-   "trad": "Je cherche ma clé."
+   "mot": "tìkɔ̀",
+   "sens": "être fatigué, las",
+   "mina": "Nú tìkɔ̀ nâm.",
+   "trad": "Je suis fatiguée."
   },
   {
    "n": 30,
-   "mot": "ɖì",
-   "sens": "ressembler",
-   "mina": "Ɖèvíá ɖì dàdà nyè.",
-   "trad": "L'enfant ressemble à ma mère."
+   "mot": "àlɔ̰ bla",
+   "sens": "avoir sommeil (litt. le sommeil lie)",
+   "mina": "Àlɔ̰̀ lè blám.",
+   "trad": "J'ai sommeil."
   },
   {
    "n": 31,
-   "mot": "tɔ",
-   "sens": "commencer, se mettre à (le verbe qui suit est redoublé)",
-   "mina": "Èdjǐ tɔ́ djàdjǎ.",
-   "trad": "Il a commencé à pleuvoir."
+   "mot": "lɔ̰",
+   "sens": "tresser",
+   "mina": "Àmà lè lɔ̰́ ɖà.",
+   "trad": "Ama tresse les cheveux."
   },
   {
    "n": 32,
-   "mot": "ŋ̀tísì",
-   "sens": "citron",
-   "mina": "Ŋ̀tísì lè tsíá mè.",
-   "trad": "Il y a du citron dans le thé."
+   "mot": "tɔ́gbé",
+   "sens": "ancêtre, grand-père",
+   "mina": "Tɔ́gbé nyè múlè nyúíéɖé ò.",
+   "trad": "Mon grand-père ne va pas bien."
   },
   {
    "n": 33,
-   "mot": "àhà vévé",
-   "sens": "bière",
-   "mina": "Kofí lè nù àhà vévé.",
-   "trad": "Kofi boit une bière."
+   "mot": "àzǎ̰",
+   "sens": "fête",
+   "mina": "Àzǎ̰á nyó.",
+   "trad": "La fête était bien."
   },
   {
    "n": 34,
-   "mot": "àtáyà",
-   "sens": "pneu",
-   "mina": "Kěkéá bé àtáyà gblé.",
-   "trad": "Le pneu du vélo est abîmé."
+   "mot": "dji",
+   "sens": "sur, dessus",
+   "mina": "Àséá lè kplɔ̰̌á djí.",
+   "trad": "Le chat est sur la table."
   },
   {
    "n": 35,
-   "mot": "ŋgbódòmè",
-   "sens": "dos",
-   "mina": "Ŋgbódòmè lè ɖùm.",
-   "trad": "J'ai mal au dos."
+   "mot": "ŋkúgbà̰",
+   "sens": "aveugle",
+   "mina": "Kofí bé pàpá nyí ŋkúgbà̰.",
+   "trad": "Le père de Kofi est aveugle."
   },
   {
    "n": 36,
-   "mot": "tókú",
-   "sens": "sourd",
-   "mina": "Màmá̰ nyè nyí tókú.",
-   "trad": "Ma grand-mère est sourde."
+   "mot": "trálɛ́",
+   "sens": "mince et grand",
+   "mina": "Kofí lè trálɛ́.",
+   "trad": "Kofi est grand et mince."
   },
   {
    "n": 37,
-   "mot": "fò",
-   "sens": "léger",
-   "mina": "Àɖǎkèà fò.",
-   "trad": "La caisse est légère."
+   "mot": "gàpòpǒ fá̰",
+   "sens": "une demi-heure",
+   "mina": "Mùnɔ̀tè gàpòpǒ fá̰.",
+   "trad": "J'ai attendu une demi-heure."
   },
   {
    "n": 38,
-   "mot": "tsíkpɔ́",
-   "sens": "sauter",
-   "mina": "Ɖèvíá lè tsíkpɔ́.",
-   "trad": "L'enfant saute."
+   "mot": "àhànùpé",
+   "sens": "bar",
+   "mina": "Kofí lè àhànùpé.",
+   "trad": "Kofi est au bar."
   },
   {
    "n": 39,
-   "mot": "rɔ̀bà",
-   "sens": "plastique",
-   "mina": "Àtsùkpá̰á nyí rɔ̀bà.",
-   "trad": "Le verre est en plastique."
+   "mot": "ègà",
+   "sens": "argent",
+   "mina": "Ègá nɛ̌nɛ̀ yé ò ?",
+   "trad": "C'est combien ?"
   },
   {
    "n": 40,
-   "mot": "kísì",
-   "sens": "embrasser",
-   "mina": "Àmà kísì ɖèvíá.",
-   "trad": "Ama a embrassé l'enfant."
+   "mot": "àgò",
+   "sens": "pardon, attention",
+   "mina": "Àgò, nyè múkpɔ́ wò ò.",
+   "trad": "Pardon, je ne t'avais pas vu."
   }
  ]
 }

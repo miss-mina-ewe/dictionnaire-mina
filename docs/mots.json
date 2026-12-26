@@ -1125,9 +1125,9 @@
   "mot": "àgblè",
   "cat": "nom",
   "sens": "champ",
-  "exemple": "àgblèdàtɔa",
-  "trad": "le cultivateur",
-  "ref": "Marc 4:29",
+  "exemple": "Àgblèà lè dìdìpé.",
+  "trad": "Le champ est loin.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -1140,6 +1140,11 @@
      "Genèse 4:14"
     ],
     "exemples": [
+     {
+      "mina": "Àgblèà lè dìdìpé.",
+      "trad": "Le champ est loin.",
+      "ref": ""
+     },
      {
       "mina": "àgblèdàtɔa",
       "trad": "le cultivateur",
@@ -4788,9 +4793,9 @@
   "mot": "bla",
   "cat": "verbe",
   "sens": "attacher, lier, envelopper, emballer",
-  "exemple": "ne mu bla ɛ̀ ɖo èkà mè gbɔ̀xue ò",
-  "trad": "s'il ne l'a pas d'abord attaché avec une corde",
-  "ref": "Marc 3:27",
+  "exemple": "Blǎ àfɔ̀kpáwò.",
+  "trad": "Attache tes chaussures.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -4804,6 +4809,11 @@
      "Marc 3:27"
     ],
     "exemples": [
+     {
+      "mina": "Blǎ àfɔ̀kpáwò.",
+      "trad": "Attache tes chaussures.",
+      "ref": ""
+     },
      {
       "mina": "ne mu bla ɛ̀ ɖo èkà mè gbɔ̀xue ò",
       "trad": "s'il ne l'a pas d'abord attaché avec une corde",
@@ -7523,9 +7533,9 @@
   "mot": "ɖe",
   "cat": "particule interrogative",
   "sens": "où est … ?",
-  "exemple": "Sarà èsrɔ̰ wòa ɖe ?",
-  "trad": "où est Sara, ta femme ?",
-  "ref": "Genèse 18:9",
+  "exemple": "Kofí ɖě ?",
+  "trad": "Où est Kofi ?",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -7536,6 +7546,11 @@
      "Genèse 18:9"
     ],
     "exemples": [
+     {
+      "mina": "Kofí ɖě ?",
+      "trad": "Où est Kofi ?",
+      "ref": ""
+     },
      {
       "mina": "Sarà èsrɔ̰ wòa ɖe ?",
       "trad": "où est Sara, ta femme ?",
@@ -8602,9 +8617,9 @@
   "mot": "ɖì",
   "cat": "verbe",
   "sens": "ressembler",
-  "exemple": "ne bèa ɖì mi",
-  "trad": "qu'il nous ressemble",
-  "ref": "Genèse 1:26",
+  "exemple": "Ɖèvíá ɖì dàdà nyè.",
+  "trad": "L'enfant ressemble à ma mère.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -8617,6 +8632,11 @@
      "Luc 13:18"
     ],
     "exemples": [
+     {
+      "mina": "Ɖèvíá ɖì dàdà nyè.",
+      "trad": "L'enfant ressemble à ma mère.",
+      "ref": ""
+     },
      {
       "mina": "ne bèa ɖì mi",
       "trad": "qu'il nous ressemble",
@@ -13121,9 +13141,9 @@
   "mot": "egbè",
   "cat": "adverbe",
   "sens": "aujourd'hui",
-  "exemple": "àmè kè nyi Mòabviwo be tɔgbe egbèa",
-  "trad": "celui qui est l'ancêtre des Moabites aujourd'hui",
-  "ref": "Genèse 19:37",
+  "exemple": "Égbè nyí Djóɖá.",
+  "trad": "Aujourd'hui, c'est lundi.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -13136,6 +13156,11 @@
      "Genèse 40:7"
     ],
     "exemples": [
+     {
+      "mina": "Égbè nyí Djóɖá.",
+      "trad": "Aujourd'hui, c'est lundi.",
+      "ref": ""
+     },
      {
       "mina": "àmè kè nyi Mòabviwo be tɔgbe egbèa",
       "trad": "celui qui est l'ancêtre des Moabites aujourd'hui",
@@ -13554,9 +13579,9 @@
   "mot": "èxɔ̀",
   "cat": "nom",
   "sens": "chambre, pièce, maison",
-  "exemple": "èxɔ̀ kɛ mè",
-  "trad": "dans quelle pièce",
-  "ref": "Marc 14:14",
+  "exemple": "Èxɔ̀á lòlò.",
+  "trad": "La chambre est grande.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -13569,6 +13594,11 @@
      "Marc 5:40"
     ],
     "exemples": [
+     {
+      "mina": "Èxɔ̀á lòlò.",
+      "trad": "La chambre est grande.",
+      "ref": ""
+     },
      {
       "mina": "èxɔ̀ kɛ mè",
       "trad": "dans quelle pièce",
@@ -14655,9 +14685,9 @@
   "mot": "èmɔ́",
   "cat": "nom",
   "sens": "chemin, rue, place, possibilité",
-  "exemple": "wo sɔna èdɔ̀nɔ̀wo ɖo èmɔwo to",
-  "trad": "on mettait les malades au bord des chemins",
-  "ref": "Marc 6:56",
+  "exemple": "Èmɔ́á gblé.",
+  "trad": "La route est abîmée.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -14670,6 +14700,11 @@
      "Genèse 13:3"
     ],
     "exemples": [
+     {
+      "mina": "Èmɔ́á gblé.",
+      "trad": "La route est abîmée.",
+      "ref": ""
+     },
      {
       "mina": "wo sɔna èdɔ̀nɔ̀wo ɖo èmɔwo to",
       "trad": "on mettait les malades au bord des chemins",
@@ -15615,9 +15650,9 @@
   "mot": "èsì",
   "cat": "nom",
   "sens": "eau",
-  "exemple": "èsìɖɔɖɔ èdùgbàdjà",
-  "trad": "le grand déluge",
-  "ref": "Genèse 7:6",
+  "exemple": "Èsì múlè fíè ò.",
+  "trad": "Il n'y a pas d'eau ici.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -15630,6 +15665,11 @@
      "Genèse 7:6"
     ],
     "exemples": [
+     {
+      "mina": "Èsì múlè fíè ò.",
+      "trad": "Il n'y a pas d'eau ici.",
+      "ref": ""
+     },
      {
       "mina": "èsìɖɔɖɔ èdùgbàdjà",
       "trad": "le grand déluge",
@@ -16660,9 +16700,9 @@
   "mot": "èvǐ",
   "cat": "nom",
   "sens": "enfant",
-  "exemple": "lè èvidjìdji be gàmè",
-  "trad": "au moment d'enfanter",
-  "ref": "Genèse 3:16",
+  "exemple": "Èvǐ èvè lè Àmà sí.",
+  "trad": "Ama a deux enfants.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -16673,6 +16713,11 @@
      "Genèse 3:16"
     ],
     "exemples": [
+     {
+      "mina": "Èvǐ èvè lè Àmà sí.",
+      "trad": "Ama a deux enfants.",
+      "ref": ""
+     },
      {
       "mina": "lè èvidjìdji be gàmè",
       "trad": "au moment d'enfanter",
@@ -18254,9 +18299,9 @@
   "mot": "fúnú",
   "cat": "adverbe",
   "sens": "là",
-  "exemple": "eye so funua",
-  "trad": "et de là",
-  "ref": "Genèse 2:10",
+  "exemple": "Mgbàyì fúnú ò.",
+  "trad": "Ne va pas là-bas.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -18269,6 +18314,11 @@
      "Luc 17:21"
     ],
     "exemples": [
+     {
+      "mina": "Mgbàyì fúnú ò.",
+      "trad": "Ne va pas là-bas.",
+      "ref": ""
+     },
      {
       "mina": "eye so funua",
       "trad": "et de là",
@@ -18646,10 +18696,28 @@
   "mot": "gàmè sù",
   "cat": "expression",
   "sens": "le temps est arrivé",
-  "exemple": "Enyɔ, gàmè sù ne mia ɖùzò",
-  "trad": "bien, le moment est venu de conclure un accord",
-  "ref": "Genèse 31:44",
-  "statut": "confirmé"
+  "exemple": "Gàmè sù, míáyì.",
+  "trad": "C'est l'heure, allons-y.",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le temps est arrivé",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Gàmè sù, míáyì.",
+      "trad": "C'est l'heure, allons-y.",
+      "ref": ""
+     },
+     {
+      "mina": "Enyɔ, gàmè sù ne mia ɖùzò",
+      "trad": "bien, le moment est venu de conclure un accord",
+      "ref": "Genèse 31:44"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gànúví",
@@ -23145,9 +23213,9 @@
   "mot": "kɔ̀",
   "cat": "verbe",
   "sens": "verser",
-  "exemple": "gbà kɔ̀ àmì ɖoa",
-  "trad": "et il y versa aussi de l'huile",
-  "ref": "Genèse 35:14",
+  "exemple": "Kɔ̀ sì ɖó àtsùkpá̰á mè.",
+  "trad": "Verse de l'eau dans le verre.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -23160,6 +23228,11 @@
      "Genèse 37:22"
     ],
     "exemples": [
+     {
+      "mina": "Kɔ̀ sì ɖó àtsùkpá̰á mè.",
+      "trad": "Verse de l'eau dans le verre.",
+      "ref": ""
+     },
      {
       "mina": "gbà kɔ̀ àmì ɖoa",
       "trad": "et il y versa aussi de l'huile",
@@ -23628,9 +23701,9 @@
   "mot": "ku",
   "cat": "verbe",
   "sens": "mourir",
-  "exemple": "wò la ku",
-  "trad": "tu mourras",
-  "ref": "Genèse 2:17",
+  "exemple": "Àvṵ̌á kú.",
+  "trad": "Le chien est mort.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -23643,6 +23716,11 @@
      "Luc 6:6"
     ],
     "exemples": [
+     {
+      "mina": "Àvṵ̌á kú.",
+      "trad": "Le chien est mort.",
+      "ref": ""
+     },
      {
       "mina": "wò la ku",
       "trad": "tu mourras",
@@ -24907,9 +24985,9 @@
   "mot": "kpɔ̰nɔ",
   "cat": "nom",
   "sens": "pain",
-  "exemple": "plè kpɔ̰nɔ",
-  "trad": "acheter du pain",
-  "ref": "Marc 6:37",
+  "exemple": "Mùplè kpɔ̰́nɔ́.",
+  "trad": "J'ai acheté du pain.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -24922,6 +25000,11 @@
      "Genèse 14:18"
     ],
     "exemples": [
+     {
+      "mina": "Mùplè kpɔ̰́nɔ́.",
+      "trad": "J'ai acheté du pain.",
+      "ref": ""
+     },
      {
       "mina": "plè kpɔ̰nɔ",
       "trad": "acheter du pain",
@@ -28790,9 +28873,9 @@
   "mot": "nɔ̀ví",
   "cat": "nom",
   "sens": "frère, sœur, proche parent, semblable",
-  "exemple": "ku nɔ̀viawo",
-  "trad": "et ses frères",
-  "ref": "Marc 3:31",
+  "exemple": "Nɔ̀ví èvè l'àsínyè.",
+  "trad": "J'ai deux frères et sœurs.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -28805,6 +28888,11 @@
      "Genèse 14:14"
     ],
     "exemples": [
+     {
+      "mina": "Nɔ̀ví èvè l'àsínyè.",
+      "trad": "J'ai deux frères et sœurs.",
+      "ref": ""
+     },
      {
       "mina": "ku nɔ̀viawo",
       "trad": "et ses frères",
@@ -29163,9 +29251,9 @@
   "mot": "núkɛ́",
   "cat": "pronom interrogatif",
   "sens": "quoi",
-  "exemple": "nukɛ ye …",
-  "trad": "qu'est-ce que …",
-  "ref": "Cantique des cantiques 5:9",
+  "exemple": "Núkɛ́ òlèdjí ò ?",
+  "trad": "Que veux-tu ?",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -29176,6 +29264,11 @@
      "Cantique des cantiques 5:9"
     ],
     "exemples": [
+     {
+      "mina": "Núkɛ́ òlèdjí ò ?",
+      "trad": "Que veux-tu ?",
+      "ref": ""
+     },
      {
       "mina": "nukɛ ye …",
       "trad": "qu'est-ce que …",
@@ -29850,9 +29943,9 @@
   "mot": "nyɔ̰́nù",
   "cat": "nom",
   "sens": "femme",
-  "exemple": "nɔ̀vi nyè nyɔ̰nù",
-  "trad": "ma sœur",
-  "ref": "Marc 3:35",
+  "exemple": "Nyɔ́nùà lè sà tɔ̀mèlà̰.",
+  "trad": "La femme vend du poisson.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -29863,6 +29956,11 @@
      "Marc 3:35"
     ],
     "exemples": [
+     {
+      "mina": "Nyɔ́nùà lè sà tɔ̀mèlà̰.",
+      "trad": "La femme vend du poisson.",
+      "ref": ""
+     },
      {
       "mina": "nɔ̀vi nyè nyɔ̰nù",
       "trad": "ma sœur",
@@ -29886,9 +29984,9 @@
   "mot": "nyɔ̰́nùví",
   "cat": "nom",
   "sens": "fille",
-  "exemple": "Èvi nyè nyɔ̰nùvia",
-  "trad": "ma petite fille",
-  "ref": "Marc 5:23",
+  "exemple": "Nyɔ́nùvíá lè kò nú.",
+  "trad": "La petite fille rit.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -29899,6 +29997,11 @@
      "Genèse 6:1"
     ],
     "exemples": [
+     {
+      "mina": "Nyɔ́nùvíá lè kò nú.",
+      "trad": "La petite fille rit.",
+      "ref": ""
+     },
      {
       "mina": "Èvi nyè nyɔ̰nùvia",
       "trad": "ma petite fille",
@@ -30760,9 +30863,9 @@
   "mot": "ŋúsùví",
   "cat": "nom",
   "sens": "garçon, fils",
-  "exemple": "yebe ŋusùvi woeɖèkawo",
-  "trad": "ses onze garçons",
-  "ref": "Genèse 32:23",
+  "exemple": "Ŋúsùvíá lè pò bɔ́lù.",
+  "trad": "Le garçon joue au ballon.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -30775,6 +30878,11 @@
      "Luc 1:13"
     ],
     "exemples": [
+     {
+      "mina": "Ŋúsùvíá lè pò bɔ́lù.",
+      "trad": "Le garçon joue au ballon.",
+      "ref": ""
+     },
      {
       "mina": "yebe ŋusùvi woeɖèkawo",
       "trad": "ses onze garçons",
@@ -34651,9 +34759,9 @@
   "mot": "tɔ",
   "cat": "verbe",
   "sens": "commencer, se mettre à (le verbe qui suit est redoublé)",
-  "exemple": "tɔ zɔ̰zɔ̰",
-  "trad": "se mit à marcher",
-  "ref": "Actes 3:8",
+  "exemple": "Èdjǐ tɔ́ djàdjǎ.",
+  "trad": "Il a commencé à pleuvoir.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -34667,6 +34775,11 @@
      "Actes 3:8"
     ],
     "exemples": [
+     {
+      "mina": "Èdjǐ tɔ́ djàdjǎ.",
+      "trad": "Il a commencé à pleuvoir.",
+      "ref": ""
+     },
      {
       "mina": "tɔ zɔ̰zɔ̰",
       "trad": "se mit à marcher",
@@ -35946,9 +36059,9 @@
   "mot": "tsa̰",
   "cat": "adverbe",
   "sens": "aussi, même",
-  "exemple": "Dùgadjɔ̀tɔwo tsa̰ va Yòhanɛ̀s gbɔ",
-  "trad": "des percepteurs aussi vinrent vers Jean",
-  "ref": "Luc 3:12",
+  "exemple": "Nyè tsá̰ mǎvá.",
+  "trad": "Moi aussi, je viendrai.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -35961,6 +36074,11 @@
      "Genèse 1:16"
     ],
     "exemples": [
+     {
+      "mina": "Nyè tsá̰ mǎvá.",
+      "trad": "Moi aussi, je viendrai.",
+      "ref": ""
+     },
      {
       "mina": "Dùgadjɔ̀tɔwo tsa̰ va Yòhanɛ̀s gbɔ",
       "trad": "des percepteurs aussi vinrent vers Jean",
@@ -37177,9 +37295,9 @@
   "mot": "vɔ̀a",
   "cat": "conjonction",
   "sens": "mais, cependant",
-  "exemple": "Mù xɔ̀sè vɔ̀a",
-  "trad": "je crois, mais",
-  "ref": "Marc 9:24",
+  "exemple": "Mùvá, vɔ̀à òmúlè àhómè ò.",
+  "trad": "Je suis venue, mais tu n'étais pas chez toi.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -37189,6 +37307,11 @@
      "Marc 9:24"
     ],
     "exemples": [
+     {
+      "mina": "Mùvá, vɔ̀à òmúlè àhómè ò.",
+      "trad": "Je suis venue, mais tu n'étais pas chez toi.",
+      "ref": ""
+     },
      {
       "mina": "Mù xɔ̀sè vɔ̀a",
       "trad": "je crois, mais",
@@ -38368,6 +38491,11 @@
      "Marc 2:21"
     ],
     "exemples": [
+     {
+      "mina": "Kofí kɔ́ wú Àmà.",
+      "trad": "Kofi est plus grand qu'Ama.",
+      "ref": ""
+     },
      {
       "mina": "la nyra̰ wu …",
       "trad": "sera pire que …",
@@ -39934,10 +40062,23 @@
   "mot": "àtáyà",
   "cat": "nom",
   "sens": "pneu",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Kěkéá bé àtáyà gblé.",
+  "trad": "Le pneu du vélo est abîmé.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "pneu",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Kěkéá bé àtáyà gblé.",
+      "trad": "Le pneu du vélo est abîmé.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àhànùpé",
@@ -40296,10 +40437,23 @@
   "mot": "fìm̀",
   "cat": "nom",
   "sens": "film",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Mùkpɔ́ fìm̀ɖé.",
+  "trad": "J'ai regardé un film.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "film",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Mùkpɔ́ fìm̀ɖé.",
+      "trad": "J'ai regardé un film.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èhàdjǐdjì",
@@ -40314,10 +40468,23 @@
   "mot": "àhà vévé",
   "cat": "nom",
   "sens": "bière",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Kofí lè nù àhà vévé.",
+  "trad": "Kofi boit une bière.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "bière",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Kofí lè nù àhà vévé.",
+      "trad": "Kofi boit une bière.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gàtò",
@@ -40398,10 +40565,23 @@
   "mot": "ŋ̀tísì",
   "cat": "nom",
   "sens": "citron",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Ŋ̀tísì lè tsíá mè.",
+  "trad": "Il y a du citron dans le thé.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "citron",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Ŋ̀tísì lè tsíá mè.",
+      "trad": "Il y a du citron dans le thé.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gàtí",
@@ -40575,10 +40755,23 @@
   "mot": "àtsùkpá̰",
   "cat": "nom",
   "sens": "verre",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Mùgbà̰ àtsùkpá̰á.",
+  "trad": "J'ai cassé le verre.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "verre",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Mùgbà̰ àtsùkpá̰á.",
+      "trad": "J'ai cassé le verre.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "rɔ̀bà",
@@ -40682,10 +40875,23 @@
   "mot": "tókú",
   "cat": "nom",
   "sens": "sourd",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Màmá̰ nyè nyí tókú.",
+  "trad": "Ma grand-mère est sourde.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "sourd",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Màmá̰ nyè nyí tókú.",
+      "trad": "Ma grand-mère est sourde.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɛ̰̀ɛ̰̀",
@@ -40946,10 +41152,23 @@
   "mot": "ŋgbódòmè",
   "cat": "nom",
   "sens": "dos",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Ŋgbódòmè lè ɖùm.",
+  "trad": "J'ai mal au dos.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "dos",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Ŋgbódòmè lè ɖùm.",
+      "trad": "J'ai mal au dos.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ŋ́dékɛ̰́",
@@ -41004,19 +41223,45 @@
   "mot": "púsì",
   "cat": "verbe",
   "sens": "nager",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Ɖèvíá lè púsì.",
+  "trad": "L'enfant nage.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "nager",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Ɖèvíá lè púsì.",
+      "trad": "L'enfant nage.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tsíkpɔ́",
   "cat": "verbe",
   "sens": "sauter",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Ɖèvíá lè tsíkpɔ́.",
+  "trad": "L'enfant saute.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "sauter",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Ɖèvíá lè tsíkpɔ́.",
+      "trad": "L'enfant saute.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kònúvíɖé",
@@ -41068,10 +41313,23 @@
   "mot": "fò",
   "cat": "adjectif ?",
   "sens": "léger",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "Àɖǎkèà fò.",
+  "trad": "La caisse est légère.",
+  "ref": "",
+  "statut": "usage",
+  "acceptions": [
+   {
+    "sens": "léger",
+    "statut": "usage",
+    "exemples": [
+     {
+      "mina": "Àɖǎkèà fò.",
+      "trad": "La caisse est légère.",
+      "ref": ""
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "klḛ́",
@@ -47246,9 +47504,9 @@
   "mot": "dji",
   "cat": "verbe",
   "sens": "chercher, vouloir, acquérir, se procurer",
-  "exemple": "Wo le dji djèsì",
-  "trad": "ils cherchent un signe",
-  "ref": "Luc 11:29",
+  "exemple": "Mùlè djí sáflɛ̀ nyè.",
+  "trad": "Je cherche ma clé.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -47262,6 +47520,11 @@
      "Luc 11:29"
     ],
     "exemples": [
+     {
+      "mina": "Mùlè djí sáflɛ̀ nyè.",
+      "trad": "Je cherche ma clé.",
+      "ref": ""
+     },
      {
       "mina": "Wo le dji djèsì",
       "trad": "ils cherchent un signe",
