@@ -3,8 +3,11 @@
 À lire en premier, avec le `README.md`, pour reprendre le travail dans une nouvelle conversation. Pas besoin des anciens échanges.
 
 ## Où on en est (26 décembre 2026)
-- Nouvelle méthode : **par mot**. Articles faits : *do* (1 et 2), *kpɔ* (1 et 2). **La suite : `LISTE-300.md`, verbes d'abord.**
-- 3243 fiches.
+- Nouvelle méthode : **par mot**, appliquée à tout le dictionnaire à la demande de l'autrice.
+- **Les 300 mots les plus fréquents** ont leur article (158 fiches, 311 sens). *do* et *kpɔ* ont été rédigés à la main ; pour les autres, les sens ont été séparés à la main, et les preuves et une partie des exemples ont été choisis par script dans `Projetmina`, puis relus.
+- **Tous les autres mots** gardent leur fiche ; leurs expressions sont reliées automatiquement (fonction `relier`).
+- **La suite : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants).
+- 3255 fiches.
 - Ancienne vérification par chapitre : arrêtée à Luc 18.
 
 ## Le rôle de chaque dépôt
@@ -75,6 +78,11 @@ Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle
 - *do* veut-il dire « sortir » quand il est seul ? Seul *do àmà* (produire des feuilles) l'appuyait : sens retiré de l'article.
 - « Reconnaître » a quatre fiches (*do … djèsi*, *do … djèsìdo*, *kpɔ … djèsi*, *kpɔ … do djèsi*) : les réunir sous *kpɔ … djèsi* ?
 - *do²* et *kpɔ²* (employés après un verbe) : catégorie « particule ? » à confirmer.
+
+## Sens retirés des articles, faute de preuve claire (26 décembre 2026)
+À remettre dès qu'un passage de `Projetmina` ou l'usage de Lomé les confirme : *trɔ̌* « revenir » ; *wɔ̀* « passer du temps » ; *nɔ̀* « être » ; *ta* « bord » ; *dji* « haut » ; *nɔ* « sein » ; *èmɔ́* « manière, possibilité, place » ; *tɔ́gbé* « vieil homme » ; *àpe* « maison ».
+
+`repris: true` dans une acception : statut `confirmé` repris de l'ancienne vérification, mais une seule preuve (ou aucune) retrouvée par script. À compléter.
 
 ## À revoir plus tard
 - *-nɔ̀* (propriétaire) : fiche à revoir à Genèse 16.

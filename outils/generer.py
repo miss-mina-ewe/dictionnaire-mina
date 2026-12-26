@@ -30,6 +30,25 @@ groupes = {}
 for m in mots: groupes.setdefault((lettres(m.get("nom") or m["mot"]) or [""])[0], []).append(m)
 ordre = [l for l in ALPHA if l in groupes]
 maj = lambda l: l[:1].upper() + l[1:]
+# expressions reliées à chaque mot (même calcul dans la page, fonction relier)
+def forme(s): return re.sub(r"[\u0301\u0302\u030c]", "", unicodedata.normalize("NFD", s)).lower()
+SANS = re.compile(r"^(particule|pronom|déterminant|conjonction|postposition|numéral)")
+def relier(mots):
+    par, der, pris = {}, {}, set()
+    for m in mots:
+        f = [x for x in re.split(r"[\s…,/()!?-]+", forme(m["mot"])) if x]
+        if len(f) > 1:
+            for x in dict.fromkeys(f): par.setdefault(x, []).append(m)
+        else:
+            k = forme(m["mot"])
+            if m.get("locutions"): pris.add(k)
+            if k not in der or not SANS.match(m.get("cat", "")): der[k] = (m, (der[k][1] if k in der else 0) + 1)
+            else: der[k] = (der[k][0], der[k][1] + 1)
+    for k, (m, n) in der.items():
+        l = par.get(k, [])
+        if k in pris or not l or len(l) > 120 or SANS.match(m.get("cat", "")): continue
+        m["_liees"] = [{"titre": "tous sens confondus" if n > 1 else "", "mots": [{"mot": x["mot"], "sens": x["sens"].split(",")[0].split(";")[0].strip()} for x in l]}]
+relier(mots)
 def entree(m):
     c, l = abrev(m["cat"]) if m.get("cat") else ("", "")
     acc = m.get("acceptions") or [{"sens": m["sens"], "exemples": [{"mina": m["exemple"], "trad": m.get("trad"), "ref": m.get("ref")}] if m.get("exemple") else []}]
@@ -57,10 +76,11 @@ def entree(m):
                 s += '</li>'
             s += '</ul>'
     if not any(a["exemples"] for a in acc): s += f'<div class="ref">Source : {e(m["ref"])}</div>'
-    if m.get("locutions"):
-        n = sum(len(g["mots"]) for g in m["locutions"])
+    locs = m.get("locutions") or m.get("_liees")
+    if locs:
+        n = sum(len(g["mots"]) for g in locs)
         s += f'<details class="locs"><summary>Expressions ({n})</summary>'
-        for g in m["locutions"]:
+        for g in locs:
             s += '<p>' + (f'<b>{e(g["titre"])} :</b> ' if g["titre"] else "") + " · ".join(f'<button type="button" class="loc" data-mot="{e(x["mot"])}">{e(x["mot"])}</button> {e(x["sens"])}' for x in g["mots"]) + '</p>'
         s += '</details>'
     return s + '</div>'

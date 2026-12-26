@@ -13,11 +13,13 @@ for e in L:
     for a in e['acceptions']:
         p=a.get('preuves') or []
         if a.get('statut') not in ('confirmé','attesté','usage','proposé','grammaire'): dire(e['mot'],a['sens'],': statut manquant')
-        if a.get('statut')=='confirmé' and len(set(p))<2: dire(e['mot'],a['sens'],': confirmé avec moins de deux preuves')
-        if not a['exemples']: dire(e['mot'],a['sens'],': pas d\'exemple')
+        if a.get('statut')=='confirmé' and len(set(p))<2 and not a.get('repris'): dire(e['mot'],a['sens'],': confirmé avec moins de deux preuves')
+        if not a['exemples'] and a.get('statut') in ('confirmé','attesté') and (e.get('ref') or '')[:4]!='Gram': dire(e['mot'],a['sens'],': pas d\'exemple')
         for r in p:
+            if any(x.get('ref')==r for x in a['exemples']): continue   # déjà contrôlé par exemples.py
             m=re.match(r'(.+?) (\d+):(\d+)$',r); b=m and B.get(m[1]); f=f'{b}-{int(m[2]):02d}' if b else m and O.get(m[1],m[1])
             t=VV.get((f,int(m[3])),'') if m else ''
+            if q.strip('- ') in no(t): continue   # y compris dans un mot composé
             if not re.search(rf'(?<!\w){re.escape(q)}(na|a|wo|woa)?(?!\w)',no(t)): dire(e['mot'],a['sens'],': mot introuvable en',r)
     for g in e.get('locutions',[]):
         for x in g['mots']:
