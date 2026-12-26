@@ -4592,9 +4592,9 @@
   "mot": "biɔ",
   "cat": "verbe",
   "sens": "demander, exiger",
-  "exemple": "wo biɔ",
-  "trad": "ils demandèrent",
-  "ref": "Marc 1:27",
+  "exemple": "Kofí bíɔ́ pàpá nyè gà.",
+  "trad": "Kofi a demandé de l'argent à mon père.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -4607,6 +4607,11 @@
      "Marc 1:27"
     ],
     "exemples": [
+     {
+      "mina": "Kofí bíɔ́ pàpá nyè gà.",
+      "trad": "Kofi a demandé de l'argent à mon père.",
+      "ref": ""
+     },
      {
       "mina": "wo biɔ",
       "trad": "ils demandèrent",
@@ -5255,9 +5260,9 @@
   "mot": "bu",
   "cat": "verbe",
   "sens": "disparaître, se perdre, perdre",
-  "exemple": "e bu",
-  "trad": "il disparut",
-  "ref": "Genèse 5:24",
+  "exemple": "Sáflɛ̀ nyè bú.",
+  "trad": "Ma clé est perdue.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -5270,6 +5275,11 @@
      "Genèse 7:20"
     ],
     "exemples": [
+     {
+      "mina": "Sáflɛ̀ nyè bú.",
+      "trad": "Ma clé est perdue.",
+      "ref": ""
+     },
      {
       "mina": "e bu",
       "trad": "il disparut",
@@ -6804,13 +6814,31 @@
   "mot": "do ègbè na",
   "cat": "syntagme verbal",
   "sens": "saluer",
-  "exemple": "be yèwoa do ègbè na ɛ̀",
-  "trad": "pour le saluer",
-  "ref": "Marc 9:15",
+  "exemple": "Mùvá dó gbè ná dàdàwò.",
+  "trad": "Je suis venue saluer ta mère.",
+  "ref": "",
   "statut": "confirmé",
   "verbe": "do",
   "nom": "ègbè",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "saluer",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Mùvá dó gbè ná dàdàwò.",
+      "trad": "Je suis venue saluer ta mère.",
+      "ref": ""
+     },
+     {
+      "mina": "be yèwoa do ègbè na ɛ̀",
+      "trad": "pour le saluer",
+      "ref": "Marc 9:15"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do èxɔ̀",
@@ -7056,9 +7084,9 @@
   "mot": "dɔ̰",
   "cat": "verbe",
   "sens": "dormir, coucher, envoyer, tirer, entraîner, attirer",
-  "exemple": "mìa dɔ̰ funu ne èŋù kèa",
-  "trad": "dormez là jusqu'à ce que le jour se lève",
-  "ref": "Genèse 19:2",
+  "exemple": "Ɖèvíá dɔ̰́ àlɔ̰̀ vɔ̀.",
+  "trad": "L'enfant s'est déjà endormi.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -7072,6 +7100,11 @@
      "Genèse 19:2"
     ],
     "exemples": [
+     {
+      "mina": "Ɖèvíá dɔ̰́ àlɔ̰̀ vɔ̀.",
+      "trad": "L'enfant s'est déjà endormi.",
+      "ref": ""
+     },
      {
       "mina": "mìa dɔ̰ funu ne èŋù kèa",
       "trad": "dormez là jusqu'à ce que le jour se lève",
@@ -7354,10 +7387,28 @@
   "mot": "ɖà",
   "cat": "verbe",
   "sens": "cuire, cuisiner, faire cuire",
-  "exemple": "E ɖànu na wo",
-  "trad": "il leur fit à manger",
-  "ref": "Genèse 19:3",
-  "statut": "confirmé"
+  "exemple": "Àmà lè ɖà désì.",
+  "trad": "Ama prépare la sauce.",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cuire, cuisiner, faire cuire",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Àmà lè ɖà désì.",
+      "trad": "Ama prépare la sauce.",
+      "ref": ""
+     },
+     {
+      "mina": "E ɖànu na wo",
+      "trad": "il leur fit à manger",
+      "ref": "Genèse 19:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖa",
@@ -8718,9 +8769,9 @@
   "mot": "ɖo",
   "cat": "verbe",
   "sens": "poser, établir, avoir, arriver, atteindre, envoyer, renvoyer, créer, fixer, décider",
-  "exemple": "ɖo",
-  "trad": "être posé",
-  "ref": "Genèse 1:1",
+  "exemple": "Sɔ̌ xómáá ɖó kplɔ̰̌á djí.",
+  "trad": "Pose le livre sur la table.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -8733,6 +8784,11 @@
      "Luc 12:14"
     ],
     "exemples": [
+     {
+      "mina": "Sɔ̌ xómáá ɖó kplɔ̰̌á djí.",
+      "trad": "Pose le livre sur la table.",
+      "ref": ""
+     },
      {
       "mina": "ɖo",
       "trad": "être posé",
@@ -9829,8 +9885,8 @@
   "mot": "ɖù",
   "cat": "verbe",
   "sens": "manger, mordre, fêter, célébrer",
-  "exemple": "Àséá ɖù àfḭ̀ ɖé.",
-  "trad": "Le chat a mangé une souris.",
+  "exemple": "Òɖù nú vɔ̀ à ?",
+  "trad": "As-tu déjà mangé ?",
   "ref": "",
   "statut": "confirmé",
   "acceptions": [
@@ -9844,6 +9900,11 @@
      "Marc 6:21"
     ],
     "exemples": [
+     {
+      "mina": "Òɖù nú vɔ̀ à ?",
+      "trad": "As-tu déjà mangé ?",
+      "ref": ""
+     },
      {
       "mina": "Àséá ɖù àfḭ̀ ɖé.",
       "trad": "Le chat a mangé une souris.",
@@ -10760,9 +10821,9 @@
   "mot": "djì",
   "cat": "verbe",
   "sens": "engendrer, enfanter, mettre bas, produire, rapporter (de l'argent)",
-  "exemple": "Mì djì",
-  "trad": "enfantez",
-  "ref": "Genèse 1:22",
+  "exemple": "Nɔ̀vínyènyɔ́nù djì ŋúsùví.",
+  "trad": "Ma sœur a eu un garçon.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -10775,6 +10836,11 @@
      "Genèse 1:28"
     ],
     "exemples": [
+     {
+      "mina": "Nɔ̀vínyènyɔ́nù djì ŋúsùví.",
+      "trad": "Ma sœur a eu un garçon.",
+      "ref": ""
+     },
      {
       "mina": "Mì djì",
       "trad": "enfantez",
@@ -11311,9 +11377,9 @@
   "mot": "djɔ̀",
   "cat": "verbe",
   "sens": "arriver, se produire, se passer, naître, se lever, se tenir droit, redresser, recueillir, percevoir",
-  "exemple": "Eye ekèa djɔ̀ tututu",
-  "trad": "et cela arriva exactement ainsi",
-  "ref": "Genèse 1:7",
+  "exemple": "Núkɛ́ djɔ̀ ò ?",
+  "trad": "Que s'est-il passé ?",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -11326,6 +11392,11 @@
      "Marc 5:14"
     ],
     "exemples": [
+     {
+      "mina": "Núkɛ́ djɔ̀ ò ?",
+      "trad": "Que s'est-il passé ?",
+      "ref": ""
+     },
      {
       "mina": "Eye ekèa djɔ̀ tututu",
       "trad": "et cela arriva exactement ainsi",
@@ -12280,10 +12351,28 @@
   "mot": "èdji djà",
   "cat": "expression",
   "sens": "la pluie tombe",
-  "exemple": "mù la na èdji la djà",
-  "trad": "je ferai tomber la pluie",
-  "ref": "Genèse 7:4",
-  "statut": "confirmé"
+  "exemple": "Èdjǐ lè djà.",
+  "trad": "Il pleut.",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "la pluie tombe",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Èdjǐ lè djà.",
+      "trad": "Il pleut.",
+      "ref": ""
+     },
+     {
+      "mina": "mù la na èdji la djà",
+      "trad": "je ferai tomber la pluie",
+      "ref": "Genèse 7:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èdjì djɔ̀",
@@ -17869,9 +17958,9 @@
   "mot": "fɔ̰̌",
   "cat": "verbe",
   "sens": "se lever, se réveiller, s'éveiller, réveiller, relever",
-  "exemple": "Labàn fɔ̰ ŋùdekɛ̰nyɛ fùtù",
-  "trad": "Laban se leva de très bon matin",
-  "ref": "Genèse 32:1",
+  "exemple": "Mùfɔ̰́ kábá égbè.",
+  "trad": "Je me suis levée tôt aujourd'hui.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -17885,6 +17974,11 @@
      "Luc 7:14"
     ],
     "exemples": [
+     {
+      "mina": "Mùfɔ̰́ kábá égbè.",
+      "trad": "Je me suis levée tôt aujourd'hui.",
+      "ref": ""
+     },
      {
       "mina": "Labàn fɔ̰ ŋùdekɛ̰nyɛ fùtù",
       "trad": "Laban se leva de très bon matin",
@@ -19005,14 +19099,19 @@
   "mot": "gba̰",
   "cat": "verbe",
   "sens": "casser, détruire, cueillir",
-  "exemple": "eye wo gba̰ èdùa",
-  "trad": "et ils détruisirent",
-  "ref": "Genèse 34:27",
+  "exemple": "Ɖèvíá gbá̰ àgba̰á.",
+  "trad": "L'enfant a cassé l'assiette.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
     "sens": "casser, détruire",
     "exemples": [
+     {
+      "mina": "Ɖèvíá gbá̰ àgba̰á.",
+      "trad": "L'enfant a cassé l'assiette.",
+      "ref": ""
+     },
      {
       "mina": "eye wo gba̰ èdùa",
       "trad": "et ils détruisirent",
@@ -19683,9 +19782,9 @@
   "mot": "gblɔ̰",
   "cat": "verbe",
   "sens": "dire",
-  "exemple": "gblɔ̰ɖɛtɔ",
-  "trad": "prophète",
-  "ref": "Marc 1:2",
+  "exemple": "Kofí gblɔ̰̀ bé yélává.",
+  "trad": "Kofi a dit qu'il viendra.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -19695,6 +19794,11 @@
      "Marc 1:2"
     ],
     "exemples": [
+     {
+      "mina": "Kofí gblɔ̰̀ bé yélává.",
+      "trad": "Kofi a dit qu'il viendra.",
+      "ref": ""
+     },
      {
       "mina": "gblɔ̰ɖɛtɔ",
       "trad": "prophète",
@@ -20610,9 +20714,9 @@
   "mot": "hṵ",
   "cat": "verbe",
   "sens": "ouvrir, s'ouvrir, lever (en parlant de la pâte)",
-  "exemple": "eye djiŋùkusi hṵ",
-  "trad": "et le ciel s'ouvrit",
-  "ref": "Genèse 7:11",
+  "exemple": "Hṵ̀ flésɛ̀à.",
+  "trad": "Ouvre la fenêtre.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -20625,6 +20729,11 @@
      "Luc 24:45"
     ],
     "exemples": [
+     {
+      "mina": "Hṵ̀ flésɛ̀à.",
+      "trad": "Ouvre la fenêtre.",
+      "ref": ""
+     },
      {
       "mina": "eye djiŋùkusi hṵ",
       "trad": "et le ciel s'ouvrit",
@@ -21102,8 +21211,8 @@
   "mot": "xɔ̀",
   "cat": "verbe",
   "sens": "recevoir, accueillir, prendre, saisir, envahir, durer, valoir",
-  "exemple": "Kofí xɔ̀ yébè fḛ̀tú.",
-  "trad": "Kofi a reçu son salaire.",
+  "exemple": "Mùxɔ̀ fḛ̀tú nyè.",
+  "trad": "J'ai reçu mon salaire.",
   "ref": "",
   "statut": "confirmé",
   "acceptions": [
@@ -21117,6 +21226,11 @@
      "Genèse 43:3"
     ],
     "exemples": [
+     {
+      "mina": "Mùxɔ̀ fḛ̀tú nyè.",
+      "trad": "J'ai reçu mon salaire.",
+      "ref": ""
+     },
      {
       "mina": "Kofí xɔ̀ yébè fḛ̀tú.",
       "trad": "Kofi a reçu son salaire.",
@@ -24118,9 +24232,9 @@
   "mot": "kplɔ̀",
   "cat": "verbe",
   "sens": "conduire, emmener, tirer",
-  "exemple": "be yèwoa kplɔ̀ ɛ̀",
-  "trad": "pour l'emmener",
-  "ref": "Marc 3:21",
+  "exemple": "Dàdà nyè kplɔ̀ ɖèvíá yì sùkúlù.",
+  "trad": "Ma mère a emmené l'enfant à l'école.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -24133,6 +24247,11 @@
      "Luc 9:10"
     ],
     "exemples": [
+     {
+      "mina": "Dàdà nyè kplɔ̀ ɖèvíá yì sùkúlù.",
+      "trad": "Ma mère a emmené l'enfant à l'école.",
+      "ref": ""
+     },
      {
       "mina": "be yèwoa kplɔ̀ ɛ̀",
       "trad": "pour l'emmener",
@@ -24320,9 +24439,9 @@
   "mot": "kpɔ",
   "cat": "verbe",
   "sens": "voir, regarder, trouver, obtenir, recevoir",
-  "exemple": "Mawu kpɔ",
-  "trad": "Dieu vit",
-  "ref": "Genèse 1:31",
+  "exemple": "Mùkpɔ́ dàdàwò lè àsìmè.",
+  "trad": "J'ai vu ta mère au marché.",
+  "ref": "",
   "statut": "confirmé",
   "num": 1,
   "acceptions": [
@@ -24334,6 +24453,11 @@
      "Marc 11:13"
     ],
     "exemples": [
+     {
+      "mina": "Mùkpɔ́ dàdàwò lè àsìmè.",
+      "trad": "J'ai vu ta mère au marché.",
+      "ref": ""
+     },
      {
       "mina": "Mawu kpɔ",
       "trad": "Dieu vit",
@@ -26137,9 +26261,9 @@
   "mot": "ma",
   "cat": "verbe",
   "sens": "partager, diviser, répartir",
-  "exemple": "E ma àmè kèwo … ɖo àkpa èvè",
-  "trad": "il partagea les gens … en deux groupes",
-  "ref": "Genèse 32:8",
+  "exemple": "Dàdà nyè má núɖùɖǔá ná ɖèvíwó.",
+  "trad": "Ma mère a partagé la nourriture entre les enfants.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -26153,6 +26277,11 @@
      "Luc 11:22"
     ],
     "exemples": [
+     {
+      "mina": "Dàdà nyè má núɖùɖǔá ná ɖèvíwó.",
+      "trad": "Ma mère a partagé la nourriture entre les enfants.",
+      "ref": ""
+     },
      {
       "mina": "E ma àmè kèwo … ɖo àkpa èvè",
       "trad": "il partagea les gens … en deux groupes",
@@ -27541,9 +27670,9 @@
   "mot": "na",
   "cat": "verbe",
   "sens": "donner, faire, faire que, permettre, laisser",
-  "exemple": "Ànyigba̰ na",
-  "trad": "la terre donna",
-  "ref": "Genèse 1:12",
+  "exemple": "Pàpá nyè sɔ́ gà nâm.",
+  "trad": "Mon père m'a donné de l'argent.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -27556,6 +27685,11 @@
      "Marc 3:10"
     ],
     "exemples": [
+     {
+      "mina": "Pàpá nyè sɔ́ gà nâm.",
+      "trad": "Mon père m'a donné de l'argent.",
+      "ref": ""
+     },
      {
       "mina": "Ànyigba̰ na",
       "trad": "la terre donna",
@@ -28184,9 +28318,9 @@
   "mot": "nɔ̀",
   "cat": "verbe",
   "sens": "rester, habiter, être, se trouver",
-  "exemple": "E nɔ̀ funua",
-  "trad": "il resta là-bas",
-  "ref": "Marc 1:13",
+  "exemple": "Nɔ̀vínyè nɔ̀nà Lomé.",
+  "trad": "Mon frère habite à Lomé.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -28198,6 +28332,11 @@
      "Marc 1:13"
     ],
     "exemples": [
+     {
+      "mina": "Nɔ̀vínyè nɔ̀nà Lomé.",
+      "trad": "Mon frère habite à Lomé.",
+      "ref": ""
+     },
      {
       "mina": "E nɔ̀ funua",
       "trad": "il resta là-bas",
@@ -28409,6 +28548,11 @@
      "Genèse 8:10"
     ],
     "exemples": [
+     {
+      "mina": "Nɔ̀tè kpɔ̂m !",
+      "trad": "Attends-moi !",
+      "ref": ""
+     },
      {
       "mina": "Nɔà gbà nɔ̀tè ŋùkèkè adrɛ̰",
       "trad": "Noé attendit encore sept jours",
@@ -28741,9 +28885,9 @@
   "mot": "nù",
   "cat": "verbe",
   "sens": "boire",
-  "exemple": "eye e nù vɛ̰a",
-  "trad": "et il but le vin",
-  "ref": "Genèse 9:21",
+  "exemple": "Mùlèdjí mánù sì.",
+  "trad": "Je voudrais boire de l'eau.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -28756,6 +28900,11 @@
      "Genèse 4:11"
     ],
     "exemples": [
+     {
+      "mina": "Mùlèdjí mánù sì.",
+      "trad": "Je voudrais boire de l'eau.",
+      "ref": ""
+     },
      {
       "mina": "eye e nù vɛ̰a",
       "trad": "et il but le vin",
@@ -29771,10 +29920,28 @@
   "mot": "ŋlɔ̀be",
   "cat": "verbe",
   "sens": "oublier",
-  "exemple": "eye e ŋlɔ̀be ènu kè wò wɔ̀ na ɛ̀a",
-  "trad": "et qu'il aura oublié ce que tu lui as fait",
-  "ref": "Genèse 27:45",
-  "statut": "confirmé"
+  "exemple": "Mùŋlɔ̀bé sáflɛ̀á.",
+  "trad": "J'ai oublié la clé.",
+  "ref": "",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "oublier",
+    "statut": "confirmé",
+    "exemples": [
+     {
+      "mina": "Mùŋlɔ̀bé sáflɛ̀á.",
+      "trad": "J'ai oublié la clé.",
+      "ref": ""
+     },
+     {
+      "mina": "eye e ŋlɔ̀be ènu kè wò wɔ̀ na ɛ̀a",
+      "trad": "et qu'il aura oublié ce que tu lui as fait",
+      "ref": "Genèse 27:45"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ŋɔ̰̀tí",
@@ -30850,9 +31017,9 @@
   "mot": "plè",
   "cat": "verbe",
   "sens": "acheter",
-  "exemple": "e plè àgblè nyigba̰",
-  "trad": "il acheta le terrain",
-  "ref": "Genèse 33:19",
+  "exemple": "Mùplè tɔ̀mèlà̰ lè àsìmè.",
+  "trad": "J'ai acheté du poisson au marché.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -30865,6 +31032,11 @@
      "Genèse 25:10"
     ],
     "exemples": [
+     {
+      "mina": "Mùplè tɔ̀mèlà̰ lè àsìmè.",
+      "trad": "J'ai acheté du poisson au marché.",
+      "ref": ""
+     },
      {
       "mina": "e plè àgblè nyigba̰",
       "trad": "il acheta le terrain",
@@ -30891,9 +31063,9 @@
   "mot": "pò",
   "cat": "verbe",
   "sens": "frapper, battre, jouer (d'un instrument), souffler, sonner (en parlant de l'heure), parler (avec nupo), éclore, s'ouvrir",
-  "exemple": "wo pò è",
-  "trad": "ils le battirent",
-  "ref": "Marc 12:3",
+  "exemple": "Mgbàpò ɖèvíá ò !",
+  "trad": "Ne frappe pas l'enfant !",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -30906,6 +31078,11 @@
      "Genèse 31:27"
     ],
     "exemples": [
+     {
+      "mina": "Mgbàpò ɖèvíá ò !",
+      "trad": "Ne frappe pas l'enfant !",
+      "ref": ""
+     },
      {
       "mina": "wo pò è",
       "trad": "ils le battirent",
@@ -31284,9 +31461,9 @@
   "mot": "sà",
   "cat": "verbe",
   "sens": "vendre",
-  "exemple": "Wo la teŋu sà àmì kèa",
-  "trad": "on aurait pu vendre ce parfum",
-  "ref": "Marc 14:5",
+  "exemple": "Dàdà nyè sànà àkɔ̀ɖǔ.",
+  "trad": "Ma mère vend des bananes.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -31299,6 +31476,11 @@
      "Actes 5:1"
     ],
     "exemples": [
+     {
+      "mina": "Dàdà nyè sànà àkɔ̀ɖǔ.",
+      "trad": "Ma mère vend des bananes.",
+      "ref": ""
+     },
      {
       "mina": "Wo la teŋu sà àmì kèa",
       "trad": "on aurait pu vendre ce parfum",
@@ -31394,9 +31576,9 @@
   "mot": "sè",
   "cat": "verbe",
   "sens": "entendre, écouter, apprendre (une nouvelle), obéir, sentir, percevoir",
-  "exemple": "èto sènu",
-  "trad": "des oreilles pour entendre",
-  "ref": "Marc 4:23",
+  "exemple": "Nyè músè núkè ògblɔ̰̀á ò.",
+  "trad": "Je n'ai pas entendu ce que tu as dit.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -31409,6 +31591,11 @@
      "Marc 5:43"
     ],
     "exemples": [
+     {
+      "mina": "Nyè músè núkè ògblɔ̰̀á ò.",
+      "trad": "Je n'ai pas entendu ce que tu as dit.",
+      "ref": ""
+     },
      {
       "mina": "èto sènu",
       "trad": "des oreilles pour entendre",
@@ -33674,9 +33861,9 @@
   "mot": "teŋu",
   "cat": "verbe",
   "sens": "pouvoir",
-  "exemple": "kaka be wo mu la teŋu hlɛ̰ ɛ̀ ò",
-  "trad": "au point qu'on ne pourra pas la compter",
-  "ref": "Genèse 16:10",
+  "exemple": "Nyè mátéŋú vá égbè ò.",
+  "trad": "Je ne pourrai pas venir aujourd'hui.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -33689,6 +33876,11 @@
      "Luc 13:24"
     ],
     "exemples": [
+     {
+      "mina": "Nyè mátéŋú vá égbè ò.",
+      "trad": "Je ne pourrai pas venir aujourd'hui.",
+      "ref": ""
+     },
      {
       "mina": "kaka be wo mu la teŋu hlɛ̰ ɛ̀ ò",
       "trad": "au point qu'on ne pourra pas la compter",
@@ -34847,6 +35039,11 @@
     ],
     "exemples": [
      {
+      "mina": "Mǎtrɔ́ vá fífì.",
+      "trad": "Je reviens tout de suite.",
+      "ref": ""
+     },
+     {
       "mina": "trɔ va Tɔhonɔ̀ gbɔ",
       "trad": "revinrent vers le Seigneur",
       "ref": "Actes 11:21"
@@ -35109,9 +35306,9 @@
   "mot": "tu",
   "cat": "verbe",
   "sens": "fermer, boucher, délier, défaire, cracher, rejeter, payer",
-  "exemple": "Tɔhonɔ̀ tu hɔ̰tru a do è",
-  "trad": "le Seigneur ferma la porte sur lui",
-  "ref": "Genèse 7:16",
+  "exemple": "Tǔ hɔ̰̀trúá.",
+  "trad": "Ferme la porte.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -35125,6 +35322,11 @@
      "Luc 4:20"
     ],
     "exemples": [
+     {
+      "mina": "Tǔ hɔ̰̀trúá.",
+      "trad": "Ferme la porte.",
+      "ref": ""
+     },
      {
       "mina": "Tɔhonɔ̀ tu hɔ̰tru a do è",
       "trad": "le Seigneur ferma la porte sur lui",
@@ -35902,9 +36104,9 @@
   "mot": "va",
   "cat": "verbe",
   "sens": "venir, arriver, finir par",
-  "exemple": "va djè",
-  "trad": "arrivèrent",
-  "ref": "Marc 5:1",
+  "exemple": "Vǎ ɖù nú !",
+  "trad": "Viens manger !",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -35917,6 +36119,11 @@
      "Marc 3:19"
     ],
     "exemples": [
+     {
+      "mina": "Vǎ ɖù nú !",
+      "trad": "Viens manger !",
+      "ref": ""
+     },
      {
       "mina": "va djè",
       "trad": "arrivèrent",
@@ -37401,9 +37608,9 @@
   "mot": "wɔ̀",
   "cat": "verbe",
   "sens": "faire, passer du temps",
-  "exemple": "Mawu wɔ̀ lilikpo",
-  "trad": "Dieu fit la voûte du ciel",
-  "ref": "Genèse 1:7",
+  "exemple": "Núkɛ́ òwɔ̀ égbè ò ?",
+  "trad": "Qu'as-tu fait aujourd'hui ?",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -37416,6 +37623,11 @@
      "Marc 1:6"
     ],
     "exemples": [
+     {
+      "mina": "Núkɛ́ òwɔ̀ égbè ò ?",
+      "trad": "Qu'as-tu fait aujourd'hui ?",
+      "ref": ""
+     },
      {
       "mina": "Mawu wɔ̀ lilikpo",
       "trad": "Dieu fit la voûte du ciel",
@@ -38484,9 +38696,9 @@
   "mot": "yì",
   "cat": "verbe",
   "sens": "aller",
-  "exemple": "be zrò le yì le gbɔ̀ va",
-  "trad": "il volait, allait et revenait",
-  "ref": "Genèse 8:7",
+  "exemple": "Mùlèyì àsìmè.",
+  "trad": "Je vais au marché.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -38498,6 +38710,11 @@
      "Actes 11:25"
     ],
     "exemples": [
+     {
+      "mina": "Mùlèyì àsìmè.",
+      "trad": "Je vais au marché.",
+      "ref": ""
+     },
      {
       "mina": "be zrò le yì le gbɔ̀ va",
       "trad": "il volait, allait et revenait",
@@ -38715,9 +38932,9 @@
   "mot": "yɔ",
   "cat": "verbe",
   "sens": "appeler, nommer, inviter",
-  "exemple": "kè wo yɔna be",
-  "trad": "qu'on appelle",
-  "ref": "Marc 1:5",
+  "exemple": "Yɔ̌ nɔ̀víwò nâm.",
+  "trad": "Appelle-moi ton frère.",
+  "ref": "",
   "statut": "confirmé",
   "acceptions": [
    {
@@ -38730,6 +38947,11 @@
      "Genèse 49:1"
     ],
     "exemples": [
+     {
+      "mina": "Yɔ̌ nɔ̀víwò nâm.",
+      "trad": "Appelle-moi ton frère.",
+      "ref": ""
+     },
      {
       "mina": "kè wo yɔna be",
       "trad": "qu'on appelle",

@@ -1,285 +1,285 @@
 {
- "lot": 1,
+ "lot": 2,
  "phrases": [
   {
    "n": 1,
-   "mot": "na",
-   "sens": "donner",
-   "mina": "Pàpá nyè sɔ́ gà nâm.",
-   "trad": "Mon père m'a donné de l'argent."
+   "mot": "sɔ",
+   "sens": "prendre",
+   "mina": "Sɔ̌ àwù nyè vá nâm.",
+   "trad": "Apporte-moi mon vêtement."
   },
   {
    "n": 2,
-   "mot": "ɖo",
-   "sens": "poser, établir",
-   "mina": "Sɔ̌ xómáá ɖó kplɔ̰̌á djí.",
-   "trad": "Pose le livre sur la table."
+   "mot": "sɔ",
+   "sens": "prendre",
+   "mina": "Sɔ̌ sì vá nâm.",
+   "trad": "Apporte-moi de l'eau."
   },
   {
    "n": 3,
-   "mot": "gblɔ̰",
-   "sens": "",
-   "mina": "Kofí gblɔ̰̀ bé yélává.",
-   "trad": "Kofi a dit qu'il viendra."
-  },
-  {
-   "n": 4,
-   "mot": "yì",
-   "sens": "",
-   "mina": "Mùlèyì àsìmè.",
-   "trad": "Je vais au marché."
-  },
-  {
-   "n": 5,
-   "mot": "va",
-   "sens": "venir, arriver",
-   "mina": "Vǎ ɖù nú !",
-   "trad": "Viens manger !"
-  },
-  {
-   "n": 6,
-   "mot": "kpɔ",
-   "sens": "voir, regarder",
-   "mina": "Mùkpɔ́ dàdàwò lè àsìmè.",
-   "trad": "J'ai vu ta mère au marché."
-  },
-  {
-   "n": 7,
-   "mot": "sɔ",
-   "sens": "prendre",
-   "mina": "Sɔ̌ àwù nyè vá.",
-   "trad": "Apporte mon vêtement."
-  },
-  {
-   "n": 8,
    "mot": "do",
    "sens": "porter, mettre sur soi (vêtement, chaussures)",
-   "mina": "Àmà dó àwù nyúíéɖé.",
+   "mina": "Àmà dó àwù nyúíé.",
    "trad": "Ama porte un beau vêtement."
   },
   {
-   "n": 9,
-   "mot": "wɔ̀",
-   "sens": "faire",
-   "mina": "Núkɛ́ òwɔ̀ égbè ò ?",
-   "trad": "Qu'as-tu fait aujourd'hui ?"
+   "n": 4,
+   "mot": "do",
+   "sens": "porter, mettre sur soi (vêtement, chaussures)",
+   "mina": "Kofí dó àfɔ̀kpá.",
+   "trad": "Kofi porte des chaussures."
   },
   {
-   "n": 10,
-   "mot": "nɔ̀",
-   "sens": "rester, habiter",
-   "mina": "Nɔ̀vínyè nɔ̀nà Lomé.",
-   "trad": "Mon frère habite à Lomé."
-  },
-  {
-   "n": 11,
-   "mot": "sè",
-   "sens": "entendre, écouter",
-   "mina": "Nyè músè núkè ògblɔ̰̀á ò.",
-   "trad": "Je n'ai pas entendu ce que tu as dit."
-  },
-  {
-   "n": 12,
-   "mot": "yɔ",
-   "sens": "appeler, nommer",
-   "mina": "Yɔ̌ nɔ̀víwò nâm.",
-   "trad": "Appelle-moi ton frère."
-  },
-  {
-   "n": 13,
-   "mot": "kplɔ̀",
-   "sens": "conduire, emmener",
-   "mina": "Dàdà nyè kplɔ̀ ɖèvíá yì sùkúlù.",
-   "trad": "Ma mère a emmené l'enfant à l'école."
-  },
-  {
-   "n": 14,
-   "mot": "biɔ",
-   "sens": "",
-   "mina": "Kofí bíɔ́ pàpá nyè gà.",
-   "trad": "Kofi a demandé de l'argent à mon père."
-  },
-  {
-   "n": 15,
-   "mot": "trɔ̌",
-   "sens": "revenir",
-   "mina": "Mǎtrɔ́ vá fífì.",
-   "trad": "Je reviens tout de suite."
-  },
-  {
-   "n": 16,
-   "mot": "xɔ̀",
-   "sens": "recevoir, accueillir",
-   "mina": "Mùxɔ̀ fḛ̀tú nyè.",
-   "trad": "J'ai reçu mon salaire."
-  },
-  {
-   "n": 17,
+   "n": 5,
    "mot": "djo",
-   "sens": "",
-   "mina": "Mídjó, gà sù.",
+   "sens": "partir",
+   "mina": "Míádjó, gà sù.",
    "trad": "Partons, c'est l'heure."
   },
   {
-   "n": 18,
-   "mot": "ɖù",
-   "sens": "manger",
-   "mina": "Òɖù nú vɔ̀ à ?",
-   "trad": "As-tu déjà mangé ?"
+   "n": 6,
+   "mot": "djo",
+   "sens": "partir",
+   "mina": "Vǎ míádjó !",
+   "trad": "Viens, on part !"
   },
   {
-   "n": 19,
-   "mot": "djì",
-   "sens": "engendrer, enfanter",
-   "mina": "Nɔ̀vínyènyɔ́nù djì ŋúsùví.",
-   "trad": "Ma sœur a eu un garçon."
-  },
-  {
-   "n": 20,
-   "mot": "teŋu",
-   "sens": "",
-   "mina": "Nyè mátéŋú vá égbè ò.",
-   "trad": "Je ne pourrai pas venir aujourd'hui."
-  },
-  {
-   "n": 21,
-   "mot": "dɔ̰",
-   "sens": "dormir, coucher",
-   "mina": "Ɖèvíá dɔ̰́ àlɔ̰̀ vɔ̀.",
-   "trad": "L'enfant s'est déjà endormi."
-  },
-  {
-   "n": 22,
-   "mot": "ma",
-   "sens": "",
-   "mina": "Dàdà nyè má núɖùɖǔá ná ɖèvíwó.",
-   "trad": "Ma mère a partagé la nourriture entre les enfants."
-  },
-  {
-   "n": 23,
-   "mot": "pò",
-   "sens": "frapper, battre",
-   "mina": "Mgbàpò ɖèvíá ò !",
-   "trad": "Ne frappe pas l'enfant !"
-  },
-  {
-   "n": 24,
-   "mot": "djɔ̀",
-   "sens": "arriver, se produire, se passer",
-   "mina": "Núkɛ́ djɔ̀ ò ?",
-   "trad": "Que s'est-il passé ?"
-  },
-  {
-   "n": 25,
-   "mot": "tu",
-   "sens": "fermer, boucher",
-   "mina": "Tǔ hɔ̰̀trúá.",
-   "trad": "Ferme la porte."
-  },
-  {
-   "n": 26,
-   "mot": "hṵ",
-   "sens": "ouvrir, s'ouvrir",
-   "mina": "Hṵ̀ flésɛ̀à.",
-   "trad": "Ouvre la fenêtre."
-  },
-  {
-   "n": 27,
+   "n": 7,
    "mot": "klɔ",
-   "sens": "",
-   "mina": "Klɔ̌ àsíwò gbɔ̀ɛ̌ !",
+   "sens": "laver",
+   "mina": "Klɔ̌ àlɔ̀wò gbɔ̀ɛ̌ !",
    "trad": "Lave-toi d'abord les mains !"
   },
   {
-   "n": 28,
-   "mot": "fɔ̰̌",
-   "sens": "se lever",
-   "mina": "Mùfɔ̰́ kábá égbè.",
-   "trad": "Je me suis levée tôt aujourd'hui."
+   "n": 8,
+   "mot": "klɔ",
+   "sens": "laver",
+   "mina": "Klɔ̌ àsí gbɔ̀ɛ̌ ǎɖù nú !",
+   "trad": "Lave-toi les mains avant de manger !"
   },
   {
-   "n": 29,
-   "mot": "nù",
-   "sens": "",
-   "mina": "Mùlèdjí mánù sì.",
-   "trad": "Je voudrais boire de l'eau."
-  },
-  {
-   "n": 30,
-   "mot": "plè",
-   "sens": "",
-   "mina": "Mùplè tɔ̀mèlà̰ lè àsìmè.",
-   "trad": "J'ai acheté du poisson au marché."
-  },
-  {
-   "n": 31,
-   "mot": "sà",
-   "sens": "",
-   "mina": "Dàdà nyè sànà àkɔ̀ɖǔ.",
-   "trad": "Ma mère vend des bananes."
-  },
-  {
-   "n": 32,
-   "mot": "ɖà",
-   "sens": "",
-   "mina": "Àmà lè ɖà désì.",
-   "trad": "Ama prépare la sauce."
-  },
-  {
-   "n": 33,
+   "n": 9,
    "mot": "gbɔ̀",
-   "sens": "",
-   "mina": "Pàpá nyè múgbɔ̀ hàɖé ò.",
-   "trad": "Mon père n'est pas encore rentré."
+   "sens": "revenir",
+   "mina": "Pàpá nyè múgbɔ̀ só dɔ̌mè hàɖé ò.",
+   "trad": "Mon père n'est pas encore rentré du travail."
   },
   {
-   "n": 34,
-   "mot": "nɔ̀tè",
-   "sens": "attendre",
-   "mina": "Nɔ̀tè kpɔ̂m !",
-   "trad": "Attends-moi !"
+   "n": 10,
+   "mot": "gbɔ̀",
+   "sens": "revenir",
+   "mina": "Kofí gbɔ̀ só sùkúlù.",
+   "trad": "Kofi est rentré de l'école."
   },
   {
-   "n": 35,
-   "mot": "ŋlɔ̀be",
-   "sens": "",
-   "mina": "Mùŋlɔ̀bé sáflɛ̀á.",
-   "trad": "J'ai oublié la clé."
-  },
-  {
-   "n": 36,
-   "mot": "èdji djà",
-   "sens": "",
-   "mina": "Èdjǐ lè djà.",
-   "trad": "Il pleut."
-  },
-  {
-   "n": 37,
+   "n": 11,
    "mot": "do àlɔ̀",
-   "sens": "",
-   "mina": "Dǒ àlɔ̀m.",
+   "sens": "aider",
+   "mina": "Dó àlɔ̀m víɖé.",
+   "trad": "Aide-moi un peu."
+  },
+  {
+   "n": 12,
+   "mot": "kpe ɖo … ŋuti",
+   "sens": "aider",
+   "mina": "Kpé ɖó ŋ́tí nyè.",
    "trad": "Aide-moi."
   },
   {
+   "n": 13,
+   "mot": "àwù",
+   "sens": "vêtement",
+   "mina": "Àwù yà nyó.",
+   "trad": "Ce vêtement est beau."
+  },
+  {
+   "n": 14,
+   "mot": "nya",
+   "sens": "savoir, connaître",
+   "mina": "Nyè múnyá ò.",
+   "trad": "Je ne sais pas."
+  },
+  {
+   "n": 15,
+   "mot": "lè",
+   "sens": "être, se trouver",
+   "mina": "Fíkɛ́ òlè ò ?",
+   "trad": "Où es-tu ?"
+  },
+  {
+   "n": 16,
+   "mot": "fiɔ",
+   "sens": "montrer",
+   "mina": "Fìɔ̌m èmɔ́á.",
+   "trad": "Montre-moi le chemin."
+  },
+  {
+   "n": 17,
+   "mot": "si",
+   "sens": "fuir, s'enfuir",
+   "mina": "Àséá sí.",
+   "trad": "Le chat s'est enfui."
+  },
+  {
+   "n": 18,
+   "mot": "só",
+   "sens": "depuis, venir de",
+   "mina": "Mùsó àsìmè.",
+   "trad": "Je viens du marché."
+  },
+  {
+   "n": 19,
+   "mot": "to",
+   "sens": "passer, passer par",
+   "mina": "Mùtó fíè èsɔ̀à.",
+   "trad": "Je suis passée par ici hier."
+  },
+  {
+   "n": 20,
+   "mot": "kpɔ̀tɔ̀",
+   "sens": "rester, demeurer",
+   "mina": "Mɔ́lú víɖé kpɔ̀tɔ̀.",
+   "trad": "Il reste un peu de riz."
+  },
+  {
+   "n": 21,
+   "mot": "sù",
+   "sens": "suffire",
+   "mina": "Núɖùɖǔá sù.",
+   "trad": "La nourriture suffit."
+  },
+  {
+   "n": 22,
+   "mot": "vɔ̰",
+   "sens": "avoir peur, craindre",
+   "mina": "Ɖèvíá lè vɔ̰́ àvṵ̌á.",
+   "trad": "L'enfant a peur du chien."
+  },
+  {
+   "n": 23,
+   "mot": "ŋlɔ̀",
+   "sens": "écrire (se dit aussi ŋlɔ̰̀)",
+   "mina": "Mùŋlɔ̰̀ ŋ́kɔ́wò.",
+   "trad": "J'ai écrit ton nom."
+  },
+  {
+   "n": 24,
+   "mot": "tù",
+   "sens": "construire, bâtir, dresser",
+   "mina": "Pàpá nyè lè tù xɔ̀.",
+   "trad": "Mon père construit une maison."
+  },
+  {
+   "n": 25,
+   "mot": "nyà",
+   "sens": "laver (un vêtement)",
+   "mina": "Àmà lè nyà àwùwó.",
+   "trad": "Ama lave les vêtements."
+  },
+  {
+   "n": 26,
+   "mot": "kplɔ̀",
+   "sens": "balayer",
+   "mina": "Kplɔ̀ xɔ̀á mè.",
+   "trad": "Balaie la chambre."
+  },
+  {
+   "n": 27,
+   "mot": "gble",
+   "sens": "jouer, plaisanter",
+   "mina": "Ɖèvíá lè gblé kú àséá.",
+   "trad": "L'enfant joue avec le chat."
+  },
+  {
+   "n": 28,
+   "mot": "gble",
+   "sens": "se gâter",
+   "mina": "Èhṵ́á gblé.",
+   "trad": "La voiture est en panne."
+  },
+  {
+   "n": 29,
+   "mot": "fa̰ àvi",
+   "sens": "pleurer",
+   "mina": "Ɖèvíá lè fá̰ àvǐ.",
+   "trad": "L'enfant pleure."
+  },
+  {
+   "n": 30,
+   "mot": "àdɔ̀ wù",
+   "sens": "avoir faim",
+   "mina": "Àdɔ̀ lè wù ɖèvíá.",
+   "trad": "L'enfant a faim."
+  },
+  {
+   "n": 31,
+   "mot": "kábákábá",
+   "sens": "vite, rapidement",
+   "mina": "Vǎ kábákábá !",
+   "trad": "Viens vite !"
+  },
+  {
+   "n": 32,
+   "mot": "fifì",
+   "sens": "maintenant",
+   "mina": "Òlèyì fífì à ?",
+   "trad": "Tu pars maintenant ?"
+  },
+  {
+   "n": 33,
+   "mot": "ŋ́dékɛ̰́",
+   "sens": "matin",
+   "mina": "Mǎvá ŋ́dékɛ̰́.",
+   "trad": "Je viendrai le matin."
+  },
+  {
+   "n": 34,
+   "mot": "àkpé",
+   "sens": "merci, remerciement",
+   "mina": "Àkpé ná wò !",
+   "trad": "Merci à toi !"
+  },
+  {
+   "n": 35,
+   "mot": "kɔ̰́djí",
+   "sens": "hôpital",
+   "mina": "Dàdà nyè yì kɔ̰́djí.",
+   "trad": "Ma mère est allée à l'hôpital."
+  },
+  {
+   "n": 36,
+   "mot": "ɖɔ́kítà",
+   "sens": "médecin",
+   "mina": "Ɖɔ́kítàá vá.",
+   "trad": "Le médecin est arrivé."
+  },
+  {
+   "n": 37,
+   "mot": "èdjè",
+   "sens": "sel",
+   "mina": "Èdjè sùgbɔ̌ lè désìà mè.",
+   "trad": "Il y a beaucoup de sel dans la sauce."
+  },
+  {
    "n": 38,
-   "mot": "gba̰",
-   "sens": "casser, détruire",
-   "mina": "Ɖèvíá gbá̰ àgba̰á.",
-   "trad": "L'enfant a cassé l'assiette."
+   "mot": "ètǎ",
+   "sens": "tête",
+   "mina": "Ètǎ lè ɖùm.",
+   "trad": "J'ai mal à la tête."
   },
   {
    "n": 39,
-   "mot": "bu",
-   "sens": "disparaître, se perdre",
-   "mina": "Sáflɛ̀ nyè bú.",
-   "trad": "Ma clé est perdue."
+   "mot": "bɔ̀bɔ̀ nɔ̀ ànyi",
+   "sens": "s'asseoir",
+   "mina": "Bɔ̀bɔ̀ nɔ̀ ànyí.",
+   "trad": "Assieds-toi."
   },
   {
    "n": 40,
-   "mot": "do ègbè na",
-   "sens": "",
-   "mina": "Mùvá dó gbè ná dàdàwò.",
-   "trad": "Je suis venue saluer ta mère."
+   "mot": "ègà",
+   "sens": "argent",
+   "mina": "Ègá múl'àsínyè ò.",
+   "trad": "Je n'ai pas d'argent."
   }
  ]
 }

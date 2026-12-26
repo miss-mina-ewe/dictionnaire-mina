@@ -112,4 +112,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - L'autrice clique Oui ou Non (avec une correction facultative), copie ses réponses et les colle dans la conversation.
 - Une phrase du lot n'entre dans `docs/mots.json` (exemple avec `ref` vide) qu'après un « Oui » ou avec sa correction. « Non » sans correction : la phrase est écartée ou réécrite dans le lot suivant.
 - Nouveau lot : changer le numéro `lot`, sinon les anciennes réponses gardées dans le navigateur s'affichent.
-- 26 déc. 2026 : lot 1, 40 phrases, en attente de ses réponses.
+- 26 déc. 2026 : lot 1, 40 phrases : 34 oui (versées au dictionnaire), 4 non, 2 passées.
+  - Non, à ne pas publier : « Sɔ̌ àwù nyè vá. », « Àmà dó àwù nyúíéɖé. », « Mídjó, gà sù. », « Klɔ̌ àsíwò gbɔ̀ɛ̌ ! ».
+  - Passées : « Pàpá nyè múgbɔ̀ hàɖé ò. », « Dǒ àlɔ̀m. ».
+- 26 déc. 2026 : lot 2, 40 phrases (1 à 12 : les six à refaire, deux façons chacune ; 13 à 40 : nouvelles), en attente de ses réponses.
