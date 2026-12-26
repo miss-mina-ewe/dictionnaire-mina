@@ -14,8 +14,8 @@ Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux con
 ## La méthode : le chapitre pour trouver, le mot pour rédiger
 1. **Lire un chapitre** ligne par ligne et comparer chaque fiche (`fiches.py`, `compare.py`, `cherche.py`).
 2. **Classer ce qu'on trouve** : mot nouveau et simple = petite fiche ; sens vu une 2ᵉ fois = verset ajouté aux `preuves` et `confirmé` ; mot important à plusieurs sens = son article est perfectionné, à partir de tous les chapitres (2 ou 3 par chapitre, pas plus), en suivant « Le trajet d'un mot ».
-3. **Montrer les changements à l'autrice en une fois**, sans rien modifier, et attendre son « oui ».
-4. **Appliquer, contrôler, publier**, puis un court compte rendu.
+3. **Appliquer, contrôler, publier** directement, sans attendre l'accord de l'autrice.
+4. **Lui donner un court bilan** après la publication.
 
 ## Le rôle de chaque dépôt
 - **`Projetmina` (privé, lecture seule ici) : la source.** `BFC/` = les mots, leurs sens et leurs versets ; *Remarques* des chapitres et `README.md` = les règles de la langue ; `sources/` et `outils/tons-ako-de-barros.md` = la grammaire et les tons ; `INCERTITUDES.md` = les lignes « (?) » par fichier.
@@ -30,7 +30,7 @@ Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux con
 4. **Classer chaque sens** : vu dans deux passages = `confirmé` ; vu une fois = `attesté` ; marqué « (?) » = il reste dans `Projetmina`. Noter les versets dans `preuves`.
 5. **Rédiger** : un ou deux exemples courts et traduits par sens (moins de 10 mots) ; expressions reliées dans `locutions`. La fiche complète d'une expression verbe + nom reste sous le nom.
 6. **Contrôler** : `articles.py`, `exemples.py`, `traductions.py`, `doublons.py`.
-7. **Publier** après l'accord de l'autrice : `generer.py`, `frequence.py`, envoi sur `main`, mise à jour de ce fichier.
+7. **Publier** directement : `generer.py`, `frequence.py`, envoi sur `main`, mise à jour de ce fichier.
 
 ## Nouveau chapitre aligné
 - **Sens nouveau et sûr d'un mot existant :** ajouter une acception à son article, en `attesté`. Pas de nouvelle fiche.
@@ -43,9 +43,9 @@ Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux con
 Un article « fait » est à jour avec les chapitres déjà alignés ; il n'est jamais fermé.
 
 ## Accord de l'autrice
-- **Lui montrer les changements avant l'envoi** et attendre son « oui ». Elle apprend aussi le mina avec ce dictionnaire : ce sont les preuves qui garantissent les sens, pas elle.
+- **Publier sans attendre son « oui »** (décision du 26 décembre 2026). Elle apprend aussi le mina avec ce dictionnaire : ce sont les preuves qui garantissent les sens, pas elle.
 - Après chaque publication : un court résumé (mots faits, sens douteux mis de côté, contradictions).
-- **Signaler à part, dans la proposition,** toute fiche à supprimer ou à fusionner et tout changement de règle (écriture, tons, statuts).
+- **Demander son accord seulement** pour supprimer ou fusionner des fiches, retirer un sens, ou changer une règle (écriture, tons, statuts).
 
 ## Outils (`outils/verif/`)
 Cloner `Projetmina` à côté de ce dépôt (ou définir la variable `PROJETMINA`). Lancer depuis la racine du dépôt :
