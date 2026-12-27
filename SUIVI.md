@@ -5,13 +5,14 @@
 ## Une seule conversation
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
-## Où on en est (26 décembre 2026)
-- **3542 fiches**, dont 484 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
-- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-14 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Prochain chapitre : Actes 15**, quand il sera aligné dans `Projetmina`.
+## Où on en est (27 décembre 2026)
+- **3559 fiches**, dont 497 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-16 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
+- **Prochain chapitre : Actes 17**, quand il sera aligné dans `Projetmina`.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
 ## La méthode : le chapitre pour trouver, le mot pour rédiger
+0. **Avant de verser un chapitre, relire ses gloses** : comparer chaque mot connu avec les autres chapitres et corriger d'abord `Projetmina` (Actes 15-16 contenaient environ 65 gloses fausses ou douteuses).
 1. **Lire un chapitre** ligne par ligne et comparer chaque fiche (`fiches.py`, `compare.py`, `cherche.py`).
 2. **Classer ce qu'on trouve** : mot nouveau et simple = petite fiche ; sens vu une 2ᵉ fois = verset ajouté aux `preuves` et `confirmé` ; mot important à plusieurs sens = son article est perfectionné, à partir de tous les chapitres (2 ou 3 par chapitre, pas plus), en suivant « Le trajet d'un mot ».
 3. **Appliquer, contrôler, publier** directement, sans attendre l'accord de l'autrice.
@@ -107,6 +108,8 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Luc 18, laissés de côté car « (?) » : *èdjì ɖè lè pò na*, *mu sɔ èɖe lè e mè na*.
 
 ## Phrases maison à valider (page Oui / Non)
+
+**En pause depuis le 27 décembre 2026, à la demande de l'autrice : on ne fait que l'alignement et le dictionnaire.** Ne pas lui proposer de lot tant qu'elle ne le redemande pas. 200 phrases validées ; le lot 7 reste en ligne sans réponse.
 
 - Page : `docs/valider/` (https://miss-mina-ewe.github.io/dictionnaire-mina/valider/), non indexée. Phrases du lot en cours : `docs/valider/lot.json`.
 - L'autrice clique Oui ou Non (avec une correction facultative), copie ses réponses et les colle dans la conversation.

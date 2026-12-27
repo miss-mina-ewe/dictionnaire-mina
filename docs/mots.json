@@ -2431,7 +2431,7 @@
  {
   "mot": "àmègá̰",
   "cat": "nom",
-  "sens": "grand personnage, notable, chef, ancien (responsable d'une communauté)",
+  "sens": "grand personnage, notable, chef, ancien (responsable d'une communauté), monsieur (pour s'adresser à quelqu'un)",
   "exemple": "Yudàviwo be àmèga̰wo",
   "trad": "les chefs des Juifs",
   "ref": "Marc 12:12",
@@ -2478,6 +2478,20 @@
       "mina": "Izràɛl be àmèga̰wo",
       "trad": "les anciens d'Israël",
       "ref": "Actes 5:21"
+     }
+    ]
+   },
+   {
+    "sens": "monsieur (pour s'adresser à quelqu'un)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 16:30"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmèga̰wo, nukɛ ye djè be ma wɔ̀ …?",
+      "trad": "messieurs, que dois-je faire ?",
+      "ref": "Actes 16:30"
      }
     ]
    }
@@ -3749,7 +3763,24 @@
   "exemple": "àtikpo kè lè wò ŋutɔ àpo ŋùkuvi dji",
   "trad": "la poutre qui est dans ton propre œil",
   "ref": "Luc 6:41",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bûche, poutre",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 6:41",
+     "Actes 16:24"
+    ],
+    "exemples": [
+     {
+      "mina": "àtikpo kè lè wò ŋutɔ àpo ŋùkuvi dji",
+      "trad": "la poutre qui est dans ton propre œil",
+      "ref": "Luc 6:41"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àtisòga",
@@ -6892,6 +6923,15 @@
   "litt": "mettre/joie"
  },
  {
+  "mot": "do djìpò na",
+  "cat": "expression",
+  "sens": "encourager, réconforter",
+  "exemple": "wo do djìpò na wo eye wo djo",
+  "trad": "ils les encouragèrent et partirent",
+  "ref": "Actes 16:40",
+  "statut": "attesté"
+ },
+ {
   "mot": "do èdjì",
   "cat": "syntagme verbal",
   "sens": "prendre courage, tenir bon",
@@ -9314,11 +9354,44 @@
  {
   "mot": "ɖo èkpe dji",
   "cat": "expression",
-  "sens": "« poser la pierre dessus », confirmer, garantir",
+  "sens": "« poser la pierre dessus », confirmer, garantir, décider (à plusieurs)",
   "exemple": "Hɛtì be vi ŋusùawo ɖo èkpe dji na Abràham",
   "trad": "les fils de Heth confirmèrent à Abraham",
   "ref": "Genèse 23:20",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "« poser la pierre dessus », confirmer, garantir",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 23:20",
+     "Actes 2:30"
+    ],
+    "exemples": [
+     {
+      "mina": "Hɛtì be vi ŋusùawo ɖo èkpe dji na Abràham",
+      "trad": "les fils de Heth confirmèrent à Abraham",
+      "ref": "Genèse 23:20"
+     }
+    ]
+   },
+   {
+    "sens": "décider (à plusieurs)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 15:25",
+     "Actes 15:22",
+     "Actes 16:4"
+    ],
+    "exemples": [
+     {
+      "mina": "mia keŋu, mi ɖo èkpe e dji",
+      "trad": "nous avons tous décidé",
+      "ref": "Actes 15:25"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖo èta",
@@ -19120,6 +19193,15 @@
   "statut": "grammaire"
  },
  {
+  "mot": "gòglòpe",
+  "cat": "nom",
+  "sens": "fond, endroit profond",
+  "exemple": "lè ègàkpaa be gòglòpe",
+  "trad": "au fond de la prison",
+  "ref": "Actes 16:24",
+  "statut": "attesté"
+ },
+ {
   "mot": "gogo",
   "cat": "verbe",
   "sens": "approcher, être proche",
@@ -24217,7 +24299,29 @@
   "exemple": "kuefa̰-pe na dùkɔ̰wo kpata",
   "trad": "maison de prière pour toutes les nations",
   "ref": "Marc 11:17",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lieu de prière",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 11:17",
+     "Actes 16:16"
+    ],
+    "exemples": [
+     {
+      "mina": "kuefa̰-pe na dùkɔ̰wo kpata",
+      "trad": "maison de prière pour toutes les nations",
+      "ref": "Marc 11:17"
+     },
+     {
+      "mina": "mi va le yì kuefa̰pe",
+      "trad": "nous allions au lieu de prière",
+      "ref": "Actes 16:16"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kúgbè",
@@ -25807,6 +25911,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "lè wawla mè",
+  "cat": "expression",
+  "sens": "en cachette",
+  "exemple": "ɖè àsi lè mia ŋuti, lè wawla mè",
+  "trad": "nous relâcher en cachette",
+  "ref": "Actes 16:37",
+  "statut": "attesté"
+ },
+ {
   "mot": "lè sɛ̰sɛ̰ ɖe",
   "cat": "expression",
   "sens": "être en bonne santé, être fort",
@@ -26054,6 +26167,15 @@
   "litt": "être/vie"
  },
  {
+  "mot": "lè àgṵ dòmè",
+  "cat": "expression",
+  "sens": "en public",
+  "exemple": "wo pò mi lè àgṵ dòmè",
+  "trad": "on nous a battus en public",
+  "ref": "Actes 16:37",
+  "statut": "attesté"
+ },
+ {
   "mot": "le àlɔ̀",
   "cat": "syntagme verbal",
   "sens": "saisir la main",
@@ -26068,7 +26190,7 @@
  {
   "mot": "le ŋùkuvi ɖo … ŋuti",
   "cat": "expression",
-  "sens": "fixer du regard",
+  "sens": "fixer du regard, surveiller",
   "exemple": "e le ŋùkuvi ɖo e ŋuti dṵu",
   "trad": "elle le fixa du regard",
   "ref": "Marc 14:67",
@@ -26093,6 +26215,20 @@
      "Actes 11:6"
     ],
     "statut": "confirmé"
+   },
+   {
+    "sens": "surveiller",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 16:23"
+    ],
+    "exemples": [
+     {
+      "mina": "ne le ŋùkuvi ɖo woa ŋuti nyuɛ̰ ɖe",
+      "trad": "qu'il les surveille bien",
+      "ref": "Actes 16:23"
+     }
+    ]
    }
   ]
  },
@@ -26777,7 +26913,29 @@
   "exemple": "… mu lɔ̰ ɖo miabe èvo sòso be ènyàa dji …",
   "trad": "… si vous n'acceptez pas notre demande de circoncision …",
   "ref": "Genèse 34:17",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "accepter",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 34:17",
+     "Actes 15:38"
+    ],
+    "exemples": [
+     {
+      "mina": "… mu lɔ̰ ɖo miabe èvo sòso be ènyàa dji …",
+      "trad": "… si vous n'acceptez pas notre demande de circoncision …",
+      "ref": "Genèse 34:17"
+     },
+     {
+      "mina": "Paolò mu lɔ̰ ɖo e dji ò",
+      "trad": "Paul ne l'accepta pas",
+      "ref": "Actes 15:38"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lɔ̰-xɔ̀",
@@ -37514,6 +37672,15 @@
   ]
  },
  {
+  "mot": "hṵnyàhṵnyà",
+  "cat": "nom",
+  "sens": "désordre, trouble",
+  "exemple": "le hɛ̰ hṵnyàhṵnyà va miabe èdùa mè",
+  "trad": "apportent le désordre dans notre ville",
+  "ref": "Actes 16:20",
+  "statut": "attesté"
+ },
+ {
   "mot": "vòkla̰",
   "cat": "nom",
   "sens": "inimitié",
@@ -42333,7 +42500,13 @@
       "trad": "qu'il soit l'esclave de tous",
       "ref": "Marc 10:44"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 39:17",
+     "Marc 10:44",
+     "Actes 7:6"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -43391,9 +43564,31 @@
   "exemple": "Mì mu gbà hɛ̰ ènyà lè èmɔ̰a dji ò",
   "trad": "ne vous disputez pas en chemin",
   "ref": "Genèse 45:24",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "hɛ̰",
-  "nom": "ènyà"
+  "nom": "ènyà",
+  "acceptions": [
+   {
+    "sens": "se disputer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 45:24",
+     "Actes 15:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì mu gbà hɛ̰ ènyà lè èmɔ̰a dji ò",
+      "trad": "ne vous disputez pas en chemin",
+      "ref": "Genèse 45:24"
+     },
+     {
+      "mina": "wo hɛ̰ ènyà so e ŋuti ŋutɔ",
+      "trad": "ils se disputèrent beaucoup à ce sujet",
+      "ref": "Actes 15:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "so djè èmɔ̰",
@@ -45036,7 +45231,24 @@
   "exemple": "ɖo mì drona àgba̰ kpɛ̰kpɛ̰, na àmèwo",
   "trad": "car vous faites porter aux gens de lourdes charges",
   "ref": "Luc 11:46",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lourd",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:46",
+     "Actes 15:28"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo mì drona àgba̰ kpɛ̰kpɛ̰, na àmèwo",
+      "trad": "car vous faites porter aux gens de lourdes charges",
+      "ref": "Luc 11:46"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ku ɖo tè",
@@ -45990,7 +46202,29 @@
   "exemple": "tèkpɔ ne wòa djrà mìa kudo e dòmè ɖo",
   "trad": "efforce-toi d'arranger les choses entre lui et toi",
   "ref": "Luc 12:58",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "essayer, s'efforcer",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:58",
+     "Actes 16:7"
+    ],
+    "exemples": [
+     {
+      "mina": "tèkpɔ ne wòa djrà mìa kudo e dòmè ɖo",
+      "trad": "efforce-toi d'arranger les choses entre lui et toi",
+      "ref": "Luc 12:58"
+     },
+     {
+      "mina": "Wo tèkpɔ be yèwoa yì Bitinìa",
+      "trad": "ils essayèrent d'aller en Bithynie",
+      "ref": "Actes 16:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tèpe tsutsugba̰",
@@ -46592,6 +46826,15 @@
   "suite": "na"
  },
  {
+  "mot": "Mì dagbè",
+  "cat": "expression",
+  "sens": "portez-vous bien (à la fin d'une lettre)",
+  "exemple": "e la nyɔ na mì. Mì dagbè",
+  "trad": "cela sera bon pour vous. Portez-vous bien",
+  "ref": "Actes 15:29",
+  "statut": "attesté"
+ },
+ {
   "mot": "àgṵ",
   "cat": "nom",
   "sens": "assemblée, réunion",
@@ -47093,6 +47336,41 @@
   "exemple": "Vɔ̀a, ŋusùa be èdùmètɔwo tsrì ì",
   "trad": "mais les gens du pays de cet homme le haïssaient",
   "ref": "Luc 19:14",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èdùmèvi",
+  "cat": "nom",
+  "sens": "enfant du pays, citoyen",
+  "exemple": "Romà be èdùmèviwo mi nyi",
+  "trad": "nous sommes citoyens romains",
+  "ref": "Actes 16:37",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "enfant du pays, citoyen",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 16:37",
+     "Actes 16:38"
+    ],
+    "exemples": [
+     {
+      "mina": "Romà be èdùmèviwo mi nyi",
+      "trad": "nous sommes citoyens romains",
+      "ref": "Actes 16:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdùmèga̰",
+  "cat": "nom",
+  "sens": "chef de la ville",
+  "exemple": "lè èdùmèga̰wo gbɔ",
+  "trad": "devant les chefs de la ville",
+  "ref": "Actes 16:19",
   "statut": "attesté"
  },
  {
@@ -48054,7 +48332,7 @@
  {
   "mot": "mù",
   "cat": "verbe",
-  "sens": "renverser, faire tomber, démolir",
+  "sens": "renverser, faire tomber, démolir, s'écrouler",
   "exemple": "Mù la mù àvà nyèawo",
   "trad": "je vais démolir mes greniers",
   "ref": "Luc 12:18",
@@ -48073,6 +48351,21 @@
       "mina": "Mù la mù àvà nyèawo",
       "trad": "je vais démolir mes greniers",
       "ref": "Luc 12:18"
+     }
+    ]
+   },
+   {
+    "sens": "s'écrouler",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 15:16-18",
+     "Luc 6:49"
+    ],
+    "exemples": [
+     {
+      "mina": "David be gòxɔ kè mùa",
+      "trad": "la tente de David qui s'est écroulée",
+      "ref": "Actes 15:16-18"
      }
     ]
    }
@@ -48556,6 +48849,15 @@
   "trad": "étaient réunis ensemble en un même endroit",
   "ref": "Actes 2:1",
   "statut": "confirmé"
+ },
+ {
+  "mot": "bɔ̀ ènu",
+  "cat": "expression",
+  "sens": "se taire",
+  "exemple": "Àmèawo keŋu bɔ̀ ènu",
+  "trad": "tout le monde se tut",
+  "ref": "Actes 15:12",
+  "statut": "attesté"
  },
  {
   "mot": "tɔ … dji",
@@ -49445,7 +49747,29 @@
   "exemple": "eye wo dri ɖo e dji zè ɖèka",
   "trad": "et ils se jetèrent sur lui d'un coup",
   "ref": "Actes 7:57",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se jeter sur",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 7:57",
+     "Actes 16:22"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo dri ɖo e dji zè ɖèka",
+      "trad": "et ils se jetèrent sur lui d'un coup",
+      "ref": "Actes 7:57"
+     },
+     {
+      "mina": "Àmèha bliboa dri ɖo Paolò ku Silà dji",
+      "trad": "toute la foule se jeta sur Paul et Silas",
+      "ref": "Actes 16:22"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nɔ̀pe",
@@ -49658,6 +49982,15 @@
   "trad": "par-dessus le mur",
   "ref": "Actes 9:25",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èglìkpo",
+  "cat": "nom",
+  "sens": "ruine (mur écroulé)",
+  "exemple": "la gbà ɖo yebe èglìkpowo",
+  "trad": "je relèverai ses ruines",
+  "ref": "Actes 15:16-18",
+  "statut": "attesté"
  },
  {
   "mot": "djrò ènyà mè",
@@ -50407,6 +50740,32 @@
   "statut": "attesté"
  },
  {
+  "mot": "àku",
+  "cat": "nom",
+  "sens": "fourreau (d'une épée)",
+  "exemple": "ɖè yebe èwui to lè àku mè",
+  "trad": "tira son épée du fourreau",
+  "ref": "Marc 14:47",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fourreau (d'une épée)",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:47",
+     "Actes 16:27"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖè yebe èwui to lè àku mè",
+      "trad": "tira son épée du fourreau",
+      "ref": "Marc 14:47"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "èzòdonu",
   "cat": "nom",
   "sens": "ce qui sert à faire du feu, braise",
@@ -50870,6 +51229,33 @@
   "trad": "et le cavalier tombera, le dos contre terre",
   "ref": "Genèse 49:17",
   "statut": "attesté"
+ },
+ {
+  "mot": "èkpòvitɔ",
+  "cat": "nom",
+  "sens": "agent (qui exécute les ordres des juges)",
+  "exemple": "kòdjoɖotɔawo dɔ̰ èkpòvitɔwo ɖoɖa",
+  "trad": "les juges envoyèrent des agents",
+  "ref": "Actes 16:35",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "agent (qui exécute les ordres des juges)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 16:35",
+     "Actes 16:37",
+     "Actes 16:38"
+    ],
+    "exemples": [
+     {
+      "mina": "kòdjoɖotɔawo dɔ̰ èkpòvitɔwo ɖoɖa",
+      "trad": "les juges envoyèrent des agents",
+      "ref": "Actes 16:35"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ètokɔ̰ɛ",
@@ -51446,6 +51832,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "tɛ̰ɛ",
+  "cat": "adverbe",
+  "sens": "tout droit, directement",
+  "exemple": "zɔ̰ tɛ̰ɛ, yì Samɔtrakè",
+  "trad": "allâmes tout droit à Samothrace",
+  "ref": "Actes 16:11",
+  "statut": "attesté"
+ },
+ {
   "mot": "sò èkɔ̀ na",
   "cat": "syntagme verbal",
   "sens": "égorger",
@@ -51612,6 +52007,15 @@
   "exemple": "vɔ̀a, e likè goŋu lè ŋùkɔ̀ na wo",
   "trad": "mais il a tenu ferme devant eux",
   "ref": "Genèse 49:24",
+  "statut": "attesté"
+ },
+ {
+  "mot": "lìɔ",
+  "cat": "verbe",
+  "sens": "tirer, dégainer (une épée)",
+  "exemple": "e lìɔ èwui to lè àku mè",
+  "trad": "il tira son épée du fourreau",
+  "ref": "Actes 16:27",
   "statut": "attesté"
  },
  {
@@ -51988,13 +52392,14 @@
   "exemple": "àmè kèwo mu nyi Yudàvi òawo tsa̰ trɔ èdjì mè",
   "trad": "ceux qui ne sont pas juifs changent de cœur, eux aussi",
   "ref": "Actes 11:18",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "changer de cœur, se convertir",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 11:18"
+     "Actes 11:18",
+     "Actes 15:3"
     ],
     "exemples": [
      {
@@ -52225,19 +52630,25 @@
   "exemple": "e tu ì ɖo ègàkpa mè",
   "trad": "il l'enferma en prison",
   "ref": "Actes 12:4",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "enfermer dans",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 12:4"
+     "Actes 12:4",
+     "Actes 16:24"
     ],
     "exemples": [
      {
       "mina": "e tu ì ɖo ègàkpa mè",
       "trad": "il l'enferma en prison",
       "ref": "Actes 12:4"
+     },
+     {
+      "mina": "e kplɔ̀ wo yì tu ɖo èxɔ̀ ɖe mè",
+      "trad": "il les emmena et les enferma dans une pièce",
+      "ref": "Actes 16:24"
      }
     ]
    }
@@ -52683,6 +53094,15 @@
   ]
  },
  {
+  "mot": "sɔ … àgbè na",
+  "cat": "expression",
+  "sens": "donner sa vie, risquer sa vie",
+  "exemple": "Àmè kèwo sɔ woabe àgbè na",
+  "trad": "des gens qui ont risqué leur vie",
+  "ref": "Actes 15:26",
+  "statut": "attesté"
+ },
+ {
   "mot": "dàzò",
   "cat": "verbe",
   "sens": "briller",
@@ -52823,6 +53243,33 @@
   "trad": "les gens de Ninive se dresseront, au jour du jugement …",
   "ref": "Luc 11:32",
   "statut": "attesté"
+ },
+ {
+  "mot": "kòdjo",
+  "cat": "nom",
+  "sens": "jugement, justice, procès",
+  "exemple": "wo kplɔ̀ wo yì kòdjo mè",
+  "trad": "on les mena en justice",
+  "ref": "Actes 16:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jugement, justice, procès",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 16:19",
+     "Luc 12:58",
+     "Actes 16:37"
+    ],
+    "exemples": [
+     {
+      "mina": "wo kplɔ̀ wo yì kòdjo mè",
+      "trad": "on les mena en justice",
+      "ref": "Actes 16:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "Sirìatɔ",
