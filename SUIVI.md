@@ -2,7 +2,9 @@
 
 À lire en premier, avec le `README.md`, pour reprendre le travail dans une nouvelle conversation. Pas besoin des anciens échanges.
 
-## Une seule conversation
+## Une seule conversation à la fois
+**Précision du 27 décembre 2026 :** l'autrice change de conversation tous les un ou deux chapitres, pour alléger sa consommation. La même conversation fait l'alignement puis le dictionnaire (marche à suivre : partie « Méthode » du `README.md` de `Projetmina`). Tout ce qu'il faut savoir est dans les dépôts : lire peu, seulement les lignes utiles.
+
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (27 décembre 2026)
