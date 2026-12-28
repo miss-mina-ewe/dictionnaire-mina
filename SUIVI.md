@@ -13,6 +13,15 @@ Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux con
 - **Prochain chapitre : Actes 21**, quand il sera aligné dans `Projetmina`.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
+## Google et la suite du site (28 décembre 2026)
+Décisions de l'autrice : **on continue comme avant, avec le lien GitHub.** Ne pas lui reproposer ces sujets tant qu'elle n'en parle pas.
+- **État :** Google a lu la page le 17 décembre 2026 et ne l'a pas gardée (« Explorée, actuellement non indexée »). Rien ne bloque côté technique (robots, sitemap, titre, description, balise de vérification contrôlés). Le lien du dictionnaire est aussi sur la chaîne YouTube de l'autrice.
+- **Ne jamais supprimer ni remplacer le dictionnaire** (la page unique avec la recherche) : d'autres pages ne peuvent que s'y ajouter.
+- **En réserve, non publié :** 30 pages en plus, écrites par script à partir de `docs/mots.json` et reliées depuis le bas de la page d'accueil (nombres, famille, corps, 26 pages de lettres, une page de lettres rares). Pas dans le dépôt ; à refaire si elle le demande.
+- **En réserve :** adresse à elle (nom de domaine), à voir quand le dictionnaire sera plus avancé ; page « Eto en mina » (*èto* oreille, *èto* montagne, *ètó* beau-père, *ètɔ́* père, *ètɔ̀* rivière), car la réponse de Google mélange ces mots.
+- **Wiktionnaire :** pas maintenant. La langue y est appelée « gen » ; sa licence CC BY-SA permet l'usage commercial, sans retour possible : rien n'y est mis sans l'accord exprès de l'autrice.
+- **Tons, avis de l'autrice :** dans l'écriture courante, noter seulement les accents autres que le bas. Le dictionnaire garde tous les accents.
+
 ## La méthode : le chapitre pour trouver, le mot pour rédiger
 0. **Avant de verser un chapitre, relire ses gloses** : comparer chaque mot connu avec les autres chapitres et corriger d'abord `Projetmina` (Actes 15-16 contenaient environ 65 gloses fausses ou douteuses).
 1. **Lire un chapitre** ligne par ligne et comparer chaque fiche (`fiches.py`, `compare.py`, `cherche.py`).
