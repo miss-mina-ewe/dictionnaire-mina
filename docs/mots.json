@@ -431,7 +431,29 @@
   "exemple": "E fa̰ àɖàsì ɖo Yesù be àfɔ̀wo dji",
   "trad": "elle versa des larmes sur les pieds de Jésus",
   "ref": "Luc 7:38",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "larmes",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 7:38",
+     "Actes 20:19"
+    ],
+    "exemples": [
+     {
+      "mina": "E fa̰ àɖàsì ɖo Yesù be àfɔ̀wo dji",
+      "trad": "elle versa des larmes sur les pieds de Jésus",
+      "ref": "Luc 7:38"
+     },
+     {
+      "mina": "Mù sumɔ ɛ̀ ku àɖàsì",
+      "trad": "je l'ai servi avec des larmes",
+      "ref": "Actes 20:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àɖě",
@@ -771,7 +793,24 @@
   "exemple": "mì djɔ̀ yebe àfɔ̀mɔwo nyuɛ̰ ɖe",
   "trad": "redressez bien ses sentiers",
   "ref": "Luc 3:4",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sentier",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 3:4",
+     "Actes 20:13"
+    ],
+    "exemples": [
+     {
+      "mina": "mì djɔ̀ yebe àfɔ̀mɔwo nyuɛ̰ ɖe",
+      "trad": "redressez bien ses sentiers",
+      "ref": "Luc 3:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àfɔ̀ gɔ̰mè",
@@ -884,7 +923,29 @@
   "exemple": "Fikɛ àgɔ̀djènu kè wò kpɔ lè gbɔ nyèa …",
   "trad": "où est le crime que tu as trouvé chez moi …",
   "ref": "Genèse 31:36",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chose coupable, crime",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:36",
+     "Actes 19:37"
+    ],
+    "exemples": [
+     {
+      "mina": "Fikɛ àgɔ̀djènu kè wò kpɔ lè gbɔ nyèa …",
+      "trad": "où est le crime que tu as trouvé chez moi …",
+      "ref": "Genèse 31:36"
+     },
+     {
+      "mina": "mu wɔ̀ àgɔ̀djènu ɖekpe do miabe vòdu ò",
+      "trad": "n'ont commis aucun crime contre notre divinité",
+      "ref": "Actes 19:37"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àgɔ̀djètɔ",
@@ -4690,6 +4751,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "bìaŋù ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "convoiter",
+  "exemple": "Nyè mu bìaŋù ɖo àmè ɖe be ègà ŋuti",
+  "trad": "je n'ai convoité l'argent de personne",
+  "ref": "Actes 20:33",
+  "statut": "attesté"
+ },
+ {
   "mot": "bibi",
   "cat": "adjectif",
   "sens": "cuit, brûlant",
@@ -6692,7 +6762,29 @@
   "statut": "confirmé",
   "verbe": "do",
   "nom": "àlɔ̀",
-  "litt": "donner/main"
+  "litt": "donner/main",
+  "acceptions": [
+   {
+    "sens": "aider",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 9:22",
+     "Actes 19:22"
+    ],
+    "exemples": [
+     {
+      "mina": "ne wòa do mi àlɔ̀",
+      "trad": "et aide-nous",
+      "ref": "Marc 9:22"
+     },
+     {
+      "mina": "àmè kèwo dona ɛ̀ àlɔ̀awo",
+      "trad": "ceux qui l'aidaient",
+      "ref": "Actes 19:22"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do àmà",
@@ -7543,6 +7635,15 @@
   "trad": "Il y a un foulard ici.",
   "ref": "",
   "statut": "confirmé"
+ },
+ {
+  "mot": "dukùvi",
+  "cat": "nom",
+  "sens": "mouchoir (litt. petit foulard)",
+  "exemple": "ne wo sɔ dukùvi, àlo àvɔ",
+  "trad": "si on prenait un mouchoir ou un pagne",
+  "ref": "Actes 19:12",
+  "statut": "attesté"
  },
  {
   "mot": "dṵu",
@@ -8665,6 +8766,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "ɖè … nu",
+  "cat": "expression",
+  "sens": "défendre, parler pour (quelqu'un)",
+  "exemple": "ne yèa ɖè yè ɖokoe nu",
+  "trad": "pour qu'il se défende",
+  "ref": "Actes 19:33",
+  "statut": "attesté"
+ },
+ {
   "mot": "ɖè … sia",
   "cat": "expression",
   "sens": "faire connaître",
@@ -9188,6 +9298,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "ɖokoe bɔ̀bɔ",
+  "cat": "nom",
+  "sens": "humilité (litt. le fait de s'abaisser soi-même)",
+  "exemple": "lè ɖokoe bɔ̀bɔ mè",
+  "trad": "dans l'humilité",
+  "ref": "Actes 20:19",
+  "statut": "attesté"
+ },
+ {
   "mot": "ɖókúé",
   "cat": "pronom",
   "sens": "soi-même",
@@ -9414,11 +9533,43 @@
  {
   "mot": "ɖo èta",
   "cat": "expression",
-  "sens": "à cause de",
+  "sens": "à cause de, en direction de",
   "exemple": "ɖo èta nyè",
   "trad": "à cause de moi",
   "ref": "Marc 8:35",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "à cause de",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 8:35",
+     "Luc 9:24"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo èta nyè",
+      "trad": "à cause de moi",
+      "ref": "Marc 8:35"
+     }
+    ]
+   },
+   {
+    "sens": "en direction de",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 20:1",
+     "Actes 20:13"
+    ],
+    "exemples": [
+     {
+      "mina": "be djè èmɔ ɖo èta Màkedonìa",
+      "trad": "il se mit en route vers la Macédoine",
+      "ref": "Actes 20:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖo èta wò",
@@ -16342,6 +16493,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "èta mè mà bù",
+  "cat": "expression",
+  "sens": "sans réfléchir",
+  "exemple": "ne mì mu gbà wɔ̀ ènu ɖekpe, èta mè mà bù ò",
+  "trad": "pour ne rien faire sans réfléchir",
+  "ref": "Actes 19:36",
+  "statut": "attesté"
+ },
+ {
   "mot": "èta mu nyɔ òa",
   "cat": "expression",
   "sens": "peut-être",
@@ -16376,6 +16536,33 @@
   "trad": "… quelques-uns se mirent à cracher sur lui",
   "ref": "Marc 14:65",
   "statut": "attesté"
+ },
+ {
+  "mot": "ètakpepe",
+  "cat": "nom",
+  "sens": "lieu de rassemblement, d'assemblée",
+  "exemple": "dri ɖo èdùa be ètakpepea",
+  "trad": "se rua vers le lieu de rassemblement de la ville",
+  "ref": "Actes 19:29",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lieu de rassemblement, d'assemblée",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 19:29",
+     "Actes 19:39"
+    ],
+    "exemples": [
+     {
+      "mina": "dri ɖo èdùa be ètakpepea",
+      "trad": "se rua vers le lieu de rassemblement de la ville",
+      "ref": "Actes 19:29"
+     }
+    ],
+    "var": "takpepe"
+   }
+  ]
  },
  {
   "mot": "ètè",
@@ -16552,7 +16739,24 @@
   "exemple": "ɖèbla yì èto-nyigba̰ be èdù ɖe",
   "trad": "se hâta vers une ville de la région montagneuse",
   "ref": "Luc 1:39",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "région montagneuse",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 1:39",
+     "Actes 19:1"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖèbla yì èto-nyigba̰ be èdù ɖe",
+      "trad": "se hâta vers une ville de la région montagneuse",
+      "ref": "Luc 1:39"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ètoyɔvi",
@@ -17744,7 +17948,7 @@
  {
   "mot": "fa",
   "cat": "verbe",
-  "sens": "être frais, se rafraîchir, s'apaiser",
+  "sens": "être frais, se rafraîchir, s'apaiser, calmer",
   "exemple": "Àmè kèa la fa àkɔ na mi",
   "trad": "celui-ci nous consolera",
   "ref": "Genèse 5:29",
@@ -17758,16 +17962,31 @@
       "trad": "celui-ci nous consolera",
       "ref": "Genèse 5:29"
      }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 5:29",
+     "Luc 16:24"
     ]
    },
    {
-    "sens": "se rafraîchir, s'apaiser",
+    "sens": "se rafraîchir, s'apaiser, calmer",
     "exemples": [
      {
       "mina": "ne èdjì nyè ne fa",
       "trad": "pour que mon cœur se rafraîchisse",
       "ref": "Luc 16:24"
+     },
+     {
+      "mina": "va teŋu fa àmèha a",
+      "trad": "finit par pouvoir calmer la foule",
+      "ref": "Actes 19:35"
      }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 16:24",
+     "Actes 19:35"
     ]
    }
   ]
@@ -18422,7 +18641,7 @@
  {
   "mot": "flù",
   "cat": "verbe",
-  "sens": "tromper, errer, s'égarer",
+  "sens": "tromper, errer, s'égarer, être dans la confusion",
   "exemple": "eye wo la flù àmè sùgbɔ",
   "trad": "et ils tromperont beaucoup de gens",
   "ref": "Marc 13:6",
@@ -18455,6 +18674,20 @@
       "mina": "eye be le flù",
       "trad": "et il allait à tâtons",
       "ref": "Actes 13:11"
+     }
+    ]
+   },
+   {
+    "sens": "être dans la confusion",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 19:32"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kèwo bɔ̀awo kpata flù lè ènyàa mè",
+      "trad": "les gens rassemblés étaient tous dans la confusion",
+      "ref": "Actes 19:32"
      }
     ]
    }
@@ -20712,7 +20945,29 @@
   "exemple": "mù la gbɔ̰djì ɖɛ",
   "trad": "je prendrais patience",
   "ref": "Actes 18:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prendre patience",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 18:14",
+     "Actes 19:36"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la gbɔ̰djì ɖɛ",
+      "trad": "je prendrais patience",
+      "ref": "Actes 18:14"
+     },
+     {
+      "mina": "mì gbɔ̰djì ɖɛ",
+      "trad": "prenez patience",
+      "ref": "Actes 19:36"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gbɔ̀ɛ̌",
@@ -20973,7 +21228,7 @@
  {
   "mot": "hɛ̰",
   "cat": "verbe",
-  "sens": "porter, tenir, apporter, emporter",
+  "sens": "porter, tenir, apporter, emporter, faire vivre, entretenir",
   "exemple": "kè hɛ̰ tɔ̀mèyìzea",
   "trad": "qui porte une cruche d'eau",
   "ref": "Marc 14:13",
@@ -21022,6 +21277,20 @@
       "mina": "hɛ̰ ènu ɖùɖu ɖo àsi",
       "trad": "prendre de la nourriture avec eux",
       "ref": "Marc 8:14"
+     }
+    ]
+   },
+   {
+    "sens": "faire vivre, entretenir",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 20:34"
+    ],
+    "exemples": [
+     {
+      "mina": "èdɔ kè nyè ŋutɔ mù sɔ àlɔ̀ nyèwo wɔ̀a ye hɛ̰ mù",
+      "trad": "c'est le travail que j'ai fait de mes mains qui m'a fait vivre",
+      "ref": "Actes 20:34"
      }
     ]
    }
@@ -21290,6 +21559,15 @@
   "trad": "permet-on de sauver la vie de quelqu'un",
   "ref": "Luc 6:9",
   "statut": "confirmé"
+ },
+ {
+  "mot": "hlùɛ̰ do",
+  "cat": "expression",
+  "sens": "se hâter, s'efforcer",
+  "exemple": "E le hlùɛ̰ do be, ne yè teŋua̰, yèa ɖo Yèruzàlɛm",
+  "trad": "il se hâtait pour, si possible, arriver à Jérusalem",
+  "ref": "Actes 20:16",
+  "statut": "attesté"
  },
  {
   "mot": "hóhó",
@@ -21851,6 +22129,15 @@
   "exemple": "E nyi xomanyatɔ",
   "trad": "c'est un homme instruit",
   "ref": "Actes 18:24",
+  "statut": "attesté"
+ },
+ {
+  "mot": "xomaŋlɔ̀tɔ",
+  "cat": "nom",
+  "sens": "secrétaire (litt. celui qui écrit les livres)",
+  "exemple": "Èdùa be xomaŋlɔ̀tɔa",
+  "trad": "le secrétaire de la ville",
+  "ref": "Actes 19:35",
   "statut": "attesté"
  },
  {
@@ -23512,6 +23799,15 @@
   ]
  },
  {
+  "mot": "klòsalò-dɔwɔ̀tɔ",
+  "cat": "nom",
+  "sens": "orfèvre (litt. celui qui travaille l'argent)",
+  "exemple": "Ŋusù klòsalò-dɔwɔ̀tɔ ɖe",
+  "trad": "un homme, un orfèvre",
+  "ref": "Actes 19:24",
+  "statut": "attesté"
+ },
+ {
   "mot": "klɔ",
   "cat": "verbe",
   "sens": "laver",
@@ -24808,6 +25104,15 @@
   ]
  },
  {
+  "mot": "kpà àbòbo",
+  "cat": "expression",
+  "sens": "s'inquiéter",
+  "exemple": "Mì mu gbà kpà àbòbo ò",
+  "trad": "ne vous inquiétez pas",
+  "ref": "Actes 20:10",
+  "statut": "attesté"
+ },
+ {
   "mot": "kpe",
   "cat": "verbe",
   "sens": "ajouter, en plus, inviter, rencontrer",
@@ -25746,11 +26051,34 @@
  {
   "mot": "kpɔ ɖo mè na",
   "cat": "expression",
-  "sens": "épargner, avoir égard à",
+  "sens": "épargner, avoir pitié de, avoir égard à",
   "exemple": "wò ma kpɔ ɖo mè na ɛ̀",
   "trad": "tu ne l'épargneras pas",
   "ref": "Genèse 18:24",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "épargner, avoir pitié de, avoir égard à",
+    "var": "kpɔ ɖomè na",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:24",
+     "Actes 20:29"
+    ],
+    "exemples": [
+     {
+      "mina": "wò ma kpɔ ɖo mè na ɛ̀",
+      "trad": "tu ne l'épargneras pas",
+      "ref": "Genèse 18:24"
+     },
+     {
+      "mina": "mu la kpɔ ɖomè na èhamèviwo ò",
+      "trad": "ils n'épargneront pas les membres de la communauté",
+      "ref": "Actes 20:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpɔ̌ djìdjɔ̌",
@@ -29739,6 +30067,15 @@
   "trad": "et restez éveillés",
   "ref": "Marc 13:33",
   "statut": "confirmé"
+ },
+ {
+  "mot": "nɔ̀ ŋùsa",
+  "cat": "expression",
+  "sens": "veiller, être vigilant",
+  "exemple": "Ye ŋutia, mì nɔ̀ ŋùsa",
+  "trad": "c'est pourquoi, soyez vigilants",
+  "ref": "Actes 20:31",
+  "statut": "attesté"
  },
  {
   "mot": "nɔ̀ … dji",
@@ -33770,6 +34107,15 @@
   ]
  },
  {
+  "mot": "sɔ̀gbè ku",
+  "cat": "expression",
+  "sens": "être conforme à, en accord avec",
+  "exemple": "mu sɔ̀gbè ku àŋɛ̀nyuɛ̰ a ò",
+  "trad": "n'est pas conforme à la bonne nouvelle",
+  "ref": "Actes 20:30",
+  "statut": "attesté"
+ },
+ {
   "mot": "sɔ̌sɔ́kè",
   "cat": "nom",
   "sens": "pardon",
@@ -33807,6 +34153,15 @@
   "trad": "en mémoire d'elle",
   "ref": "Marc 14:9",
   "statut": "confirmé"
+ },
+ {
+  "mot": "sɔ ɖo ànyi na",
+  "cat": "expression",
+  "sens": "réserver à, mettre de côté pour",
+  "exemple": "ènunyuɛ̰ kè be sɔ ɖo ànyi na àmè kèwo keŋu nyi ye tɔ̀awo",
+  "trad": "la bonne chose qu'il a réservée à tous ceux qui sont les siens",
+  "ref": "Actes 20:32",
+  "statut": "attesté"
  },
  {
   "mot": "sɔ ŋùmè tsɔ̰ ànyi",
@@ -35895,7 +36250,29 @@
   "exemple": "dùkɔ̰a teŋu tɔ̀zḭ",
   "trad": "le peuple peut se soulever",
   "ref": "Marc 14:2",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se soulever",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:2",
+     "Actes 19:29"
+    ],
+    "exemples": [
+     {
+      "mina": "dùkɔ̰a teŋu tɔ̀zḭ",
+      "trad": "le peuple peut se soulever",
+      "ref": "Marc 14:2"
+     },
+     {
+      "mina": "Eye èdùa kpata tɔ̀zḭ",
+      "trad": "et toute la ville se souleva",
+      "ref": "Actes 19:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tɔ àsi",
@@ -36080,6 +36457,15 @@
   "trad": "Il y a une porte épaisse ici.",
   "ref": "",
   "statut": "grammaire"
+ },
+ {
+  "mot": "trìto",
+  "cat": "verbe",
+  "sens": "s'entêter, faire la sourde oreille",
+  "exemple": "àmè ɖewo trìto lè woa dòmè",
+  "trad": "certains d'entre eux s'entêtèrent",
+  "ref": "Actes 19:9",
+  "statut": "attesté"
  },
  {
   "mot": "trolo",
@@ -40054,6 +40440,33 @@
   "statut": "attesté"
  },
  {
+  "mot": "yì ɖo",
+  "cat": "expression",
+  "sens": "accompagner (quelqu'un) en route",
+  "exemple": "Àmè kèwo yì ɖo èawo",
+  "trad": "ceux qui l'accompagnèrent",
+  "ref": "Actes 20:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "accompagner (quelqu'un) en route",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 20:4",
+     "Actes 17:15",
+     "Actes 20:38"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè kèwo yì ɖo èawo",
+      "trad": "ceux qui l'accompagnèrent",
+      "ref": "Actes 20:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "yì to",
   "cat": "expression",
   "sens": "aller en passant par",
@@ -42315,6 +42728,15 @@
   "statut": "usage"
  },
  {
+  "mot": "nyràhṵ",
+  "cat": "adjectif",
+  "sens": "féroce, redoutable",
+  "exemple": "àmè nyràhṵ sìgbè gbètewo nène",
+  "trad": "des gens féroces, comme des loups",
+  "ref": "Actes 20:29",
+  "statut": "attesté"
+ },
+ {
   "mot": "trálɛ́",
   "cat": "adjectif ?",
   "sens": "mince et grand",
@@ -43688,7 +44110,24 @@
   "exemple": "Mawu ye ɖè sumɔ̰vi wòwo be àgɔ̀djèdje ɖo àma",
   "trad": "c'est Dieu qui a mis à nu la faute de tes serviteurs",
   "ref": "Genèse 44:16",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mettre à nu, dévoiler",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 44:16",
+     "Actes 19:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu ye ɖè sumɔ̰vi wòwo be àgɔ̀djèdje ɖo àma",
+      "trad": "c'est Dieu qui a mis à nu la faute de tes serviteurs",
+      "ref": "Genèse 44:16"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tɔ̀wòdjɔ̀",
@@ -45007,7 +45446,24 @@
   "exemple": "Wo do àbì e ya ŋuti",
   "trad": "celui-là, ils le blessèrent",
   "ref": "Luc 20:12",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "blesser",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 20:12",
+     "Actes 19:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo do àbì e ya ŋuti",
+      "trad": "celui-là, ils le blessèrent",
+      "ref": "Luc 20:12"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do àdjɔ",
@@ -45260,6 +45716,15 @@
   "litt": "montrer/chose"
  },
  {
+  "mot": "fiɔ èmɔ",
+  "cat": "expression",
+  "sens": "guider, montrer le chemin à",
+  "exemple": "ne mìa fiɔ èmɔ èhamèvi",
+  "trad": "pour que vous guidiez les membres de la communauté",
+  "ref": "Actes 20:28",
+  "statut": "attesté"
+ },
+ {
   "mot": "fla̰vi",
   "cat": "nom",
   "sens": "petite pièce de monnaie",
@@ -45430,10 +45895,32 @@
   "exemple": "wàlɛbɛ kè be le ka̰ kpɔ̰nɔa …",
   "trad": "quand il rompait le pain …",
   "ref": "Luc 24:35",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "ka̰",
   "nom": "kpɔ̰nɔ",
-  "litt": "rompre/pain"
+  "litt": "rompre/pain",
+  "acceptions": [
+   {
+    "sens": "rompre le pain",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 24:35",
+     "Actes 20:11"
+    ],
+    "exemples": [
+     {
+      "mina": "wàlɛbɛ kè be le ka̰ kpɔ̰nɔa …",
+      "trad": "quand il rompait le pain …",
+      "ref": "Luc 24:35"
+     },
+     {
+      "mina": "eye e ka̰ kpɔ̰nɔ ɖù",
+      "trad": "il rompit le pain et mangea",
+      "ref": "Actes 20:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ka̰ àseŋu",
@@ -46293,7 +46780,29 @@
   "exemple": "Àmèwo va sa̰ma ènudjikpɔtɔa na ɛ̀ …",
   "trad": "des gens vinrent lui dénoncer l'intendant …",
   "ref": "Luc 16:1",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dénoncer à",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 16:1",
+     "Actes 19:38"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmèwo va sa̰ma ènudjikpɔtɔa na ɛ̀ …",
+      "trad": "des gens vinrent lui dénoncer l'intendant …",
+      "ref": "Luc 16:1"
+     },
+     {
+      "mina": "Mì yì sa̰ma àmèa lè kòdjo mè",
+      "trad": "allez dénoncer la personne en justice",
+      "ref": "Actes 19:38"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sepòpo",
@@ -46465,6 +46974,15 @@
   "verbe": "to",
   "nom": "àmàkpa",
   "litt": "sortir/feuille"
+ },
+ {
+  "mot": "to àfɔ̀mɔ",
+  "cat": "expression",
+  "sens": "aller à pied",
+  "exemple": "be yèa to àfɔ̀mɔ va",
+  "trad": "qu'il viendrait à pied",
+  "ref": "Actes 20:13",
+  "statut": "attesté"
  },
  {
   "mot": "trɔva ŋùgbe",
@@ -47704,6 +48222,32 @@
   "statut": "attesté"
  },
  {
+  "mot": "àɖàŋùdɔwɔ̀tɔ",
+  "cat": "nom",
+  "sens": "artisan",
+  "exemple": "hɛ̰nà àlè sùgbɔ vana na yebe àɖàŋùdɔwɔ̀tɔwo",
+  "trad": "rapportait beaucoup de gain à ses artisans",
+  "ref": "Actes 19:24",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "artisan",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 19:24",
+     "Actes 19:38"
+    ],
+    "exemples": [
+     {
+      "mina": "hɛ̰nà àlè sùgbɔ vana na yebe àɖàŋùdɔwɔ̀tɔwo",
+      "trad": "rapportait beaucoup de gain à ses artisans",
+      "ref": "Actes 19:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "èdjikèzò",
   "cat": "nom",
   "sens": "éclair",
@@ -48248,6 +48792,15 @@
   "exemple": "E yomè, èza̰ ɖe kpòa",
   "trad": "un petit moment après",
   "ref": "Marc 14:70",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èza̰ ma ɖo èvè",
+  "cat": "expression",
+  "sens": "minuit (litt. la nuit se partage en deux)",
+  "exemple": "kaka èza̰ ma ɖo èvè",
+  "trad": "jusqu'à minuit",
+  "ref": "Actes 20:7",
   "statut": "attesté"
  },
  {
@@ -49485,6 +50038,15 @@
   ]
  },
  {
+  "mot": "nyi àlè na",
+  "cat": "expression",
+  "sens": "être utile à, profiter à",
+  "exemple": "Ènu kè la nyi àlè na mìa",
+  "trad": "ce qui vous serait utile",
+  "ref": "Actes 20:20",
+  "statut": "attesté"
+ },
+ {
   "mot": "nyɔna",
   "cat": "nom",
   "sens": "bienfait, bénédiction",
@@ -49584,6 +50146,32 @@
       "mina": "èhamètɔwo le fa̰kue veve ɖe na Mawu",
       "trad": "les membres de l'Église priaient Dieu avec ardeur",
       "ref": "Actes 12:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhamèvi",
+  "cat": "nom",
+  "sens": "membre de la communauté",
+  "exemple": "mu la kpɔ ɖomè na èhamèviwo ò",
+  "trad": "ils n'épargneront pas les membres de la communauté",
+  "ref": "Actes 20:29",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "membre de la communauté",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 20:29",
+     "Actes 20:28"
+    ],
+    "exemples": [
+     {
+      "mina": "mu la kpɔ ɖomè na èhamèviwo ò",
+      "trad": "ils n'épargneront pas les membres de la communauté",
+      "ref": "Actes 20:29"
      }
     ]
    }
@@ -50097,6 +50685,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "Grik-nyigba̰",
+  "cat": "nom",
+  "sens": "Grèce, pays des Grecs",
+  "exemple": "e va ɖo Grik-nyigba̰ dji",
+  "trad": "il arriva dans le pays des Grecs",
+  "ref": "Actes 20:2",
+  "statut": "attesté"
+ },
+ {
   "mot": "sò … ɖɛ",
   "cat": "expression",
   "sens": "laisser de côté, négliger",
@@ -50112,6 +50709,15 @@
   "exemple": "kèwo xɔ̀ nyikɔ nyuɛ̰awo",
   "trad": "qui ont une bonne réputation",
   "ref": "Actes 6:3",
+  "statut": "attesté"
+ },
+ {
+  "mot": "nyiɖìɖi",
+  "cat": "nom",
+  "sens": "renommée, réputation",
+  "exemple": "mu la gbà ɖo nyiɖìɖi ɖe ke ò",
+  "trad": "n'aura plus aucun renom",
+  "ref": "Actes 19:27",
   "statut": "attesté"
  },
  {
@@ -50992,6 +51598,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àmè gbogbotɔ",
+  "cat": "nom",
+  "sens": "la plupart des gens",
+  "exemple": "Àmè gbogbotɔawo mu nya ènu kè ŋuti wo va bɔ̀ ɖo ò",
+  "trad": "la plupart des gens ne savaient pas pourquoi ils étaient réunis",
+  "ref": "Actes 19:32",
+  "statut": "attesté"
+ },
+ {
   "mot": "djɛ̰gbɔ̰pe",
   "cat": "nom",
   "sens": "lieu de repos",
@@ -51661,6 +52276,15 @@
   "exemple": "E gɛ̰ ɖo yebe èxɔ̀ dɔ̰me mè",
   "trad": "il entra dans sa chambre à coucher",
   "ref": "Genèse 43:30",
+  "statut": "attesté"
+ },
+ {
+  "mot": "èxɔ̀vi",
+  "cat": "nom",
+  "sens": "petite maison",
+  "exemple": "vòdu kè wo yɔna be Artemìs-a be èxɔ̀viwo",
+  "trad": "de petites maisons de la divinité qu'on appelle Artémis",
+  "ref": "Actes 19:24",
   "statut": "attesté"
  },
  {
@@ -52487,6 +53111,67 @@
   "statut": "attesté"
  },
  {
+  "mot": "do èvlo",
+  "cat": "expression",
+  "sens": "mépriser",
+  "exemple": "Wo dona èvlo èmɔ",
+  "trad": "ils méprisaient le chemin",
+  "ref": "Actes 19:9",
+  "statut": "attesté"
+ },
+ {
+  "mot": "dosì",
+  "cat": "verbe",
+  "sens": "faire, être occupé à (une mauvaise chose)",
+  "exemple": "ènu kè ye Paolò kèa le dosìa",
+  "trad": "ce que ce Paul est en train de faire",
+  "ref": "Actes 19:26",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire, être occupé à (une mauvaise chose)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 19:26",
+     "Actes 18:14"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu kè ye Paolò kèa le dosìa",
+      "trad": "ce que ce Paul est en train de faire",
+      "ref": "Actes 19:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "doxa na",
+  "cat": "expression",
+  "sens": "comploter contre",
+  "exemple": "Yudàviwo le doxa na yè",
+  "trad": "les Juifs complotaient contre lui",
+  "ref": "Actes 20:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "comploter contre",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 20:3",
+     "Actes 20:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Yudàviwo le doxa na yè",
+      "trad": "les Juifs complotaient contre lui",
+      "ref": "Actes 20:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "kpàtà-kpàtà",
   "cat": "idéophone",
   "sens": "vite, en hâte",
@@ -52529,9 +53214,31 @@
   "exemple": "Ne mi mu kè gṵ gàmè …",
   "trad": "si nous n'avions pas perdu de temps …",
   "ref": "Genèse 43:10",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "gṵ",
-  "nom": "gàmè"
+  "nom": "gàmè",
+  "acceptions": [
+   {
+    "sens": "perdre du temps",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 43:10",
+     "Actes 20:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne mi mu kè gṵ gàmè …",
+      "trad": "si nous n'avions pas perdu de temps …",
+      "ref": "Genèse 43:10"
+     },
+     {
+      "mina": "ne yè mu gbà gṵ gàmè lè Azìa ò",
+      "trad": "pour ne pas perdre de temps en Asie",
+      "ref": "Actes 20:16"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gɛ̰ ɖo",
@@ -53013,13 +53720,14 @@
   "exemple": "ènu kèwo Yudàviwo lètè kpɔa",
   "trad": "ce que les Juifs attendaient",
   "ref": "Actes 12:11",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "attendre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 12:11"
+     "Actes 12:11",
+     "Actes 20:23"
     ],
     "exemples": [
      {
@@ -53301,6 +54009,15 @@
   ]
  },
  {
+  "mot": "tù … ɖo",
+  "cat": "expression",
+  "sens": "bâtir, affermir (quelqu'un)",
+  "exemple": "kè ɖo ŋusɛ̰, la tù mì ɖo",
+  "trad": "qui a la force de vous bâtir",
+  "ref": "Actes 20:32",
+  "statut": "attesté"
+ },
+ {
   "mot": "lè ye ɖokoe si",
   "cat": "expression",
   "sens": "de soi-même, tout seul (litt. dans sa propre main)",
@@ -53422,7 +54139,24 @@
   "exemple": "kpèliwo bɔ lè èdùa mè fuua",
   "trad": "les idoles étaient très nombreuses dans la ville",
   "ref": "Actes 17:16",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "idole",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 17:16",
+     "Actes 19:35"
+    ],
+    "exemples": [
+     {
+      "mina": "kpèliwo bɔ lè èdùa mè fuua",
+      "trad": "les idoles étaient très nombreuses dans la ville",
+      "ref": "Actes 17:16"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lè tsútsúgbá̰",
@@ -53449,6 +54183,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "lè veve ɖe na",
+  "cat": "expression",
+  "sens": "être important pour",
+  "exemple": "Ènu kè kpò lè veve ɖe na mùa",
+  "trad": "la seule chose qui est importante pour moi",
+  "ref": "Actes 20:24",
+  "statut": "attesté"
  },
  {
   "mot": "lṵ èta",
@@ -53776,6 +54519,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "sɔ bùbu na",
+  "cat": "expression",
+  "sens": "honorer, respecter",
+  "exemple": "àmè ɖe mu la gbà sɔ bùbu na vòdu ga̰",
+  "trad": "personne n'honorera plus la grande divinité",
+  "ref": "Actes 19:27",
+  "statut": "attesté"
+ },
+ {
   "mot": "dàzò",
   "cat": "verbe",
   "sens": "briller",
@@ -53915,6 +54667,15 @@
   "exemple": "Ninivètɔwo la sitè, lè kòdjoɖoɖo-za̰ gbè …",
   "trad": "les gens de Ninive se dresseront, au jour du jugement …",
   "ref": "Luc 11:32",
+  "statut": "attesté"
+ },
+ {
+  "mot": "kòdjoɖo-za̰gbè",
+  "cat": "nom",
+  "sens": "jour d'audience",
+  "exemple": "kòdjoɖo-za̰gbèwo lè",
+  "trad": "il y a des jours d'audience",
+  "ref": "Actes 19:38",
   "statut": "attesté"
  },
  {
