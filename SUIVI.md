@@ -111,7 +111,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 
 ## Mots de Lomé à verser vendredi (notés le 28 décembre 2026)
 Vus dans un texte en mina que l'autrice a relu. Absents de la Bible et de la grammaire ; tons non vérifiés.
-- *adja̰*, dans *wɔ̀ adja̰ (kudo …)* : se faire des mamours, roucouler (mots doux, petits bisous, câlins d'un couple). Sens expliqué par l'autrice : statut `usage`. Écrit *aja̰* dans le texte.
+- *aja̰*, dans *wɔ̀ aja̰ (kudo …)* : se faire des mamours, roucouler (mots doux, petits bisous, câlins d'un couple). Sens expliqué par l'autrice : statut `usage`. **S'écrit bien avec *j*, et non *dj*** (précisé par l'autrice le 28 décembre 2026) : exception à la règle « *j* n'existe pas en mina » du `README.md` ; ne pas le convertir en *dj*.
 - *djidjeme*, dans *kpɔ djidjeme* : trouver l'apaisement, la satisfaction. Sens tiré de l'éwé *dzidzeme*, repris par l'autrice sans correction : lui demander de le confirmer avant de verser.
 - *da̰gbe* : jeter. Sens donné par l'autrice. Sans doute la forme courte de *da̰ŋùgbe* : à mettre en variante de Lomé (`lome`) de cette fiche, plutôt qu'en nouvelle fiche. Même construction : *ɖè susu da̰gbe* (chasser ses soucis) et *ɖè … da̰ŋùgbe* (Marc 10:50).
 
