@@ -1095,6 +1095,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "àgbètɔxòmèvidù",
+  "cat": "nom",
+  "sens": "race humaine",
+  "exemple": "E na àgbètɔxòmèvidùa djɔ̀ so àmè ɖèka mè",
+  "trad": "il a fait naître la race humaine d'un seul homme",
+  "ref": "Actes 17:26",
+  "statut": "attesté"
+ },
+ {
   "mot": "àgbè-àgbè",
   "cat": "adjectif",
   "sens": "vivant",
@@ -7051,6 +7060,15 @@
   "litt": "poser/loi"
  },
  {
+  "mot": "do èse",
+  "cat": "expression",
+  "sens": "établir une loi",
+  "exemple": "èse kè Romà-Fìɔga̰a do a",
+  "trad": "les lois que l'empereur de Rome a établies",
+  "ref": "Actes 17:7",
+  "statut": "attesté"
+ },
+ {
   "mot": "do èta gṵ",
   "cat": "expression",
   "sens": "s'incliner, se prosterner",
@@ -9765,6 +9783,15 @@
   "nom": "ègbè"
  },
  {
+  "mot": "ɖo ègbè du",
+  "cat": "expression",
+  "sens": "s'accorder, s'unir",
+  "exemple": "Yudàviwo ɖo ègbè du",
+  "trad": "les Juifs s'accordèrent",
+  "ref": "Actes 18:12",
+  "statut": "attesté"
+ },
+ {
   "mot": "ɖo … ɖoɖa",
   "cat": "expression",
   "sens": "envoyer, envoyer au loin, renvoyer",
@@ -11811,6 +11838,15 @@
   ]
  },
  {
+  "mot": "djɔ̀djɔɛnyinyi",
+  "cat": "nom",
+  "sens": "justice, fait d'être juste",
+  "exemple": "e la ɖo kòdjo na àgbètɔwo keŋu, lè djɔ̀djɔɛnyinyi mè",
+  "trad": "il jugera tous les humains avec justice",
+  "ref": "Actes 17:31",
+  "statut": "attesté"
+ },
+ {
   "mot": "djɔ̀djɔmè",
   "cat": "nom",
   "sens": "descendance, lignée",
@@ -11835,7 +11871,24 @@
   "exemple": "àfi kè ye Fìlistìtɔwo ku Kretàtɔwo djɔ̀ soa",
   "trad": "d'où sont issus les Philistins et les Crétois",
   "ref": "Genèse 10:13-14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "venir de, provenir de",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 10:13-14",
+     "Actes 17:26"
+    ],
+    "exemples": [
+     {
+      "mina": "àfi kè ye Fìlistìtɔwo ku Kretàtɔwo djɔ̀ soa",
+      "trad": "d'où sont issus les Philistins et les Crétois",
+      "ref": "Genèse 10:13-14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djrà … ɖo",
@@ -12381,6 +12434,32 @@
   ]
  },
  {
+  "mot": "èdùdjikpɔtɔ",
+  "cat": "nom",
+  "sens": "gouverneur, autorité de la ville",
+  "exemple": "Galìo nyi Romàtɔwo be èdùdjikpɔtɔ",
+  "trad": "Gallion est le gouverneur des Romains",
+  "ref": "Actes 18:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "gouverneur, autorité de la ville",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 18:12",
+     "Actes 17:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Galìo nyi Romàtɔwo be èdùdjikpɔtɔ",
+      "trad": "Gallion est le gouverneur des Romains",
+      "ref": "Actes 18:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "èdù-nyigba̰",
   "cat": "nom",
   "sens": "pays, territoire",
@@ -12595,7 +12674,13 @@
       "ref": "Luc 5:33"
      }
     ],
-    "var": "edji-edji"
+    "var": "edji-edji",
+    "preuves": [
+     "Luc 5:33",
+     "Luc 8:29",
+     "Actes 17:2"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -13231,7 +13316,15 @@
       "trad": "dans sa tente",
       "ref": "Genèse 9:21"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 4:20",
+     "Genèse 9:21",
+     "Marc 9:5",
+     "Luc 9:33",
+     "Genèse 35:21"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -15178,6 +15271,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "ènu gbegble wɔ̀tɔ",
+  "cat": "nom",
+  "sens": "malfaiteur",
+  "exemple": "ènu gbegble wɔ̀tɔ kèwo ye da̰na to èmɔwo djiawo",
+  "trad": "des malfaiteurs qui traînent dans les rues",
+  "ref": "Actes 17:5",
+  "statut": "attesté"
+ },
+ {
   "mot": "énú",
   "cat": "adverbe",
   "sens": "tout de suite",
@@ -15855,6 +15957,58 @@
   "trad": "des Pharisiens et des maîtres de la loi",
   "ref": "Luc 5:17",
   "statut": "confirmé"
+ },
+ {
+  "mot": "èsewɔ̀pe",
+  "cat": "nom",
+  "sens": "conseil, lieu où siège le conseil",
+  "exemple": "wo kplɔ̀ Paolò yì èsewɔ̀pe",
+  "trad": "ils emmenèrent Paul au conseil",
+  "ref": "Actes 17:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "conseil, lieu où siège le conseil",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 17:19",
+     "Actes 17:22"
+    ],
+    "exemples": [
+     {
+      "mina": "wo kplɔ̀ Paolò yì èsewɔ̀pe",
+      "trad": "ils emmenèrent Paul au conseil",
+      "ref": "Actes 17:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èsewɔ̀tɔ",
+  "cat": "nom",
+  "sens": "membre du conseil",
+  "exemple": "àmè kè nyi èsewɔ̀tɔwo dòmètɔ ɖèkaa",
+  "trad": "celui qui est l'un des membres du conseil",
+  "ref": "Actes 17:34",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "membre du conseil",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 17:34",
+     "Actes 17:19"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kè nyi èsewɔ̀tɔwo dòmètɔ ɖèkaa",
+      "trad": "celui qui est l'un des membres du conseil",
+      "ref": "Actes 17:34"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èsì",
@@ -17438,7 +17592,29 @@
   "exemple": "èzḭ tɔ̀ lè funu",
   "trad": "il y avait du tumulte là",
   "ref": "Marc 5:38",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bruit, tumulte",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 5:38",
+     "Actes 17:5"
+    ],
+    "exemples": [
+     {
+      "mina": "èzḭ tɔ̀ lè funu",
+      "trad": "il y avait du tumulte là",
+      "ref": "Marc 5:38"
+     },
+     {
+      "mina": "Wo na èzḭ tɔ̀ lè èdùa mè",
+      "trad": "ils provoquèrent un tumulte dans la ville",
+      "ref": "Actes 17:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èzḭ tɔ̀tɔ",
@@ -19719,6 +19895,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "gba̰ èse",
+  "cat": "expression",
+  "sens": "violer la loi (litt. casser la loi)",
+  "exemple": "àmè kèwo keŋu le gba̰ èse",
+  "trad": "tous des gens qui violent les lois",
+  "ref": "Actes 17:7",
+  "statut": "attesté"
+ },
+ {
   "mot": "gbè",
   "cat": "nom",
   "sens": "jour",
@@ -20518,6 +20703,15 @@
   "exemple": "Àpetɔ nyè nya be sumɔ̰viawo nyi gbɔ̀djɔ̀gbɔdjɔmewo",
   "trad": "mon seigneur sait que les enfants sont faibles",
   "ref": "Genèse 33:13",
+  "statut": "attesté"
+ },
+ {
+  "mot": "gbɔ̰djì ɖɛ",
+  "cat": "expression",
+  "sens": "prendre patience",
+  "exemple": "mù la gbɔ̰djì ɖɛ",
+  "trad": "je prendrais patience",
+  "ref": "Actes 18:14",
   "statut": "attesté"
  },
  {
@@ -21649,6 +21843,15 @@
   "trad": "dans le livre d'Ésaïe",
   "ref": "Marc 1:2",
   "statut": "confirmé"
+ },
+ {
+  "mot": "xomanyatɔ",
+  "cat": "nom",
+  "sens": "personne instruite, savant (litt. celui qui connaît les livres)",
+  "exemple": "E nyi xomanyatɔ",
+  "trad": "c'est un homme instruit",
+  "ref": "Actes 18:24",
+  "statut": "attesté"
  },
  {
   "mot": "xòmè",
@@ -26176,6 +26379,32 @@
   "statut": "attesté"
  },
  {
+  "mot": "lè àgṵ tòpò",
+  "cat": "expression",
+  "sens": "en public",
+  "exemple": "sɔ ɖènà ɛ̀ fiɔ Yudàviwo, lè àgṵ tòpò",
+  "trad": "pour montrer aux Juifs, en public",
+  "ref": "Actes 18:28",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "en public",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 18:28",
+     "Luc 12:3"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ ɖènà ɛ̀ fiɔ Yudàviwo, lè àgṵ tòpò",
+      "trad": "pour montrer aux Juifs, en public",
+      "ref": "Actes 18:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "le àlɔ̀",
   "cat": "syntagme verbal",
   "sens": "saisir la main",
@@ -29801,6 +30030,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "nupo kpòtoe pòtɔ",
+  "cat": "nom",
+  "sens": "bavard, mauvais parleur",
+  "exemple": "nupo kpòtoe pòtɔ kèa",
+  "trad": "ce mauvais parleur",
+  "ref": "Actes 17:18",
+  "statut": "attesté"
+ },
+ {
   "mot": "núsɔ́sɔ́",
   "cat": "nom",
   "sens": "action de prendre quelque chose",
@@ -32787,6 +33025,15 @@
    }
   ],
   "article": "2026-12-26"
+ },
+ {
+  "mot": "sìa",
+  "cat": "verbe",
+  "sens": "dire au revoir à, prendre congé de",
+  "exemple": "e sìa nɔ̀viwo lè Kristò mè",
+  "trad": "il dit au revoir aux frères en Christ",
+  "ref": "Actes 18:18",
+  "statut": "attesté"
  },
  {
   "mot": "sidù",
@@ -35797,7 +36044,24 @@
   "exemple": "Mì tra̰ èmɔ ŋutɔ",
   "trad": "vous vous égarez beaucoup",
   "ref": "Marc 12:27",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'écarter du chemin, se tromper",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 12:27",
+     "Actes 18:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì tra̰ èmɔ ŋutɔ",
+      "trad": "vous vous égarez beaucoup",
+      "ref": "Marc 12:27"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "trì",
@@ -36161,6 +36425,15 @@
   "statut": "confirmé"
  },
  {
+  "mot": "trɔ … susu",
+  "cat": "expression",
+  "sens": "faire changer d'avis",
+  "exemple": "Ŋusù kèa le trɔ àmèwo be susu",
+  "trad": "cet homme fait changer les gens d'avis",
+  "ref": "Actes 18:13",
+  "statut": "attesté"
+ },
+ {
   "mot": "tu",
   "cat": "verbe",
   "sens": "fermer, boucher, délier, défaire, cracher, rejeter, payer",
@@ -36244,7 +36517,7 @@
  {
   "mot": "tù",
   "cat": "verbe",
-  "sens": "construire, bâtir, dresser, moudre, piler, tomber sur, rencontrer",
+  "sens": "construire, bâtir, dresser, moudre, piler, tomber sur, rencontrer, rejoindre",
   "exemple": "Pàpá nyè lè tù xɔ̀.",
   "trad": "Mon père construit une maison.",
   "ref": "",
@@ -36288,16 +36561,22 @@
     ]
    },
    {
-    "sens": "tomber sur, rencontrer",
-    "statut": "attesté",
+    "sens": "tomber sur, rencontrer, rejoindre",
+    "statut": "confirmé",
     "preuves": [
-     "Luc 21:34"
+     "Luc 21:34",
+     "Actes 17:15"
     ],
     "exemples": [
      {
       "mina": "ne kòdjoɖoɖo be àza̰ kèa mu gbà va tù mì …",
       "trad": "que ce jour du jugement ne tombe pas sur vous …",
       "ref": "Luc 21:34"
+     },
+     {
+      "mina": "be woa ɖèbla va tù yè kaba",
+      "trad": "de se hâter de venir le rejoindre vite",
+      "ref": "Actes 17:15"
      }
     ]
    }
@@ -37622,6 +37901,15 @@
   ]
  },
  {
+  "mot": "vòduxɔ",
+  "cat": "nom",
+  "sens": "temple d'un dieu",
+  "exemple": "mù kpɔ vòduxɔ sùgbɔ",
+  "trad": "j'ai vu beaucoup de temples",
+  "ref": "Actes 17:23",
+  "statut": "attesté"
+ },
+ {
   "mot": "vevetɔ",
   "cat": "adverbe",
   "sens": "surtout",
@@ -38620,7 +38908,24 @@
   "exemple": "Mì mu gbà wɔ̀ ènu veve ku àmè ɖe ò",
   "trad": "ne faites de mal à personne",
   "ref": "Luc 3:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire souffrir, faire du mal à",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 3:14",
+     "Actes 18:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì mu gbà wɔ̀ ènu veve ku àmè ɖe ò",
+      "trad": "ne faites de mal à personne",
+      "ref": "Luc 3:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wɔ̀nu",
@@ -39495,6 +39800,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "sɔ ye ɖokoe na",
+  "cat": "expression",
+  "sens": "se consacrer à",
+  "exemple": "Paolò sɔ ye ɖokoe na Mawu be àŋɛ̀a dodo",
+  "trad": "Paul se consacra à annoncer la nouvelle de Dieu",
+  "ref": "Actes 18:5",
+  "statut": "attesté"
  },
  {
   "mot": "ye ŋutɔ",
@@ -42765,11 +43079,41 @@
  {
   "mot": "àɖàŋù",
   "cat": "nom",
-  "sens": "conseil, sagesse",
+  "sens": "conseil, sagesse, habileté, art",
   "exemple": "Àɖàŋù kèa djè e dji na Faraɔ̀n",
   "trad": "ce conseil plut au Pharaon",
   "ref": "Genèse 41:37",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "conseil, sagesse",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 41:37"
+    ],
+    "exemples": [
+     {
+      "mina": "Àɖàŋù kèa djè e dji na Faraɔ̀n",
+      "trad": "ce conseil plut au Pharaon",
+      "ref": "Genèse 41:37"
+     }
+    ]
+   },
+   {
+    "sens": "habileté, art",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 17:29"
+    ],
+    "exemples": [
+     {
+      "mina": "kè àgbètɔ sɔ yebe susu ku àɖàŋù wɔ̀a",
+      "trad": "que l'être humain a travaillés avec sa pensée et son art",
+      "ref": "Actes 17:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djiɖùɖu",
@@ -44724,9 +45068,31 @@
   "exemple": "le do èzḭ tɔ̀tɔ Yudeà nyigba̰a kpata dji",
   "trad": "provoque la révolte dans tout le pays de Judée",
   "ref": "Luc 23:5",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "do",
-  "nom": "èzḭ tɔ̀tɔ"
+  "nom": "èzḭ tɔ̀tɔ",
+  "acceptions": [
+   {
+    "sens": "provoquer la révolte",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 23:5",
+     "Actes 17:13"
+    ],
+    "exemples": [
+     {
+      "mina": "le do èzḭ tɔ̀tɔ Yudeà nyigba̰a kpata dji",
+      "trad": "provoque la révolte dans tout le pays de Judée",
+      "ref": "Luc 23:5"
+     },
+     {
+      "mina": "wo va do èzḭ tɔ̀tɔ àmèwo dòmè",
+      "trad": "ils vinrent provoquer la révolte parmi les gens",
+      "ref": "Actes 17:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "drɛ̰ àvṵ",
@@ -44798,6 +45164,32 @@
      }
     ],
     "var": "dɔ̰ … ɖo nuvuɛ̰ mè"
+   }
+  ]
+ },
+ {
+  "mot": "dɔ̰ … ɖo ŋuti",
+  "cat": "expression",
+  "sens": "attirer à soi, prendre avec soi",
+  "exemple": "E dɔ̰ àmè sùgbɔ ɖo ŋuti",
+  "trad": "il a attiré beaucoup de gens à lui",
+  "ref": "Actes 5:37",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "attirer à soi, prendre avec soi",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 5:37",
+     "Actes 18:26"
+    ],
+    "exemples": [
+     {
+      "mina": "E dɔ̰ àmè sùgbɔ ɖo ŋuti",
+      "trad": "il a attiré beaucoup de gens à lui",
+      "ref": "Actes 5:37"
+     }
+    ]
    }
   ]
  },
@@ -45460,6 +45852,15 @@
   "trad": "vous trouverez un petit âne attaché",
   "ref": "Luc 19:30",
   "statut": "confirmé"
+ },
+ {
+  "mot": "lè èkɔ̀ na",
+  "cat": "expression",
+  "sens": "être à la charge de (litt. être au cou de)",
+  "exemple": "kpɔ̀tɛa lè èkɔ̀ na mì",
+  "trad": "le reste est à votre charge",
+  "ref": "Actes 18:6",
+  "statut": "attesté"
  },
  {
   "mot": "lì lihṵi",
@@ -46575,6 +46976,15 @@
   "nom": "ènu"
  },
  {
+  "mot": "ŋɛ̰ ŋùkuvi pu … dji",
+  "cat": "expression",
+  "sens": "fermer les yeux sur",
+  "exemple": "Mawu ŋɛ̰ ŋùkuvi pu woa dji",
+  "trad": "Dieu a fermé les yeux sur elles",
+  "ref": "Actes 17:30",
+  "statut": "attesté"
+ },
+ {
   "mot": "yàkà yàkà",
   "cat": "adverbe",
   "sens": "n'importe comment",
@@ -47365,6 +47775,15 @@
   ]
  },
  {
+  "mot": "èdùmèvi fùflu",
+  "cat": "nom",
+  "sens": "vaurien",
+  "exemple": "eye wo tsa̰ èdùmèvi fùflu",
+  "trad": "et ils rassemblèrent des vauriens",
+  "ref": "Actes 17:5",
+  "statut": "attesté"
+ },
+ {
   "mot": "èdùmèga̰",
   "cat": "nom",
   "sens": "chef de la ville",
@@ -47551,7 +47970,24 @@
   "exemple": "ɖo àtsɔ na mawuxɔa kudo èkpe xɔ̀asìwo …",
   "trad": "orné le temple de pierres précieuses …",
   "ref": "Luc 21:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pierre précieuse",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 21:5",
+     "Actes 17:29"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo àtsɔ na mawuxɔa kudo èkpe xɔ̀asìwo …",
+      "trad": "orné le temple de pierres précieuses …",
+      "ref": "Luc 21:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èkpedàda",
@@ -47931,6 +48367,15 @@
    }
   ],
   "article": "2026-12-26"
+ },
+ {
+  "mot": "ŋùkè-ŋùkè",
+  "cat": "adverbe",
+  "sens": "chaque jour",
+  "exemple": "Ŋùkè-ŋùkèa, wo djrònà mawunya xomawo mè",
+  "trad": "chaque jour, ils étudiaient les livres de la parole de Dieu",
+  "ref": "Actes 17:11",
+  "statut": "attesté"
  },
  {
   "mot": "ŋùkɔ̀gbetɔ",
@@ -48842,6 +49287,32 @@
   "statut": "attesté"
  },
  {
+  "mot": "mu sɔ èɖe lè e mè na … ò",
+  "cat": "expression",
+  "sens": "ne tenir aucun compte de",
+  "exemple": "kòdjoɖotɔa mu sɔna èɖe lè e mè na ɛ̀ ò",
+  "trad": "le juge n'en tenait aucun compte",
+  "ref": "Luc 18:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ne tenir aucun compte de",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 18:4",
+     "Actes 18:17"
+    ],
+    "exemples": [
+     {
+      "mina": "kòdjoɖotɔa mu sɔna èɖe lè e mè na ɛ̀ ò",
+      "trad": "le juge n'en tenait aucun compte",
+      "ref": "Luc 18:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "bɔ̀ ɖo du",
   "cat": "expression",
   "sens": "se réunir ensemble",
@@ -49119,6 +49590,15 @@
   ]
  },
  {
+  "mot": "èhànya ŋlɔ̀tɔ",
+  "cat": "nom",
+  "sens": "poète (litt. celui qui écrit des paroles de chant)",
+  "exemple": "mìabe èhànya ŋlɔ̀tɔ ɖewo",
+  "trad": "certains de vos poètes",
+  "ref": "Actes 17:28",
+  "statut": "attesté"
+ },
+ {
   "mot": "nɔ̀vi wɔ̀wɔ",
   "cat": "expression",
   "sens": "fraternité",
@@ -49343,6 +49823,32 @@
   "statut": "confirmé",
   "verbe": "djè",
   "nom": "àgla"
+ },
+ {
+  "mot": "djè àgo",
+  "cat": "expression",
+  "sens": "débarquer, accoster",
+  "exemple": "va djè àgo",
+  "trad": "ils accostèrent",
+  "ref": "Marc 6:53",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "débarquer, accoster",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 6:53",
+     "Actes 18:22"
+    ],
+    "exemples": [
+     {
+      "mina": "va djè àgo",
+      "trad": "ils accostèrent",
+      "ref": "Marc 6:53"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "bla àkpà",
@@ -49999,7 +50505,24 @@
   "exemple": "E djrò ènyà mè ku Yudàvi kèwo",
   "trad": "il discutait avec les Juifs",
   "ref": "Actes 9:29",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "discuter",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 9:29",
+     "Actes 17:17"
+    ],
+    "exemples": [
+     {
+      "mina": "E djrò ènyà mè ku Yudàvi kèwo",
+      "trad": "il discutait avec les Juifs",
+      "ref": "Actes 9:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èdɔ̀ba",
@@ -50433,6 +50956,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "gòdope",
+  "cat": "nom",
+  "sens": "place publique",
+  "exemple": "e yìnà èdùa be gòdope",
+  "trad": "il allait sur la place de la ville",
+  "ref": "Actes 17:17",
+  "statut": "attesté"
+ },
+ {
   "mot": "èdù be ègàkpa",
   "cat": "expression",
   "sens": "prison publique (litt. prison du pays)",
@@ -50502,6 +51034,15 @@
   "exemple": "àmè kèwo lè sɛ̰sɛ̰ yeyea mèawo …",
   "trad": "des gens qui étaient dans la nouvelle religion …",
   "ref": "Actes 9:2",
+  "statut": "attesté"
+ },
+ {
+  "mot": "sɛ̰sɛ̰-xɔ",
+  "cat": "nom",
+  "sens": "temple, maison d'adoration",
+  "exemple": "mu nɔ̀nà sɛ̰sɛ̰-xɔ kèwo àgbètɔ tùawo mè ò",
+  "trad": "n'habite pas dans les temples que les humains construisent",
+  "ref": "Actes 17:24",
   "statut": "attesté"
  },
  {
@@ -51778,7 +52319,55 @@
   "exemple": "E djrò ènyà mè ku Yudàvi …",
   "trad": "il discutait avec les Juifs …",
   "ref": "Actes 9:29",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "discuter avec",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 9:29",
+     "Actes 18:19"
+    ],
+    "exemples": [
+     {
+      "mina": "E djrò ènyà mè ku Yudàvi …",
+      "trad": "il discutait avec les Juifs …",
+      "ref": "Actes 9:29"
+     },
+     {
+      "mina": "yì djrò ènyà mè ku Yudàviwo",
+      "trad": "alla discuter avec les Juifs",
+      "ref": "Actes 18:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djrò … mè",
+  "cat": "expression",
+  "sens": "étudier, examiner, discuter de",
+  "exemple": "wo djrònà mawunya xomawo mè",
+  "trad": "ils étudiaient les livres de la parole de Dieu",
+  "ref": "Actes 17:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "étudier, examiner, discuter de",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 17:11",
+     "Actes 17:2"
+    ],
+    "exemples": [
+     {
+      "mina": "wo djrònà mawunya xomawo mè",
+      "trad": "ils étudiaient les livres de la parole de Dieu",
+      "ref": "Actes 17:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lè èsì na",
@@ -51981,6 +52570,15 @@
   "statut": "attesté"
  },
  {
+  "mot": "gble gàmè",
+  "cat": "expression",
+  "sens": "passer, perdre son temps",
+  "exemple": "mu gblena woabe gàmè sɔ wɔ̀ ènu ɖe wu",
+  "trad": "ne passaient pas leur temps à autre chose",
+  "ref": "Actes 17:21",
+  "statut": "attesté"
+ },
+ {
   "mot": "trɛ̰ ènu",
   "cat": "syntagme verbal",
   "sens": "déchirer une proie",
@@ -52017,6 +52615,32 @@
   "trad": "il tira son épée du fourreau",
   "ref": "Actes 16:27",
   "statut": "attesté"
+ },
+ {
+  "mot": "lipò",
+  "cat": "nom",
+  "sens": "frontière, limite",
+  "exemple": "be ɖo lipòwo na dùkɔ̰wo be nɔ̀pewo",
+  "trad": "il a fixé des frontières aux lieux d'habitation des peuples",
+  "ref": "Actes 17:26",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "frontière, limite",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 17:26",
+     "Actes 16:7"
+    ],
+    "exemples": [
+     {
+      "mina": "be ɖo lipòwo na dùkɔ̰wo be nɔ̀pewo",
+      "trad": "il a fixé des frontières aux lieux d'habitation des peuples",
+      "ref": "Actes 17:26"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sɔ ŋùku kpɔ",
@@ -52284,11 +52908,33 @@
  {
   "mot": "bɔ",
   "cat": "verbe",
-  "sens": "abonder",
+  "sens": "abonder, être nombreux",
   "exemple": "nuku bɔ lè Edjiptè a",
   "trad": "il y avait du grain en abondance en Égypte",
   "ref": "Genèse 42:1",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "abonder, être nombreux",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 42:1",
+     "Actes 17:16"
+    ],
+    "exemples": [
+     {
+      "mina": "nuku bɔ lè Edjiptè a",
+      "trad": "il y avait du grain en abondance en Égypte",
+      "ref": "Genèse 42:1"
+     },
+     {
+      "mina": "kpèliwo bɔ lè èdùa mè fuua",
+      "trad": "les idoles étaient très nombreuses dans la ville",
+      "ref": "Actes 17:16"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dàda",
@@ -52736,6 +53382,15 @@
   ]
  },
  {
+  "mot": "ɖo ènu tè",
+  "cat": "expression",
+  "sens": "se taire",
+  "exemple": "mù gbà ɖo ènu tè ò",
+  "trad": "ne te tais pas",
+  "ref": "Actes 18:9",
+  "statut": "attesté"
+ },
+ {
   "mot": "kpe … dji",
   "cat": "expression",
   "sens": "être capable de, avoir les moyens de",
@@ -52759,6 +53414,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "kpèli",
+  "cat": "nom",
+  "sens": "idole",
+  "exemple": "kpèliwo bɔ lè èdùa mè fuua",
+  "trad": "les idoles étaient très nombreuses dans la ville",
+  "ref": "Actes 17:16",
+  "statut": "attesté"
  },
  {
   "mot": "lè tsútsúgbá̰",
@@ -52785,6 +53449,15 @@
     ]
    }
   ]
+ },
+ {
+  "mot": "lṵ èta",
+  "cat": "expression",
+  "sens": "raser la tête",
+  "exemple": "e lṵ èta lè Kɛ̰ŋukrèa",
+  "trad": "il se rasa la tête à Cenchrées",
+  "ref": "Actes 18:18",
+  "statut": "attesté"
  },
  {
   "mot": "sɔ … do … si",
