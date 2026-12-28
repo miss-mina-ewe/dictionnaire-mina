@@ -113,10 +113,10 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - *ɖo*, Genèse 1:1 : traduction de l'exemple.
 - *àgɔ̀sɔ* « fiancée » : à Cantique 1.
 - Luc 11, laissés de côté car « (?) » : *ɖo ènutè*, *va tù*, *da̰ to*, *djɔ̀ vuɛ̰*, *ɖèti mu … ò*, *ɖè èkɔ̀ lè … ŋuti*, *nɔ̀ èxa mè na*.
-- Luc 12, laissés de côté car « (?) » : *ɖèkpa*, *àgṵ tòpò*, *vlo*, *ɖì ɖo e mè*, *ɖe xòmèku*, *gbèsɔ̀sɔɛ*, *hɔ̰nuvi*.
+- Luc 12, laissés de côté car « (?) » : *ɖèkpa*, *ɖì ɖo e mè*, *ɖe xòmèku*, *gbèsɔ̀sɔɛ*, *hɔ̰nuvi*.
 - Luc 13, laissés de côté car « (?) » : *xa gòbà*, *klu*, *àɖìkunuwɔ̀tɔ*.
 - Luc 14, laissé de côté car « (?) » : *ɖe kpò ye*.
-- Luc 18, laissés de côté car « (?) » : *èdjì ɖè lè pò na*, *mu sɔ èɖe lè e mè na*.
+- Luc 18, laissé de côté car « (?) » : *èdjì ɖè lè pò na*.
 
 ## Mots de Lomé à verser vendredi (notés le 28 décembre 2026)
 Vus dans un texte en mina que l'autrice a relu. Absents de la Bible et de la grammaire ; tons non vérifiés.
