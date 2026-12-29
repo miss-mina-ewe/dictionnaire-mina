@@ -9093,7 +9093,24 @@
   "exemple": "Ne Tɔhonɔ̀ mu kè ɖè àza̰ ŋuawo kpɔ̀tɔ̀ òa",
   "trad": "si le Seigneur n'avait pas réduit ces jours",
   "ref": "Marc 13:20",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "diminuer, réduire",
+    "exemples": [
+     {
+      "mina": "Ne Tɔhonɔ̀ mu kè ɖè àza̰ ŋuawo kpɔ̀tɔ̀ òa",
+      "trad": "si le Seigneur n'avait pas réduit ces jours",
+      "ref": "Marc 13:20"
+     }
+    ],
+    "preuves": [
+     "Marc 13:20",
+     "1 Samuel 7:13"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ɖè … lè … ŋuti",
@@ -11799,13 +11816,14 @@
   "exemple": "sìgbè èdji ɖègbè nène",
   "trad": "comme le tonnerre",
   "ref": "1 Samuel 2:10",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "tonnerre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 2:10"
+     "1 Samuel 2:10",
+     "1 Samuel 7:10"
     ],
     "exemples": [
      {
@@ -18239,7 +18257,24 @@
   "exemple": "lè ŋùkèkè èwì vɔ adrɛ̰ a gbèa",
   "trad": "le vingt-septième jour",
   "ref": "Genèse 8:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "20, vingt",
+    "exemples": [
+     {
+      "mina": "lè ŋùkèkè èwì vɔ adrɛ̰ a gbèa",
+      "trad": "le vingt-septième jour",
+      "ref": "Genèse 8:14"
+     }
+    ],
+    "preuves": [
+     "Genèse 8:14",
+     "1 Samuel 7:2"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "èwò",
@@ -18896,7 +18931,24 @@
   "exemple": "àmè kè la fa̰ yɔ Tɔhonɔ̀ be nyikɔa",
   "trad": "celui qui criera le nom du Seigneur",
   "ref": "Actes 2:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "appeler en criant, invoquer",
+    "exemples": [
+     {
+      "mina": "àmè kè la fa̰ yɔ Tɔhonɔ̀ be nyikɔa",
+      "trad": "celui qui criera le nom du Seigneur",
+      "ref": "Actes 2:21"
+     }
+    ],
+    "preuves": [
+     "Actes 2:21",
+     "1 Samuel 8:18"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "fḛ̀tú",
@@ -20461,7 +20513,8 @@
     "statut": "confirmé",
     "preuves": [
      "Actes 11:23",
-     "Genèse 49:24"
+     "Genèse 49:24",
+     "1 Samuel 7:3"
     ],
     "exemples": [
      {
@@ -20490,7 +20543,24 @@
   "exemple": "wo la djɔ̀ èmɔ gɔ̰glɔ̰wo",
   "trad": "on redressera les chemins tordus",
   "ref": "Luc 3:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tordu, courbe",
+    "exemples": [
+     {
+      "mina": "wo la djɔ̀ èmɔ gɔ̰glɔ̰wo",
+      "trad": "on redressera les chemins tordus",
+      "ref": "Luc 3:5"
+     }
+    ],
+    "preuves": [
+     "Luc 3:5",
+     "1 Samuel 8:3"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "gɔ̰̀mè",
@@ -25563,7 +25633,13 @@
       "trad": "il leur apporta de l'eau",
       "ref": "Genèse 43:24"
      }
-    ]
+    ],
+    "preuves": [
+     "Luc 7:44",
+     "Genèse 43:24",
+     "1 Samuel 7:6"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -25763,7 +25839,24 @@
   "exemple": "E tɔ kuku ɖèɖe",
   "trad": "il se mit à supplier",
   "ref": "Marc 5:10",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "action de supplier",
+    "exemples": [
+     {
+      "mina": "E tɔ kuku ɖèɖe",
+      "trad": "il se mit à supplier",
+      "ref": "Marc 5:10"
+     }
+    ],
+    "preuves": [
+     "Marc 5:10",
+     "1 Samuel 7:8"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "kúvíá̰tɔ́",
@@ -25868,7 +25961,24 @@
   "exemple": "Ɖo mù ku àmèga̰ vɔ̀",
   "trad": "car je suis déjà vieux",
   "ref": "Luc 1:18",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vieillir (en parlant d'un homme)",
+    "exemples": [
+     {
+      "mina": "Ɖo mù ku àmèga̰ vɔ̀",
+      "trad": "car je suis déjà vieux",
+      "ref": "Luc 1:18"
+     }
+    ],
+    "preuves": [
+     "Luc 1:18",
+     "1 Samuel 8:1"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ku ŋusɛ̰",
@@ -36952,13 +37062,14 @@
   "exemple": "àmè kèwo do èsɔawo",
   "trad": "ceux qui étaient à cheval",
   "ref": "Actes 23:32",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "monter à cheval, être à cheval",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 23:32"
+     "Actes 23:32",
+     "1 Samuel 8:11"
     ],
     "exemples": [
      {
@@ -37771,13 +37882,14 @@
   "exemple": "Izràɛlviwo, mì va xɔ̀ na mi!",
   "trad": "Israélites, venez à notre secours !",
   "ref": "Actes 21:28",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "secourir",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 21:28"
+     "Actes 21:28",
+     "1 Samuel 7:12"
     ],
     "exemples": [
      {
@@ -48866,7 +48978,24 @@
   "exemple": "yì sa̰ to Edjiptè-nyigba̰ kpata dji",
   "trad": "et parcourut tout le pays d'Égypte",
   "ref": "Genèse 41:46",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "parcourir",
+    "exemples": [
+     {
+      "mina": "yì sa̰ to Edjiptè-nyigba̰ kpata dji",
+      "trad": "et parcourut tout le pays d'Égypte",
+      "ref": "Genèse 41:46"
+     }
+    ],
+    "preuves": [
+     "Genèse 41:46",
+     "1 Samuel 7:16"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "keŋu gbɔ̀xue",
@@ -52321,7 +52450,27 @@
   "exemple": "Wò tsa̰, nɔ̀ èdù àtɔ̰ nu",
   "trad": "toi aussi, sois à la tête de cinq villes",
   "ref": "Luc 19:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être à la tête de",
+    "exemples": [
+     {
+      "mina": "Wò tsa̰, nɔ̀ èdù àtɔ̰ nu",
+      "trad": "toi aussi, sois à la tête de cinq villes",
+      "ref": "Luc 19:19"
+     }
+    ],
+    "preuves": [
+     "Luc 19:19",
+     "1 Samuel 8:5",
+     "1 Samuel 8:9",
+     "1 Samuel 8:11",
+     "1 Samuel 6:18"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "nɔ̀ … tèpe",
@@ -52524,7 +52673,24 @@
   "ref": "Luc 18:5",
   "statut": "confirmé",
   "verbe": "sò",
-  "nom": "kòdjo"
+  "nom": "kòdjo",
+  "acceptions": [
+   {
+    "sens": "juger, trancher un procès",
+    "exemples": [
+     {
+      "mina": "ma sò kòdjo djɔ̀djɔɛ na àhòsì kèa",
+      "trad": "que je juge avec justice l'affaire de cette veuve",
+      "ref": "Luc 18:5"
+     }
+    ],
+    "preuves": [
+     "Luc 18:5",
+     "1 Samuel 8:3"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "sùkunɔ̀",
@@ -53625,7 +53791,24 @@
   "exemple": "e xɔ̀nà yebe àhùawɔ̀nu … djo lè e si",
   "trad": "il lui prend ses armes",
   "ref": "Luc 11:22",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "arme",
+    "exemples": [
+     {
+      "mina": "e xɔ̀nà yebe àhùawɔ̀nu … djo lè e si",
+      "trad": "il lui prend ses armes",
+      "ref": "Luc 11:22"
+     }
+    ],
+    "preuves": [
+     "Luc 11:22",
+     "1 Samuel 8:12"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "àkekle",
@@ -57496,7 +57679,13 @@
       "trad": "Pierre révèle que Jésus est le Messie",
       "ref": "Luc 9:18-20 (titre)"
      }
-    ]
+    ],
+    "preuves": [
+     "Luc 12:8",
+     "Luc 9:18-20 (titre)",
+     "1 Samuel 7:6"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -58842,7 +59031,25 @@
   "exemple": "ènu djro àmè kèwo so ètokɔ̰ɛwo mèa",
   "trad": "les choses désirables qui viennent des collines",
   "ref": "Genèse 49:26",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "colline",
+    "exemples": [
+     {
+      "mina": "ènu djro àmè kèwo so ètokɔ̰ɛwo mèa",
+      "trad": "les choses désirables qui viennent des collines",
+      "ref": "Genèse 49:26"
+     }
+    ],
+    "preuves": [
+     "Genèse 49:26",
+     "1 Samuel 7:1"
+    ],
+    "statut": "confirmé",
+    "var": "ètokɔ̰ɛ̰"
+   }
+  ]
  },
  {
   "mot": "àvi fa̰fa̰",
@@ -69599,13 +69806,14 @@
   "exemple": "lè woabe àfɔ̀topewo",
   "trad": "sur leurs sentiers",
   "ref": "1 Samuel 2:9",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "sentier, pas (litt. lieu où passe le pied)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 2:9"
+     "1 Samuel 2:9",
+     "1 Samuel 8:5"
     ],
     "exemples": [
      {
@@ -70547,13 +70755,14 @@
   "exemple": "E nɔ̀ ŋùkɔ̀ na Izràɛlviwo",
   "trad": "il avait été à la tête des Israélites",
   "ref": "1 Samuel 4:18",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "être à la tête de, diriger",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 4:18"
+     "1 Samuel 4:18",
+     "1 Samuel 8:20"
     ],
     "exemples": [
      {
@@ -71176,6 +71385,514 @@
       "mina": "Tɔhonɔ̀ pò àmè lè Bɛt-Semèk ŋusùwo dòmè pu ànyi",
       "trad": "le Seigneur abattit des gens parmi les hommes de Beth-Chémech",
       "ref": "1 Samuel 6:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkpe tata",
+  "cat": "nom",
+  "sens": "pierre sculptée, idole de pierre",
+  "exemple": "Àstartè be èkpe tatawo",
+  "trad": "les pierres sculptées d'Astarté",
+  "ref": "1 Samuel 7:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pierre sculptée, idole de pierre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 7:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Àstartè be èkpe tatawo",
+      "trad": "les pierres sculptées d'Astarté",
+      "ref": "1 Samuel 7:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "legba",
+  "cat": "nom",
+  "sens": "statue d'un dieu, idole",
+  "exemple": "vòdu Baal ku Astartèwo be legbawo",
+  "trad": "les statues des dieux Baal et Astarté",
+  "ref": "1 Samuel 7:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "statue d'un dieu, idole",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 7:4"
+    ],
+    "exemples": [
+     {
+      "mina": "vòdu Baal ku Astartèwo be legbawo",
+      "trad": "les statues des dieux Baal et Astarté",
+      "ref": "1 Samuel 7:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "blanu",
+  "cat": "verbe",
+  "sens": "jeûner (litt. attacher la bouche)",
+  "exemple": "eye wo blanu gbè ŋua gbè",
+  "trad": "et ils jeûnèrent ce jour-là",
+  "ref": "1 Samuel 7:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "jeûner (litt. attacher la bouche)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 7:6"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo blanu gbè ŋua gbè",
+      "trad": "et ils jeûnèrent ce jour-là",
+      "ref": "1 Samuel 7:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fɛ̰-èfɛ̰",
+  "cat": "adjectif",
+  "sens": "tout jeune, tendre",
+  "exemple": "Samuɛl le àlɛ̰vi fɛ̰-èfɛ̰ ɖe",
+  "trad": "Samuel prit un tout jeune agneau",
+  "ref": "1 Samuel 7:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tout jeune, tendre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 7:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Samuɛl le àlɛ̰vi fɛ̰-èfɛ̰ ɖe",
+      "trad": "Samuel prit un tout jeune agneau",
+      "ref": "1 Samuel 7:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè àhùa kpe na",
+  "cat": "expression",
+  "sens": "attaquer",
+  "exemple": "ne woa ɖè àhùa kpe na wo",
+  "trad": "pour les attaquer",
+  "ref": "1 Samuel 7:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "attaquer",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 7:10"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa ɖè àhùa kpe na wo",
+      "trad": "pour les attaquer",
+      "ref": "1 Samuel 7:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyà … ɖo èdù nu",
+  "cat": "expression",
+  "sens": "poursuivre",
+  "exemple": "eye wo nyà Filistìtɔwo ɖo èdù nu",
+  "trad": "et ils poursuivirent les Philistins",
+  "ref": "1 Samuel 7:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "poursuivre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 7:11"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo nyà Filistìtɔwo ɖo èdù nu",
+      "trad": "et ils poursuivirent les Philistins",
+      "ref": "1 Samuel 7:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔwɔɛ",
+  "cat": "nom",
+  "sens": "exemple (litt. regarder et faire)",
+  "exemple": "mu zɔ̰ ɖo woa tɔ be kpɔwɔɛ nu ò",
+  "trad": "ne suivirent pas l'exemple de leur père",
+  "ref": "1 Samuel 8:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "exemple (litt. regarder et faire)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 8:3"
+    ],
+    "exemples": [
+     {
+      "mina": "mu zɔ̰ ɖo woa tɔ be kpɔwɔɛ nu ò",
+      "trad": "ne suivirent pas l'exemple de leur père",
+      "ref": "1 Samuel 8:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègà lɔ̰lɔ̰",
+  "cat": "nom",
+  "sens": "amour de l'argent",
+  "exemple": "Ègà lɔ̰lɔ̰ na be wo ɖùnà èza̰nu",
+  "trad": "l'amour de l'argent faisait qu'ils acceptaient des pots-de-vin",
+  "ref": "1 Samuel 8:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "amour de l'argent",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 8:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Ègà lɔ̰lɔ̰ na be wo ɖùnà èza̰nu",
+      "trad": "l'amour de l'argent faisait qu'ils acceptaient des pots-de-vin",
+      "ref": "1 Samuel 8:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖù èza̰nu",
+  "cat": "syntagme verbal",
+  "sens": "accepter un pot-de-vin, se laisser corrompre",
+  "exemple": "wo ɖùnà èza̰nu",
+  "trad": "ils acceptaient des pots-de-vin",
+  "ref": "1 Samuel 8:3",
+  "statut": "attesté",
+  "verbe": "ɖù",
+  "nom": "èza̰nu",
+  "acceptions": [
+   {
+    "sens": "accepter un pot-de-vin, se laisser corrompre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 8:3"
+    ],
+    "exemples": [
+     {
+      "mina": "wo ɖùnà èza̰nu",
+      "trad": "ils acceptaient des pots-de-vin",
+      "ref": "1 Samuel 8:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo èfìɔ na",
+  "cat": "expression",
+  "sens": "établir un roi pour, donner un roi à",
+  "exemple": "Mi djro be wòa ɖo èfìɔ na mi",
+  "trad": "nous voulons que tu nous établisses un roi",
+  "ref": "1 Samuel 8:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "établir un roi pour, donner un roi à",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 8:5",
+     "1 Samuel 8:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Mi djro be wòa ɖo èfìɔ na mi",
+      "trad": "nous voulons que tu nous établisses un roi",
+      "ref": "1 Samuel 8:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo ègbè na",
+  "cat": "expression",
+  "sens": "transmettre un message à",
+  "exemple": "Samuɛl ɖo Tɔhonɔ̀ be ègbè na dùkɔ̰",
+  "trad": "Samuel transmit la parole du Seigneur au peuple",
+  "ref": "1 Samuel 8:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "transmettre un message à",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 8:10",
+     "1 Samuel 8:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Samuɛl ɖo Tɔhonɔ̀ be ègbè na dùkɔ̰",
+      "trad": "Samuel transmit la parole du Seigneur au peuple",
+      "ref": "1 Samuel 8:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhùakèke",
+  "cat": "nom",
+  "sens": "char de guerre",
+  "exemple": "ne woa nɔ kù yebe àhùakèkewo",
+  "trad": "pour qu'ils conduisent ses chars de guerre",
+  "ref": "1 Samuel 8:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "char de guerre",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 8:11",
+     "Genèse 50:9"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa nɔ kù yebe àhùakèkewo",
+      "trad": "pour qu'ils conduisent ses chars de guerre",
+      "ref": "1 Samuel 8:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhùaŋùkɔ̀nɔ̀tɔ",
+  "cat": "nom",
+  "sens": "chef de guerre, officier",
+  "exemple": "sɔ wɔ̀ àhùaŋùkɔ̀nɔ̀tɔwo",
+  "trad": "pour en faire des chefs de guerre",
+  "ref": "1 Samuel 8:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chef de guerre, officier",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 8:12",
+     "1 Samuel 8:14"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ wɔ̀ àhùaŋùkɔ̀nɔ̀tɔwo",
+      "trad": "pour en faire des chefs de guerre",
+      "ref": "1 Samuel 8:12"
+     }
+    ],
+    "var": "àhùa ŋùkɔ̀nɔ̀tɔ"
+   }
+  ]
+ },
+ {
+  "mot": "àgblè mè-nuku",
+  "cat": "nom",
+  "sens": "produit du champ, récolte",
+  "exemple": "ne woa nɔ yà yebe àgblè mè-nukuwo",
+  "trad": "pour qu'ils récoltent les produits de ses champs",
+  "ref": "1 Samuel 8:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "produit du champ, récolte",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 8:12",
+     "1 Samuel 8:15"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa nɔ yà yebe àgblè mè-nukuwo",
+      "trad": "pour qu'ils récoltent les produits de ses champs",
+      "ref": "1 Samuel 8:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmì hɔ̰hɔ̰ɛ-dɔwɔ̀tɔ",
+  "cat": "nom",
+  "sens": "parfumeur, parfumeuse",
+  "exemple": "sɔ mìabe nyɔ̰nùviwo wɔ̀ yebe àmì hɔ̰hɔ̰ɛ-dɔwɔ̀tɔwo",
+  "trad": "prendra vos filles pour en faire ses parfumeuses",
+  "ref": "1 Samuel 8:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "parfumeur, parfumeuse",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 8:13"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ mìabe nyɔ̰nùviwo wɔ̀ yebe àmì hɔ̰hɔ̰ɛ-dɔwɔ̀tɔwo",
+      "trad": "prendra vos filles pour en faire ses parfumeuses",
+      "ref": "1 Samuel 8:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènuɖàtɔ",
+  "cat": "nom",
+  "sens": "cuisinier, cuisinière",
+  "exemple": "yebe ènuɖàtɔwo ku kpɔ̰nɔmètɔwo",
+  "trad": "ses cuisinières et ses boulangères",
+  "ref": "1 Samuel 8:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "cuisinier, cuisinière",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 8:13"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe ènuɖàtɔwo ku kpɔ̰nɔmètɔwo",
+      "trad": "ses cuisinières et ses boulangères",
+      "ref": "1 Samuel 8:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ̰nɔmètɔ",
+  "cat": "nom",
+  "sens": "boulanger, boulangère",
+  "exemple": "yebe ènuɖàtɔwo ku kpɔ̰nɔmètɔwo",
+  "trad": "ses cuisinières et ses boulangères",
+  "ref": "1 Samuel 8:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "boulanger, boulangère",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 8:13"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe ènuɖàtɔwo ku kpɔ̰nɔmètɔwo",
+      "trad": "ses cuisinières et ses boulangères",
+      "ref": "1 Samuel 8:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmìtigblè",
+  "cat": "nom",
+  "sens": "plantation d'oliviers",
+  "exemple": "mìabe àmìtigblè kèwo nyɔ wuawo",
+  "trad": "vos meilleures plantations d'oliviers",
+  "ref": "1 Samuel 8:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "plantation d'oliviers",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 8:14"
+    ],
+    "exemples": [
+     {
+      "mina": "mìabe àmìtigblè kèwo nyɔ wuawo",
+      "trad": "vos meilleures plantations d'oliviers",
+      "ref": "1 Samuel 8:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyakpɔkpɔ",
+  "cat": "adjectif",
+  "sens": "beau à voir",
+  "exemple": "ɖèkadjɛ ku tùgbɛ̀djɛ kèwo nyakpɔkpɔ wua",
+  "trad": "les plus beaux jeunes gens et jeunes filles",
+  "ref": "1 Samuel 8:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "beau à voir",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 8:16"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖèkadjɛ ku tùgbɛ̀djɛ kèwo nyakpɔkpɔ wua",
+      "trad": "les plus beaux jeunes gens et jeunes filles",
+      "ref": "1 Samuel 8:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "za̰za̰",
+  "cat": "nom",
+  "sens": "usage, le fait d'utiliser",
+  "exemple": "na ye ŋutɔ be za̰za̰",
+  "trad": "pour son propre usage",
+  "ref": "1 Samuel 8:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "usage, le fait d'utiliser",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 8:16"
+    ],
+    "exemples": [
+     {
+      "mina": "na ye ŋutɔ be za̰za̰",
+      "trad": "pour son propre usage",
+      "ref": "1 Samuel 8:16"
      }
     ]
    }
