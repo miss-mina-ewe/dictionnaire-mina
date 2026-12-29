@@ -1672,11 +1672,33 @@
  {
   "mot": "àklo",
   "cat": "nom",
-  "sens": "barque, pirogue",
+  "sens": "barque, pirogue, canot",
   "exemple": "Àklo buwo tsa̰ bɔ̀ ɖo woa ŋuti",
   "trad": "d'autres barques aussi étaient avec eux",
   "ref": "Marc 4:36",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "barque, pirogue, canot",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 4:36",
+     "Actes 27:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Àklo buwo tsa̰ bɔ̀ ɖo woa ŋuti",
+      "trad": "d'autres barques aussi étaient avec eux",
+      "ref": "Marc 4:36"
+     },
+     {
+      "mina": "wo ɖiɖi àklo ɖo àpùa dji",
+      "trad": "ils descendirent un canot sur la mer",
+      "ref": "Actes 27:30"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àkòŋùgò",
@@ -4097,7 +4119,24 @@
   "exemple": "lè àvìvɔ hùenu",
   "trad": "à la saison froide",
   "ref": "Marc 13:18",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "saison froide",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 13:18",
+     "Actes 27:12"
+    ],
+    "exemples": [
+     {
+      "mina": "lè àvìvɔ hùenu",
+      "trad": "à la saison froide",
+      "ref": "Marc 13:18"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àvi ha",
@@ -13580,7 +13619,24 @@
   "exemple": "Kù èhṵa yì ègṵa dji",
   "trad": "mène la barque en eau profonde",
   "ref": "Luc 5:4",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "profondeur, eau profonde",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 5:4",
+     "Actes 27:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Kù èhṵa yì ègṵa dji",
+      "trad": "mène la barque en eau profonde",
+      "ref": "Luc 5:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ègba̰",
@@ -33582,6 +33638,1103 @@
   ]
  },
  {
+  "mot": "Romà-Fìɔga̰",
+  "cat": "nom",
+  "sens": "empereur (de Rome)",
+  "exemple": "Romà-Fìɔga̰a la na ègbèta ɖe",
+  "trad": "l'empereur de Rome rendra une décision",
+  "ref": "Actes 25:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "empereur (de Rome)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 17:7",
+     "Actes 25:21",
+     "Actes 27:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Romà-Fìɔga̰a la na ègbèta ɖe",
+      "trad": "l'empereur de Rome rendra une décision",
+      "ref": "Actes 25:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xayà",
+  "cat": "verbe",
+  "sens": "louer (une maison)",
+  "exemple": "àxue kè ye ŋutɔ xayàa mè",
+  "trad": "dans la maison qu'il avait lui-même louée",
+  "ref": "Actes 28:30",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "louer (une maison)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:30"
+    ],
+    "exemples": [
+     {
+      "mina": "àxue kè ye ŋutɔ xayàa mè",
+      "trad": "dans la maison qu'il avait lui-même louée",
+      "ref": "Actes 28:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmèhlùɛ̰ga̰",
+  "cat": "nom",
+  "sens": "salut (le fait de sauver les gens)",
+  "exemple": "Mawu be àmèhlùɛ̰ga̰a be àŋɛ̀a",
+  "trad": "la nouvelle du salut de Dieu",
+  "ref": "Actes 28:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "salut (le fait de sauver les gens)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu be àmèhlùɛ̰ga̰a be àŋɛ̀a",
+      "trad": "la nouvelle du salut de Dieu",
+      "ref": "Actes 28:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègbè lè èdu na",
+  "cat": "expression",
+  "sens": "être d'accord",
+  "exemple": "ègbè mu lè èdu na wo ò",
+  "trad": "ils n'étaient pas d'accord",
+  "ref": "Actes 28:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être d'accord",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:25"
+    ],
+    "exemples": [
+     {
+      "mina": "ègbè mu lè èdu na wo ò",
+      "trad": "ils n'étaient pas d'accord",
+      "ref": "Actes 28:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè ènu mè na",
+  "cat": "expression",
+  "sens": "expliquer à",
+  "exemple": "e ɖè ènumè na wo",
+  "trad": "il leur donna des explications",
+  "ref": "Actes 28:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "expliquer à",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:23"
+    ],
+    "exemples": [
+     {
+      "mina": "e ɖè ènumè na wo",
+      "trad": "il leur donna des explications",
+      "ref": "Actes 28:23"
+     }
+    ],
+    "var": "ɖè ènumè na"
+   }
+  ]
+ },
+ {
+  "mot": "ɖo àza̰",
+  "cat": "syntagme verbal",
+  "sens": "fixer un jour",
+  "exemple": "E ɖo àza̰, ku wo",
+  "trad": "il fixa un jour avec eux",
+  "ref": "Actes 28:23",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fixer un jour",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 17:31",
+     "Actes 28:23"
+    ],
+    "exemples": [
+     {
+      "mina": "E ɖo àza̰, ku wo",
+      "trad": "il fixa un jour avec eux",
+      "ref": "Actes 28:23"
+     }
+    ]
+   }
+  ],
+  "verbe": "ɖo",
+  "nom": "àza̰"
+ },
+ {
+  "mot": "gblɔ̰ … be ènyà vuɛ̰",
+  "cat": "expression",
+  "sens": "dire du mal de",
+  "exemple": "àlo va gblɔ̰ àpo ènyà vuɛ̰ ɖe na mi ò",
+  "trad": "ni nous dire du mal de toi",
+  "ref": "Actes 28:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "dire du mal de",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:21"
+    ],
+    "exemples": [
+     {
+      "mina": "àlo va gblɔ̰ àpo ènyà vuɛ̰ ɖe na mi ò",
+      "trad": "ni nous dire du mal de toi",
+      "ref": "Actes 28:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kù … gɔ̰mè",
+  "cat": "expression",
+  "sens": "enquêter sur (litt. creuser le fond de)",
+  "exemple": "Ekè Romàtɔwo kù ènyàa gɔ̰mè kakaa",
+  "trad": "quand les Romains eurent longuement enquêté sur l'affaire",
+  "ref": "Actes 28:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "enquêter sur (litt. creuser le fond de)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè Romàtɔwo kù ènyàa gɔ̰mè kakaa",
+      "trad": "quand les Romains eurent longuement enquêté sur l'affaire",
+      "ref": "Actes 28:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nɔ̀ ye ɖokoe si",
+  "cat": "expression",
+  "sens": "demeurer seul, être maître de soi",
+  "exemple": "Wo ɖè èmɔ na Paolò be ne nɔ̀ ye ɖokoe si",
+  "trad": "on permit à Paul de demeurer seul",
+  "ref": "Actes 28:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "demeurer seul, être maître de soi",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo ɖè èmɔ na Paolò be ne nɔ̀ ye ɖokoe si",
+      "trad": "on permit à Paul de demeurer seul",
+      "ref": "Actes 28:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dè sìkpḭ",
+  "cat": "expression",
+  "sens": "avoir la dysenterie",
+  "exemple": "eye e lè dè sìkpḭ",
+  "trad": "et il souffrait de dysenterie",
+  "ref": "Actes 28:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avoir la dysenterie",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:8"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e lè dè sìkpḭ",
+      "trad": "et il souffrait de dysenterie",
+      "ref": "Actes 28:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsi àba dji",
+  "cat": "expression",
+  "sens": "être alité (litt. rester sur la natte)",
+  "exemple": "Publìo be ètɔ tsi àba dji",
+  "trad": "le père de Publius était cloué au lit",
+  "ref": "Actes 28:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être alité (litt. rester sur la natte)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Publìo be ètɔ tsi àba dji",
+      "trad": "le père de Publius était cloué au lit",
+      "ref": "Actes 28:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ga̰ lè … si",
+  "cat": "expression",
+  "sens": "échapper à",
+  "exemple": "ekè e ga̰ lè àpù si ga̰kea",
+  "trad": "bien qu'il ait échappé à la mer",
+  "ref": "Actes 28:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "échapper à",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:4"
+    ],
+    "exemples": [
+     {
+      "mina": "ekè e ga̰ lè àpù si ga̰kea",
+      "trad": "bien qu'il ait échappé à la mer",
+      "ref": "Actes 28:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhlɔ̰ biɔbiɔ",
+  "cat": "nom",
+  "sens": "vengeance",
+  "exemple": "èhlɔ̰ biɔbiɔ vòdua",
+  "trad": "le dieu de la vengeance",
+  "ref": "Actes 28:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vengeance",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:4"
+    ],
+    "exemples": [
+     {
+      "mina": "èhlɔ̰ biɔbiɔ vòdua",
+      "trad": "le dieu de la vengeance",
+      "ref": "Actes 28:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ànakè",
+  "cat": "nom",
+  "sens": "bois à brûler",
+  "exemple": "Paolò bɔ̀ ànakè pupu ɖewo",
+  "trad": "Paul rassembla du bois sec",
+  "ref": "Actes 28:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bois à brûler",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 22:3",
+     "Actes 28:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Paolò bɔ̀ ànakè pupu ɖewo",
+      "trad": "Paul rassembla du bois sec",
+      "ref": "Actes 28:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do èzò",
+  "cat": "syntagme verbal",
+  "sens": "allumer un feu",
+  "exemple": "wo do èzò ga̰ ɖe",
+  "trad": "ils allumèrent un grand feu",
+  "ref": "Actes 28:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "allumer un feu",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:2"
+    ],
+    "exemples": [
+     {
+      "mina": "wo do èzò ga̰ ɖe",
+      "trad": "ils allumèrent un grand feu",
+      "ref": "Actes 28:2"
+     }
+    ]
+   }
+  ],
+  "verbe": "do",
+  "nom": "èzò"
+ },
+ {
+  "mot": "èmɔ kpɔkpɔ",
+  "cat": "nom",
+  "sens": "attente",
+  "exemple": "mì tsi djodjodjoe, lè èmɔ kpɔkpɔ mè",
+  "trad": "vous êtes anxieux, dans l'attente",
+  "ref": "Actes 27:33",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "attente",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:33"
+    ],
+    "exemples": [
+     {
+      "mina": "mì tsi djodjodjoe, lè èmɔ kpɔkpɔ mè",
+      "trad": "vous êtes anxieux, dans l'attente",
+      "ref": "Actes 27:33"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu màɖù",
+  "cat": "expression",
+  "sens": "sans manger",
+  "exemple": "Mi nɔ̀ ènu màɖù dìdì ɖe",
+  "trad": "nous étions restés longtemps sans manger",
+  "ref": "Actes 27:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sans manger",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:21",
+     "Actes 27:33"
+    ],
+    "exemples": [
+     {
+      "mina": "Mi nɔ̀ ènu màɖù dìdì ɖe",
+      "trad": "nous étions restés longtemps sans manger",
+      "ref": "Actes 27:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fɔ̀ … da̰ŋùgbe",
+  "cat": "expression",
+  "sens": "jeter",
+  "exemple": "mi fɔ̀ èlù kòtòkuwo lè èhṵa mè da̰ŋùgbe",
+  "trad": "nous jetâmes les sacs de blé",
+  "ref": "Actes 27:38",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "jeter",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:18",
+     "Actes 27:38"
+    ],
+    "exemples": [
+     {
+      "mina": "mi fɔ̀ èlù kòtòkuwo lè èhṵa mè da̰ŋùgbe",
+      "trad": "nous jetâmes les sacs de blé",
+      "ref": "Actes 27:38"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lɔ̰ ènu na",
+  "cat": "syntagme verbal",
+  "sens": "permettre à",
+  "exemple": "Ekè àya mu lɔ̰ ènu na mi … òa",
+  "trad": "comme le vent ne nous permettait pas",
+  "ref": "Actes 27:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "permettre à",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè àya mu lɔ̰ ènu na mi … òa",
+      "trad": "comme le vent ne nous permettait pas",
+      "ref": "Actes 27:7"
+     }
+    ]
+   }
+  ],
+  "verbe": "lɔ̰",
+  "nom": "ènu",
+  "suite": "na"
+ },
+ {
+  "mot": "ɖo àɖàŋù na",
+  "cat": "syntagme verbal",
+  "sens": "donner un conseil à, avertir",
+  "exemple": "Paolò ɖo àɖàŋù na èhṵkùtɔawo",
+  "trad": "Paul donna un conseil à ceux qui conduisaient le bateau",
+  "ref": "Actes 27:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "donner un conseil à, avertir",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Paolò ɖo àɖàŋù na èhṵkùtɔawo",
+      "trad": "Paul donna un conseil à ceux qui conduisaient le bateau",
+      "ref": "Actes 27:9"
+     }
+    ]
+   }
+  ],
+  "verbe": "ɖo",
+  "nom": "àɖàŋù",
+  "suite": "na"
+ },
+ {
+  "mot": "àfɔ̀ku",
+  "cat": "nom",
+  "sens": "danger, malheur",
+  "exemple": "mi la yì djè àfɔ̀ku ga̰ ɖe",
+  "trad": "nous allons tomber dans un grand malheur",
+  "ref": "Actes 27:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "danger, malheur",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 8:23",
+     "Actes 27:10",
+     "Actes 27:21"
+    ],
+    "exemples": [
+     {
+      "mina": "mi la yì djè àfɔ̀ku ga̰ ɖe",
+      "trad": "nous allons tomber dans un grand malheur",
+      "ref": "Actes 27:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènubabla",
+  "cat": "nom",
+  "sens": "jeûne",
+  "exemple": "ɖo ènubabla be gàmè va yì vɔ̀",
+  "trad": "car le temps du jeûne était déjà passé",
+  "ref": "Actes 27:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "jeûne",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:9"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo ènubabla be gàmè va yì vɔ̀",
+      "trad": "car le temps du jeûne était déjà passé",
+      "ref": "Actes 27:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gboŋugblo",
+  "cat": "nom",
+  "sens": "planche",
+  "exemple": "ne kù ɖo gboŋugblo, àlo èhṵa be fɛ̰fɛ̰wo ŋuti",
+  "trad": "qu'ils s'accrochent à une planche ou à des morceaux du bateau",
+  "ref": "Actes 27:44",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "planche",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:44"
+    ],
+    "exemples": [
+     {
+      "mina": "ne kù ɖo gboŋugblo, àlo èhṵa be fɛ̰fɛ̰wo ŋuti",
+      "trad": "qu'ils s'accrochent à une planche ou à des morceaux du bateau",
+      "ref": "Actes 27:44"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "pu èsì",
+  "cat": "syntagme verbal",
+  "sens": "nager",
+  "exemple": "ne woa pu èsìa yì àgo",
+  "trad": "pour aller à la nage jusqu'à la rive",
+  "ref": "Actes 27:43",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "nager",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:43"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa pu èsìa yì àgo",
+      "trad": "pour aller à la nage jusqu'à la rive",
+      "ref": "Actes 27:43"
+     }
+    ]
+   }
+  ],
+  "verbe": "pu",
+  "nom": "èsì"
+ },
+ {
+  "mot": "ègṵ wɔ̀wɔ",
+  "cat": "nom",
+  "sens": "profondeur",
+  "exemple": "wo kpɔ be àpùa be ègṵ wɔ̀wɔa lè àbɔ èwì",
+  "trad": "ils virent que la mer était profonde de vingt brasses",
+  "ref": "Actes 27:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "profondeur",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:28"
+    ],
+    "exemples": [
+     {
+      "mina": "wo kpɔ be àpùa be ègṵ wɔ̀wɔa lè àbɔ èwì",
+      "trad": "ils virent que la mer était profonde de vingt brasses",
+      "ref": "Actes 27:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdɔ̰",
+  "cat": "nom",
+  "sens": "baie",
+  "exemple": "wo kpɔ èdɔ̰ ɖe, ku àpùta ɖoɖa",
+  "trad": "ils virent au loin une baie avec une plage",
+  "ref": "Actes 27:39",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "baie",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:39"
+    ],
+    "exemples": [
+     {
+      "mina": "wo kpɔ èdɔ̰ ɖe, ku àpùta ɖoɖa",
+      "trad": "ils virent au loin une baie avec une plage",
+      "ref": "Actes 27:39"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àpùsrɔ̀ke",
+  "cat": "nom",
+  "sens": "vague de la mer",
+  "exemple": "Àpùsrɔ̀ke gba̰ èhṵa",
+  "trad": "les vagues brisent le bateau",
+  "ref": "Actes 27:39-44 (titre)",
+  "statut": "attesté"
+ },
+ {
+  "mot": "àpùgo-ya",
+  "cat": "nom",
+  "sens": "vent du sud",
+  "exemple": "Ekè àpùgo-ya fàfa le pòa",
+  "trad": "comme un vent du sud doux soufflait",
+  "ref": "Actes 27:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vent du sud",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 27:13",
+     "Actes 28:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè àpùgo-ya fàfa le pòa",
+      "trad": "comme un vent du sud doux soufflait",
+      "ref": "Actes 27:13"
+     }
+    ],
+    "var": "àpùgo ya"
+   }
+  ]
+ },
+ {
+  "mot": "to … xa",
+  "cat": "expression",
+  "sens": "longer, passer le long de",
+  "exemple": "to Kretà xa",
+  "trad": "longèrent la Crète",
+  "ref": "Actes 27:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "longer, passer le long de",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:13"
+    ],
+    "exemples": [
+     {
+      "mina": "to Kretà xa",
+      "trad": "longèrent la Crète",
+      "ref": "Actes 27:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpe àya",
+  "cat": "syntagme verbal",
+  "sens": "affronter le vent, avoir le vent contraire",
+  "exemple": "èhṵa le kpe àya",
+  "trad": "le bateau affrontait le vent",
+  "ref": "Actes 27:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "affronter le vent, avoir le vent contraire",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 6:48",
+     "Actes 27:4"
+    ],
+    "exemples": [
+     {
+      "mina": "èhṵa le kpe àya",
+      "trad": "le bateau affrontait le vent",
+      "ref": "Actes 27:4"
+     }
+    ]
+   }
+  ],
+  "verbe": "kpe",
+  "nom": "àya"
+ },
+ {
+  "mot": "gba èhṵ",
+  "cat": "syntagme verbal",
+  "sens": "diriger, mener un bateau",
+  "exemple": "mi gba èhṵa",
+  "trad": "nous dirigeâmes le bateau",
+  "ref": "Actes 27:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "diriger, mener un bateau",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:4"
+    ],
+    "exemples": [
+     {
+      "mina": "mi gba èhṵa",
+      "trad": "nous dirigeâmes le bateau",
+      "ref": "Actes 27:4"
+     }
+    ]
+   }
+  ],
+  "verbe": "gba",
+  "nom": "èhṵ"
+ },
+ {
+  "mot": "kù èhṵ",
+  "cat": "syntagme verbal",
+  "sens": "conduire un bateau",
+  "exemple": "ekè wo mu teŋu kù èhṵa kpe àya òa",
+  "trad": "comme on ne pouvait pas conduire le bateau contre le vent",
+  "ref": "Actes 27:15",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "conduire un bateau",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 5:4",
+     "Actes 27:15"
+    ],
+    "exemples": [
+     {
+      "mina": "ekè wo mu teŋu kù èhṵa kpe àya òa",
+      "trad": "comme on ne pouvait pas conduire le bateau contre le vent",
+      "ref": "Actes 27:15"
+     }
+    ]
+   }
+  ],
+  "verbe": "kù",
+  "nom": "èhṵ"
+ },
+ {
+  "mot": "djidjeka",
+  "cat": "nom",
+  "sens": "sonde (corde à mesurer la profondeur)",
+  "exemple": "Ekè wo dà djidjekaa",
+  "trad": "quand ils lancèrent la sonde",
+  "ref": "Actes 27:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sonde (corde à mesurer la profondeur)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè wo dà djidjekaa",
+      "trad": "quand ils lancèrent la sonde",
+      "ref": "Actes 27:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhṵsike",
+  "cat": "nom",
+  "sens": "arrière du bateau",
+  "exemple": "Àsrɔ̀keawo be ŋusɛ̰ gba̰ èhṵsikea",
+  "trad": "la force des vagues brisa l'arrière du bateau",
+  "ref": "Actes 27:41",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "arrière du bateau",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:41"
+    ],
+    "exemples": [
+     {
+      "mina": "Àsrɔ̀keawo be ŋusɛ̰ gba̰ èhṵsikea",
+      "trad": "la force des vagues brisa l'arrière du bateau",
+      "ref": "Actes 27:41"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhṵta",
+  "cat": "nom",
+  "sens": "avant du bateau (litt. tête du bateau)",
+  "exemple": "dji la dà seŋugewo ɖo èhṵtaa",
+  "trad": "voulaient jeter des ancres à l'avant du bateau",
+  "ref": "Actes 27:30",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avant du bateau (litt. tête du bateau)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:30"
+    ],
+    "exemples": [
+     {
+      "mina": "dji la dà seŋugewo ɖo èhṵtaa",
+      "trad": "voulaient jeter des ancres à l'avant du bateau",
+      "ref": "Actes 27:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhṵɖoti",
+  "cat": "nom",
+  "sens": "gouvernail, rame",
+  "exemple": "wo tu èhṵɖotia be èkàwo",
+  "trad": "ils délièrent les cordes du gouvernail",
+  "ref": "Actes 27:40",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "gouvernail, rame",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:40"
+    ],
+    "exemples": [
+     {
+      "mina": "wo tu èhṵɖotia be èkàwo",
+      "trad": "ils délièrent les cordes du gouvernail",
+      "ref": "Actes 27:40"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àbaɖa",
+  "cat": "nom",
+  "sens": "voile (de bateau)",
+  "exemple": "wo do àbaɖa ɖo àya djia",
+  "trad": "ils eurent tendu une voile au vent",
+  "ref": "Actes 27:40",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "voile (de bateau)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:40"
+    ],
+    "exemples": [
+     {
+      "mina": "wo do àbaɖa ɖo àya djia",
+      "trad": "ils eurent tendu une voile au vent",
+      "ref": "Actes 27:40"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "seŋuge",
+  "cat": "nom",
+  "sens": "ancre",
+  "exemple": "wo kɔ seŋuge",
+  "trad": "ils levèrent l'ancre",
+  "ref": "Actes 27:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ancre",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:13",
+     "Actes 27:29"
+    ],
+    "exemples": [
+     {
+      "mina": "wo kɔ seŋuge",
+      "trad": "ils levèrent l'ancre",
+      "ref": "Actes 27:13"
+     },
+     {
+      "mina": "wo dà seŋuge ènè lè èhṵsikea",
+      "trad": "ils jetèrent quatre ancres à l'arrière du bateau",
+      "ref": "Actes 27:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɛlifò",
+  "cat": "nom",
+  "sens": "marin",
+  "exemple": "ekè Sɛlifòawo djro la si",
+  "trad": "comme les marins voulaient s'enfuir",
+  "ref": "Actes 27:30",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "marin",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:30"
+    ],
+    "exemples": [
+     {
+      "mina": "ekè Sɛlifòawo djro la si",
+      "trad": "comme les marins voulaient s'enfuir",
+      "ref": "Actes 27:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhṵtɔ",
+  "cat": "nom",
+  "sens": "propriétaire du bateau",
+  "exemple": "ènyà kèwo èhṵkùtɔa ku èhṵtɔawo le gblɔ̰a",
+  "trad": "ce que disaient le pilote et les propriétaires du bateau",
+  "ref": "Actes 27:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "propriétaire du bateau",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:11"
+    ],
+    "exemples": [
+     {
+      "mina": "ènyà kèwo èhṵkùtɔa ku èhṵtɔawo le gblɔ̰a",
+      "trad": "ce que disaient le pilote et les propriétaires du bateau",
+      "ref": "Actes 27:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhṵkùtɔ",
+  "cat": "nom",
+  "sens": "marin, pilote (celui qui conduit le bateau)",
+  "exemple": "Paolò ɖo àɖàŋù na èhṵkùtɔawo",
+  "trad": "Paul donna un conseil à ceux qui conduisaient le bateau",
+  "ref": "Actes 27:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "marin, pilote (celui qui conduit le bateau)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Paolò ɖo àɖàŋù na èhṵkùtɔawo",
+      "trad": "Paul donna un conseil à ceux qui conduisaient le bateau",
+      "ref": "Actes 27:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ètɔ̀djihṵ-djèpe",
+  "cat": "nom",
+  "sens": "port",
+  "exemple": "wo yɔna be Ètɔ̀djihṵ-djèpe nyuɛ̰a",
+  "trad": "qu'on appelle Bon-Port",
+  "ref": "Actes 27:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "port",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:8",
+     "Actes 27:12"
+    ],
+    "exemples": [
+     {
+      "mina": "wo yɔna be Ètɔ̀djihṵ-djèpe nyuɛ̰a",
+      "trad": "qu'on appelle Bon-Port",
+      "ref": "Actes 27:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhṵdjèpe",
+  "cat": "nom",
+  "sens": "port (lieu où le bateau touche terre)",
+  "exemple": "la to Azìa be èhṵdjèpewoa",
+  "trad": "qui allait passer par les ports d'Asie",
+  "ref": "Actes 27:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "port (lieu où le bateau touche terre)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 27:2"
+    ],
+    "exemples": [
+     {
+      "mina": "la to Azìa be èhṵdjèpewoa",
+      "trad": "qui allait passer par les ports d'Asie",
+      "ref": "Actes 27:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "Dàmaskòtɔ",
   "cat": "nom",
   "sens": "habitant de Damas",
@@ -39277,11 +40430,42 @@
  {
   "mot": "trɔ … susu",
   "cat": "expression",
-  "sens": "faire changer d'avis",
+  "sens": "changer d'avis, faire changer d'avis",
   "exemple": "Ŋusù kèa le trɔ àmèwo be susu",
   "trad": "cet homme fait changer les gens d'avis",
   "ref": "Actes 18:13",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faire changer d'avis",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 18:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ŋusù kèa le trɔ àmèwo be susu",
+      "trad": "cet homme fait changer les gens d'avis",
+      "ref": "Actes 18:13"
+     }
+    ]
+   },
+   {
+    "sens": "changer d'avis",
+    "var": "trɔ sùsu",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:6"
+    ],
+    "exemples": [
+     {
+      "mina": "wo trɔ sùsu",
+      "trad": "ils changèrent d'avis",
+      "ref": "Actes 28:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tu",
@@ -49891,11 +51075,33 @@
  {
   "mot": "tɛ̰",
   "cat": "verbe",
-  "sens": "être enflé",
+  "sens": "enfler, être enflé",
   "exemple": "Ŋusù ɖe, kè tɛ̰a …",
   "trad": "un homme enflé …",
   "ref": "Luc 14:2",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "enfler, être enflé",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 14:2",
+     "Actes 28:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Ŋusù ɖe, kè tɛ̰a …",
+      "trad": "un homme enflé …",
+      "ref": "Luc 14:2"
+     },
+     {
+      "mina": "Àmèawo le nɔ̀tè be e la tɔ tɛ̰tɛ̰",
+      "trad": "les gens attendaient qu'il se mette à enfler",
+      "ref": "Actes 28:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tḭ … yomè",
@@ -51153,11 +52359,43 @@
  {
   "mot": "èhlɔ̰da̰tɔ",
   "cat": "nom",
-  "sens": "malfaiteur, ennemi",
+  "sens": "malfaiteur, assassin, ennemi",
   "exemple": "Wo hlɛ̰ ɛ̀ ɖo èhlɔ̰da̰tɔwo dòmèa",
   "trad": "on l'a compté parmi les malfaiteurs",
   "ref": "Luc 22:37",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "malfaiteur, ennemi",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 22:37",
+     "Genèse 34:30"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo hlɛ̰ ɛ̀ ɖo èhlɔ̰da̰tɔwo dòmèa",
+      "trad": "on l'a compté parmi les malfaiteurs",
+      "ref": "Luc 22:37"
+     }
+    ]
+   },
+   {
+    "sens": "assassin",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 21:38",
+     "Actes 28:4"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kèa èhlɔ̰da̰tɔ ye be nyi",
+      "trad": "cet homme est un assassin",
+      "ref": "Actes 28:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èhṵkɔ̰",
@@ -53560,13 +54798,44 @@
  {
   "mot": "do vìvi",
   "cat": "syntagme verbal",
-  "sens": "se réjouir, faire la fête",
+  "sens": "se réjouir, faire la fête ; entourer d'égards (do vivi … ŋuti)",
   "exemple": "Wo kpɔ djìdjɔɛ, do vìvi",
   "trad": "ils se réjouirent et firent la fête",
   "ref": "Actes 7:41",
   "statut": "attesté",
   "verbe": "do",
-  "nom": "vìvi"
+  "nom": "vìvi",
+  "acceptions": [
+   {
+    "sens": "se réjouir, faire la fête",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 7:41"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo kpɔ djìdjɔɛ, do vìvi",
+      "trad": "ils se réjouirent et firent la fête",
+      "ref": "Actes 7:41"
+     }
+    ]
+   },
+   {
+    "sens": "entourer d'égards",
+    "var": "do vivi … ŋuti",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 28:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo do vivi mia ŋuti",
+      "trad": "ils nous entourèrent d'égards",
+      "ref": "Actes 28:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àlenana",
@@ -55625,9 +56894,31 @@
   "exemple": "sɔ àlɔ̀ tu èto",
   "trad": "et se bouchèrent les oreilles avec les mains",
   "ref": "Actes 7:57",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "tu",
-  "nom": "èto"
+  "nom": "èto",
+  "acceptions": [
+   {
+    "sens": "se boucher les oreilles",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 7:57",
+     "Actes 28:27"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ àlɔ̀ tu èto",
+      "trad": "et se bouchèrent les oreilles avec les mains",
+      "ref": "Actes 7:57"
+     },
+     {
+      "mina": "wo tu woabe ètowo",
+      "trad": "ils ont bouché leurs oreilles",
+      "ref": "Actes 28:27"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "hlɛ̰ ènu",
@@ -56998,7 +58289,29 @@
   "exemple": "Ènu kè kpò lè veve ɖe na mùa",
   "trad": "la seule chose qui est importante pour moi",
   "ref": "Actes 20:24",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être important pour",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 20:24",
+     "Actes 27:34"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènu kè kpò lè veve ɖe na mùa",
+      "trad": "la seule chose qui est importante pour moi",
+      "ref": "Actes 20:24"
+     },
+     {
+      "mina": "ɖo ekèa lè veve ɖe na mìabe ga̰ga̰",
+      "trad": "car cela est important pour votre salut",
+      "ref": "Actes 27:34"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lṵ èta",
