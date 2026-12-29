@@ -56,4 +56,4 @@ La Bible Gɛ̃gbe ne met aucun accent sur les voyelles nasales : une nasale sans
 
 Alignements versés : Marc 1-16, Genèse 1-50, Luc 1-24, Actes 1-28, Tobit 1-14, 1 Samuel 1-31, 2 Samuel 1-7 et passages isolés. Prochaine mise à jour : 2 Samuel 8.
 
-Chapitres vérifiés ligne par ligne : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14, 1 Samuel 1-20. Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés : relevé automatique de toutes les gloses, puis tri à la main (voir `SUIVI.md`). Actes et Tobit sont terminés ; 1 Samuel est en cours.
+Chapitres vérifiés ligne par ligne : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14, 1 Samuel 1-20. Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés : relevé automatique de toutes les gloses, puis tri à la main (voir `SUIVI.md`). Actes, Tobit et 1 Samuel sont terminés ; 2 Samuel est en cours (prochain : 2 Samuel 8).
