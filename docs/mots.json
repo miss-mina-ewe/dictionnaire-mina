@@ -1,25 +1,54 @@
 [
  {
   "mot": "à",
-  "cat": "particule",
-  "sens": "à la fin d'une question, après « ye » : est-ce … ? ; ferme un groupe commençant par « si » ou « quand » (ne se traduit pas)",
+  "cat": "particule interrogative",
+  "num": 1,
+  "sens": "à la fin d'une question, souvent après « ye » : est-ce que … ?",
   "exemple": "Ènyè ye à?",
   "trad": "est-ce moi ?",
   "ref": "Marc 14:19",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "à la fin d'une question, après « ye » : est-ce … ?",
+    "sens": "à la fin d'une question, souvent après « ye » : est-ce que … ?",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:19",
+     "Marc 7:18",
+     "Actes 12:15"
+    ],
     "exemples": [
      {
       "mina": "Ènyè ye à?",
       "trad": "est-ce moi ?",
       "ref": "Marc 14:19"
+     },
+     {
+      "mina": "Òlèyì fífì à ?",
+      "trad": "Tu pars maintenant ?",
+      "ref": ""
      }
     ]
-   },
+   }
+  ]
+ },
+ {
+  "mot": "à",
+  "cat": "particule de subordination",
+  "num": 2,
+  "sens": "ferme un groupe commençant par « si » ou « quand » (ne se traduit pas)",
+  "exemple": "Ne nènea ye à, àmè kɛ teŋu ga̰ ò?",
+  "trad": "s'il en est ainsi, qui peut être sauvé ?",
+  "ref": "Luc 18:26",
+  "statut": "confirmé",
+  "acceptions": [
    {
     "sens": "ferme un groupe commençant par « si » ou « quand » (ne se traduit pas)",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 18:26",
+     "Luc 16:27"
+    ],
     "exemples": [
      {
       "mina": "Ne nènea ye à, àmè kɛ teŋu ga̰ ò?",
