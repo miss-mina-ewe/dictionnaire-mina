@@ -3716,11 +3716,42 @@
  {
   "mot": "àsusì",
   "cat": "nom",
-  "sens": "concubine, épouse de second rang",
+  "sens": "concubine, épouse de second rang, coépouse, rivale",
   "exemple": "Milkà be àsusì, kè wo yɔna be Rèumà",
   "trad": "la concubine de Milka, qu'on appelle Réouma",
   "ref": "Genèse 22:23-24",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "concubine, épouse de second rang",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 22:23-24"
+    ],
+    "exemples": [
+     {
+      "mina": "Milkà be àsusì, kè wo yɔna be Rèumà",
+      "trad": "la concubine de Milka, qu'on appelle Réouma",
+      "ref": "Genèse 22:23-24"
+     }
+    ]
+   },
+   {
+    "sens": "coépouse, rivale",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 1:6",
+     "1 Samuel 1:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Anà be àsusì, Peninàa",
+      "trad": "la rivale d'Anne, Peninna",
+      "ref": "1 Samuel 1:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "Àta",
@@ -4930,7 +4961,24 @@
   "exemple": "Ne fòfo wò be èdjì bibia nu va yìa",
   "trad": "quand la colère de ton frère sera passée",
   "ref": "Genèse 27:45",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cuit, brûlant",
+    "exemples": [
+     {
+      "mina": "Ne fòfo wò be èdjì bibia nu va yìa",
+      "trad": "quand la colère de ton frère sera passée",
+      "ref": "Genèse 27:45"
+     }
+    ],
+    "preuves": [
+     "Genèse 27:45",
+     "1 Samuel 2:15"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "biɖi-biɖi",
@@ -7467,7 +7515,24 @@
   "statut": "confirmé",
   "verbe": "do",
   "nom": "ŋùkpɛ̰",
-  "litt": "mettre/honte"
+  "litt": "mettre/honte",
+  "acceptions": [
+   {
+    "sens": "faire honte, déshonorer",
+    "exemples": [
+     {
+      "mina": "ɖo wo do ŋùkpɛ̰ woa nɔ̀vi nyɔ̰nù",
+      "trad": "parce qu'on avait déshonoré leur sœur",
+      "ref": "Genèse 34:27"
+     }
+    ],
+    "preuves": [
+     "Genèse 34:27",
+     "1 Samuel 1:6"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "do ŋusɛ̰",
@@ -11697,10 +11762,28 @@
   "mot": "djǐɖègbè",
   "cat": "nom",
   "sens": "tonnerre",
-  "exemple": "",
-  "trad": "",
-  "ref": "Grammaire Ako & de Barros (1969), § 107",
-  "statut": "grammaire"
+  "exemple": "sìgbè èdji ɖègbè nène",
+  "trad": "comme le tonnerre",
+  "ref": "1 Samuel 2:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tonnerre",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 2:10",
+     "Marc 3:17"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè èdji ɖègbè nène",
+      "trad": "comme le tonnerre",
+      "ref": "1 Samuel 2:10"
+     }
+    ],
+    "var": "èdji ɖègbè"
+   }
+  ]
  },
  {
   "mot": "djidje",
@@ -15667,7 +15750,13 @@
       "trad": "il alla à leur rencontre devant la porte",
       "ref": "Genèse 19:6"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 11:6",
+     "Genèse 19:6",
+     "1 Samuel 1:9"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -27441,7 +27530,24 @@
   "exemple": "wo lebè na Abràm nyuɛ̰ ɖe",
   "trad": "on traita bien Abram",
   "ref": "Genèse 12:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prendre soin de, garder",
+    "exemples": [
+     {
+      "mina": "wo lebè na Abràm nyuɛ̰ ɖe",
+      "trad": "on traita bien Abram",
+      "ref": "Genèse 12:16"
+     }
+    ],
+    "preuves": [
+     "Genèse 12:16",
+     "1 Samuel 2:32"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "lègbè",
@@ -29710,11 +29816,42 @@
  {
   "mot": "mumu",
   "cat": "adjectif",
-  "sens": "vert, frais",
+  "sens": "vert, frais, cru",
   "exemple": "àmìti be àmàkpa mumu",
   "trad": "une feuille fraîche d'olivier",
   "ref": "Genèse 8:11",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vert, frais",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 8:11"
+    ],
+    "exemples": [
+     {
+      "mina": "àmìti be àmàkpa mumu",
+      "trad": "une feuille fraîche d'olivier",
+      "ref": "Genèse 8:11"
+     }
+    ],
+    "repris": true
+   },
+   {
+    "sens": "cru",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:15"
+    ],
+    "exemples": [
+     {
+      "mina": "èla̰ kè lè mumua kpò be la lɔ̰",
+      "trad": "il n'acceptera que de la viande crue",
+      "ref": "1 Samuel 2:15"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "mu gbà … ɖe ò",
@@ -38973,7 +39110,7 @@
  {
   "mot": "sɔ … kè",
   "cat": "expression",
-  "sens": "pardonner",
+  "sens": "pardonner, offrir à, faire don de … à",
   "exemple": "sɔ nuvuɛ̰ kè àmè",
   "trad": "pardonner les péchés à quelqu'un",
   "ref": "Marc 2:7",
@@ -38992,6 +39129,26 @@
       "mina": "mù la sɔkè èdùa kpata",
       "trad": "je pardonnerai à toute la ville",
       "ref": "Genèse 18:26"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:7",
+     "Genèse 18:26"
+    ]
+   },
+   {
+    "sens": "offrir à, faire don de … à",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 1:11",
+     "1 Samuel 2:28"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la sɔ yebe àgbè ŋùkèkèwo kpata kè Tɔhonɔ̀",
+      "trad": "j'offrirai au Seigneur tous les jours de sa vie",
+      "ref": "1 Samuel 1:11"
      }
     ]
    }
@@ -40195,7 +40352,26 @@
   "exemple": "Togbɔ be wo sè be Yesù lè àgbè",
   "trad": "bien qu'ils aient entendu que Jésus était vivant",
   "ref": "Marc 16:11",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bien que, même si",
+    "exemples": [
+     {
+      "mina": "Togbɔ be wo sè be Yesù lè àgbè",
+      "trad": "bien qu'ils aient entendu que Jésus était vivant",
+      "ref": "Marc 16:11"
+     }
+    ],
+    "preuves": [
+     "Marc 16:11",
+     "1 Samuel 2:13",
+     "1 Samuel 1:5"
+    ],
+    "statut": "confirmé",
+    "var": "to e gbɔ be"
+   }
+  ]
  },
  {
   "mot": "Toŋutivayì",
@@ -42022,7 +42198,24 @@
   "statut": "confirmé",
   "verbe": "tsi",
   "nom": "àgbè",
-  "litt": "rester/vie"
+  "litt": "rester/vie",
+  "acceptions": [
+   {
+    "sens": "rester en vie, survivre",
+    "exemples": [
+     {
+      "mina": "eye ma gbà tsi àgbè ɖo ŋuti wò",
+      "trad": "et que je reste en vie grâce à toi",
+      "ref": "Genèse 12:13"
+     }
+    ],
+    "preuves": [
+     "Genèse 12:13",
+     "1 Samuel 2:36"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "tsi èwì",
@@ -51619,7 +51812,8 @@
      "Luc 12:45",
      "Luc 21:34",
      "Genèse 9:21",
-     "Actes 2:13"
+     "Actes 2:13",
+     "1 Samuel 1:13"
     ],
     "exemples": [
      {
@@ -53346,7 +53540,24 @@
   "exemple": "Ŋusù kèa nyi àmè nyuɛ̰, ànùkuame",
   "trad": "cet homme était bon et fidèle",
   "ref": "Luc 23:50",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "personne fidèle, droite",
+    "exemples": [
+     {
+      "mina": "Ŋusù kèa nyi àmè nyuɛ̰, ànùkuame",
+      "trad": "cet homme était bon et fidèle",
+      "ref": "Luc 23:50"
+     }
+    ],
+    "preuves": [
+     "Luc 23:50",
+     "1 Samuel 2:35"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ànùkuaretɔ̀",
@@ -59146,7 +59357,8 @@
     ],
     "preuves": [
      "Genèse 42:21",
-     "Tobit 13:16"
+     "Tobit 13:16",
+     "1 Samuel 1:8"
     ],
     "statut": "confirmé",
     "var": "xànu"
@@ -67253,7 +67465,8 @@
     "statut": "confirmé",
     "preuves": [
      "Genèse 43:32",
-     "Tobit 12:19"
+     "Tobit 12:19",
+     "1 Samuel 1:9"
     ],
     "exemples": [
      {
@@ -68349,6 +68562,1034 @@
       "mina": "mù xɔ̀sè be ènu sia ènu kè Mawu gblɔ̰a …",
       "trad": "je crois que tout ce que Dieu a dit …",
       "ref": "Tobit 14:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "viɔ̰ … nu",
+  "cat": "expression",
+  "sens": "provoquer, vexer",
+  "exemple": "Peninà tsa̰ viɔ̰na yebe àsusìa nu",
+  "trad": "Peninna provoquait encore sa rivale",
+  "ref": "1 Samuel 1:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "provoquer, vexer",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 1:7",
+     "1 Samuel 1:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Peninà tsa̰ viɔ̰na yebe àsusìa nu",
+      "trad": "Peninna provoquait encore sa rivale",
+      "ref": "1 Samuel 1:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tèpe èvè",
+  "cat": "expression",
+  "sens": "le double, deux fois",
+  "exemple": "nyina nyɔ̰nù èvègɔ̰a tɔ̀a be tèpe èvè",
+  "trad": "était le double de celle de la seconde femme",
+  "ref": "1 Samuel 1:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "le double, deux fois",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 1:5"
+    ],
+    "exemples": [
+     {
+      "mina": "nyina nyɔ̰nù èvègɔ̰a tɔ̀a be tèpe èvè",
+      "trad": "était le double de celle de la seconde femme",
+      "ref": "1 Samuel 1:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènuyi",
+  "cat": "nom",
+  "sens": "lèvre (litt. peau de la bouche)",
+  "exemple": "yebe ènuyiwo kpò ye le hùa̰",
+  "trad": "seules ses lèvres remuaient",
+  "ref": "1 Samuel 1:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "lèvre (litt. peau de la bouche)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 1:13"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe ènuyiwo kpò ye le hùa̰",
+      "trad": "seules ses lèvres remuaient",
+      "ref": "1 Samuel 1:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mu àmè",
+  "cat": "expression",
+  "sens": "enivrer (quelqu'un)",
+  "exemple": "àhà kè la mu àmèa",
+  "trad": "une boisson qui enivre",
+  "ref": "1 Samuel 1:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "enivrer (quelqu'un)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 1:15"
+    ],
+    "exemples": [
+     {
+      "mina": "àhà kè la mu àmèa",
+      "trad": "une boisson qui enivre",
+      "ref": "1 Samuel 1:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋuzḭzḭme",
+  "cat": "nom",
+  "sens": "malheureux, personne triste",
+  "exemple": "Nyɔ̰nù ŋuzḭzḭme ye mù nyi",
+  "trad": "je suis une femme malheureuse",
+  "ref": "1 Samuel 1:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "malheureux, personne triste",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 1:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Nyɔ̰nù ŋuzḭzḭme ye mù nyi",
+      "trad": "je suis une femme malheureuse",
+      "ref": "1 Samuel 1:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhlò mè",
+  "cat": "expression",
+  "sens": "au fond de soi, à l'intérieur",
+  "exemple": "àkpɔ̰ kè lè èhlò mè na mù",
+  "trad": "la tristesse qui est au fond de moi",
+  "ref": "1 Samuel 1:16",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "au fond de soi, à l'intérieur",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 1:16",
+     "Luc 22:44"
+    ],
+    "exemples": [
+     {
+      "mina": "àkpɔ̰ kè lè èhlò mè na mù",
+      "trad": "la tristesse qui est au fond de moi",
+      "ref": "1 Samuel 1:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖɔ̀ ŋùmè",
+  "cat": "syntagme verbal",
+  "sens": "avoir le visage triste",
+  "exemple": "eye mu gbà ɖɔ̀ ŋùmè ke ò",
+  "trad": "et son visage n'était plus du tout triste",
+  "ref": "1 Samuel 1:18",
+  "statut": "attesté",
+  "verbe": "ɖɔ̀",
+  "nom": "ŋùmè",
+  "acceptions": [
+   {
+    "sens": "avoir le visage triste",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 1:18"
+    ],
+    "exemples": [
+     {
+      "mina": "eye mu gbà ɖɔ̀ ŋùmè ke ò",
+      "trad": "et son visage n'était plus du tout triste",
+      "ref": "1 Samuel 1:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fɔ̰ èza̰",
+  "cat": "syntagme verbal",
+  "sens": "se lever tôt (litt. se lever de nuit)",
+  "exemple": "Ɛlkanà ku yebe xòmèa fɔ̰ èza̰",
+  "trad": "Elcana et sa famille se levèrent tôt",
+  "ref": "1 Samuel 1:19",
+  "statut": "attesté",
+  "verbe": "fɔ̰",
+  "nom": "èza̰",
+  "acceptions": [
+   {
+    "sens": "se lever tôt (litt. se lever de nuit)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 1:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Ɛlkanà ku yebe xòmèa fɔ̰ èza̰",
+      "trad": "Elcana et sa famille se levèrent tôt",
+      "ref": "1 Samuel 1:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àkpedo vɔsa",
+  "cat": "nom",
+  "sens": "sacrifice d'action de grâce",
+  "exemple": "ne woa yì, wɔ̀ àkpedo vɔsa",
+  "trad": "pour aller offrir le sacrifice d'action de grâce",
+  "ref": "1 Samuel 1:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sacrifice d'action de grâce",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 1:21"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa yì, wɔ̀ àkpedo vɔsa",
+      "trad": "pour aller offrir le sacrifice d'action de grâce",
+      "ref": "1 Samuel 1:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sò ànɔ",
+  "cat": "syntagme verbal",
+  "sens": "être sevré (litt. couper le sein) ; avec na : sevrer",
+  "exemple": "kaka na hùenu kè ɖèvia sò ànɔ a",
+  "trad": "jusqu'au moment où l'enfant fut sevré",
+  "ref": "1 Samuel 1:23",
+  "statut": "confirmé",
+  "verbe": "sò",
+  "nom": "ànɔ",
+  "acceptions": [
+   {
+    "sens": "être sevré (litt. couper le sein) ; avec na : sevrer",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 1:23",
+     "1 Samuel 1:22",
+     "1 Samuel 1:24"
+    ],
+    "exemples": [
+     {
+      "mina": "kaka na hùenu kè ɖèvia sò ànɔ a",
+      "trad": "jusqu'au moment où l'enfant fut sevré",
+      "ref": "1 Samuel 1:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zaa",
+  "cat": "adjectif",
+  "sens": "tout petit",
+  "exemple": "ɖèvia gbà nyi ŋusùvi zaa ɖe",
+  "trad": "l'enfant était encore un tout petit garçon",
+  "ref": "1 Samuel 1:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tout petit",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 1:24"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖèvia gbà nyi ŋusùvi zaa ɖe",
+      "trad": "l'enfant était encore un tout petit garçon",
+      "ref": "1 Samuel 1:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tà àgbè na",
+  "cat": "syntagme verbal",
+  "sens": "jurer sur la vie de … à",
+  "exemple": "Mù tà àpo àgbè na wò be ènyè ye",
+  "trad": "je te jure sur ta vie que c'est moi",
+  "ref": "1 Samuel 1:26",
+  "statut": "attesté",
+  "verbe": "tà",
+  "nom": "àgbè",
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "jurer sur la vie de … à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 1:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù tà àpo àgbè na wò be ènyè ye",
+      "trad": "je te jure sur ta vie que c'est moi",
+      "ref": "1 Samuel 1:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nɔ̀ àzɔ̀ge na",
+  "cat": "expression",
+  "sens": "se tenir à distance de",
+  "exemple": "E nɔ̀ àzɔ̀ge na ɛ̀",
+  "trad": "il resta à distance de lui",
+  "ref": "Marc 14:54",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se tenir à distance de",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:54",
+     "1 Samuel 1:26"
+    ],
+    "exemples": [
+     {
+      "mina": "E nɔ̀ àzɔ̀ge na ɛ̀",
+      "trad": "il resta à distance de lui",
+      "ref": "Marc 14:54"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fɔ̰ ŋùmè yì dji",
+  "cat": "expression",
+  "sens": "relever le visage, avoir la tête haute",
+  "exemple": "mù teŋu fɔ̰ ŋùmè yì dji",
+  "trad": "je peux relever le visage",
+  "ref": "1 Samuel 2:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "relever le visage, avoir la tête haute",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:1"
+    ],
+    "exemples": [
+     {
+      "mina": "mù teŋu fɔ̰ ŋùmè yì dji",
+      "trad": "je peux relever le visage",
+      "ref": "1 Samuel 2:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "pò àdègbè",
+  "cat": "syntagme verbal",
+  "sens": "se vanter, parler avec insolence",
+  "exemple": "mì mu gbà nɔ pò àdègbè nène ò",
+  "trad": "ne vous vantez plus ainsi",
+  "ref": "1 Samuel 2:3",
+  "statut": "attesté",
+  "verbe": "pò",
+  "nom": "àdègbè",
+  "acceptions": [
+   {
+    "sens": "se vanter, parler avec insolence",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:3"
+    ],
+    "exemples": [
+     {
+      "mina": "mì mu gbà nɔ pò àdègbè nène ò",
+      "trad": "ne vous vantez plus ainsi",
+      "ref": "1 Samuel 2:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰lìwɔ̀tɔ",
+  "cat": "nom",
+  "sens": "guerrier puissant, brave",
+  "exemple": "Ka̰lìwɔ̀tɔwo be àŋùdàtiwo ŋɛ̰",
+  "trad": "les arcs des guerriers se sont brisés",
+  "ref": "1 Samuel 2:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "guerrier puissant, brave",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Ka̰lìwɔ̀tɔwo be àŋùdàtiwo ŋɛ̰",
+      "trad": "les arcs des guerriers se sont brisés",
+      "ref": "1 Samuel 2:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àŋùdàti",
+  "cat": "nom",
+  "sens": "arc",
+  "exemple": "Ka̰lìwɔ̀tɔwo be àŋùdàtiwo ŋɛ̰",
+  "trad": "les arcs des guerriers se sont brisés",
+  "ref": "1 Samuel 2:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "arc",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 2:4",
+     "Genèse 27:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Ka̰lìwɔ̀tɔwo be àŋùdàtiwo ŋɛ̰",
+      "trad": "les arcs des guerriers se sont brisés",
+      "ref": "1 Samuel 2:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bla àlì dji na",
+  "cat": "expression",
+  "sens": "attacher à la taille de, ceindre",
+  "exemple": "sɔ ŋusɛ̰ bla àlì dji na àmè kèwo …",
+  "trad": "a ceint de force ceux qui …",
+  "ref": "1 Samuel 2:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "attacher à la taille de, ceindre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:4"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ ŋusɛ̰ bla àlì dji na àmè kèwo …",
+      "trad": "a ceint de force ceux qui …",
+      "ref": "1 Samuel 2:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dji èdɔ",
+  "cat": "syntagme verbal",
+  "sens": "chercher du travail",
+  "exemple": "le dji èdɔ la wɔ̀",
+  "trad": "cherchent du travail à faire",
+  "ref": "1 Samuel 2:5",
+  "statut": "attesté",
+  "verbe": "dji",
+  "nom": "èdɔ",
+  "acceptions": [
+   {
+    "sens": "chercher du travail",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:5"
+    ],
+    "exemples": [
+     {
+      "mina": "le dji èdɔ la wɔ̀",
+      "trad": "cherchent du travail à faire",
+      "ref": "1 Samuel 2:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yrɔ̀",
+  "cat": "verbe",
+  "sens": "se flétrir, se faner",
+  "exemple": "nyɔ̰nù kè djìnà sùgbɔ sa̰a be àdɔ̀ djo yrɔ̀",
+  "trad": "le ventre de celle qui enfantait beaucoup s'est flétri",
+  "ref": "1 Samuel 2:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se flétrir, se faner",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:5"
+    ],
+    "exemples": [
+     {
+      "mina": "nyɔ̰nù kè djìnà sùgbɔ sa̰a be àdɔ̀ djo yrɔ̀",
+      "trad": "le ventre de celle qui enfantait beaucoup s'est flétri",
+      "ref": "1 Samuel 2:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖiɖɔɛ",
+  "cat": "nom",
+  "sens": "poussière, saleté",
+  "exemple": "ènyè kè nyi àfi ku ɖiɖɔɛa",
+  "trad": "moi qui suis cendre et poussière",
+  "ref": "Genèse 18:27",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "poussière, saleté",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:27",
+     "1 Samuel 2:8"
+    ],
+    "exemples": [
+     {
+      "mina": "ènyè kè nyi àfi ku ɖiɖɔɛa",
+      "trad": "moi qui suis cendre et poussière",
+      "ref": "Genèse 18:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègbeɖiɖɔɛ",
+  "cat": "nom",
+  "sens": "ordures, tas d'ordures",
+  "exemple": "kè wo gble ɖo ègbeɖiɖɔɛ mèa",
+  "trad": "qu'on a laissé sur le tas d'ordures",
+  "ref": "1 Samuel 2:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ordures, tas d'ordures",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:8"
+    ],
+    "exemples": [
+     {
+      "mina": "kè wo gble ɖo ègbeɖiɖɔɛ mèa",
+      "trad": "qu'on a laissé sur le tas d'ordures",
+      "ref": "1 Samuel 2:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔti",
+  "cat": "nom",
+  "sens": "colonne, pilier (aussi au figuré)",
+  "exemple": "ànyigba̰ kplògòdòa be sɔtiwo",
+  "trad": "les colonnes de la terre entière",
+  "ref": "1 Samuel 2:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "colonne, pilier (aussi au figuré)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 2:8",
+     "1 Samuel 2:31"
+    ],
+    "exemples": [
+     {
+      "mina": "ànyigba̰ kplògòdòa be sɔtiwo",
+      "trad": "les colonnes de la terre entière",
+      "ref": "1 Samuel 2:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfɔ̀tope",
+  "cat": "nom",
+  "sens": "sentier, pas (litt. lieu où passe le pied)",
+  "exemple": "lè woabe àfɔ̀topewo",
+  "trad": "sur leurs sentiers",
+  "ref": "1 Samuel 2:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sentier, pas (litt. lieu où passe le pied)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:9"
+    ],
+    "exemples": [
+     {
+      "mina": "lè woabe àfɔ̀topewo",
+      "trad": "sur leurs sentiers",
+      "ref": "1 Samuel 2:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "na àtsɛ̀",
+  "cat": "syntagme verbal",
+  "sens": "donner l'autorité à",
+  "exemple": "e la na àtsɛ̀ èfìɔ kè be tsa̰ a",
+  "trad": "il donnera l'autorité au roi qu'il a choisi",
+  "ref": "1 Samuel 2:10",
+  "statut": "attesté",
+  "verbe": "na",
+  "nom": "àtsɛ̀",
+  "acceptions": [
+   {
+    "sens": "donner l'autorité à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:10"
+    ],
+    "exemples": [
+     {
+      "mina": "e la na àtsɛ̀ èfìɔ kè be tsa̰ a",
+      "trad": "il donnera l'autorité au roi qu'il a choisi",
+      "ref": "1 Samuel 2:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kɔ … ɖodji",
+  "cat": "expression",
+  "sens": "élever (en honneur)",
+  "exemple": "la kɔ yebe àmè sì àmì na a ɖodji",
+  "trad": "il élèvera celui qu'il a oint",
+  "ref": "1 Samuel 2:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "élever (en honneur)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:10"
+    ],
+    "exemples": [
+     {
+      "mina": "la kɔ yebe àmè sì àmì na a ɖodji",
+      "trad": "il élèvera celui qu'il a oint",
+      "ref": "1 Samuel 2:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ̀kplɔ",
+  "cat": "nom",
+  "sens": "conduite, le fait de conduire",
+  "exemple": "lè hṵbonɔ Èlìa be kpɔ̀kplɔ nu",
+  "trad": "sous la conduite du prêtre Héli",
+  "ref": "1 Samuel 2:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "conduite, le fait de conduire",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:11"
+    ],
+    "exemples": [
+     {
+      "mina": "lè hṵbonɔ Èlìa be kpɔ̀kplɔ nu",
+      "trad": "sous la conduite du prêtre Héli",
+      "ref": "1 Samuel 2:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yàkàme",
+  "cat": "nom",
+  "sens": "vaurien (litt. personne vaine)",
+  "exemple": "hṵbonɔa be èvi-ŋusùwo nyi yàkàme",
+  "trad": "les fils du prêtre étaient des vauriens",
+  "ref": "1 Samuel 2:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vaurien (litt. personne vaine)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:12"
+    ],
+    "exemples": [
+     {
+      "mina": "hṵbonɔa be èvi-ŋusùwo nyi yàkàme",
+      "trad": "les fils du prêtre étaient des vauriens",
+      "ref": "1 Samuel 2:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fìɔ",
+  "cat": "verbe",
+  "sens": "bouillir",
+  "exemple": "èla̰ kè le fìɔ, lè èzòa djia",
+  "trad": "la viande qui bouillait sur le feu",
+  "ref": "1 Samuel 2:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bouillir",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 2:13",
+     "Genèse 49:4"
+    ],
+    "exemples": [
+     {
+      "mina": "èla̰ kè le fìɔ, lè èzòa djia",
+      "trad": "la viande qui bouillait sur le feu",
+      "ref": "1 Samuel 2:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ̰",
+  "cat": "verbe",
+  "sens": "piquer",
+  "exemple": "Sumɔvia sɔna gafòa trɔ̰na èla̰a",
+  "trad": "le serviteur piquait la viande avec la fourchette",
+  "ref": "1 Samuel 2:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "piquer",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Sumɔvia sɔna gafòa trɔ̰na èla̰a",
+      "trad": "le serviteur piquait la viande avec la fourchette",
+      "ref": "1 Samuel 2:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkɔze",
+  "cat": "nom",
+  "sens": "pot de terre, marmite de terre",
+  "exemple": "lè èzea, èkɔzea, àlo gàzea mè",
+  "trad": "dans le pot, la marmite de terre ou la marmite de fer",
+  "ref": "1 Samuel 2:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pot de terre, marmite de terre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:14"
+    ],
+    "exemples": [
+     {
+      "mina": "lè èzea, èkɔzea, àlo gàzea mè",
+      "trad": "dans le pot, la marmite de terre ou la marmite de fer",
+      "ref": "1 Samuel 2:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gàze",
+  "cat": "nom",
+  "sens": "marmite de fer",
+  "exemple": "lè èzea, èkɔzea, àlo gàzea mè",
+  "trad": "dans le pot, la marmite de terre ou la marmite de fer",
+  "ref": "1 Samuel 2:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "marmite de fer",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:14"
+    ],
+    "exemples": [
+     {
+      "mina": "lè èzea, èkɔzea, àlo gàzea mè",
+      "trad": "dans le pot, la marmite de terre ou la marmite de fer",
+      "ref": "1 Samuel 2:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tɔzò lifi",
+  "cat": "expression",
+  "sens": "brûler l'encens",
+  "exemple": "woa nɔ tɔzò lifi",
+  "trad": "qu'ils brûlent l'encens",
+  "ref": "1 Samuel 2:28",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "brûler l'encens",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 2:28",
+     "Luc 1:10"
+    ],
+    "exemples": [
+     {
+      "mina": "woa nɔ tɔzò lifi",
+      "trad": "qu'ils brûlent l'encens",
+      "ref": "1 Samuel 2:28"
+     }
+    ],
+    "var": "tɔ èzò lifi"
+   }
+  ]
+ },
+ {
+  "mot": "ku àkpasɛ̰sɛ̰",
+  "cat": "expression",
+  "sens": "de force",
+  "exemple": "mù la sɔ ɛ̀ ku àkpasɛ̰sɛ̰",
+  "trad": "je la prendrai de force",
+  "ref": "1 Samuel 2:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "de force",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:16"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la sɔ ɛ̀ ku àkpasɛ̰sɛ̰",
+      "trad": "je la prendrai de force",
+      "ref": "1 Samuel 2:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo nɔ̀nɔmè",
+  "cat": "syntagme verbal",
+  "sens": "avoir une conduite, une manière d'être",
+  "exemple": "Nukɛ ŋuti mì le ɖo nɔ̀nɔmè kèa",
+  "trad": "pourquoi avez-vous cette conduite",
+  "ref": "1 Samuel 2:23",
+  "statut": "attesté",
+  "verbe": "ɖo",
+  "nom": "nɔ̀nɔmè",
+  "acceptions": [
+   {
+    "sens": "avoir une conduite, une manière d'être",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Nukɛ ŋuti mì le ɖo nɔ̀nɔmè kèa",
+      "trad": "pourquoi avez-vous cette conduite",
+      "ref": "1 Samuel 2:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nya sèse",
+  "cat": "expression",
+  "sens": "être agréable à entendre",
+  "exemple": "ènyà … mu nya sèse ò",
+  "trad": "cette parole n'est pas agréable à entendre",
+  "ref": "1 Samuel 2:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être agréable à entendre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:24"
+    ],
+    "exemples": [
+     {
+      "mina": "ènyà … mu nya sèse ò",
+      "trad": "cette parole n'est pas agréable à entendre",
+      "ref": "1 Samuel 2:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖe ye",
+  "cat": "expression",
+  "sens": "c'est que (explication)",
+  "exemple": "Ɖe ye Tɔhonɔ̀ djro be ye à tsrɔ̰ wo",
+  "trad": "c'est que le Seigneur voulait les faire périr",
+  "ref": "1 Samuel 2:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "c'est que (explication)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:25"
+    ],
+    "exemples": [
+     {
+      "mina": "Ɖe ye Tɔhonɔ̀ djro be ye à tsrɔ̰ wo",
+      "trad": "c'est que le Seigneur voulait les faire périr",
+      "ref": "1 Samuel 2:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè … nu",
+  "cat": "expression",
+  "sens": "plaire à",
+  "exemple": "be le djè Tɔhonɔ̀ ku àgbètɔwo nu",
+  "trad": "il plaisait au Seigneur et aux hommes",
+  "ref": "1 Samuel 2:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "plaire à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:26"
+    ],
+    "exemples": [
+     {
+      "mina": "be le djè Tɔhonɔ̀ ku àgbètɔwo nu",
+      "trad": "il plaisait au Seigneur et aux hommes",
+      "ref": "1 Samuel 2:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djɔ̀gbènyuɛ̰",
+  "cat": "nom",
+  "sens": "chance, bonheur",
+  "exemple": "djɔ̀gbènyuɛ̰ kè Mawu la nɔ na dùkɔ̰ nyèa",
+  "trad": "la chance que Dieu donnera à mon peuple",
+  "ref": "1 Samuel 2:32",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chance, bonheur",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:32"
+    ],
+    "exemples": [
+     {
+      "mina": "djɔ̀gbènyuɛ̰ kè Mawu la nɔ na dùkɔ̰ nyèa",
+      "trad": "la chance que Dieu donnera à mon peuple",
+      "ref": "1 Samuel 2:32"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gble … ɖo àgbè",
+  "cat": "expression",
+  "sens": "laisser en vie",
+  "exemple": "mù la gble djìdjimèvi wò ɖèka ɖo àgbè",
+  "trad": "je laisserai en vie un de tes descendants",
+  "ref": "1 Samuel 2:33",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "laisser en vie",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 2:33"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la gble djìdjimèvi wò ɖèka ɖo àgbè",
+      "trad": "je laisserai en vie un de tes descendants",
+      "ref": "1 Samuel 2:33"
      }
     ]
    }
