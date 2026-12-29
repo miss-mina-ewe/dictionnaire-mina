@@ -8148,7 +8148,24 @@
   "exemple": "be yèwoa kpe ɖo e drotɔwo ŋuti ò",
   "trad": "pour aider ceux qui les portent",
   "ref": "Luc 11:46",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "porteur",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:46",
+     "2 Samuel 6:13"
+    ],
+    "exemples": [
+     {
+      "mina": "be yèwoa kpe ɖo e drotɔwo ŋuti ò",
+      "trad": "pour aider ceux qui les portent",
+      "ref": "Luc 11:46"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dù",
@@ -9267,7 +9284,24 @@
   "exemple": "ye wò ɖè mi àma … na èvuɛ̰ sɛ̰sɛ̰ kèa",
   "trad": "pour que tu nous exposes à ce grave péché",
   "ref": "Genèse 20:9",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mettre à nu, exposer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 20:9",
+     "2 Samuel 6:20"
+    ],
+    "exemples": [
+     {
+      "mina": "ye wò ɖè mi àma … na èvuɛ̰ sɛ̰sɛ̰ kèa",
+      "trad": "pour que tu nous exposes à ce grave péché",
+      "ref": "Genèse 20:9"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖè … do àsi na",
@@ -12498,7 +12532,7 @@
  {
   "mot": "djo",
   "cat": "verbe",
-  "sens": "partir, en venir à, se mettre à (suivi d'un verbe)",
+  "sens": "partir, en venir à, se mettre à (suivi d'un verbe), libérer, affranchir",
   "exemple": "djo lè e dji",
   "trad": "la quitta",
   "ref": "Marc 1:31",
@@ -12534,6 +12568,20 @@
       "mina": "vɔ̀a e djo le xànu ɖo mìa ta",
       "trad": "mais il s'est mis à s'inquiéter pour vous",
       "ref": "1 Samuel 10:2"
+     }
+    ]
+   },
+   {
+    "sens": "libérer, affranchir",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 7:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Izràɛl dùkɔ̰ kè Mawu ŋutɔ yì djo",
+      "trad": "Israël, le peuple que Dieu lui-même est allé libérer",
+      "ref": "2 Samuel 7:23"
      }
     ]
    }
@@ -29284,7 +29332,7 @@
  {
   "mot": "likè",
   "cat": "verbe",
-  "sens": "prendre racine, s'enraciner, tenir ferme",
+  "sens": "prendre racine, s'enraciner, tenir ferme, affermir, rendre solide",
   "exemple": "ne bèa likè",
   "trad": "qu'elle s'enracine",
   "ref": "Marc 4:17",
@@ -29324,6 +29372,21 @@
      "Luc 11:18",
      "Actes 11:24",
      "Actes 13:43"
+    ]
+   },
+   {
+    "sens": "affermir, rendre solide",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 7:12",
+     "2 Samuel 7:16"
+    ],
+    "exemples": [
+     {
+      "mina": "eye mù la likè yebe èfìɔɖùɖu",
+      "trad": "et j'affermirai son règne",
+      "ref": "2 Samuel 7:12"
+     }
     ]
    }
   ],
@@ -29496,9 +29559,10 @@
    },
    {
     "sens": "rendre grand, exalter",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 13:4"
+     "Tobit 13:4",
+     "2 Samuel 7:9"
     ],
     "exemples": [
      {
@@ -35870,7 +35934,7 @@
  {
   "mot": "sìa",
   "cat": "verbe",
-  "sens": "dire au revoir à, prendre congé de",
+  "sens": "dire au revoir à, prendre congé de, prévenir, informer",
   "exemple": "e sìa nɔ̀viwo lè Kristò mè",
   "trad": "il dit au revoir aux frères en Christ",
   "ref": "Actes 18:18",
@@ -35893,6 +35957,22 @@
       "mina": "mi sìa mia nɔ̀nɔwo",
       "trad": "nous nous dîmes adieu les uns aux autres",
       "ref": "Actes 21:6"
+     }
+    ]
+   },
+   {
+    "sens": "prévenir, informer",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 9:15",
+     "Genèse 38:13",
+     "2 Samuel 7:27"
+    ],
+    "exemples": [
+     {
+      "mina": "èwò, Tɔhonɔ̀, Ŋusɛ̰kpatatɔ, Izràɛl be Mawu ŋutɔ ye sìa sumɔ̰vi wò",
+      "trad": "c'est toi, Seigneur tout-puissant, Dieu d'Israël, qui as prévenu ton serviteur",
+      "ref": "2 Samuel 7:27"
      }
     ]
    }
@@ -40848,7 +40928,25 @@
   "exemple": "E ɖo sumɔ̰vi nyɔ̰nù Edjiptètɔ",
   "trad": "elle avait une servante égyptienne",
   "ref": "Genèse 16:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "servante, serviteur femme",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 16:1",
+     "2 Samuel 6:20"
+    ],
+    "exemples": [
+     {
+      "mina": "E ɖo sumɔ̰vi nyɔ̰nù Edjiptètɔ",
+      "trad": "elle avait une servante égyptienne",
+      "ref": "Genèse 16:1"
+     }
+    ],
+    "var": "sumɔ̰vi-nyɔ̰nù"
+   }
+  ]
  },
  {
   "mot": "sumɔ̰vi ŋusùvi",
@@ -70518,13 +70616,14 @@
   "exemple": "mù le djròwe lè djiŋùkusi be Èfìɔa mè",
   "trad": "j'exulte dans le Roi du ciel",
   "ref": "Tobit 13:9",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "exulter, être rempli de joie",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 13:9"
+     "Tobit 13:9",
+     "2 Samuel 6:5"
     ],
     "exemples": [
      {
@@ -74558,13 +74657,14 @@
   "exemple": "èfìɔdu kèwo keŋu le zḭ mì ɖo ànyiawo",
   "trad": "tous les royaumes qui vous opprimaient",
   "ref": "1 Samuel 10:18",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "opprimer (litt. presser à terre)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 10:18"
+     "1 Samuel 10:18",
+     "2 Samuel 7:10"
     ],
     "exemples": [
      {
@@ -75761,13 +75861,14 @@
   "exemple": "Saolò ŋutɔ wɔ̀ vɔsa bliboa",
   "trad": "Saül fit lui-même le sacrifice complet",
   "ref": "1 Samuel 13:9",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "sacrifice complet",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 13:9"
+     "1 Samuel 13:9",
+     "2 Samuel 6:17"
     ],
     "exemples": [
      {
@@ -79811,13 +79912,14 @@
   "exemple": "kè ɖo èla̰nyìpe ɖo Karmèl nyigba̰a dji",
   "trad": "qui avait un domaine d'élevage dans le pays de Karmel",
   "ref": "1 Samuel 25:2",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "domaine d'élevage (litt. lieu où l'on élève les bêtes)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 25:2"
+     "1 Samuel 25:2",
+     "2 Samuel 7:8"
     ],
     "exemples": [
      {
@@ -83063,13 +83165,15 @@
   "exemple": "wo sɔ sedàtiwo kpe ɖo èxɔ̀-ti dɔwɔ̀tɔwo ku èkpe-kpàtɔwo ŋuti",
   "trad": "on joignit des cèdres aux charpentiers et aux tailleurs de pierre",
   "ref": "2 Samuel 5:11",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "cèdre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 5:11"
+     "2 Samuel 5:11",
+     "2 Samuel 7:2",
+     "2 Samuel 7:7"
     ],
     "exemples": [
      {
@@ -83251,6 +83355,703 @@
       "mina": "wòa wɔ̀ kaba",
       "trad": "dépêche-toi",
       "ref": "2 Samuel 5:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "klo ènu lè … ŋuti",
+  "cat": "expression",
+  "sens": "découvrir, mettre à nu (litt. ôter la chose du corps)",
+  "exemple": "wàlɛbɛ kè be le klo ènu lè ye ɖokoe ŋuti",
+  "trad": "pendant qu'il se découvrait",
+  "ref": "2 Samuel 6:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "découvrir, mettre à nu (litt. ôter la chose du corps)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:20"
+    ],
+    "exemples": [
+     {
+      "mina": "wàlɛbɛ kè be le klo ènu lè ye ɖokoe ŋuti",
+      "trad": "pendant qu'il se découvrait",
+      "ref": "2 Samuel 6:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gba̰da̰gba̰ nyuɛ̰tɔ",
+  "cat": "nom",
+  "sens": "soldat d'élite",
+  "exemple": "David gbà bɔ̀ Izràɛl dùkɔ̰a be gba̰da̰gba̰ nyuɛ̰tɔawo kpata",
+  "trad": "David rassembla de nouveau tous les soldats d'élite du peuple d'Israël",
+  "ref": "2 Samuel 6:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "soldat d'élite",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:1"
+    ],
+    "exemples": [
+     {
+      "mina": "David gbà bɔ̀ Izràɛl dùkɔ̰a be gba̰da̰gba̰ nyuɛ̰tɔawo kpata",
+      "trad": "David rassembla de nouveau tous les soldats d'élite du peuple d'Israël",
+      "ref": "2 Samuel 6:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kèkevi",
+  "cat": "nom",
+  "sens": "char, chariot",
+  "exemple": "Wo kɔkɔ Zòɖùɖu-Ɖakà a ɖo kèkevi yeye ɖe dji",
+  "trad": "On mit le coffre de l'alliance sur un char neuf",
+  "ref": "2 Samuel 6:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "char, chariot",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 6:3",
+     "2 Samuel 6:4",
+     "2 Samuel 6:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo kɔkɔ Zòɖùɖu-Ɖakà a ɖo kèkevi yeye ɖe dji",
+      "trad": "On mit le coffre de l'alliance sur un char neuf",
+      "ref": "2 Samuel 6:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kù kèkevi",
+  "cat": "syntagme verbal",
+  "sens": "conduire un char",
+  "exemple": "Uzà ku Ahìo, Abinadab be ŋusùviwo ye kù kèkevi yeyea",
+  "trad": "Ouza et Ahio, les fils d'Abinadab, conduisaient le char neuf",
+  "ref": "2 Samuel 6:3",
+  "statut": "attesté",
+  "nom": "kèkevi",
+  "verbe": "kù",
+  "acceptions": [
+   {
+    "sens": "conduire un char",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Uzà ku Ahìo, Abinadab be ŋusùviwo ye kù kèkevi yeyea",
+      "trad": "Ouza et Ahio, les fils d'Abinadab, conduisaient le char neuf",
+      "ref": "2 Samuel 6:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "pò èkà-sa̰ŋùgu",
+  "cat": "syntagme verbal",
+  "sens": "jouer de la lyre",
+  "exemple": "Wo la dji àmè ɖe kè pònà èkà-sa̰ŋùgua",
+  "trad": "On cherchera quelqu'un qui joue de la lyre",
+  "ref": "1 Samuel 16:16",
+  "statut": "confirmé",
+  "nom": "èkà-sa̰ŋùgu",
+  "verbe": "pò",
+  "acceptions": [
+   {
+    "sens": "jouer de la lyre",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 16:16",
+     "1 Samuel 19:9",
+     "2 Samuel 6:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo la dji àmè ɖe kè pònà èkà-sa̰ŋùgua",
+      "trad": "On cherchera quelqu'un qui joue de la lyre",
+      "ref": "1 Samuel 16:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èlùfupe",
+  "cat": "nom",
+  "sens": "aire où l'on bat le blé",
+  "exemple": "Ekè wo ɖo Nakɔ̀n be èlùfupea",
+  "trad": "Quand ils arrivèrent à l'aire de Nakon",
+  "ref": "2 Samuel 6:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "aire où l'on bat le blé",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè wo ɖo Nakɔ̀n be èlùfupea",
+      "trad": "Quand ils arrivèrent à l'aire de Nakon",
+      "ref": "2 Samuel 6:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmè mà bù be wɔ̀na",
+  "cat": "nom",
+  "sens": "geste irréfléchi",
+  "exemple": "Tɔhonɔ̀ do àdɔ̀mèze do Uzà, ɖo àmè mà bù be wɔ̀na kèa ŋuti",
+  "trad": "Le Seigneur se mit en colère contre Ouza à cause de ce geste irréfléchi",
+  "ref": "2 Samuel 6:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "geste irréfléchi",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ do àdɔ̀mèze do Uzà, ɖo àmè mà bù be wɔ̀na kèa ŋuti",
+      "trad": "Le Seigneur se mit en colère contre Ouza à cause de ce geste irréfléchi",
+      "ref": "2 Samuel 6:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bà kɔ̀bɛ na",
+  "cat": "expression",
+  "sens": "attrister, bouleverser",
+  "exemple": "Ènu kèa bà kɔ̀bɛ na David",
+  "trad": "Cela attrista David",
+  "ref": "2 Samuel 6:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "attrister, bouleverser",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènu kèa bà kɔ̀bɛ na David",
+      "trad": "Cela attrista David",
+      "ref": "2 Samuel 6:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èmɔ̰ hṵhṵ",
+  "cat": "nom",
+  "sens": "brèche (litt. chemin ouvert)",
+  "exemple": "ekè gɔ̰mè ye nyi Uzà be èmɔ̰ hṵhṵ",
+  "trad": "ce qui veut dire « la brèche d'Ouza »",
+  "ref": "2 Samuel 6:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "brèche (litt. chemin ouvert)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:8"
+    ],
+    "exemples": [
+     {
+      "mina": "ekè gɔ̰mè ye nyi Uzà be èmɔ̰ hṵhṵ",
+      "trad": "ce qui veut dire « la brèche d'Ouza »",
+      "ref": "2 Samuel 6:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè àfɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "faire un pas",
+  "exemple": "Ekè Tɔhonɔ̀ be Zòɖùɖu-Ɖakà a drotɔwo ɖè àfɔ̀ àdɛ̰a",
+  "trad": "Quand les porteurs du coffre de l'alliance du Seigneur eurent fait six pas",
+  "ref": "2 Samuel 6:13",
+  "statut": "attesté",
+  "nom": "àfɔ̀",
+  "verbe": "ɖè",
+  "acceptions": [
+   {
+    "sens": "faire un pas",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè Tɔhonɔ̀ be Zòɖùɖu-Ɖakà a drotɔwo ɖè àfɔ̀ àdɛ̰a",
+      "trad": "Quand les porteurs du coffre de l'alliance du Seigneur eurent fait six pas",
+      "ref": "2 Samuel 6:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɛ̰ŋudà",
+  "cat": "nom",
+  "sens": "lin",
+  "exemple": "hṵbonɔwo be dàbla kè wo sɔ àlɛ̰ŋudà-vɔ wɔ̀a",
+  "trad": "le pagne des prêtres, fait en tissu de lin",
+  "ref": "2 Samuel 6:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lin",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 2:18",
+     "2 Samuel 6:14"
+    ],
+    "exemples": [
+     {
+      "mina": "hṵbonɔwo be dàbla kè wo sɔ àlɛ̰ŋudà-vɔ wɔ̀a",
+      "trad": "le pagne des prêtres, fait en tissu de lin",
+      "ref": "2 Samuel 6:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àyo sòso",
+  "cat": "nom",
+  "sens": "acclamations, cris de joie",
+  "exemple": "lè djìdjɔɛ kpɔkpɔ, àyo sòso mè",
+  "trad": "dans la joie et les acclamations",
+  "ref": "2 Samuel 6:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "acclamations, cris de joie",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:15"
+    ],
+    "exemples": [
+     {
+      "mina": "lè djìdjɔɛ kpɔkpɔ, àyo sòso mè",
+      "trad": "dans la joie et les acclamations",
+      "ref": "2 Samuel 6:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tro",
+  "cat": "verbe",
+  "sens": "tournoyer, sauter en dansant",
+  "exemple": "eye be kpɔ èfìɔ David le ɖu èwè, le tro",
+  "trad": "et elle vit le roi David qui dansait et tournoyait",
+  "ref": "2 Samuel 6:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tournoyer, sauter en dansant",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:16"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be kpɔ èfìɔ David le ɖu èwè, le tro",
+      "trad": "et elle vit le roi David qui dansait et tournoyait",
+      "ref": "2 Samuel 6:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋuti fàfa vɔ̀sa",
+  "cat": "nom",
+  "sens": "sacrifice de communion (litt. sacrifice de paix)",
+  "exemple": "David wɔ̀ vɔsa blibowo, ènumème vɔ̀sawo ku ŋuti fàfa vɔ̀sawo na Tɔhonɔ̀",
+  "trad": "David offrit au Seigneur des sacrifices complets, des sacrifices brûlés et des sacrifices de communion",
+  "ref": "2 Samuel 6:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sacrifice de communion (litt. sacrifice de paix)",
+    "var": "ŋuti fàfa vɔsa",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 6:17",
+     "2 Samuel 6:18"
+    ],
+    "exemples": [
+     {
+      "mina": "David wɔ̀ vɔsa blibowo, ènumème vɔ̀sawo ku ŋuti fàfa vɔ̀sawo na Tɔhonɔ̀",
+      "trad": "David offrit au Seigneur des sacrifices complets, des sacrifices brûlés et des sacrifices de communion",
+      "ref": "2 Samuel 6:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kekè",
+  "cat": "nom",
+  "sens": "gâteau",
+  "exemple": "David na wo ma̰ klàko, ède vivi be kekè ku vɛ̰-ku sia sia be kekè",
+  "trad": "David fit partager une galette, un gâteau de dattes et un gâteau de raisins secs",
+  "ref": "2 Samuel 6:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "gâteau",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 40:16",
+     "Genèse 49:20",
+     "2 Samuel 6:19"
+    ],
+    "exemples": [
+     {
+      "mina": "David na wo ma̰ klàko, ède vivi be kekè ku vɛ̰-ku sia sia be kekè",
+      "trad": "David fit partager une galette, un gâteau de dattes et un gâteau de raisins secs",
+      "ref": "2 Samuel 6:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ède vivi",
+  "cat": "nom",
+  "sens": "datte",
+  "exemple": "David na wo ma̰ klàko, ède vivi be kekè ku vɛ̰-ku sia sia be kekè",
+  "trad": "David fit partager une galette, un gâteau de dattes et un gâteau de raisins secs",
+  "ref": "2 Samuel 6:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "datte",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:19"
+    ],
+    "exemples": [
+     {
+      "mina": "David na wo ma̰ klàko, ède vivi be kekè ku vɛ̰-ku sia sia be kekè",
+      "trad": "David fit partager une galette, un gâteau de dattes et un gâteau de raisins secs",
+      "ref": "2 Samuel 6:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gɔ̰mènɔ̀tɔ",
+  "cat": "nom",
+  "sens": "serviteur, subordonné (litt. celui qui est en dessous)",
+  "exemple": "le ɖè àma lè yebe gɔ̰mènɔ̀tɔwo be sumɔ̰vi-nyɔ̰nùwo be ŋùmè",
+  "trad": "en se mettant à nu devant les servantes de ses serviteurs",
+  "ref": "2 Samuel 6:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "serviteur, subordonné (litt. celui qui est en dessous)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:20"
+    ],
+    "exemples": [
+     {
+      "mina": "le ɖè àma lè yebe gɔ̰mènɔ̀tɔwo be sumɔ̰vi-nyɔ̰nùwo be ŋùmè",
+      "trad": "en se mettant à nu devant les servantes de ses serviteurs",
+      "ref": "2 Samuel 6:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bɔ̀bɔ̀ ɖokoe",
+  "cat": "syntagme verbal",
+  "sens": "s'abaisser, s'humilier",
+  "exemple": "Mù la gbà bɔ̀bɔ̀ ɖokoe nyè wu nènea",
+  "trad": "Je m'abaisserai encore plus que cela",
+  "ref": "2 Samuel 6:22",
+  "statut": "attesté",
+  "nom": "ɖokoe",
+  "verbe": "bɔ̀bɔ̀",
+  "acceptions": [
+   {
+    "sens": "s'abaisser, s'humilier",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 6:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù la gbà bɔ̀bɔ̀ ɖokoe nyè wu nènea",
+      "trad": "Je m'abaisserai encore plus que cela",
+      "ref": "2 Samuel 6:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vɔ̰ ènu",
+  "cat": "syntagme verbal",
+  "sens": "avoir peur de quelque chose, craindre",
+  "exemple": "Mu la gbà vɔ̰ ènu ɖe ò",
+  "trad": "Il n'aura plus rien à craindre",
+  "ref": "2 Samuel 7:10",
+  "statut": "attesté",
+  "nom": "ènu",
+  "verbe": "vɔ̰",
+  "acceptions": [
+   {
+    "sens": "avoir peur de quelque chose, craindre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 7:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Mu la gbà vɔ̰ ènu ɖe ò",
+      "trad": "Il n'aura plus rien à craindre",
+      "ref": "2 Samuel 7:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sò àdìka",
+  "cat": "expression",
+  "sens": "s'inquiéter ; sò àdìka na : inquiéter",
+  "exemple": "àmè bàɖàwo mu la gbà sò àdìka na ɛ̀ kè ò",
+  "trad": "les méchants ne l'inquiéteront plus",
+  "ref": "2 Samuel 7:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'inquiéter ; sò àdìka na : inquiéter",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:32",
+     "2 Samuel 7:10"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè bàɖàwo mu la gbà sò àdìka na ɛ̀ kè ò",
+      "trad": "les méchants ne l'inquiéteront plus",
+      "ref": "2 Samuel 7:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àza̰wo sù",
+  "cat": "expression",
+  "sens": "(X be àza̰wo sù) les jours de X sont arrivés à leur terme",
+  "exemple": "ne àpo àza̰wo sù vɔ̀",
+  "trad": "quand tes jours seront arrivés à leur terme",
+  "ref": "2 Samuel 7:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(X be àza̰wo sù) les jours de X sont arrivés à leur terme",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 7:12"
+    ],
+    "exemples": [
+     {
+      "mina": "ne àpo àza̰wo sù vɔ̀",
+      "trad": "quand tes jours seront arrivés à leur terme",
+      "ref": "2 Samuel 7:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdɔ̀mèvi",
+  "cat": "nom",
+  "sens": "enfant né de soi (litt. enfant du ventre)",
+  "exemple": "mù la sɔ wò ŋutɔ àpo àdɔ̀mèvi ɖo tèpe wò",
+  "trad": "je mettrai à ta place ton propre enfant, né de toi",
+  "ref": "2 Samuel 7:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "enfant né de soi (litt. enfant du ventre)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 7:12"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la sɔ wò ŋutɔ àpo àdɔ̀mèvi ɖo tèpe wò",
+      "trad": "je mettrai à ta place ton propre enfant, né de toi",
+      "ref": "2 Samuel 7:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Ègòdodo be gòxɔ",
+  "cat": "nom",
+  "sens": "tente de la rencontre",
+  "exemple": "èfìɔ David yì Tɔhonɔ̀ be ŋùmè, lè Ègòdodo be gòxɔa mè",
+  "trad": "le roi David alla devant le Seigneur, dans la tente de la rencontre",
+  "ref": "2 Samuel 7:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tente de la rencontre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 7:18"
+    ],
+    "exemples": [
+     {
+      "mina": "èfìɔ David yì Tɔhonɔ̀ be ŋùmè, lè Ègòdodo be gòxɔa mè",
+      "trad": "le roi David alla devant le Seigneur, dans la tente de la rencontre",
+      "ref": "2 Samuel 7:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gbè ɖe gbè",
+  "cat": "expression",
+  "sens": "un jour (futur) ; jadis",
+  "exemple": "wò ɖo ɖɛ, la wɔ̀ na ènyè, sumɔ̰vi wò be djìdjimèviwo, gbè ɖe gbèa",
+  "trad": "que tu as décidé de faire un jour pour les descendants de ton serviteur",
+  "ref": "2 Samuel 7:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "un jour (futur) ; jadis",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 20:14",
+     "2 Samuel 7:19"
+    ],
+    "exemples": [
+     {
+      "mina": "wò ɖo ɖɛ, la wɔ̀ na ènyè, sumɔ̰vi wò be djìdjimèviwo, gbè ɖe gbèa",
+      "trad": "que tu as décidé de faire un jour pour les descendants de ton serviteur",
+      "ref": "2 Samuel 7:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "klìsu",
+  "cat": "adjectif",
+  "sens": "merveilleux, énorme",
+  "exemple": "wàlɛbɛ kè Mawu le wɔ̀ èdɔ klìsuwo na ɛ̀",
+  "trad": "quand Dieu accomplissait pour lui des œuvres merveilleuses",
+  "ref": "2 Samuel 7:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "merveilleux, énorme",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 7:23"
+    ],
+    "exemples": [
+     {
+      "mina": "wàlɛbɛ kè Mawu le wɔ̀ èdɔ klìsuwo na ɛ̀",
+      "trad": "quand Dieu accomplissait pour lui des œuvres merveilleuses",
+      "ref": "2 Samuel 7:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wɔ̀ ɖo àdjɔ̀gbè … dji",
+  "cat": "expression",
+  "sens": "tenir une promesse",
+  "exemple": "wɔ̀ ɖo àdjɔ̀gbè kè wò fìa̰ na sumɔ̰vi wò ku sumɔ̰vi wò be djìdjimèviwoa dji",
+  "trad": "accomplis la promesse que tu as faite à ton serviteur et à ses descendants",
+  "ref": "2 Samuel 7:25",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tenir une promesse",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 13:23",
+     "2 Samuel 7:25"
+    ],
+    "exemples": [
+     {
+      "mina": "wɔ̀ ɖo àdjɔ̀gbè kè wò fìa̰ na sumɔ̰vi wò ku sumɔ̰vi wò be djìdjimèviwoa dji",
+      "trad": "accomplis la promesse que tu as faite à ton serviteur et à ses descendants",
+      "ref": "2 Samuel 7:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyàwototo",
+  "cat": "nom",
+  "sens": "vérité",
+  "exemple": "àpo nupo pòpowo nyi nyàwototo",
+  "trad": "tes paroles sont vérité",
+  "ref": "2 Samuel 7:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vérité",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 7:28"
+    ],
+    "exemples": [
+     {
+      "mina": "àpo nupo pòpowo nyi nyàwototo",
+      "trad": "tes paroles sont vérité",
+      "ref": "2 Samuel 7:28"
      }
     ]
    }
