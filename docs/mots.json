@@ -2009,9 +2009,10 @@
    },
    {
     "sens": "si … que, au point que",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 12:14"
+     "Actes 12:14",
+     "1 Samuel 16:21"
     ],
     "exemples": [
      {
@@ -4740,7 +4741,24 @@
   "exemple": "kè be àzòwo dja̰ ɖo àve viɖe mè",
   "trad": "dont les cornes étaient accrochées dans un petit buisson",
   "ref": "Genèse 22:13",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "corne",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 22:13",
+     "1 Samuel 16:13"
+    ],
+    "exemples": [
+     {
+      "mina": "kè be àzòwo dja̰ ɖo àve viɖe mè",
+      "trad": "dont les cornes étaient accrochées dans un petit buisson",
+      "ref": "Genèse 22:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àzɔ̀gé",
@@ -17100,7 +17118,7 @@
   "acceptions": [
    {
     "sens": "chameau (litt. cheval à bosse)",
-    "var": "èsɔkpovènɔ̀",
+    "var": "èsɔkpovènɔ̀, èsɔ-kpotɔnɔ̀",
     "exemples": [
      {
       "mina": "kudo èsɔ kpovènɔ̀wo",
@@ -21113,7 +21131,25 @@
   "exemple": "… sɔ àlɛ̰ gbàze tre ɖo Yakɔb be àlɔ̀wo …",
   "trad": "… colla des peaux de chevreau sur les bras de Jacob …",
   "ref": "Genèse 27:16",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "peau",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 27:16",
+     "1 Samuel 16:12"
+    ],
+    "exemples": [
+     {
+      "mina": "… sɔ àlɛ̰ gbàze tre ɖo Yakɔb be àlɔ̀wo …",
+      "trad": "… colla des peaux de chevreau sur les bras de Jacob …",
+      "ref": "Genèse 27:16"
+     }
+    ],
+    "var": "àgbàze"
+   }
+  ]
  },
  {
   "mot": "gba̰ èta",
@@ -24120,7 +24156,7 @@
      "1 Samuel 10:5"
     ],
     "statut": "confirmé",
-    "var": "èkàsa̰ŋùgu"
+    "var": "èkàsa̰ŋùgu, èkà-sa̰ŋùgu"
    }
   ]
  },
@@ -34252,9 +34288,10 @@
    },
    {
     "sens": "jouer (d'un instrument)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Genèse 31:27"
+     "Genèse 31:27",
+     "1 Samuel 16:16"
     ],
     "exemples": [
      {
@@ -43257,11 +43294,43 @@
  {
   "mot": "ve",
   "cat": "verbe",
-  "sens": "faire mal",
+  "sens": "faire mal, (e ve X be) X regrette que",
   "exemple": "e ve Tɔhonɔ̀",
   "trad": "le Seigneur regretta",
   "ref": "Genèse 6:6",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire mal",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 6:6"
+    ],
+    "exemples": [
+     {
+      "mina": "e ve Tɔhonɔ̀",
+      "trad": "le Seigneur regretta",
+      "ref": "Genèse 6:6"
+     }
+    ],
+    "repris": true
+   },
+   {
+    "sens": "(e ve X be) X regrette que",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 15:11",
+     "Genèse 6:7"
+    ],
+    "exemples": [
+     {
+      "mina": "E ve mù be mù sɔ Saolò ɖofìɔ",
+      "trad": "je regrette d'avoir établi Saül roi",
+      "ref": "1 Samuel 15:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ve àdɔ̀mè na",
@@ -60835,9 +60904,26 @@
   "exemple": "kèwo lè Yudeà, Galilea ku Samarìaawo kpɔ gbɔ̰djɛ̰",
   "trad": "ceux de Judée, de Galilée et de Samarie trouvèrent le repos",
   "ref": "Actes 9:31",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "kpɔ",
-  "nom": "gbɔ̰djɛ̰"
+  "nom": "gbɔ̰djɛ̰",
+  "acceptions": [
+   {
+    "sens": "trouver du repos, être en paix",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 9:31",
+     "1 Samuel 16:23"
+    ],
+    "exemples": [
+     {
+      "mina": "kèwo lè Yudeà, Galilea ku Samarìaawo kpɔ gbɔ̰djɛ̰",
+      "trad": "ceux de Judée, de Galilée et de Samarie trouvèrent le repos",
+      "ref": "Actes 9:31"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dève",
@@ -72504,13 +72590,14 @@
   "exemple": "Kis ɖo ŋusùvi djè ɖèkadjɛ ɖe",
   "trad": "Quich avait un fils, un beau jeune homme",
   "ref": "1 Samuel 9:2",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "être un beau jeune homme",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 9:2"
+     "1 Samuel 9:2",
+     "1 Samuel 16:18"
     ],
     "exemples": [
      {
@@ -72934,13 +73021,14 @@
   "exemple": "Woa dòmètɔ ɖèka la hɛ̰ ègbɔvi ètɔ̰",
   "trad": "l'un d'eux portera trois chevreaux",
   "ref": "1 Samuel 10:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "chevreau",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 10:3"
+     "1 Samuel 10:3",
+     "1 Samuel 16:20"
     ],
     "exemples": [
      {
@@ -74227,13 +74315,14 @@
   "exemple": "Àgla djèdje ɖo Filistìtɔwo ŋuti",
   "trad": "révolte contre les Philistins",
   "ref": "1 Samuel 13:1-23 (titre)",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "révolte",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 13:1-23 (titre)"
+     "1 Samuel 13:1-23 (titre)",
+     "1 Samuel 15:23"
     ],
     "exemples": [
      {
@@ -74241,7 +74330,8 @@
       "trad": "révolte contre les Philistins",
       "ref": "1 Samuel 13:1-23 (titre)"
      }
-    ]
+    ],
+    "var": "àgladjèdje"
    }
   ]
  },
@@ -74464,7 +74554,8 @@
     "preuves": [
      "1 Samuel 14:1",
      "1 Samuel 14:7",
-     "1 Samuel 14:12"
+     "1 Samuel 14:12",
+     "1 Samuel 16:21"
     ],
     "exemples": [
      {
@@ -74560,13 +74651,14 @@
   "exemple": "wo zrò djè ènu kèwo … dji",
   "trad": "ils se jetèrent sur les choses",
   "ref": "1 Samuel 14:32",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "se jeter sur",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 14:32"
+     "1 Samuel 14:32",
+     "1 Samuel 15:19"
     ],
     "exemples": [
      {
@@ -74755,6 +74847,568 @@
       "mina": "kè nyi ka̰lìwɔ̀tɔ, àlo e trì àgbà",
       "trad": "qui est brave ou robuste",
       "ref": "1 Samuel 14:52"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gudu-gudu",
+  "cat": "idéophone",
+  "sens": "complètement (en parlant de détruire, briser)",
+  "exemple": "Wò la gba̰ … keŋu gudu-gudu",
+  "trad": "tu détruiras tout, complètement",
+  "ref": "1 Samuel 15:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "complètement (en parlant de détruire, briser)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 15:3",
+     "Luc 9:39"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò la gba̰ … keŋu gudu-gudu",
+      "trad": "tu détruiras tout, complètement",
+      "ref": "1 Samuel 15:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋuzḭzḭ màku",
+  "cat": "expression",
+  "sens": "sans pitié",
+  "exemple": "keŋu gudu-gudu, ŋuzḭzḭ màku",
+  "trad": "complètement, sans pitié",
+  "ref": "1 Samuel 15:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sans pitié",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 15:3"
+    ],
+    "exemples": [
+     {
+      "mina": "keŋu gudu-gudu, ŋuzḭzḭ màku",
+      "trad": "complètement, sans pitié",
+      "ref": "1 Samuel 15:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfɔ̀zɔ̰tɔ",
+  "cat": "nom",
+  "sens": "fantassin (litt. celui qui marche à pied)",
+  "exemple": "Àfɔ̀zɔ̰tɔwo lè àmè hotu àlɔ̀ ɖèka",
+  "trad": "les fantassins étaient deux cent mille",
+  "ref": "1 Samuel 15:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fantassin (litt. celui qui marche à pied)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 15:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Àfɔ̀zɔ̰tɔwo lè àmè hotu àlɔ̀ ɖèka",
+      "trad": "les fantassins étaient deux cent mille",
+      "ref": "1 Samuel 15:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "doxa",
+  "cat": "verbe",
+  "sens": "se mettre en embuscade, être embusqué",
+  "exemple": "Saolò doxa ɖo èsì wɔ̀ada̰ be bàlìa mè",
+  "trad": "Saül se mit en embuscade dans la vallée du torrent",
+  "ref": "1 Samuel 15:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se mettre en embuscade, être embusqué",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 15:5",
+     "Genèse 4:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò doxa ɖo èsì wɔ̀ada̰ be bàlìa mè",
+      "trad": "Saül se mit en embuscade dans la vallée du torrent",
+      "ref": "1 Samuel 15:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èsì wɔ̀ada̰",
+  "cat": "nom",
+  "sens": "torrent (litt. eau furieuse)",
+  "exemple": "èsì wɔ̀ada̰ be bàlìa mè",
+  "trad": "dans la vallée du torrent",
+  "ref": "1 Samuel 15:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "torrent (litt. eau furieuse)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 15:5"
+    ],
+    "exemples": [
+     {
+      "mina": "èsì wɔ̀ada̰ be bàlìa mè",
+      "trad": "dans la vallée du torrent",
+      "ref": "1 Samuel 15:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fɔ̰-za̰",
+  "cat": "syntagme verbal",
+  "sens": "se lever tôt (litt. se lever de nuit)",
+  "exemple": "Samuɛl fɔ̰-za̰",
+  "trad": "Samuel se leva tôt",
+  "ref": "1 Samuel 15:12",
+  "statut": "attesté",
+  "nom": "èza̰",
+  "verbe": "fɔ̰",
+  "acceptions": [
+   {
+    "sens": "se lever tôt (litt. se lever de nuit)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 15:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Samuɛl fɔ̰-za̰",
+      "trad": "Samuel se leva tôt",
+      "ref": "1 Samuel 15:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋùkuɖodjikpe",
+  "cat": "nom",
+  "sens": "monument (litt. pierre du souvenir)",
+  "exemple": "e wɔ̀ ŋùkuɖodjikpe ɖe",
+  "trad": "il a dressé un monument",
+  "ref": "1 Samuel 15:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "monument (litt. pierre du souvenir)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 15:12"
+    ],
+    "exemples": [
+     {
+      "mina": "e wɔ̀ ŋùkuɖodjikpe ɖe",
+      "trad": "il a dressé un monument",
+      "ref": "1 Samuel 15:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sò ènyà lè … nu",
+  "cat": "expression",
+  "sens": "couper la parole à",
+  "exemple": "Samuɛl sò ènyàa lè e nu",
+  "trad": "Samuel lui coupa la parole",
+  "ref": "1 Samuel 15:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "couper la parole à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 15:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Samuɛl sò ènyàa lè e nu",
+      "trad": "Samuel lui coupa la parole",
+      "ref": "1 Samuel 15:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ètoɖoɖo",
+  "cat": "nom",
+  "sens": "obéissance, le fait d'écouter",
+  "exemple": "Ètoɖoɖo nyɔ wu vɔsa",
+  "trad": "l'obéissance vaut mieux que le sacrifice",
+  "ref": "1 Samuel 15:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "obéissance, le fait d'écouter",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 15:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Ètoɖoɖo nyɔ wu vɔsa",
+      "trad": "l'obéissance vaut mieux que le sacrifice",
+      "ref": "1 Samuel 15:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ètonu màsè",
+  "cat": "nom",
+  "sens": "désobéissance",
+  "exemple": "ètonu màsè sɔ̀ ku nuvuɛ̰",
+  "trad": "la désobéissance est égale au péché",
+  "ref": "1 Samuel 15:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "désobéissance",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 15:23"
+    ],
+    "exemples": [
+     {
+      "mina": "ètonu màsè sɔ̀ ku nuvuɛ̰",
+      "trad": "la désobéissance est égale au péché",
+      "ref": "1 Samuel 15:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfa̰ka̰ka̰",
+  "cat": "nom",
+  "sens": "divination, consultation de l'oracle (Afa)",
+  "exemple": "nuvuɛ̰ kè nyi àfa̰ka̰ka̰",
+  "trad": "le péché de divination",
+  "ref": "1 Samuel 15:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "divination, consultation de l'oracle (Afa)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 15:23"
+    ],
+    "exemples": [
+     {
+      "mina": "nuvuɛ̰ kè nyi àfa̰ka̰ka̰",
+      "trad": "le péché de divination",
+      "ref": "1 Samuel 15:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àwù vlàyà",
+  "cat": "nom",
+  "sens": "long vêtement, tunique, manteau",
+  "exemple": "Saolò le yebe àwù vlàyàa be ètomè",
+  "trad": "Saül attrapa le bord de son long vêtement",
+  "ref": "1 Samuel 15:27",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "long vêtement, tunique, manteau",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 15:27",
+     "Genèse 37:23",
+     "Luc 6:29"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò le yebe àwù vlàyàa be ètomè",
+      "trad": "Saül attrapa le bord de son long vêtement",
+      "ref": "1 Samuel 15:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ ènyà",
+  "cat": "syntagme verbal",
+  "sens": "revenir sur sa parole, changer d'avis",
+  "exemple": "eye mu trɔna ènyà ò",
+  "trad": "et ne revient pas sur sa parole",
+  "ref": "1 Samuel 15:29",
+  "statut": "attesté",
+  "nom": "ènyà",
+  "verbe": "trɔ",
+  "acceptions": [
+   {
+    "sens": "revenir sur sa parole, changer d'avis",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 15:29"
+    ],
+    "exemples": [
+     {
+      "mina": "eye mu trɔna ènyà ò",
+      "trad": "et ne revient pas sur sa parole",
+      "ref": "1 Samuel 15:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ku ka̰ka̰ ɖo dji",
+  "cat": "expression",
+  "sens": "avec assurance, fermement",
+  "exemple": "Agag zɔ̰ ku ka̰ka̰ ɖo dji",
+  "trad": "Agag marcha avec assurance",
+  "ref": "1 Samuel 15:32",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "avec assurance, fermement",
+    "var": "ku ka̰ka̰ ɖodji",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 15:32",
+     "Genèse 23:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Agag zɔ̰ ku ka̰ka̰ ɖo dji",
+      "trad": "Agag marcha avec assurance",
+      "ref": "1 Samuel 15:32"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdjìnɔ̀",
+  "cat": "nom",
+  "sens": "mère, celle qui a enfanté",
+  "exemple": "ɖè èviwo be àgbè lè àdjìnɔ̀wo si",
+  "trad": "a ôté la vie des enfants aux mères",
+  "ref": "1 Samuel 15:33",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mère, celle qui a enfanté",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 15:33",
+     "Genèse 24:60"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖè èviwo be àgbè lè àdjìnɔ̀wo si",
+      "trad": "a ôté la vie des enfants aux mères",
+      "ref": "1 Samuel 15:33"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èla̰-zo",
+  "cat": "nom",
+  "sens": "corne d'animal",
+  "exemple": "Kù àmì ɖɔ àpo èla̰-zoa",
+  "trad": "remplis ta corne d'huile",
+  "ref": "1 Samuel 16:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "corne d'animal",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 16:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Kù àmì ɖɔ àpo èla̰-zoa",
+      "trad": "remplis ta corne d'huile",
+      "ref": "1 Samuel 16:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènyì nɔvi",
+  "cat": "nom",
+  "sens": "génisse",
+  "exemple": "Wò la kplɔ̀ ènyì nɔvi ɖèka",
+  "trad": "tu emmèneras une génisse",
+  "ref": "1 Samuel 16:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "génisse",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 16:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò la kplɔ̀ ènyì nɔvi ɖèka",
+      "trad": "tu emmèneras une génisse",
+      "ref": "1 Samuel 16:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "e wɔ̀ na … be",
+  "cat": "expression",
+  "sens": "il semble à … que",
+  "exemple": "E wɔ̀ na mù be",
+  "trad": "il me semble que",
+  "ref": "1 Samuel 16:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "il semble à … que",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 16:6"
+    ],
+    "exemples": [
+     {
+      "mina": "E wɔ̀ na mù be",
+      "trad": "il me semble que",
+      "ref": "1 Samuel 16:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgbà",
+  "cat": "nom",
+  "sens": "stature, carrure",
+  "exemple": "nɔ̀nɔmè ku yebe àgbà",
+  "trad": "apparence et sa stature",
+  "ref": "1 Samuel 16:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "stature, carrure",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 16:7",
+     "1 Samuel 14:52"
+    ],
+    "exemples": [
+     {
+      "mina": "nɔ̀nɔmè ku yebe àgbà",
+      "trad": "apparence et sa stature",
+      "ref": "1 Samuel 16:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè èto dji",
+  "cat": "expression",
+  "sens": "être à l'écoute, prêt à obéir (litt. être sur l'oreille)",
+  "exemple": "Sumɔvi wòwo lè èto dji",
+  "trad": "tes serviteurs sont à l'écoute",
+  "ref": "1 Samuel 16:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être à l'écoute, prêt à obéir (litt. être sur l'oreille)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 16:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Sumɔvi wòwo lè èto dji",
+      "trad": "tes serviteurs sont à l'écoute",
+      "ref": "1 Samuel 16:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vɛ̰ ègò",
+  "cat": "nom",
+  "sens": "outre, flacon de vin",
+  "exemple": "vɛ̰ ègò ɖèka",
+  "trad": "une outre de vin",
+  "ref": "1 Samuel 16:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "outre, flacon de vin",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 16:20"
+    ],
+    "exemples": [
+     {
+      "mina": "vɛ̰ ègò ɖèka",
+      "trad": "une outre de vin",
+      "ref": "1 Samuel 16:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo … be èdɔ mè",
+  "cat": "expression",
+  "sens": "entrer au service de",
+  "exemple": "e ɖo Saolò be èdɔ mè",
+  "trad": "il entra au service de Saül",
+  "ref": "1 Samuel 16:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "entrer au service de",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 16:21"
+    ],
+    "exemples": [
+     {
+      "mina": "e ɖo Saolò be èdɔ mè",
+      "trad": "il entra au service de Saül",
+      "ref": "1 Samuel 16:21"
      }
     ]
    }
