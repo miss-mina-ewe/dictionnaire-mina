@@ -4130,11 +4130,44 @@
  {
   "mot": "àve",
   "cat": "nom",
-  "sens": "buisson, brousse",
+  "sens": "buisson, brousse, forêt",
   "exemple": "àve mumu kè le bìzòa",
   "trad": "du buisson vert qui brûlait",
   "ref": "Marc 12:26",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "buisson, brousse",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 12:26",
+     "Luc 20:37",
+     "Actes 7:30"
+    ],
+    "exemples": [
+     {
+      "mina": "àve mumu kè le bìzòa",
+      "trad": "du buisson vert qui brûlait",
+      "ref": "Marc 12:26"
+     }
+    ]
+   },
+   {
+    "sens": "forêt",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:25",
+     "1 Samuel 14:26"
+    ],
+    "exemples": [
+     {
+      "mina": "va ɖo àve ɖe",
+      "trad": "arrivèrent dans une forêt",
+      "ref": "1 Samuel 14:25"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àvi",
@@ -5126,7 +5159,24 @@
   "exemple": "… le dji la biɔhlɔ̰ ne bèa wù wò",
   "trad": "… veut se venger en te tuant",
   "ref": "Genèse 27:42",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se venger",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 27:42",
+     "1 Samuel 14:24"
+    ],
+    "exemples": [
+     {
+      "mina": "… le dji la biɔhlɔ̰ ne bèa wù wò",
+      "trad": "… veut se venger en te tuant",
+      "ref": "Genèse 27:42"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "biɔ èhlɔ̰",
@@ -10595,13 +10645,14 @@
   "exemple": "ɖekpe mu la ɖɔ ènu ɖùɖu nyèa kpɔ ò",
   "trad": "aucun ne goûtera jamais à mon repas",
   "ref": "Luc 14:24",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "goûter",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Luc 14:24"
+     "Luc 14:24",
+     "1 Samuel 14:43"
     ],
     "exemples": [
      {
@@ -12591,7 +12642,7 @@
  {
   "mot": "djrà … ɖo",
   "cat": "expression",
-  "sens": "préparer, arranger, ensevelir, ranger, mettre en réserve",
+  "sens": "préparer, arranger, ensevelir, ranger, mettre en réserve, réparer, remettre en état",
   "exemple": "bèa djrà èmɔ ɖo na wò",
   "trad": "qu'il te prépare le chemin",
   "ref": "Marc 1:2",
@@ -12611,6 +12662,11 @@
       "trad": "que nous allions préparer le repas de la Pâque …",
       "ref": "Marc 14:12"
      }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:2",
+     "Actes 7:48"
     ]
    },
    {
@@ -12620,6 +12676,25 @@
       "mina": "ma djrà ènu kèwo mù ŋɛ̰awo ɖo …",
       "trad": "que je range ce que j'ai récolté …",
       "ref": "Luc 12:17"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:17",
+     "Actes 9:34"
+    ]
+   },
+   {
+    "sens": "réparer, remettre en état",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 13:21"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa djrà … èfiɔ ku èhua̰ ɖoa",
+      "trad": "quand on réparait une hache et une lance",
+      "ref": "1 Samuel 13:21"
      }
     ]
    }
@@ -13617,7 +13692,24 @@
   "exemple": "Wo sɔ èfiɔ ɖo àtiwo be ekè ŋuti vɔ̀",
   "trad": "on a déjà posé la hache contre la racine des arbres",
   "ref": "Luc 3:9",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "hache",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 3:9",
+     "1 Samuel 13:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo sɔ èfiɔ ɖo àtiwo be ekè ŋuti vɔ̀",
+      "trad": "on a déjà posé la hache contre la racine des arbres",
+      "ref": "Luc 3:9"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èfìɔɖùɖu",
@@ -20388,7 +20480,24 @@
   "exemple": "Wo àmè èvèawo mu la gɛ̰ djè èdo mè òa?",
   "trad": "ne tomberont-ils pas tous les deux dans un trou ?",
   "ref": "Luc 6:39",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tomber dans",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 6:39",
+     "1 Samuel 14:45"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo àmè èvèawo mu la gɛ̰ djè èdo mè òa?",
+      "trad": "ne tomberont-ils pas tous les deux dans un trou ?",
+      "ref": "Luc 6:39"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gìdìgìdì",
@@ -23747,7 +23856,7 @@
  {
   "mot": "ka̰ka̰",
   "cat": "verbe",
-  "sens": "fouiller, disperser, démolir",
+  "sens": "fouiller, disperser, se disperser, démolir",
   "exemple": "eye Labàn ka̰ka̰ gòxɔa kpata mè",
   "trad": "et Laban fouilla toute la tente",
   "ref": "Genèse 31:34",
@@ -23761,17 +23870,32 @@
       "trad": "et Laban fouilla toute la tente",
       "ref": "Genèse 31:34"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 31:34"
+    ],
+    "statut": "attesté"
    },
    {
-    "sens": "disperser",
+    "sens": "disperser, se disperser",
     "exemples": [
      {
       "mina": "Tɔhonɔ̀ ka̰ka̰ wo ɖo ànyigba̰ kpata dji",
       "trad": "le Seigneur les dispersa sur toute la terre",
       "ref": "Genèse 11:8"
+     },
+     {
+      "mina": "mì ka̰ka̰ ɖo dùkɔ̰a dòmè",
+      "trad": "dispersez-vous parmi le peuple",
+      "ref": "1 Samuel 14:34"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 11:8",
+     "1 Samuel 14:34",
+     "1 Samuel 13:8"
+    ],
+    "statut": "confirmé"
    },
    {
     "sens": "démolir",
@@ -23781,7 +23905,11 @@
       "trad": "qu'on ne démolira pas",
       "ref": "Marc 13:2"
      }
-    ]
+    ],
+    "preuves": [
+     "Marc 13:2"
+    ],
+    "statut": "attesté"
    }
   ]
  },
@@ -28392,11 +28520,42 @@
  {
   "mot": "lè … nu",
   "cat": "expression",
-  "sens": "selon",
+  "sens": "selon, à la tête de",
   "exemple": "lè woa ŋutɔ be èdjro nu",
   "trad": "selon leur propre désir",
   "ref": "Genèse 6:2",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "selon",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 6:2"
+    ],
+    "exemples": [
+     {
+      "mina": "lè woa ŋutɔ be èdjro nu",
+      "trad": "selon leur propre désir",
+      "ref": "Genèse 6:2"
+     }
+    ]
+   },
+   {
+    "sens": "à la tête de",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 13:1",
+     "1 Samuel 11:12"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo èpè ègba̰ lè Izràɛlviwo nu",
+      "trad": "avait trente ans, à la tête des Israélites",
+      "ref": "1 Samuel 13:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lè … ŋùmè",
@@ -30295,7 +30454,24 @@
   "exemple": "mì mu la ku kpɔ ò",
   "trad": "vous ne mourrez pas du tout",
   "ref": "Genèse 3:4",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "négation du futur",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 3:4",
+     "1 Samuel 14:9"
+    ],
+    "exemples": [
+     {
+      "mina": "mì mu la ku kpɔ ò",
+      "trad": "vous ne mourrez pas du tout",
+      "ref": "Genèse 3:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "mu lè be … ò",
@@ -31038,7 +31214,24 @@
   "exemple": "ɖe ye be la gbà kpɔ xɔ̀sè … djia?",
   "trad": "trouvera-t-il encore de la foi … ?",
   "ref": "Luc 18:8",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "est-ce que … ?",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 18:8",
+     "1 Samuel 14:37"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖe ye be la gbà kpɔ xɔ̀sè … djia?",
+      "trad": "trouvera-t-il encore de la foi … ?",
+      "ref": "Luc 18:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nɛ̌nɛ̀",
@@ -37251,13 +37444,14 @@
   "exemple": "Ekè èsɔdotɔwo yì Kayizarèaa",
   "trad": "quand les cavaliers arrivèrent à Césarée",
   "ref": "Actes 23:33",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "cavalier",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 23:33"
+     "Actes 23:33",
+     "1 Samuel 13:5"
     ],
     "exemples": [
      {
@@ -38485,7 +38679,30 @@
   "exemple": "sɔ sìka-ga ɖèka ɖo àlɔ̀ mè na …",
   "trad": "mit une pièce d'or dans la main de …",
   "ref": "Luc 19:13",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pièce d'or",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 19:13",
+     "1 Samuel 13:21"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ sìka-ga ɖèka ɖo àlɔ̀ mè na …",
+      "trad": "mit une pièce d'or dans la main de …",
+      "ref": "Luc 19:13"
+     },
+     {
+      "mina": "sìka gà be mama̰ èvè lè ètɔ̰ mè",
+      "trad": "deux tiers de pièce d'or",
+      "ref": "1 Samuel 13:21"
+     }
+    ],
+    "var": "sìka gà"
+   }
+  ]
  },
  {
   "mot": "ènu mè-nya",
@@ -42076,7 +42293,7 @@
  {
   "mot": "tù",
   "cat": "verbe",
-  "sens": "construire, bâtir, dresser, moudre, piler, tomber sur, rencontrer, rejoindre",
+  "sens": "construire, bâtir, dresser, moudre, piler, tomber sur, rencontrer, rejoindre, forger, fabriquer (une arme)",
   "exemple": "Pàpá nyè lè tù xɔ̀.",
   "trad": "Mon père construit une maison.",
   "ref": "",
@@ -42136,6 +42353,20 @@
       "mina": "be woa ɖèbla va tù yè kaba",
       "trad": "de se hâter de venir le rejoindre vite",
       "ref": "Actes 17:15"
+     }
+    ]
+   },
+   {
+    "sens": "forger, fabriquer (une arme)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 13:19"
+    ],
+    "exemples": [
+     {
+      "mina": "be Izràɛlviwo ne tù èwui",
+      "trad": "que les Israélites forgent des épées",
+      "ref": "1 Samuel 13:19"
      }
     ]
    }
@@ -44303,7 +44534,24 @@
   "exemple": "eye be trɔ yì woa de",
   "trad": "et il retourna chez eux",
   "ref": "Genèse 32:1",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chez eux",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 32:1",
+     "1 Samuel 14:46"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be trɔ yì woa de",
+      "trad": "et il retourna chez eux",
+      "ref": "Genèse 32:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "woa nɔ̀nɔwo",
@@ -46155,9 +46403,10 @@
    },
    {
     "sens": "soudain",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 12:7"
+     "Actes 12:7",
+     "1 Samuel 14:27"
     ],
     "exemples": [
      {
@@ -48375,7 +48624,24 @@
   "exemple": "ne bèa sɔ yebe àlɔ̀vi tɔ èsì mè …",
   "trad": "qu'il trempe son doigt dans l'eau …",
   "ref": "Luc 16:24",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tremper dans",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 16:24",
+     "1 Samuel 14:27"
+    ],
+    "exemples": [
+     {
+      "mina": "ne bèa sɔ yebe àlɔ̀vi tɔ èsì mè …",
+      "trad": "qu'il trempe son doigt dans l'eau …",
+      "ref": "Luc 16:24"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "zɛ̰ àwù lè èkɔ̀",
@@ -52570,7 +52836,12 @@
       "trad": "si seulement tu savais, toi aussi …",
       "ref": "Luc 19:42"
      }
-    ]
+    ],
+    "preuves": [
+     "Luc 19:42",
+     "1 Samuel 14:30"
+    ],
+    "statut": "confirmé"
    },
    {
     "sens": "avec mu … òa, … kè … : si … n'avait pas …, … aurait …",
@@ -52580,7 +52851,11 @@
       "trad": "si cet homme n'avait pas fait appel, on l'aurait relâché",
       "ref": "Actes 26:32"
      }
-    ]
+    ],
+    "preuves": [
+     "Actes 26:32"
+    ],
+    "statut": "attesté"
    }
   ]
  },
@@ -53942,7 +54217,24 @@
   "exemple": "sɔ àlɔ̀ ɖo àgblèdèkèke ŋuti vɔ̀",
   "trad": "a déjà mis la main à la charrue",
   "ref": "Luc 9:62",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "charrue",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 9:62",
+     "1 Samuel 13:20"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ àlɔ̀ ɖo àgblèdèkèke ŋuti vɔ̀",
+      "trad": "a déjà mis la main à la charrue",
+      "ref": "Luc 9:62"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àgblènuku",
@@ -55378,9 +55670,26 @@
   "exemple": "Tɔhonɔ̀, mia ɖè èwui ɖo woa dòmèa?",
   "trad": "Seigneur, devons-nous tirer l'épée contre eux ?",
   "ref": "Luc 22:49",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "ɖè",
-  "nom": "èwui"
+  "nom": "èwui",
+  "acceptions": [
+   {
+    "sens": "tirer l'épée",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 22:49",
+     "1 Samuel 14:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀, mia ɖè èwui ɖo woa dòmèa?",
+      "trad": "Seigneur, devons-nous tirer l'épée contre eux ?",
+      "ref": "Luc 22:49"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖè … ɖo àzɔ̀ge na",
@@ -58680,7 +58989,25 @@
   "exemple": "Mawu la na vɔsa mème be àlɛ̰via",
   "trad": "Dieu donnera l'agneau de l'holocauste",
   "ref": "Genèse 22:8",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "holocauste (litt. sacrifice cuit)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 22:8",
+     "1 Samuel 7:9",
+     "1 Samuel 13:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu la na vɔsa mème be àlɛ̰via",
+      "trad": "Dieu donnera l'agneau de l'holocauste",
+      "ref": "Genèse 22:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àmèɖìbɔ",
@@ -70477,13 +70804,14 @@
   "exemple": "mù la gble djìdjimèvi wò ɖèka ɖo àgbè",
   "trad": "je laisserai en vie un de tes descendants",
   "ref": "1 Samuel 2:33",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "laisser en vie",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 2:33"
+     "1 Samuel 2:33",
+     "1 Samuel 14:36"
     ],
     "exemples": [
      {
@@ -70708,15 +71036,16 @@
   "exemple": "Wo do àsàɖa ɖo Ebɛn-Ezɛr be èdùa gbɔ",
   "trad": "ils dressèrent leur camp près de la ville d'Ében-Ézer",
   "ref": "1 Samuel 4:1",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "do",
   "nom": "àsàɖa",
   "acceptions": [
    {
     "sens": "dresser un camp",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 4:1"
+     "1 Samuel 4:1",
+     "1 Samuel 13:5"
     ],
     "exemples": [
      {
@@ -71637,13 +71966,14 @@
   "exemple": "Tɔhonɔ̀ pò àmè lè Bɛt-Semèk ŋusùwo dòmè pu ànyi",
   "trad": "le Seigneur abattit des gens parmi les hommes de Beth-Chémech",
   "ref": "1 Samuel 6:19",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "abattre, frapper à mort",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 6:19"
+     "1 Samuel 6:19",
+     "1 Samuel 14:13"
     ],
     "exemples": [
      {
@@ -73142,21 +73472,28 @@
   "exemple": "Tɔhonɔ̀ na èdjiɖùɖu ga̰ ɖe Izràɛl-dùkɔ̰a",
   "trad": "le Seigneur a donné une grande victoire au peuple d'Israël",
   "ref": "1 Samuel 11:13",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "victoire",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 11:13"
+     "1 Samuel 11:13",
+     "1 Samuel 14:45"
     ],
     "exemples": [
      {
       "mina": "Tɔhonɔ̀ na èdjiɖùɖu ga̰ ɖe Izràɛl-dùkɔ̰a",
       "trad": "le Seigneur a donné une grande victoire au peuple d'Israël",
       "ref": "1 Samuel 11:13"
+     },
+     {
+      "mina": "kpɔ djiɖùɖu ga̰ kèa",
+      "trad": "remporter cette grande victoire",
+      "ref": "1 Samuel 14:45"
      }
-    ]
+    ],
+    "var": "djiɖùɖu"
    }
   ]
  },
@@ -73483,6 +73820,941 @@
       "mina": "mì sumɔ ɛ̀ lè ànùkuawɔ̀wɔ mè",
       "trad": "servez-le avec fidélité",
       "ref": "1 Samuel 12:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkɔkui",
+  "cat": "nom",
+  "sens": "grain de sable",
+  "exemple": "sùgbɔ sìgbè èkɔkuiwo nène",
+  "trad": "étaient nombreux comme les grains de sable",
+  "ref": "1 Samuel 13:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "grain de sable",
+    "var": "kɔkui",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 13:5",
+     "Genèse 22:17"
+    ],
+    "exemples": [
+     {
+      "mina": "sùgbɔ sìgbè èkɔkuiwo nène",
+      "trad": "étaient nombreux comme les grains de sable",
+      "ref": "1 Samuel 13:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kui",
+  "cat": "nom",
+  "sens": "grain, brin (très petite partie d'une chose)",
+  "exemple": "Yonatàn be èɖà kui ɖèka",
+  "trad": "un seul cheveu de Jonatan",
+  "ref": "1 Samuel 14:45",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "grain, brin (très petite partie d'une chose)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:45",
+     "1 Samuel 13:5",
+     "Genèse 14:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Yonatàn be èɖà kui ɖèka",
+      "trad": "un seul cheveu de Jonatan",
+      "ref": "1 Samuel 14:45"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èɖà kui",
+  "cat": "nom",
+  "sens": "un cheveu (litt. brin de cheveux)",
+  "exemple": "Yonatàn be èɖà kui ɖèka",
+  "trad": "un seul cheveu de Jonatan",
+  "ref": "1 Samuel 14:45",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "un cheveu (litt. brin de cheveux)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 14:45"
+    ],
+    "exemples": [
+     {
+      "mina": "Yonatàn be èɖà kui ɖèka",
+      "trad": "un seul cheveu de Jonatan",
+      "ref": "1 Samuel 14:45"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ku èzè",
+  "cat": "syntagme verbal",
+  "sens": "jouer d'un instrument à vent (flûte, trompe)",
+  "exemple": "Saolò na wo ku èzè",
+  "trad": "Saül fit sonner de la trompe",
+  "ref": "1 Samuel 13:3",
+  "statut": "confirmé",
+  "nom": "èzè",
+  "verbe": "ku",
+  "acceptions": [
+   {
+    "sens": "jouer d'un instrument à vent (flûte, trompe)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 13:3",
+     "Luc 7:32"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò na wo ku èzè",
+      "trad": "Saül fit sonner de la trompe",
+      "ref": "1 Samuel 13:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èzògbɛ̀dɛ",
+  "cat": "nom",
+  "sens": "forgeron",
+  "exemple": "Filistìtɔwo be èzògbɛ̀dɛwo gbɔ",
+  "trad": "chez les forgerons des Philistins",
+  "ref": "1 Samuel 13:20",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "forgeron",
+    "var": "zògbɛ̀dɛ",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 13:19",
+     "1 Samuel 13:20",
+     "Genèse 4:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Filistìtɔwo be èzògbɛ̀dɛwo gbɔ",
+      "trad": "chez les forgerons des Philistins",
+      "ref": "1 Samuel 13:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖa",
+  "cat": "verbe",
+  "sens": "aiguiser",
+  "exemple": "ne wo la ɖa kòdjòe-nu",
+  "trad": "quand on aiguisait un soc",
+  "ref": "1 Samuel 13:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "aiguiser",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 13:20",
+     "1 Samuel 13:21",
+     "Luc 2:35"
+    ],
+    "exemples": [
+     {
+      "mina": "ne wo la ɖa kòdjòe-nu",
+      "trad": "quand on aiguisait un soc",
+      "ref": "1 Samuel 13:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖaɖa",
+  "cat": "adjectif",
+  "sens": "aiguisé, tranchant",
+  "exemple": "sìgbè èwui ɖaɖa",
+  "trad": "comme une épée aiguisée",
+  "ref": "Luc 2:35",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "aiguisé, tranchant",
+    "statut": "attesté",
+    "preuves": [
+     "Luc 2:35"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè èwui ɖaɖa",
+      "trad": "comme une épée aiguisée",
+      "ref": "Luc 2:35"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu ɖaɖa",
+  "cat": "nom",
+  "sens": "aiguisage (litt. le fait d'aiguiser une chose)",
+  "exemple": "Ènu ɖaɖa kèa be ètsi",
+  "trad": "le prix de cet aiguisage",
+  "ref": "1 Samuel 13:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "aiguisage (litt. le fait d'aiguiser une chose)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 13:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènu ɖaɖa kèa be ètsi",
+      "trad": "le prix de cet aiguisage",
+      "ref": "1 Samuel 13:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trìakɔ",
+  "cat": "adjectif",
+  "sens": "grand, puissant",
+  "exemple": "Filistìtɔwo be àhùakɔ̰ trìakɔ",
+  "trad": "la puissante troupe des Philistins",
+  "ref": "1 Samuel 13:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "grand, puissant",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 13:17",
+     "Actes 8:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Filistìtɔwo be àhùakɔ̰ trìakɔ",
+      "trad": "la puissante troupe des Philistins",
+      "ref": "1 Samuel 13:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènugbɔ",
+  "cat": "nom",
+  "sens": "bout, extrémité",
+  "exemple": "sɔ àtikplɔ … be ènugbɔ tɔ ànyisi mè",
+  "trad": "trempé dans le miel le bout du bâton",
+  "ref": "1 Samuel 14:43",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bout, extrémité",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:43",
+     "Genèse 17:11"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ àtikplɔ … be ènugbɔ tɔ ànyisi mè",
+      "trad": "trempé dans le miel le bout du bâton",
+      "ref": "1 Samuel 14:43"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖoŋuti",
+  "cat": "nom",
+  "sens": "réponse",
+  "exemple": "ɖoŋutia fiɔ àsi Saolò ku èvia Yonatàn",
+  "trad": "la réponse désigna Saül et son fils Jonatan",
+  "ref": "1 Samuel 14:41",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "réponse",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:41",
+     "Genèse 41:16"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖoŋutia fiɔ àsi Saolò ku èvia Yonatàn",
+      "trad": "la réponse désigna Saül et son fils Jonatan",
+      "ref": "1 Samuel 14:41"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bè",
+  "cat": "verbe",
+  "sens": "se cacher",
+  "exemple": "èdo kèwo mè wo bè ɖoa",
+  "trad": "les trous où ils s'étaient cachés",
+  "ref": "1 Samuel 14:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se cacher",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 13:6",
+     "1 Samuel 14:11",
+     "1 Samuel 14:22"
+    ],
+    "exemples": [
+     {
+      "mina": "èdo kèwo mè wo bè ɖoa",
+      "trad": "les trous où ils s'étaient cachés",
+      "ref": "1 Samuel 14:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hɔ̰",
+  "cat": "verbe",
+  "sens": "partir, se mettre en route",
+  "exemple": "Mì va mia hɔ̰",
+  "trad": "venez, partons",
+  "ref": "1 Samuel 14:36",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "partir, se mettre en route",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:36",
+     "Actes 20:15",
+     "Actes 27:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì va mia hɔ̰",
+      "trad": "venez, partons",
+      "ref": "1 Samuel 14:36"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fùflu",
+  "cat": "adjectif",
+  "sens": "vain, insensé, qui ne vaut rien",
+  "exemple": "Ènu fùflu ye wò wɔ̀ ŋua ɛ̀!",
+  "trad": "c'est une chose insensée que tu as faite là",
+  "ref": "1 Samuel 13:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vain, insensé, qui ne vaut rien",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 13:13",
+     "Actes 17:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènu fùflu ye wò wɔ̀ ŋua ɛ̀!",
+      "trad": "c'est une chose insensée que tu as faite là",
+      "ref": "1 Samuel 13:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "pò tìtìtì",
+  "cat": "expression",
+  "sens": "trembler (de peur)",
+  "exemple": "yebe àhùakɔ̰a le pò tìtìtì ku vɔ̰vɔ̰",
+  "trad": "son armée tremblait de peur",
+  "ref": "1 Samuel 13:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "trembler (de peur)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 13:7"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe àhùakɔ̰a le pò tìtìtì ku vɔ̰vɔ̰",
+      "trad": "son armée tremblait de peur",
+      "ref": "1 Samuel 13:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgla djèdje",
+  "cat": "nom",
+  "sens": "révolte",
+  "exemple": "Àgla djèdje ɖo Filistìtɔwo ŋuti",
+  "trad": "révolte contre les Philistins",
+  "ref": "1 Samuel 13:1-23 (titre)",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "révolte",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 13:1-23 (titre)"
+    ],
+    "exemples": [
+     {
+      "mina": "Àgla djèdje ɖo Filistìtɔwo ŋuti",
+      "trad": "révolte contre les Philistins",
+      "ref": "1 Samuel 13:1-23 (titre)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègṵ mèdo",
+  "cat": "nom",
+  "sens": "fosse profonde",
+  "exemple": "si yì bè ɖo … ègṵ mèdowo … mè",
+  "trad": "s'enfuirent se cacher dans des fosses profondes",
+  "ref": "1 Samuel 13:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fosse profonde",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 13:6"
+    ],
+    "exemples": [
+     {
+      "mina": "si yì bè ɖo … ègṵ mèdowo … mè",
+      "trad": "s'enfuirent se cacher dans des fosses profondes",
+      "ref": "1 Samuel 13:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vɔsa blibo",
+  "cat": "nom",
+  "sens": "sacrifice complet",
+  "exemple": "Saolò ŋutɔ wɔ̀ vɔsa bliboa",
+  "trad": "Saül fit lui-même le sacrifice complet",
+  "ref": "1 Samuel 13:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sacrifice complet",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 13:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò ŋutɔ wɔ̀ vɔsa bliboa",
+      "trad": "Saül fit lui-même le sacrifice complet",
+      "ref": "1 Samuel 13:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègbevṵ",
+  "cat": "nom",
+  "sens": "hyène (litt. chien de brousse)",
+  "exemple": "ègbevṵ be bàlìa tamè",
+  "trad": "au-dessus de la vallée des hyènes",
+  "ref": "1 Samuel 13:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "hyène (litt. chien de brousse)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 13:18"
+    ],
+    "exemples": [
+     {
+      "mina": "ègbevṵ be bàlìa tamè",
+      "trad": "au-dessus de la vallée des hyènes",
+      "ref": "1 Samuel 13:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kòdjòe",
+  "cat": "nom",
+  "sens": "pioche, houe",
+  "exemple": "ɖa kòdjòe-nu, àlo kòdjòe",
+  "trad": "aiguisait un soc ou une pioche",
+  "ref": "1 Samuel 13:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pioche, houe",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 13:20",
+     "1 Samuel 13:21"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖa kòdjòe-nu, àlo kòdjòe",
+      "trad": "aiguisait un soc ou une pioche",
+      "ref": "1 Samuel 13:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kòdjòe-nu",
+  "cat": "nom",
+  "sens": "soc de charrue (litt. bouche de la houe)",
+  "exemple": "yebe àgblèdèkèke be kòdjòe-nu",
+  "trad": "le soc de sa charrue",
+  "ref": "1 Samuel 13:20",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "soc de charrue (litt. bouche de la houe)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 13:20",
+     "1 Samuel 13:21"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe àgblèdèkèke be kòdjòe-nu",
+      "trad": "le soc de sa charrue",
+      "ref": "1 Samuel 13:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mama̰ … lè … mè",
+  "cat": "expression",
+  "sens": "fraction (mama̰ èvè lè ètɔ̰ mè : deux tiers, litt. deux parts dans trois)",
+  "exemple": "sìka gà be mama̰ èvè lè ètɔ̰ mè",
+  "trad": "deux tiers de pièce d'or",
+  "ref": "1 Samuel 13:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fraction (mama̰ èvè lè ètɔ̰ mè : deux tiers, litt. deux parts dans trois)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 13:21"
+    ],
+    "exemples": [
+     {
+      "mina": "sìka gà be mama̰ èvè lè ètɔ̰ mè",
+      "trad": "deux tiers de pièce d'or",
+      "ref": "1 Samuel 13:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èmɔɖiatɔ",
+  "cat": "nom",
+  "sens": "garde (litt. celui qui surveille le chemin)",
+  "exemple": "Filistìtɔwo be èmɔɖiatɔ ɖewo",
+  "trad": "quelques gardes des Philistins",
+  "ref": "1 Samuel 13:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "garde (litt. celui qui surveille le chemin)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 13:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Filistìtɔwo be èmɔɖiatɔ ɖewo",
+      "trad": "quelques gardes des Philistins",
+      "ref": "1 Samuel 13:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èmɔdjikpɔtɔ",
+  "cat": "nom",
+  "sens": "garde, sentinelle (litt. celui qui veille sur le chemin)",
+  "exemple": "Saolò be èmɔdjikpɔtɔwo",
+  "trad": "les gardes de Saül",
+  "ref": "1 Samuel 14:16",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "garde, sentinelle (litt. celui qui veille sur le chemin)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:1",
+     "1 Samuel 14:12",
+     "1 Samuel 14:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò be èmɔdjikpɔtɔwo",
+      "trad": "les gardes de Saül",
+      "ref": "1 Samuel 14:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdèkplɔ̀vi",
+  "cat": "nom",
+  "sens": "porteur d'armes, écuyer",
+  "exemple": "Yonatàn ku yebe àdèkplɔ̀vi a",
+  "trad": "Jonatan et son porteur d'armes",
+  "ref": "1 Samuel 14:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "porteur d'armes, écuyer",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:1",
+     "1 Samuel 14:7",
+     "1 Samuel 14:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Yonatàn ku yebe àdèkplɔ̀vi a",
+      "trad": "Jonatan et son porteur d'armes",
+      "ref": "1 Samuel 14:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkpe tsɔ̰kui",
+  "cat": "nom",
+  "sens": "pointe rocheuse",
+  "exemple": "Èkpe tsɔ̰kui kèawo dòmètɔ ɖèka",
+  "trad": "l'une de ces pointes rocheuses",
+  "ref": "1 Samuel 14:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pointe rocheuse",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:4",
+     "1 Samuel 14:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Èkpe tsɔ̰kui kèawo dòmètɔ ɖèka",
+      "trad": "l'une de ces pointes rocheuses",
+      "ref": "1 Samuel 14:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo àdjɔ̀gbè ènu na",
+  "cat": "expression",
+  "sens": "imposer un serment à",
+  "exemple": "Ètɔ wò ɖo àdjɔ̀gbè ènu na dùkɔ̰a",
+  "trad": "ton père a imposé un serment au peuple",
+  "ref": "1 Samuel 14:28",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "imposer un serment à",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:27",
+     "1 Samuel 14:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Ètɔ wò ɖo àdjɔ̀gbè ènu na dùkɔ̰a",
+      "trad": "ton père a imposé un serment au peuple",
+      "ref": "1 Samuel 14:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋùmè kɔ̀ na",
+  "cat": "expression",
+  "sens": "y voir clair, reprendre des forces (litt. le visage est clair pour)",
+  "exemple": "lekè ŋùmè kɔ̀ na mù",
+  "trad": "comme j'y vois clair",
+  "ref": "1 Samuel 14:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "y voir clair, reprendre des forces (litt. le visage est clair pour)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 14:29"
+    ],
+    "exemples": [
+     {
+      "mina": "lekè ŋùmè kɔ̀ na mù",
+      "trad": "comme j'y vois clair",
+      "ref": "1 Samuel 14:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zrò djè … dji",
+  "cat": "expression",
+  "sens": "se jeter sur",
+  "exemple": "wo zrò djè ènu kèwo … dji",
+  "trad": "ils se jetèrent sur les choses",
+  "ref": "1 Samuel 14:32",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se jeter sur",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 14:32"
+    ],
+    "exemples": [
+     {
+      "mina": "wo zrò djè ènu kèwo … dji",
+      "trad": "ils se jetèrent sur les choses",
+      "ref": "1 Samuel 14:32"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmè sàtɔ",
+  "cat": "nom",
+  "sens": "traître (litt. vendeur de personnes)",
+  "exemple": "Àmè sàtɔwo ye mì nyi!",
+  "trad": "vous êtes des traîtres !",
+  "ref": "1 Samuel 14:33",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "traître (litt. vendeur de personnes)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 14:33"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè sàtɔwo ye mì nyi!",
+      "trad": "vous êtes des traîtres !",
+      "ref": "1 Samuel 14:33"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu mè kùku",
+  "cat": "nom",
+  "sens": "examen, enquête",
+  "exemple": "Ènu mè kùkua ɖè àhùakɔ̰a keŋu to",
+  "trad": "l'examen mit toute l'armée hors de cause",
+  "ref": "1 Samuel 14:41",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "examen, enquête",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 14:41"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènu mè kùkua ɖè àhùakɔ̰a keŋu to",
+      "trad": "l'examen mit toute l'armée hors de cause",
+      "ref": "1 Samuel 14:41"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fiɔ àsi",
+  "cat": "syntagme verbal",
+  "sens": "désigner (litt. montrer la main)",
+  "exemple": "àkàa fiɔ àsi Yonatàn",
+  "trad": "le sort désigna Jonatan",
+  "ref": "1 Samuel 14:42",
+  "statut": "confirmé",
+  "nom": "àsi",
+  "verbe": "fiɔ",
+  "acceptions": [
+   {
+    "sens": "désigner (litt. montrer la main)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:41",
+     "1 Samuel 14:42"
+    ],
+    "exemples": [
+     {
+      "mina": "àkàa fiɔ àsi Yonatàn",
+      "trad": "le sort désigna Jonatan",
+      "ref": "1 Samuel 14:42"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àkà",
+  "cat": "nom",
+  "sens": "sort (pour désigner quelqu'un)",
+  "exemple": "àkàa fiɔ àsi Yonatàn",
+  "trad": "le sort désigna Jonatan",
+  "ref": "1 Samuel 14:42",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sort (pour désigner quelqu'un)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 14:42"
+    ],
+    "exemples": [
+     {
+      "mina": "àkàa fiɔ àsi Yonatàn",
+      "trad": "le sort désigna Jonatan",
+      "ref": "1 Samuel 14:42"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do àkà",
+  "cat": "syntagme verbal",
+  "sens": "tirer au sort",
+  "exemple": "Kè wo do àkàa",
+  "trad": "quand on tira au sort",
+  "ref": "1 Samuel 14:42",
+  "statut": "attesté",
+  "nom": "àkà",
+  "verbe": "do",
+  "acceptions": [
+   {
+    "sens": "tirer au sort",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 14:42"
+    ],
+    "exemples": [
+     {
+      "mina": "Kè wo do àkàa",
+      "trad": "quand on tira au sort",
+      "ref": "1 Samuel 14:42"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰lìwɔ̀wɔ",
+  "cat": "nom",
+  "sens": "bravoure",
+  "exemple": "Saolò gbà ɖè yebe ka̰lìwɔ̀wɔ fiɔ",
+  "trad": "Saül montra aussi sa bravoure",
+  "ref": "1 Samuel 14:48",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "bravoure",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 14:48"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò gbà ɖè yebe ka̰lìwɔ̀wɔ fiɔ",
+      "trad": "Saül montra aussi sa bravoure",
+      "ref": "1 Samuel 14:48"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trì àgbà",
+  "cat": "syntagme verbal",
+  "sens": "être robuste",
+  "exemple": "kè nyi ka̰lìwɔ̀tɔ, àlo e trì àgbà",
+  "trad": "qui est brave ou robuste",
+  "ref": "1 Samuel 14:52",
+  "statut": "attesté",
+  "nom": "àgbà",
+  "verbe": "trì",
+  "acceptions": [
+   {
+    "sens": "être robuste",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 14:52"
+    ],
+    "exemples": [
+     {
+      "mina": "kè nyi ka̰lìwɔ̀tɔ, àlo e trì àgbà",
+      "trad": "qui est brave ou robuste",
+      "ref": "1 Samuel 14:52"
      }
     ]
    }

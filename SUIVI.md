@@ -8,9 +8,9 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (29 décembre 2026)
-- **4204 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
-- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14 et 1 Samuel 1-12 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel en cours** : chapitres 1 à 12 versés le 29 décembre 2026. Prochain : 1 Samuel 13.
+- **4240 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14 et 1 Samuel 1-14 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
+- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel en cours** : chapitres 1 à 14 versés le 29 décembre 2026. Prochain : 1 Samuel 15.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
 ## Google et la suite du site (28 décembre 2026)
@@ -83,7 +83,7 @@ Cloner `Projetmina` à côté de ce dépôt (ou définir la variable `PROJETMINA
 
 ### Fausses alertes connues
 - `exemples.py` : 19 signalements (1 Rois 7:31 ×3, Genèse 10:19, Jérémie 49:10, Job 33:23, Luc 10:1, Marc 1:12, 1:22, 1:35, 3:19, 4:33, 4:41 ×2, 6:56 ×3, Psaumes 142:7 ×2). Au-delà de 19, il y a une vraie erreur à chercher.
-- `traductions.py` : 10 signalements (*ŋùgbenya* Tobit 14, *èvèdotɔ* Tobit 5, *èhɔ̰pòpo* Tobit 7, *èsrɔ̰ɖètɔ* Tobit 8, titres ; *èdjì mè trɔtrɔ* Actes 22:6, titre ; *ɖo* Genèse 1:1 ; *bubu* Luc 15:1, titre ; *màdjè* Luc 14:15, titre ; *we ènu na* Luc 6:35 ; *hṵ … mè* Luc 9:18, titre).
+- `traductions.py` : 11 signalements (*àgla djèdje* 1 Samuel 13, titre ; *ŋùgbenya* Tobit 14, *èvèdotɔ* Tobit 5, *èhɔ̰pòpo* Tobit 7, *èsrɔ̰ɖètɔ* Tobit 8, titres ; *èdjì mè trɔtrɔ* Actes 22:6, titre ; *ɖo* Genèse 1:1 ; *bubu* Luc 15:1, titre ; *màdjè* Luc 14:15, titre ; *we ènu na* Luc 6:35 ; *hṵ … mè* Luc 9:18, titre).
 
 ## Paires : voyelle du début (trié le 25 décembre 2026)
 Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle, l'autre en variante (`var`, ou `lome` pour l'usage de Lomé).
@@ -142,6 +142,9 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - 1 Samuel 1 : rien, aucune ligne « (?) ». 1 Samuel 2, laissés de côté car « (?) » : *gli* (bondir de joie ?), *àlɛ̃ŋudà be àkɔta-dàbla* (pagne de prêtre, en laine ou en lin ?).
 - 1 Samuel 3, laissés de côté car « (?) » : *kpàtà-kpàtà* au sens de « facilement, souvent » (*ku ènu na*, stupéfier, versé depuis : confirmé par *nùkunu*, 1 Samuel 12:16). 1 Samuel 4 : rien, aucune ligne « (?) ».
 - 1 Samuel 5, laissé de côté car « (?) » : *wunu* (trop ?). 1 Samuel 6 à 8 et 10 : rien, aucune ligne « (?) ». 1 Samuel 9, laissé de côté : *X si àlɔ̀mè lè* (avoir des moyens ?). 1 Samuel 11 : rien. 1 Samuel 12, laissés de côté : *àɖùflui tɔ̀* (sans salaire ?), *sɛ̃ èta mè ɖo … ŋuti* (être dur envers ?), *jro* au sens de « seulement ».
+- 1 Samuel 13, laissés de côté car « (?) » : *àvũlele vɔsa* (sacrifice de communion ?), *sɔfì* (pelle ?), *àtifɛ̃-gà* (aiguillon, pic ?).
+- 1 Samuel 14, laissés de côté car « (?) » : *yòvobòɖa-ti* (grenadier ?), *àtɔ̀tɔ̀nɔ̀* (païen, incirconcis ?), *èmɔ ji kpɔpe* (poste de garde ?), *sò àmè bla* (saisir même ?), *ènugbã-hùakɔ̃* (troupe de choc ?), *ètɔ bu, ènɔ̀ bu* (sauve-qui-peut ?). Aussi *dàbla* (vêtement de prêtre) : la BFC ne le confirme pas.
+- *djiɖùɖu* « victoire » (1 Samuel 14:45) est noté en variante de *èdjiɖùɖu*, pour ne pas créer de doublon avec *djiɖùɖu* « règne ».
 - À trancher par l'autrice : *kpà àbòbo* garde « s'inquiéter » (Actes 20:10) à côté de « pousser de grands cris » (1 Samuel 4:5) ; le premier sens est peut-être à retirer.
 
 ## Mots de Lomé à verser vendredi (notés le 28 décembre 2026)
