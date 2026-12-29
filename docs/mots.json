@@ -2654,7 +2654,24 @@
   "exemple": "lè yebe àmèga̰ kuku ku àgbènɔ̀za̰ fuu mè",
   "trad": "dans sa vieillesse et après une longue vie",
   "ref": "Genèse 35:29",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "grande vieillesse",
+    "exemples": [
+     {
+      "mina": "lè yebe àmèga̰ kuku ku àgbènɔ̀za̰ fuu mè",
+      "trad": "dans sa vieillesse et après une longue vie",
+      "ref": "Genèse 35:29"
+     }
+    ],
+    "preuves": [
+     "Genèse 35:29",
+     "Tobit 3:10"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "àmèha",
@@ -3576,7 +3593,35 @@
   "exemple": "xɔ̀ àsì ɖe",
   "trad": "qui coûtait cher",
   "ref": "Marc 14:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "num": 1
+ },
+ {
+  "mot": "àsì",
+  "cat": "nom",
+  "sens": "épouse, femme",
+  "exemple": "Mù gbà gbe àsì kpɔkpɔ lè woa dòmè ò",
+  "trad": "ne refuse pas de trouver une épouse parmi eux",
+  "ref": "Tobit 4:13",
+  "statut": "confirmé",
+  "num": 2,
+  "acceptions": [
+   {
+    "sens": "épouse, femme",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:6",
+     "Tobit 4:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù gbà gbe àsì kpɔkpɔ lè woa dòmè ò",
+      "trad": "ne refuse pas de trouver une épouse parmi eux",
+      "ref": "Tobit 4:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àsiɖèkɛ",
@@ -18148,7 +18193,29 @@
   "exemple": "Èzṵ kè wo le zṵ na mù a",
   "trad": "l'insulte qu'on me fait",
   "ref": "Genèse 16:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "injure, insulte (zṵ : injurier)",
+    "exemples": [
+     {
+      "mina": "Èzṵ kè wo le zṵ na mù a",
+      "trad": "l'insulte qu'on me fait",
+      "ref": "Genèse 16:5"
+     },
+     {
+      "mina": "èzṵ kè wo le zṵ mùa",
+      "trad": "les insultes qu'on me lance",
+      "ref": "Tobit 3:6"
+     }
+    ],
+    "preuves": [
+     "Genèse 16:5",
+     "Tobit 3:6"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "e dji",
@@ -30862,7 +30929,29 @@
   "exemple": "Nuvuɛ̰wɔ̀wɔ",
   "trad": "le fait de pécher",
   "ref": "Luc 17:1-4 (titre)",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le fait de pécher",
+    "exemples": [
+     {
+      "mina": "Nuvuɛ̰wɔ̀wɔ",
+      "trad": "le fait de pécher",
+      "ref": "Luc 17:1-4 (titre)"
+     },
+     {
+      "mina": "mù gbà lɔ̰ ɖo nuvuɛ̰wɔ̀wɔ … dji ò",
+      "trad": "ne consens pas à pécher",
+      "ref": "Tobit 4:5"
+     }
+    ],
+    "preuves": [
+     "Luc 17:1-4 (titre)",
+     "Tobit 4:5"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "nu va yì",
@@ -31513,7 +31602,30 @@
   "exemple": "kèwo nyràku wu ye ŋutɔa",
   "trad": "encore plus méchants que lui-même",
   "ref": "Luc 11:26",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être méchant",
+    "exemples": [
+     {
+      "mina": "kèwo nyràku wu ye ŋutɔa",
+      "trad": "encore plus méchants que lui-même",
+      "ref": "Luc 11:26"
+     },
+     {
+      "mina": "Asmɔdèo, gbɔ̰gbɔ̰ nyra̰ku ŋua",
+      "trad": "Asmodée, cet esprit méchant",
+      "ref": "Tobit 3:8"
+     }
+    ],
+    "preuves": [
+     "Luc 11:26",
+     "Tobit 3:8"
+    ],
+    "statut": "confirmé",
+    "var": "nyra̰ku"
+   }
+  ]
  },
  {
   "mot": "nyúíé",
@@ -36475,19 +36587,25 @@
   "exemple": "ne wòa kpɔ Mawu be Jɔ̀djɔɛtɔ ɖèka tigɔ̰a",
   "trad": "pour que tu voies le seul Juste de Dieu",
   "ref": "Actes 22:14",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "le juste, personne juste",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 22:14"
+     "Actes 22:14",
+     "Tobit 3:2"
     ],
     "exemples": [
      {
       "mina": "ne wòa kpɔ Mawu be Jɔ̀djɔɛtɔ ɖèka tigɔ̰a",
       "trad": "pour que tu voies le seul Juste de Dieu",
       "ref": "Actes 22:14"
+     },
+     {
+      "mina": "Ɛ̰ɛ djɔ̀djɔɛtɔ ye wò nyi",
+      "trad": "oui, tu es le juste",
+      "ref": "Tobit 3:2"
      }
     ]
    }
@@ -36655,7 +36773,7 @@
  {
   "mot": "kpɔ èta na",
   "cat": "syntagme verbal",
-  "sens": "tirer au clair (une affaire)",
+  "sens": "venir à bout de, réussir ; tirer au clair (une affaire)",
   "exemple": "àhùagaa mu le kpɔ èta na ènyàa … òa",
   "trad": "l'officier n'arrivait pas à tirer l'affaire au clair",
   "ref": "Actes 21:34",
@@ -36672,6 +36790,20 @@
       "mina": "àhùagaa mu le kpɔ èta na ènyàa … òa",
       "trad": "l'officier n'arrivait pas à tirer l'affaire au clair",
       "ref": "Actes 21:34"
+     }
+    ]
+   },
+   {
+    "sens": "venir à bout de, réussir",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:19"
+    ],
+    "exemples": [
+     {
+      "mina": "na wòa kpɔ èta na àpo èdɔ ku ɖoɖowo",
+      "trad": "te faire réussir ton travail et tes projets",
+      "ref": "Tobit 4:19"
      }
     ]
    }
@@ -40247,7 +40379,29 @@
   "exemple": "àmè ɖewo trìto lè woa dòmè",
   "trad": "certains d'entre eux s'entêtèrent",
   "ref": "Actes 19:9",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'entêter, faire la sourde oreille",
+    "exemples": [
+     {
+      "mina": "àmè ɖewo trìto lè woa dòmè",
+      "trad": "certains d'entre eux s'entêtèrent",
+      "ref": "Actes 19:9"
+     },
+     {
+      "mina": "Wo trìto ɖo àpo èsedodowo ŋuti",
+      "trad": "ils ont fait la sourde oreille à tes commandements",
+      "ref": "Tobit 3:4"
+     }
+    ],
+    "preuves": [
+     "Actes 19:9",
+     "Tobit 3:4"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "trolo",
@@ -45593,15 +45747,6 @@
   ]
  },
  {
-  "mot": "srɔ̰̀ɖèɖè",
-  "cat": "nom",
-  "sens": "mariage",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
- },
- {
   "mot": "àmèwùwù",
   "cat": "nom",
   "sens": "meurtre",
@@ -47956,7 +48101,29 @@
   "exemple": "sɔ àdɔ̀kù kèa do àkpɛtɛawo mè",
   "trad": "qui a mis ce trésor dans les sacs",
   "ref": "Genèse 43:23",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "richesse, trésor",
+    "exemples": [
+     {
+      "mina": "sɔ àdɔ̀kù kèa do àkpɛtɛawo mè",
+      "trad": "qui a mis ce trésor dans les sacs",
+      "ref": "Genèse 43:23"
+     },
+     {
+      "mina": "wò ɖo àdɔ̀kù ga̰ɖe ne wò ɖo sisi na Mawu",
+      "trad": "tu as une grande richesse si tu respectes Dieu",
+      "ref": "Tobit 4:21"
+     }
+    ],
+    "preuves": [
+     "Genèse 43:23",
+     "Tobit 4:21"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "èfɛ̰tu",
@@ -48134,7 +48301,24 @@
   "exemple": "nyè mu gbà la xɔ̀ mì gbèɖe ò",
   "trad": "je ne vous recevrai plus jamais",
   "ref": "Genèse 44:23",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "plus jamais",
+    "exemples": [
+     {
+      "mina": "nyè mu gbà la xɔ̀ mì gbèɖe ò",
+      "trad": "je ne vous recevrai plus jamais",
+      "ref": "Genèse 44:23"
+     }
+    ],
+    "preuves": [
+     "Genèse 44:23",
+     "Tobit 3:13"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "wɔ̀ àda̰",
@@ -55583,7 +55767,29 @@
   "exemple": "àmè kè ɖona sìsi na ɛ̀",
   "trad": "celui qui le respecte",
   "ref": "Actes 10:35",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "respecter, craindre",
+    "exemples": [
+     {
+      "mina": "àmè kè ɖona sìsi na ɛ̀",
+      "trad": "celui qui le respecte",
+      "ref": "Actes 10:35"
+     },
+     {
+      "mina": "ne wò ɖo sisi na Mawu",
+      "trad": "si tu respectes Dieu",
+      "ref": "Tobit 4:21"
+     }
+    ],
+    "preuves": [
+     "Actes 10:35",
+     "Tobit 4:21"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "peŋu",
@@ -56147,7 +56353,29 @@
   "exemple": "eye àxue nyè be ètsrɔ̰ɖùtɔa",
   "trad": "et l'héritier de ma maison",
   "ref": "Genèse 15:2",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "héritier (litt. celui qui mange l'héritage)",
+    "exemples": [
+     {
+      "mina": "eye àxue nyè be ètsrɔ̰ɖùtɔa",
+      "trad": "et l'héritier de ma maison",
+      "ref": "Genèse 15:2"
+     },
+     {
+      "mina": "wo la nyi ànyigba̰a be tsrɔ̰ɖùtɔwo",
+      "trad": "ils seront les héritiers de la terre",
+      "ref": "Tobit 4:12"
+     }
+    ],
+    "preuves": [
+     "Genèse 15:2",
+     "Tobit 4:12"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ètopòɖo",
@@ -57566,7 +57794,29 @@
   "exemple": "eye wo la do èkà ève na èvègɔ̰ nyèa",
   "trad": "et qu'on pendrait mon compagnon",
   "ref": "Genèse 41:13",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pendre",
+    "exemples": [
+     {
+      "mina": "eye wo la do èkà ève na èvègɔ̰ nyèa",
+      "trad": "et qu'on pendrait mon compagnon",
+      "ref": "Genèse 41:13"
+     },
+     {
+      "mina": "be yèa do èkà ève na yè ɖokoe",
+      "trad": "pour se pendre",
+      "ref": "Tobit 3:10"
+     }
+    ],
+    "preuves": [
+     "Genèse 41:13",
+     "Tobit 3:10"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "do èvlo",
@@ -59798,13 +60048,14 @@
   "exemple": "vɔ̀a nyè ya, mù lena ɖokoe nyè ɖɛ",
   "trad": "mais moi, je me retenais",
   "ref": "Tobit 1:11",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "se retenir, se garder de",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 1:11"
+     "Tobit 1:11",
+     "Tobit 3:15"
     ],
     "exemples": [
      {
@@ -59901,13 +60152,14 @@
   "exemple": "mù sɔ klòsalòga talɛ̰tò èwo kɔ̀ ɖo kòtòkuwo mè",
   "trad": "je mis dix talents d'argent dans des sacs",
   "ref": "Tobit 1:14",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "talent (ancienne unité de poids d'argent)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 1:14"
+     "Tobit 1:14",
+     "Tobit 4:20"
     ],
     "exemples": [
      {
@@ -59976,21 +60228,28 @@
   "exemple": "kudo àwù na àmè kèwo lè àmaa",
   "trad": "et des vêtements à ceux qui étaient nus",
   "ref": "Tobit 1:17",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "être nu",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 1:17"
+     "Tobit 1:17",
+     "Tobit 4:16"
     ],
     "exemples": [
      {
       "mina": "kudo àwù na àmè kèwo lè àmaa",
       "trad": "et des vêtements à ceux qui étaient nus",
       "ref": "Tobit 1:17"
+     },
+     {
+      "mina": "tà àvɔ na àmè kè lè àmamaa",
+      "trad": "habille celui qui est nu",
+      "ref": "Tobit 4:16"
      }
-    ]
+    ],
+    "var": "lè àmama"
    }
   ]
  },
@@ -60905,6 +61164,1320 @@
       "mina": "zè gèɖè kè wo le do àtikè wo dji na mùa, nène ye ènu ɣe ŋuawo le gble ènu kpɔkpɔ nyèa",
       "trad": "plus ils y mettaient des remèdes, plus ces choses blanches abîmaient ma vue",
       "ref": "Tobit 2:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋɛ̀",
+  "cat": "verbe",
+  "sens": "gémir",
+  "exemple": "mù le ŋɛ̀, le fa̰ àvi",
+  "trad": "je gémissais, je pleurais",
+  "ref": "Tobit 3:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "gémir",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:1"
+    ],
+    "exemples": [
+     {
+      "mina": "mù le ŋɛ̀, le fa̰ àvi",
+      "trad": "je gémissais, je pleurais",
+      "ref": "Tobit 3:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èsedodo",
+  "cat": "nom",
+  "sens": "commandement, ordre",
+  "exemple": "ɖo mi mu wɔ̀ ɖo àpo èsedodowo dji ò",
+  "trad": "car nous n'avons pas mis en pratique tes commandements",
+  "ref": "Tobit 3:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "commandement, ordre",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 3:4",
+     "Tobit 3:5",
+     "Tobit 4:5"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo mi mu wɔ̀ ɖo àpo èsedodowo dji ò",
+      "trad": "car nous n'avons pas mis en pratique tes commandements",
+      "ref": "Tobit 3:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè àbòyo",
+  "cat": "syntagme verbal",
+  "sens": "piller",
+  "exemple": "wò na wo ɖè mi àbòyo",
+  "trad": "tu as fait qu'on nous pille",
+  "ref": "Tobit 3:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "piller",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:4"
+    ],
+    "exemples": [
+     {
+      "mina": "wò na wo ɖè mi àbòyo",
+      "trad": "tu as fait qu'on nous pille",
+      "ref": "Tobit 3:4"
+     }
+    ]
+   }
+  ],
+  "verbe": "ɖè",
+  "nom": "àbòyo"
+ },
+ {
+  "mot": "èvlodonu",
+  "cat": "nom",
+  "sens": "objet de mépris, chose méprisée",
+  "exemple": "ènu ɖì kòkoe ku èvlodonu",
+  "trad": "une chose risible et méprisée",
+  "ref": "Tobit 3:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "objet de mépris, chose méprisée",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:4"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu ɖì kòkoe ku èvlodonu",
+      "trad": "une chose risible et méprisée",
+      "ref": "Tobit 3:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ ŋùmè do",
+  "cat": "expression",
+  "sens": "se détourner de",
+  "exemple": "Mù gbà trɔ ŋùmè do wɔ̀amènɔ̀ ò",
+  "trad": "ne te détourne pas du pauvre",
+  "ref": "Tobit 4:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se détourner de",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 3:6",
+     "Tobit 4:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù gbà trɔ ŋùmè do wɔ̀amènɔ̀ ò",
+      "trad": "ne te détourne pas du pauvre",
+      "ref": "Tobit 4:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgɔ̀ màdje",
+  "cat": "expression",
+  "sens": "sans avoir commis de faute",
+  "exemple": "wo zṵ mù àgɔ̀ ɖe màdje",
+  "trad": "on m'insulte sans que j'aie commis de faute",
+  "ref": "Tobit 3:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sans avoir commis de faute",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:6"
+    ],
+    "exemples": [
+     {
+      "mina": "wo zṵ mù àgɔ̀ ɖe màdje",
+      "trad": "on m'insulte sans que j'aie commis de faute",
+      "ref": "Tobit 3:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhia̰kpeàmè",
+  "cat": "nom",
+  "sens": "misère, détresse",
+  "exemple": "ɖù èhia̰kpeàmè kèa",
+  "trad": "subir cette misère",
+  "ref": "Tobit 3:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "misère, détresse",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:6"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖù èhia̰kpeàmè kèa",
+      "trad": "subir cette misère",
+      "ref": "Tobit 3:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kɔ̀bɛ",
+  "cat": "nom",
+  "sens": "tristesse, peine",
+  "exemple": "e ɖɔ ku kɔ̀bɛ ɖèɖe",
+  "trad": "elle fut remplie de tristesse",
+  "ref": "Tobit 3:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tristesse, peine",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 43:30",
+     "Tobit 3:6",
+     "Tobit 3:10"
+    ],
+    "exemples": [
+     {
+      "mina": "e ɖɔ ku kɔ̀bɛ ɖèɖe",
+      "trad": "elle fut remplie de tristesse",
+      "ref": "Tobit 3:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyɔ … sɔ wu",
+  "cat": "expression",
+  "sens": "valoir mieux que",
+  "exemple": "E la nyɔ na mù be ma ku sɔ wu ma nɔ̀ àgbè",
+  "trad": "il vaut mieux pour moi mourir que vivre",
+  "ref": "Tobit 3:6",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "valoir mieux que",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 3:6",
+     "Marc 12:33"
+    ],
+    "exemples": [
+     {
+      "mina": "E la nyɔ na mù be ma ku sɔ wu ma nɔ̀ àgbè",
+      "trad": "il vaut mieux pour moi mourir que vivre",
+      "ref": "Tobit 3:6"
+     }
+    ],
+    "var": "nyɔ … wu"
+   }
+  ]
+ },
+ {
+  "mot": "gbè ŋua gbè",
+  "cat": "expression",
+  "sens": "ce jour-là",
+  "exemple": "Gbè ŋua gbèa, Tobì ɖoŋù ègà",
+  "trad": "ce jour-là, Tobit se souvint de l'argent",
+  "ref": "Tobit 4:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ce jour-là",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 3:10",
+     "Tobit 4:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Gbè ŋua gbèa, Tobì ɖoŋù ègà",
+      "trad": "ce jour-là, Tobit se souvint de l'argent",
+      "ref": "Tobit 4:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ … na àsu",
+  "cat": "expression",
+  "sens": "donner en mariage (une femme)",
+  "exemple": "wo sɔ ɛ̀ na àsu zè adrɛ̰ sɔ̰ŋu",
+  "trad": "on l'avait donnée en mariage sept fois en tout",
+  "ref": "Tobit 3:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "donner en mariage (une femme)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 29:26",
+     "Tobit 3:8"
+    ],
+    "exemples": [
+     {
+      "mina": "wo sɔ ɛ̀ na àsu zè adrɛ̰ sɔ̰ŋu",
+      "trad": "on l'avait donnée en mariage sept fois en tout",
+      "ref": "Tobit 3:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsa",
+  "cat": "verbe",
+  "sens": "unir, joindre",
+  "exemple": "ènu kè Mawu tsaa",
+  "trad": "ce que Dieu a uni",
+  "ref": "Marc 10:9",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "unir, joindre",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:9",
+     "Tobit 3:8"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu kè Mawu tsaa",
+      "trad": "ce que Dieu a uni",
+      "ref": "Marc 10:9"
+     }
+    ],
+    "var": "tsa kudo"
+   }
+  ]
+ },
+ {
+  "mot": "èsrɔ̰ ɖèɖe",
+  "cat": "nom",
+  "sens": "mariage, le fait de se marier",
+  "exemple": "zɔ̰ ɖo èsrɔ̰ ɖèɖe be ɖoɖoa dji",
+  "trad": "selon la règle du mariage",
+  "ref": "Tobit 3:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mariage, le fait de se marier",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 34:9",
+     "Tobit 3:8"
+    ],
+    "exemples": [
+     {
+      "mina": "zɔ̰ ɖo èsrɔ̰ ɖèɖe be ɖoɖoa dji",
+      "trad": "selon la règle du mariage",
+      "ref": "Tobit 3:8"
+     }
+    ],
+    "lome": "srɔ̰̀ɖèɖè"
+   }
+  ]
+ },
+ {
+  "mot": "ɖù èblu ɖo … dji",
+  "cat": "expression",
+  "sens": "maltraiter, malmener",
+  "exemple": "Nukɛ ŋuti wò ɖùnà èblu ɖo mia dji",
+  "trad": "pourquoi nous maltraites-tu ?",
+  "ref": "Tobit 3:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "maltraiter, malmener",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Nukɛ ŋuti wò ɖùnà èblu ɖo mia dji",
+      "trad": "pourquoi nous maltraites-tu ?",
+      "ref": "Tobit 3:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdjixɔ",
+  "cat": "nom",
+  "sens": "chambre haute, pièce à l'étage",
+  "exemple": "ɖì so èdjixɔa mè va",
+  "trad": "elle descendit de la chambre haute",
+  "ref": "Tobit 3:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chambre haute, pièce à l'étage",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 3:10",
+     "Tobit 3:17"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖì so èdjixɔa mè va",
+      "trad": "elle descendit de la chambre haute",
+      "ref": "Tobit 3:17"
+     }
+    ],
+    "var": "djixɔ"
+   }
+  ]
+ },
+ {
+  "mot": "gbèsivuɛ̰",
+  "cat": "nom",
+  "sens": "malheur",
+  "exemple": "ɖo yebe gbèsivuɛ̰wo ŋuti",
+  "trad": "à cause de ses malheurs",
+  "ref": "Tobit 3:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "malheur",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:10"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo yebe gbèsivuɛ̰wo ŋuti",
+      "trad": "à cause de ses malheurs",
+      "ref": "Tobit 3:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ve na",
+  "cat": "expression",
+  "sens": "être cher à, être précieux pour",
+  "exemple": "Wò ɖo èvi nyɔnùvi ɖèka kè vena na wòa",
+  "trad": "tu avais une seule fille, qui t'était chère",
+  "ref": "Tobit 3:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être cher à, être précieux pour",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò ɖo èvi nyɔnùvi ɖèka kè vena na wòa",
+      "trad": "tu avais une seule fille, qui t'était chère",
+      "ref": "Tobit 3:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mla̰",
+  "cat": "verbe",
+  "sens": "louer",
+  "exemple": "Mù mla̰ wò, oò Mawu",
+  "trad": "je te loue, ô Dieu",
+  "ref": "Tobit 3:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "louer",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 16:25",
+     "Tobit 3:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù mla̰ wò, oò Mawu",
+      "trad": "je te loue, ô Dieu",
+      "ref": "Tobit 3:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdɔ̀mènyuɛ̰tɔ",
+  "cat": "nom",
+  "sens": "personne bonne, généreuse",
+  "exemple": "oò Mawu àdɔ̀mènyuɛ̰tɔ",
+  "trad": "ô Dieu de bonté",
+  "ref": "Tobit 3:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "personne bonne, généreuse",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:11"
+    ],
+    "exemples": [
+     {
+      "mina": "oò Mawu àdɔ̀mènyuɛ̰tɔ",
+      "trad": "ô Dieu de bonté",
+      "ref": "Tobit 3:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɔ̀nudɔ",
+  "cat": "nom",
+  "sens": "œuvre des mains",
+  "exemple": "Àpo àlɔ̀nudɔwo kpata ne mla̰ wò",
+  "trad": "que toutes les œuvres de tes mains te louent",
+  "ref": "Tobit 3:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "œuvre des mains",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Àpo àlɔ̀nudɔwo kpata ne mla̰ wò",
+      "trad": "que toutes les œuvres de tes mains te louent",
+      "ref": "Tobit 3:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ yì màvɔ",
+  "cat": "expression",
+  "sens": "à jamais, sans fin",
+  "exemple": "ne mla̰ wò sɔ yì màvɔ",
+  "trad": "qu'elles te louent à jamais",
+  "ref": "Tobit 3:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "à jamais, sans fin",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:11"
+    ],
+    "exemples": [
+     {
+      "mina": "ne mla̰ wò sɔ yì màvɔ",
+      "trad": "qu'elles te louent à jamais",
+      "ref": "Tobit 3:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zṵzṵ",
+  "cat": "nom",
+  "sens": "insulte",
+  "exemple": "ne nyè mu gbà sè àpe zṵzṵwo gbèɖe ke ò",
+  "trad": "pour que je n'entende plus jamais ces insultes",
+  "ref": "Tobit 3:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "insulte",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:13"
+    ],
+    "exemples": [
+     {
+      "mina": "ne nyè mu gbà sè àpe zṵzṵwo gbèɖe ke ò",
+      "trad": "pour que je n'entende plus jamais ces insultes",
+      "ref": "Tobit 3:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èɖi",
+  "cat": "nom",
+  "sens": "saleté, souillure",
+  "exemple": "mù le ɖokoe nyè èɖi màɖo",
+  "trad": "je me suis gardée sans souillure",
+  "ref": "Tobit 3:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "saleté, souillure",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:14"
+    ],
+    "exemples": [
+     {
+      "mina": "mù le ɖokoe nyè èɖi màɖo",
+      "trad": "je me suis gardée sans souillure",
+      "ref": "Tobit 3:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "na àsà",
+  "cat": "expression",
+  "sens": "se tenir à l'écart de",
+  "exemple": "na àsà wɔ̀na kpòtoe ɖekpekpe",
+  "trad": "à l'écart de toute mauvaise conduite",
+  "ref": "Tobit 3:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se tenir à l'écart de",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:14"
+    ],
+    "exemples": [
+     {
+      "mina": "na àsà wɔ̀na kpòtoe ɖekpekpe",
+      "trad": "à l'écart de toute mauvaise conduite",
+      "ref": "Tobit 3:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ètsrɔ̰ɖùvi",
+  "cat": "nom",
+  "sens": "enfant héritier",
+  "exemple": "mu gbà ɖo ètsrɔ̰ɖùvi bu ɖe ò",
+  "trad": "il n'a pas d'autre enfant héritier",
+  "ref": "Tobit 3:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "enfant héritier",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:15"
+    ],
+    "exemples": [
+     {
+      "mina": "mu gbà ɖo ètsrɔ̰ɖùvi bu ɖe ò",
+      "trad": "il n'a pas d'autre enfant héritier",
+      "ref": "Tobit 3:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgɔ̀sɔ",
+  "cat": "nom",
+  "sens": "fiancée, fiancé, prétendant",
+  "exemple": "xɔ̀ ɛ̀ djè ŋùkɔ̀ na àgɔ̀sɔ buwo",
+  "trad": "l'obtenir avant les autres prétendants",
+  "ref": "Tobit 3:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fiancée, fiancé, prétendant",
+    "statut": "confirmé",
+    "preuves": [
+     "Cantique des cantiques 5:1",
+     "Tobit 3:17"
+    ],
+    "exemples": [
+     {
+      "mina": "xɔ̀ ɛ̀ djè ŋùkɔ̀ na àgɔ̀sɔ buwo",
+      "trad": "l'obtenir avant les autres prétendants",
+      "ref": "Tobit 3:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyà … lè … mè",
+  "cat": "expression",
+  "sens": "chasser de (un esprit)",
+  "exemple": "Ɖo e la nyà Asmɔdèo, gbɔ̰gbɔ̰ nyra̰ku ŋua, lè e mè",
+  "trad": "car il chasserait d'elle Asmodée, cet esprit méchant",
+  "ref": "Tobit 3:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chasser de (un esprit)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 3:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Ɖo e la nyà Asmɔdèo, gbɔ̰gbɔ̰ nyra̰ku ŋua, lè e mè",
+      "trad": "car il chasserait d'elle Asmodée, cet esprit méchant",
+      "ref": "Tobit 3:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ … ɖo … gbɔ",
+  "cat": "expression",
+  "sens": "déposer chez, confier à",
+  "exemple": "ègà kè be sɔ ɖo Gabàɛl gbɔ",
+  "trad": "l'argent qu'il avait déposé chez Gabaël",
+  "ref": "Tobit 4:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "déposer chez, confier à",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 1:14",
+     "Tobit 4:1",
+     "Tobit 4:20"
+    ],
+    "exemples": [
+     {
+      "mina": "ègà kè be sɔ ɖo Gabàɛl gbɔ",
+      "trad": "l'argent qu'il avait déposé chez Gabaël",
+      "ref": "Tobit 4:1"
+     }
+    ],
+    "var": "sɔ … dà ɖo … gbɔ"
+   }
+  ]
+ },
+ {
+  "mot": "ɖè … be ènyà na",
+  "cat": "expression",
+  "sens": "parler de … à, révéler",
+  "exemple": "ne ma ɖè ègà kèa be ènyà na ɛ̀",
+  "trad": "pour lui parler de cet argent",
+  "ref": "Tobit 4:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "parler de … à, révéler",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 23:22",
+     "Tobit 4:2"
+    ],
+    "exemples": [
+     {
+      "mina": "ne ma ɖè ègà kèa be ènyà na ɛ̀",
+      "trad": "pour lui parler de cet argent",
+      "ref": "Tobit 4:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè èkɔ̀ lè … ŋuti",
+  "cat": "expression",
+  "sens": "abandonner, négliger (litt. retirer le cou de)",
+  "exemple": "Mù gbà ɖè èkɔ̀ lè e ŋuti",
+  "trad": "ne l'abandonne pas",
+  "ref": "Tobit 4:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "abandonner, négliger (litt. retirer le cou de)",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:42",
+     "Tobit 4:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù gbà ɖè èkɔ̀ lè e ŋuti",
+      "trad": "ne l'abandonne pas",
+      "ref": "Tobit 4:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgbèza̰",
+  "cat": "nom",
+  "sens": "jour de vie",
+  "exemple": "Lè àpo àgbèza̰wo kpata mèa",
+  "trad": "tous les jours de ta vie",
+  "ref": "Tobit 4:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jour de vie",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 47:9",
+     "Tobit 4:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè àpo àgbèza̰wo kpata mèa",
+      "trad": "tous les jours de ta vie",
+      "ref": "Tobit 4:5"
+     }
+    ],
+    "var": "àgbè za̰"
+   }
+  ]
+ },
+ {
+  "mot": "ènu na àmè",
+  "cat": "nom",
+  "sens": "le fait de donner, don, aumône",
+  "exemple": "ènu na àmè hlùɛ̰nà àmè lè èku si",
+  "trad": "le don aux gens sauve de la mort",
+  "ref": "Tobit 4:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le fait de donner, don, aumône",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 20:35",
+     "Tobit 4:8",
+     "Tobit 4:10"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu na àmè hlùɛ̰nà àmè lè èku si",
+      "trad": "le don aux gens sauve de la mort",
+      "ref": "Tobit 4:10"
+     }
+    ],
+    "var": "ènu nana àmè"
+   }
+  ]
+ },
+ {
+  "mot": "wla … ɖɛ",
+  "cat": "expression",
+  "sens": "mettre de côté, mettre en réserve",
+  "exemple": "wò la wla àdɔ̀kùnu àdodoe ɖɛ",
+  "trad": "tu mettras de côté une vraie richesse",
+  "ref": "Tobit 4:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mettre de côté, mettre en réserve",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:9"
+    ],
+    "exemples": [
+     {
+      "mina": "wò la wla àdɔ̀kùnu àdodoe ɖɛ",
+      "trad": "tu mettras de côté une vraie richesse",
+      "ref": "Tobit 4:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hlùɛ̰ … lè … si",
+  "cat": "expression",
+  "sens": "sauver de",
+  "exemple": "ènu na àmè hlùɛ̰nà àmè lè èku si",
+  "trad": "le don aux gens sauve de la mort",
+  "ref": "Tobit 4:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sauver de",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:10"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu na àmè hlùɛ̰nà àmè lè èku si",
+      "trad": "le don aux gens sauve de la mort",
+      "ref": "Tobit 4:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zɛ̰ na",
+  "cat": "expression",
+  "sens": "éviter, s'écarter de",
+  "exemple": "zɛ̰ na gbòlòwɔ̀wɔ ɖekpekpe",
+  "trad": "évite toute débauche",
+  "ref": "Tobit 4:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "éviter, s'écarter de",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 4:12",
+     "Tobit 4:21"
+    ],
+    "exemples": [
+     {
+      "mina": "zɛ̰ na gbòlòwɔ̀wɔ ɖekpekpe",
+      "trad": "évite toute débauche",
+      "ref": "Tobit 4:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zɛ̰ to",
+  "cat": "expression",
+  "sens": "s'écarter pour passer",
+  "exemple": "e zɛ̰ to àkpa bu djo",
+  "trad": "il passa de l'autre côté et partit",
+  "ref": "Luc 10:31",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'écarter pour passer",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 10:31",
+     "Luc 10:32"
+    ],
+    "exemples": [
+     {
+      "mina": "e zɛ̰ to àkpa bu djo",
+      "trad": "il passa de l'autre côté et partit",
+      "ref": "Luc 10:31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gbòlòwɔ̀wɔ",
+  "cat": "nom",
+  "sens": "débauche",
+  "exemple": "zɛ̰ na gbòlòwɔ̀wɔ ɖekpekpe",
+  "trad": "évite toute débauche",
+  "ref": "Tobit 4:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "débauche",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:12"
+    ],
+    "exemples": [
+     {
+      "mina": "zɛ̰ na gbòlòwɔ̀wɔ ɖekpekpe",
+      "trad": "évite toute débauche",
+      "ref": "Tobit 4:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "so gɔ̰mèdjèdje",
+  "cat": "expression",
+  "sens": "depuis le commencement",
+  "exemple": "mia tɔwo so gɔ̰mèdjèdje",
+  "trad": "nos pères depuis le commencement",
+  "ref": "Tobit 4:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "depuis le commencement",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:12"
+    ],
+    "exemples": [
+     {
+      "mina": "mia tɔwo so gɔ̰mèdjèdje",
+      "trad": "nos pères depuis le commencement",
+      "ref": "Tobit 4:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsa̰ … sɔ wu",
+  "cat": "expression",
+  "sens": "préférer (litt. choisir plus que)",
+  "exemple": "èvi nyè, tsa̰ nɔ̀vi wòwo sɔ wu",
+  "trad": "mon fils, préfère tes frères",
+  "ref": "Tobit 4:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "préférer (litt. choisir plus que)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:13"
+    ],
+    "exemples": [
+     {
+      "mina": "èvi nyè, tsa̰ nɔ̀vi wòwo sɔ wu",
+      "trad": "mon fils, préfère tes frères",
+      "ref": "Tobit 4:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djra ɖo … dji",
+  "cat": "expression",
+  "sens": "être orgueilleux envers, se vanter devant",
+  "exemple": "mù gbà nɔ djra ɖo woa dji ò",
+  "trad": "ne te montre pas orgueilleux envers eux",
+  "ref": "Tobit 4:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être orgueilleux envers, se vanter devant",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:13"
+    ],
+    "exemples": [
+     {
+      "mina": "mù gbà nɔ djra ɖo woa dji ò",
+      "trad": "ne te montre pas orgueilleux envers eux",
+      "ref": "Tobit 4:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djadjra",
+  "cat": "nom",
+  "sens": "orgueil",
+  "exemple": "Ɖo djadjra tsrɔ̰na àmè",
+  "trad": "car l'orgueil détruit les gens",
+  "ref": "Tobit 4:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "orgueil",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ɖo djadjra tsrɔ̰na àmè",
+      "trad": "car l'orgueil détruit les gens",
+      "ref": "Tobit 4:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kuviɔ̰",
+  "cat": "nom",
+  "sens": "paresse",
+  "exemple": "kuviɔ̰ ɖona àmè wɔ̀amènɔ̀",
+  "trad": "la paresse rend les gens pauvres",
+  "ref": "Tobit 4:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "paresse",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:13"
+    ],
+    "exemples": [
+     {
+      "mina": "kuviɔ̰ ɖona àmè wɔ̀amènɔ̀",
+      "trad": "la paresse rend les gens pauvres",
+      "ref": "Tobit 4:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkuɖìɖi",
+  "cat": "nom",
+  "sens": "famine",
+  "exemple": "Ekèa djìnà èkuɖìɖi",
+  "trad": "cela engendre la famine",
+  "ref": "Tobit 4:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "famine",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekèa djìnà èkuɖìɖi",
+      "trad": "cela engendre la famine",
+      "ref": "Tobit 4:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhàmumu",
+  "cat": "nom",
+  "sens": "ivresse",
+  "exemple": "àhàmumu mu gbà nyi àpo èmɔ zɔ̰xlɔ̰ ò",
+  "trad": "que l'ivresse ne soit pas ta compagne de route",
+  "ref": "Tobit 4:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ivresse",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:15"
+    ],
+    "exemples": [
+     {
+      "mina": "àhàmumu mu gbà nyi àpo èmɔ zɔ̰xlɔ̰ ò",
+      "trad": "que l'ivresse ne soit pas ta compagne de route",
+      "ref": "Tobit 4:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èmɔ zɔ̰xlɔ̰",
+  "cat": "nom",
+  "sens": "compagnon de route",
+  "exemple": "àhàmumu mu gbà nyi àpo èmɔ zɔ̰xlɔ̰ ò",
+  "trad": "que l'ivresse ne soit pas ta compagne de route",
+  "ref": "Tobit 4:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "compagnon de route",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:15"
+    ],
+    "exemples": [
+     {
+      "mina": "àhàmumu mu gbà nyi àpo èmɔ zɔ̰xlɔ̰ ò",
+      "trad": "que l'ivresse ne soit pas ta compagne de route",
+      "ref": "Tobit 4:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tà àvɔ na",
+  "cat": "syntagme verbal",
+  "sens": "vêtir, habiller (litt. nouer un pagne à)",
+  "exemple": "tà àvɔ na àmè kè lè àmamaa",
+  "trad": "habille celui qui est nu",
+  "ref": "Tobit 4:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vêtir, habiller (litt. nouer un pagne à)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:16"
+    ],
+    "exemples": [
+     {
+      "mina": "tà àvɔ na àmè kè lè àmamaa",
+      "trad": "habille celui qui est nu",
+      "ref": "Tobit 4:16"
+     }
+    ]
+   }
+  ],
+  "verbe": "tà",
+  "nom": "àvɔ",
+  "suite": "na"
+ },
+ {
+  "mot": "tsɔxɔ",
+  "cat": "nom",
+  "sens": "maison de deuil",
+  "exemple": "lè àmè djɔ̀djɔɛ be tsɔxɔmè",
+  "trad": "dans la maison de deuil d'un homme juste",
+  "ref": "Tobit 4:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "maison de deuil",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:17"
+    ],
+    "exemples": [
+     {
+      "mina": "lè àmè djɔ̀djɔɛ be tsɔxɔmè",
+      "trad": "dans la maison de deuil d'un homme juste",
+      "ref": "Tobit 4:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djɔ̀ èmɔ",
+  "cat": "syntagme verbal",
+  "sens": "redresser un chemin",
+  "exemple": "wo la djɔ̀ èmɔ gɔ̰glɔ̰wo",
+  "trad": "on redressera les chemins tordus",
+  "ref": "Luc 3:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "redresser un chemin",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 3:5",
+     "Tobit 4:19"
+    ],
+    "exemples": [
+     {
+      "mina": "wo la djɔ̀ èmɔ gɔ̰glɔ̰wo",
+      "trad": "on redressera les chemins tordus",
+      "ref": "Luc 3:5"
+     }
+    ]
+   }
+  ],
+  "verbe": "djɔ̀",
+  "nom": "èmɔ"
+ },
+ {
+  "mot": "ènunyanya",
+  "cat": "nom",
+  "sens": "sagesse, savoir",
+  "exemple": "ɖo dùkɔ̰ ɖekpe mu ɖo ènunyanya ò",
+  "trad": "car aucun peuple ne possède la sagesse",
+  "ref": "Tobit 4:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sagesse, savoir",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 21:15",
+     "Tobit 4:19"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo dùkɔ̰ ɖekpe mu ɖo ènunyanya ò",
+      "trad": "car aucun peuple ne possède la sagesse",
+      "ref": "Tobit 4:19"
+     }
+    ],
+    "var": "ènu nya̰nya̰"
+   }
+  ]
+ },
+ {
+  "mot": "pòpòfiɔ",
+  "cat": "nom",
+  "sens": "recommandation, instruction",
+  "exemple": "le pòpòfiɔ kèawo ɖo àsi",
+  "trad": "retiens ces recommandations",
+  "ref": "Tobit 4:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "recommandation, instruction",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:19"
+    ],
+    "exemples": [
+     {
+      "mina": "le pòpòfiɔ kèawo ɖo àsi",
+      "trad": "retiens ces recommandations",
+      "ref": "Tobit 4:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bu lè susu mè na",
+  "cat": "expression",
+  "sens": "être oublié par (litt. se perdre dans la pensée)",
+  "exemple": "mu gbà bu lè susu mè na wò gbèɖe ò",
+  "trad": "qu'elles ne s'effacent jamais de ta mémoire",
+  "ref": "Tobit 4:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être oublié par (litt. se perdre dans la pensée)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 4:19"
+    ],
+    "exemples": [
+     {
+      "mina": "mu gbà bu lè susu mè na wò gbèɖe ò",
+      "trad": "qu'elles ne s'effacent jamais de ta mémoire",
+      "ref": "Tobit 4:19"
      }
     ]
    }
