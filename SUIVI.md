@@ -100,6 +100,10 @@ Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle
 
 - *sàgbàdrɛ̃* (Tobit 2:10) : quel est cet oiseau qui niche dans les murs ? La BFC dit « moineau », mais Luc 12:6 dit *àfixèvi*.
 - *ègbò* (Tobit 1:7) et *èvò* (Luc 6:44), « figue » : est-ce le même mot ? Deux fiches pour l'instant.
+- *E la cɛ na wò* (Tobit 5) : le dit-on à Lomé pour « ça te portera bonheur » ?
+- *wlui yɛyì* (Tobit 7:10) : le dit-on à Lomé pour « prendre du bon temps » ou « prendre l'air » ?
+- *Kplà* (Tobit 8:10) : une phrase peut-elle commencer par ce mot, au sens de « puis » ?
+- *màlifi* (Tobit 3, « éternel » ?) et *sùsuiɖe* (Tobit 4, « largement » ?) : connaît-elle ces mots ?
 - *do* veut-il dire « sortir » quand il est seul ? Seul *do àmà* (produire des feuilles) l'appuyait : sens retiré de l'article.
 - « Reconnaître » a quatre fiches (*do … djèsi*, *do … djèsìdo*, *kpɔ … djèsi*, *kpɔ … do djèsi*) : les réunir sous *kpɔ … djèsi* ?
 - *vlàvò* : à Lomé, « peut-être » (Tobit 10:2) ou « rarement » (grammaire) ? Et connaît-elle *kùxe* (Tobit 10:6), « empêchement, problème » ?
