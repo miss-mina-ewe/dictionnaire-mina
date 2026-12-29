@@ -164,11 +164,42 @@
  {
   "mot": "àde",
   "cat": "nom",
-  "sens": "sueur",
+  "sens": "sueur, bave",
   "exemple": "Wò la xa àde",
   "trad": "tu transpireras",
   "ref": "Genèse 3:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sueur",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 3:19",
+     "Luc 22:44"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò la xa àde",
+      "trad": "tu transpireras",
+      "ref": "Genèse 3:19"
+     }
+    ]
+   },
+   {
+    "sens": "bave",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:14"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be le kɔ̀ àde ɖo ègɛ̰ mè",
+      "trad": "et il laissait couler sa bave dans sa barbe",
+      "ref": "1 Samuel 21:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àdèla̰",
@@ -13796,11 +13827,43 @@
  {
   "mot": "èflì",
   "cat": "nom",
-  "sens": "tache",
+  "sens": "tache, trait, signe tracé",
   "exemple": "èflì, èfu wùa̰ta̰-wùa̰ta̰ ku hamè-hamè lè woa ŋuti",
   "trad": "avec des taches, des poils rayés et bigarrés",
   "ref": "Genèse 31:12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tache",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:12",
+     "Genèse 30:32",
+     "Genèse 31:8"
+    ],
+    "exemples": [
+     {
+      "mina": "èflì, èfu wùa̰ta̰-wùa̰ta̰ ku hamè-hamè lè woa ŋuti",
+      "trad": "avec des taches, des poils rayés et bigarrés",
+      "ref": "Genèse 31:12"
+     }
+    ]
+   },
+   {
+    "sens": "trait, signe tracé",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:14"
+    ],
+    "exemples": [
+     {
+      "mina": "le tè èflìwo ɖo hɔ̰tru ku àgbowo ŋuti",
+      "trad": "il traçait des traits sur les portes et les portails",
+      "ref": "1 Samuel 21:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èfu",
@@ -14976,7 +15039,26 @@
   "exemple": "klòsalò-ga èkà èwì vɔ àtɔ̰",
   "trad": "mille pièces d'argent",
   "ref": "Genèse 20:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "1 000, mille (25 × 40)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 20:16",
+     "1 Samuel 21:12",
+     "1 Samuel 22:7"
+    ],
+    "exemples": [
+     {
+      "mina": "klòsalò-ga èkà èwì vɔ àtɔ̰",
+      "trad": "mille pièces d'argent",
+      "ref": "Genèse 20:16"
+     }
+    ],
+    "var": "èkà wìvɔ àtɔ̰"
+   }
+  ]
  },
  {
   "mot": "èkà àtɔ̰ tsi woèvè",
@@ -19620,9 +19702,10 @@
    },
    {
     "sens": "errer, s'égarer",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 13:11"
+     "Actes 13:11",
+     "1 Samuel 21:14"
     ],
     "exemples": [
      {
@@ -28904,10 +28987,11 @@
     ],
     "preuves": [
      "Genèse 12:6",
-     "1 Samuel 10:3"
+     "1 Samuel 10:3",
+     "1 Samuel 21:10"
     ],
     "statut": "confirmé",
-    "var": "logòti"
+    "var": "logòti, logòti"
    }
   ]
  },
@@ -36446,13 +36530,14 @@
   "exemple": "le gble èta gbɔ na wò",
   "trad": "te dérange la tête",
   "ref": "Actes 26:24",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "déranger la tête à, rendre fou",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 26:24"
+     "Actes 26:24",
+     "1 Samuel 21:14"
     ],
     "exemples": [
      {
@@ -37701,13 +37786,14 @@
   "exemple": "èse bla kèa be ènyà",
   "trad": "l'affaire de ce complot",
   "ref": "Actes 23:22",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "complot",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 23:22"
+     "Actes 23:22",
+     "1 Samuel 22:15"
     ],
     "exemples": [
      {
@@ -37715,7 +37801,8 @@
       "trad": "l'affaire de ce complot",
       "ref": "Actes 23:22"
      }
-    ]
+    ],
+    "var": "èsebla"
    }
   ]
  },
@@ -40658,11 +40745,41 @@
  {
   "mot": "tè",
   "cat": "verbe",
-  "sens": "essayer",
+  "sens": "essayer, tirer, tracer",
   "exemple": "tè … kpɔ",
   "trad": "tenter",
   "ref": "Marc 1:13",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "essayer",
+    "statut": "attesté",
+    "preuves": [
+     "Marc 1:13"
+    ],
+    "exemples": [
+     {
+      "mina": "tè … kpɔ",
+      "trad": "tenter",
+      "ref": "Marc 1:13"
+     }
+    ]
+   },
+   {
+    "sens": "tirer, tracer",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:14"
+    ],
+    "exemples": [
+     {
+      "mina": "le tè èflìwo ɖo hɔ̰tru ku àgbowo ŋuti",
+      "trad": "il traçait des traits sur les portes et les portails",
+      "ref": "1 Samuel 21:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "teŋu",
@@ -44807,7 +44924,24 @@
   "exemple": "Vɔ̀a, wò ya, ɖù e dji",
   "trad": "mais toi, domine-le",
   "ref": "Genèse 4:7",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "toi, quant à toi",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 4:7",
+     "1 Samuel 22:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Vɔ̀a, wò ya, ɖù e dji",
+      "trad": "mais toi, domine-le",
+      "ref": "Genèse 4:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wɔ̀",
@@ -46633,11 +46767,43 @@
  {
   "mot": "zḭ",
   "cat": "verbe",
-  "sens": "presser, insister",
+  "sens": "presser, insister, retenir",
   "exemple": "E zḭ e dji",
   "trad": "il insista",
   "ref": "Genèse 33:11",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "presser, insister",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 33:11",
+     "Actes 16:15",
+     "1 Samuel 18:2"
+    ],
+    "exemples": [
+     {
+      "mina": "E zḭ e dji",
+      "trad": "il insista",
+      "ref": "Genèse 33:11"
+     }
+    ]
+   },
+   {
+    "sens": "retenir",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:8"
+    ],
+    "exemples": [
+     {
+      "mina": "wo zḭ Saolò be sumɔ̰vi ɖèka ɖo Tɔhonɔ̀ be ŋùkɔ̀",
+      "trad": "un serviteur de Saül était retenu devant le Seigneur",
+      "ref": "1 Samuel 21:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "zigìdi",
@@ -69986,13 +70152,14 @@
   "exemple": "Àhikàr to lè èku be èmɔ̀ … mè",
   "trad": "Ahikar est sorti du piège mortel …",
   "ref": "Tobit 14:10",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "piège",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 14:10"
+     "Tobit 14:10",
+     "1 Samuel 22:8"
     ],
     "exemples": [
      {
@@ -70011,16 +70178,18 @@
   "exemple": "èmɔ̀ kè Nadàb tre na ɛ̀a",
   "trad": "le piège que Nadab lui avait tendu",
   "ref": "Tobit 14:10",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "tre",
   "nom": "èmɔ̀",
   "suite": "na",
   "acceptions": [
    {
     "sens": "tendre un piège à",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 14:10"
+     "Tobit 14:10",
+     "1 Samuel 22:8",
+     "1 Samuel 22:13"
     ],
     "exemples": [
      {
@@ -76561,13 +76730,14 @@
   "exemple": "ne wòa dji bèbèpe ɖe",
   "trad": "cherche une cachette",
   "ref": "1 Samuel 19:2",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "cachette (litt. lieu où l'on se cache)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 19:2"
+     "1 Samuel 19:2",
+     "1 Samuel 22:5"
     ],
     "exemples": [
      {
@@ -77036,6 +77206,803 @@
       "mina": "wo fa̰ àvi kaka be tì wo",
       "trad": "ils pleurèrent jusqu'à n'en plus pouvoir",
       "ref": "1 Samuel 20:41"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègɛ̰",
+  "cat": "nom",
+  "sens": "barbe",
+  "exemple": "eye be le kɔ̀ àde ɖo ègɛ̰ mè",
+  "trad": "et il laissait couler sa bave dans sa barbe",
+  "ref": "1 Samuel 21:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "barbe",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:14",
+     "1 Samuel 21:14"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be le kɔ̀ àde ɖo ègɛ̰ mè",
+      "trad": "et il laissait couler sa bave dans sa barbe",
+      "ref": "1 Samuel 21:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ̰nɔ gbalo",
+  "cat": "nom",
+  "sens": "pain ordinaire",
+  "exemple": "Kpɔ̰nɔ gbalo mu lè àsi nyè ò",
+  "trad": "Je n'ai pas de pain ordinaire",
+  "ref": "1 Samuel 21:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pain ordinaire",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Kpɔ̰nɔ gbalo mu lè àsi nyè ò",
+      "trad": "Je n'ai pas de pain ordinaire",
+      "ref": "1 Samuel 21:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ̰nɔ kè ŋuti wo kɔ̀",
+  "cat": "nom",
+  "sens": "pain consacré (litt. pain qu'on a purifié)",
+  "exemple": "hṵbonɔa sɔ kpɔ̰nɔ kè ŋuti wo kɔ̀a do àsi na David",
+  "trad": "le prêtre remit à David le pain consacré",
+  "ref": "1 Samuel 21:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pain consacré (litt. pain qu'on a purifié)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 21:5",
+     "1 Samuel 21:7"
+    ],
+    "exemples": [
+     {
+      "mina": "hṵbonɔa sɔ kpɔ̰nɔ kè ŋuti wo kɔ̀a do àsi na David",
+      "trad": "le prêtre remit à David le pain consacré",
+      "ref": "1 Samuel 21:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djèzò",
+  "cat": "adjectif",
+  "sens": "tout chaud, frais (en parlant du pain)",
+  "exemple": "ne woa sɔ ekèwo djèzòa, ɖo woa tèpe",
+  "trad": "pour mettre des pains frais à leur place",
+  "ref": "1 Samuel 21:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tout chaud, frais (en parlant du pain)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:7"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa sɔ ekèwo djèzòa, ɖo woa tèpe",
+      "trad": "pour mettre des pains frais à leur place",
+      "ref": "1 Samuel 21:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do èkɔ̀ na",
+  "cat": "expression",
+  "sens": "imposer une interdiction (rituelle) à",
+  "exemple": "wo dona èkɔ̀ kèa na mi",
+  "trad": "on nous impose cette interdiction",
+  "ref": "1 Samuel 21:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "imposer une interdiction (rituelle) à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:6"
+    ],
+    "exemples": [
+     {
+      "mina": "wo dona èkɔ̀ kèa na mi",
+      "trad": "on nous impose cette interdiction",
+      "ref": "1 Samuel 21:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋutinu",
+  "cat": "nom",
+  "sens": "affaires, équipement (litt. chose du corps)",
+  "exemple": "Eye wo kɔ̀nà ŋutime nyèwo be ŋutinuwo ŋuti",
+  "trad": "Et on consacre les affaires de mes compagnons",
+  "ref": "1 Samuel 21:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "affaires, équipement (litt. chose du corps)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye wo kɔ̀nà ŋutime nyèwo be ŋutinuwo ŋuti",
+      "trad": "Et on consacre les affaires de mes compagnons",
+      "ref": "1 Samuel 21:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋutila̰ mè tɔ̀",
+  "cat": "expression",
+  "sens": "profane, ordinaire (litt. ce qui est de la chair)",
+  "exemple": "Ne egbè be èmɔzɔ̰zɔ̰ nyi ŋutila̰ mè tɔ̀ ŋutɔ tsa̰ a",
+  "trad": "Même si le voyage d'aujourd'hui est une affaire ordinaire",
+  "ref": "1 Samuel 21:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "profane, ordinaire (litt. ce qui est de la chair)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne egbè be èmɔzɔ̰zɔ̰ nyi ŋutila̰ mè tɔ̀ ŋutɔ tsa̰ a",
+      "trad": "Même si le voyage d'aujourd'hui est une affaire ordinaire",
+      "ref": "1 Samuel 21:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do àsi … ŋuti",
+  "cat": "expression",
+  "sens": "toucher (litt. mettre la main sur le corps de)",
+  "exemple": "ne ŋutime wòawo do àsi nyɔ̰nù ŋuti ŋùkèkè kèawo mè ò",
+  "trad": "si tes compagnons n'ont pas touché de femme ces jours-ci",
+  "ref": "1 Samuel 21:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "toucher (litt. mettre la main sur le corps de)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:5"
+    ],
+    "exemples": [
+     {
+      "mina": "ne ŋutime wòawo do àsi nyɔ̰nù ŋuti ŋùkèkè kèawo mè ò",
+      "trad": "si tes compagnons n'ont pas touché de femme ces jours-ci",
+      "ref": "1 Samuel 21:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nɔ̀ kplàkplà dji",
+  "cat": "expression",
+  "sens": "être pressé, être dans la hâte",
+  "exemple": "ekè mù nɔ̀ kplàkplà dji gbɔ̀xue djoa",
+  "trad": "comme j'étais pressé avant de partir",
+  "ref": "1 Samuel 21:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être pressé, être dans la hâte",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:9"
+    ],
+    "exemples": [
+     {
+      "mina": "ekè mù nɔ̀ kplàkplà dji gbɔ̀xue djoa",
+      "trad": "comme j'étais pressé avant de partir",
+      "ref": "1 Samuel 21:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àwù kɔ̀kɔ",
+  "cat": "nom",
+  "sens": "vêtement sacré",
+  "exemple": "lè àwù kɔ̀kɔawo godo",
+  "trad": "derrière les vêtements sacrés",
+  "ref": "1 Samuel 21:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vêtement sacré",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:10"
+    ],
+    "exemples": [
+     {
+      "mina": "lè àwù kɔ̀kɔawo godo",
+      "trad": "derrière les vêtements sacrés",
+      "ref": "1 Samuel 21:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yebe èvè mu lè ò",
+  "cat": "expression",
+  "sens": "il n'a pas son pareil (litt. son deuxième n'existe pas)",
+  "exemple": "Yebe èvè mu lè ò",
+  "trad": "Elle n'a pas sa pareille",
+  "ref": "1 Samuel 21:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "il n'a pas son pareil (litt. son deuxième n'existe pas)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Yebe èvè mu lè ò",
+      "trad": "Elle n'a pas sa pareille",
+      "ref": "1 Samuel 21:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tè èflì",
+  "cat": "syntagme verbal",
+  "sens": "tracer un trait",
+  "exemple": "le tè èflìwo ɖo hɔ̰tru ku àgbowo ŋuti",
+  "trad": "il traçait des traits sur les portes et les portails",
+  "ref": "1 Samuel 21:14",
+  "statut": "attesté",
+  "nom": "èflì",
+  "verbe": "tè",
+  "acceptions": [
+   {
+    "sens": "tracer un trait",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:14"
+    ],
+    "exemples": [
+     {
+      "mina": "le tè èflìwo ɖo hɔ̰tru ku àgbowo ŋuti",
+      "trad": "il traçait des traits sur les portes et les portails",
+      "ref": "1 Samuel 21:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kɔ̀ àde",
+  "cat": "syntagme verbal",
+  "sens": "baver (litt. verser de la bave)",
+  "exemple": "eye be le kɔ̀ àde ɖo ègɛ̰ mè",
+  "trad": "et il bavait dans sa barbe",
+  "ref": "1 Samuel 21:14",
+  "statut": "attesté",
+  "nom": "àde",
+  "verbe": "kɔ̀",
+  "acceptions": [
+   {
+    "sens": "baver (litt. verser de la bave)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:14"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be le kɔ̀ àde ɖo ègɛ̰ mè",
+      "trad": "et il bavait dans sa barbe",
+      "ref": "1 Samuel 21:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àɖàhùatɔ",
+  "cat": "nom",
+  "sens": "fou",
+  "exemple": "Àɖàhùatɔ ye le hia̰ mù",
+  "trad": "Est-ce que je manque de fous ?",
+  "ref": "1 Samuel 21:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fou",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Àɖàhùatɔ ye le hia̰ mù",
+      "trad": "Est-ce que je manque de fous ?",
+      "ref": "1 Samuel 21:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wɔ̀ àɖàhù-nu",
+  "cat": "syntagme verbal",
+  "sens": "faire des folies",
+  "exemple": "ne va wɔ̀ àɖàhùa-nu lè ŋùkɔ̀ na mù a?",
+  "trad": "pour venir faire des folies devant moi ?",
+  "ref": "1 Samuel 21:16",
+  "statut": "attesté",
+  "nom": "àɖàhù-nu",
+  "verbe": "wɔ̀",
+  "acceptions": [
+   {
+    "sens": "faire des folies",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 21:16"
+    ],
+    "exemples": [
+     {
+      "mina": "ne va wɔ̀ àɖàhùa-nu lè ŋùkɔ̀ na mù a?",
+      "trad": "pour venir faire des folies devant moi ?",
+      "ref": "1 Samuel 21:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wɔ̀ sìgbè … nène",
+  "cat": "expression",
+  "sens": "faire comme si",
+  "exemple": "David wɔ̀ sìgbè èta gbɔ le gble na ɛ̀ nène",
+  "trad": "David fit comme si sa tête se dérangeait",
+  "ref": "1 Samuel 21:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire comme si",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 27:30",
+     "1 Samuel 21:14"
+    ],
+    "exemples": [
+     {
+      "mina": "David wɔ̀ sìgbè èta gbɔ le gble na ɛ̀ nène",
+      "trad": "David fit comme si sa tête se dérangeait",
+      "ref": "1 Samuel 21:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "banìti",
+  "cat": "nom",
+  "sens": "un grand arbre (la BFC dit « tamaris »)",
+  "exemple": "E va bɔ̀bɔ̀ nɔ̀ ànyi ɖo banìti kè lè Gibeaa be ètoa djia gɔ̰mè",
+  "trad": "Il était venu s'asseoir sous l'arbre qui est sur la colline de Guibéa",
+  "ref": "1 Samuel 22:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "un grand arbre (la BFC dit « tamaris »)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 22:6"
+    ],
+    "exemples": [
+     {
+      "mina": "E va bɔ̀bɔ̀ nɔ̀ ànyi ɖo banìti kè lè Gibeaa be ètoa djia gɔ̰mè",
+      "trad": "Il était venu s'asseoir sous l'arbre qui est sur la colline de Guibéa",
+      "ref": "1 Samuel 22:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè ètènu",
+  "cat": "expression",
+  "sens": "debout",
+  "exemple": "eye yebe sumɔ̰viwo keŋu trɔ do è, lè ètènu",
+  "trad": "et tous ses serviteurs l'entouraient, debout",
+  "ref": "1 Samuel 22:6",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "debout",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 19:26",
+     "1 Samuel 22:6"
+    ],
+    "exemples": [
+     {
+      "mina": "eye yebe sumɔ̰viwo keŋu trɔ do è, lè ètènu",
+      "trad": "et tous ses serviteurs l'entouraient, debout",
+      "ref": "1 Samuel 22:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fḭ ètofḭ na",
+  "cat": "expression",
+  "sens": "avertir en secret",
+  "exemple": "Àmè ɖekpe mu xà fḭ ètofḭ na mù",
+  "trad": "Personne ne s'est donné la peine de m'avertir en secret",
+  "ref": "1 Samuel 22:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "avertir en secret",
+    "var": "fḭ tofḭ na",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 23:16",
+     "1 Samuel 22:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè ɖekpe mu xà fḭ ètofḭ na mù",
+      "trad": "Personne ne s'est donné la peine de m'avertir en secret",
+      "ref": "1 Samuel 22:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sè … be nyikɔ",
+  "cat": "expression",
+  "sens": "entendre parler de (litt. entendre le nom de)",
+  "exemple": "Saolò sè David ku yebe ŋutimewo be nyikɔ",
+  "trad": "Saül entendit parler de David et de ses compagnons",
+  "ref": "1 Samuel 22:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "entendre parler de (litt. entendre le nom de)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 22:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò sè David ku yebe ŋutimewo be nyikɔ",
+      "trad": "Saül entendit parler de David et de ses compagnons",
+      "ref": "1 Samuel 22:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ ètamè na … ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "(trɔ ètamè na X ɖo Y ŋuti) monter X contre Y",
+  "exemple": "èvi nyèa trɔ ètamè na sumɔ̰vi nyè ɖo ŋuti nyè",
+  "trad": "mon fils a monté mon serviteur contre moi",
+  "ref": "1 Samuel 22:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(trɔ ètamè na X ɖo Y ŋuti) monter X contre Y",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 22:8"
+    ],
+    "exemples": [
+     {
+      "mina": "èvi nyèa trɔ ètamè na sumɔ̰vi nyè ɖo ŋuti nyè",
+      "trad": "mon fils a monté mon serviteur contre moi",
+      "ref": "1 Samuel 22:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "va ètamè na",
+  "cat": "expression",
+  "sens": "(va ètamè na X) venir à l'esprit de X",
+  "exemple": "ènyà kèa mu va ètamè na mù",
+  "trad": "cette affaire ne m'est pas venue à l'esprit",
+  "ref": "1 Samuel 22:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(va ètamè na X) venir à l'esprit de X",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 22:15"
+    ],
+    "exemples": [
+     {
+      "mina": "ènyà kèa mu va ètamè na mù",
+      "trad": "cette affaire ne m'est pas venue à l'esprit",
+      "ref": "1 Samuel 22:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "biɔ ènu gɔ̰mè sè",
+  "cat": "expression",
+  "sens": "consulter (Dieu)",
+  "exemple": "Ahimèlɛk biɔ ènu gɔ̰mè sè na ɛ̀, lè Tɔhonɔ̀ gbɔ",
+  "trad": "Ahimélek a consulté le Seigneur pour lui",
+  "ref": "1 Samuel 22:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "consulter (Dieu)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 22:10",
+     "1 Samuel 22:13",
+     "1 Samuel 22:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Ahimèlɛk biɔ ènu gɔ̰mè sè na ɛ̀, lè Tɔhonɔ̀ gbɔ",
+      "trad": "Ahimélek a consulté le Seigneur pour lui",
+      "ref": "1 Samuel 22:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wɔ̀ ànùkua na",
+  "cat": "expression",
+  "sens": "être fidèle à",
+  "exemple": "kè wɔ̀nà ànùkua na wɔ̀ wu David",
+  "trad": "qui t'est plus fidèle que David",
+  "ref": "1 Samuel 22:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être fidèle à",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 11:23",
+     "1 Samuel 22:14"
+    ],
+    "exemples": [
+     {
+      "mina": "kè wɔ̀nà ànùkua na wɔ̀ wu David",
+      "trad": "qui t'est plus fidèle que David",
+      "ref": "1 Samuel 22:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bùbume",
+  "cat": "nom",
+  "sens": "personne honorée, respectée",
+  "exemple": "Bùbume be nyi lè èfìɔ be àxuea mè",
+  "trad": "Il est un homme honoré dans la maison du roi",
+  "ref": "1 Samuel 22:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "personne honorée, respectée",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 22:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Bùbume be nyi lè èfìɔ be àxuea mè",
+      "trad": "Il est un homme honoré dans la maison du roi",
+      "ref": "1 Samuel 22:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ ènyà ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "accuser, porter une accusation contre",
+  "exemple": "Èfìɔ bùbùtɔ mu gbà sɔ ènyà ɖo yebe sumɔ̰vi ku xòmètɔ nyè ɖekpe ŋuti ò",
+  "trad": "Que l'honorable roi n'accuse plus son serviteur ni personne de ma famille",
+  "ref": "1 Samuel 22:15",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "accuser, porter une accusation contre",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 16:20",
+     "Actes 25:7",
+     "1 Samuel 22:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Èfìɔ bùbùtɔ mu gbà sɔ ènyà ɖo yebe sumɔ̰vi ku xòmètɔ nyè ɖekpe ŋuti ò",
+      "trad": "Que l'honorable roi n'accuse plus son serviteur ni personne de ma famille",
+      "ref": "1 Samuel 22:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fli … ò",
+  "cat": "expression",
+  "sens": "(mu … fli ò) pas même un peu, pas du tout",
+  "exemple": "ènyà kèa mu va ètamè na mù, fli ŋutɔ tsa̰ ò",
+  "trad": "cette affaire ne m'est même pas un peu venue à l'esprit",
+  "ref": "1 Samuel 22:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(mu … fli ò) pas même un peu, pas du tout",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 22:15"
+    ],
+    "exemples": [
+     {
+      "mina": "ènyà kèa mu va ètamè na mù, fli ŋutɔ tsa̰ ò",
+      "trad": "cette affaire ne m'est même pas un peu venue à l'esprit",
+      "ref": "1 Samuel 22:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ku kpò … la ku",
+  "cat": "expression",
+  "sens": "(ku kpò X la ku) X mourra à coup sûr",
+  "exemple": "Ku kpò mì la ku",
+  "trad": "Vous mourrez à coup sûr",
+  "ref": "1 Samuel 22:16",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "(ku kpò X la ku) X mourra à coup sûr",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:39",
+     "1 Samuel 22:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Ku kpò mì la ku",
+      "trad": "Vous mourrez à coup sûr",
+      "ref": "1 Samuel 22:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tɔ àlɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "porter la main sur, toucher",
+  "exemple": "ɖekpe mu djro be yèa tɔ àlɔ̀ Tɔhonɔ̀ be hṵbonɔawo ò",
+  "trad": "aucun ne voulut porter la main sur les prêtres du Seigneur",
+  "ref": "1 Samuel 22:17",
+  "statut": "attesté",
+  "nom": "àlɔ̀",
+  "verbe": "tɔ",
+  "acceptions": [
+   {
+    "sens": "porter la main sur, toucher",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 22:17"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖekpe mu djro be yèa tɔ àlɔ̀ Tɔhonɔ̀ be hṵbonɔawo ò",
+      "trad": "aucun ne voulut porter la main sur les prêtres du Seigneur",
+      "ref": "1 Samuel 22:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vifɛ̰ hṵkɔ̰ɛ",
+  "cat": "nom",
+  "sens": "nouveau-né",
+  "exemple": "Saolò na wo wù ŋusùwo, nyɔ̰nùwo, ɖèviwo, vifɛ̰ hṵkɔ̰ɛwo",
+  "trad": "Saül fit tuer les hommes, les femmes, les enfants et les nouveau-nés",
+  "ref": "1 Samuel 22:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nouveau-né",
+    "var": "hṵkɔ̰ɛ̰",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 7:19",
+     "1 Samuel 22:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò na wo wù ŋusùwo, nyɔ̰nùwo, ɖèviwo, vifɛ̰ hṵkɔ̰ɛwo",
+      "trad": "Saül fit tuer les hommes, les femmes, les enfants et les nouveau-nés",
+      "ref": "1 Samuel 22:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ga̰ga̰ be tèpe",
+  "cat": "nom",
+  "sens": "lieu sûr",
+  "exemple": "Wò lè ga̰ga̰ be tèpe",
+  "trad": "Tu es dans un lieu sûr",
+  "ref": "1 Samuel 22:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "lieu sûr",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 22:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò lè ga̰ga̰ be tèpe",
+      "trad": "Tu es dans un lieu sûr",
+      "ref": "1 Samuel 22:23"
      }
     ]
    }

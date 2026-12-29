@@ -8,9 +8,9 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (29 décembre 2026)
-- **4317 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **4348 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
 - **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14 et 1 Samuel 1-20 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel en cours** : chapitres 1 à 20 versés le 29 décembre 2026. Prochain : 1 Samuel 21.
+- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel en cours** : chapitres 1 à 22 versés le 29 décembre 2026. Prochain : 1 Samuel 23.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
 ## Google et la suite du site (28 décembre 2026)
@@ -121,7 +121,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Luc 18, laissé de côté car « (?) » : *èdjì ɖè lè pò na*.
 - Actes 21, laissés de côté car « (?) » : *ku edji vɔ*, *kpò ye* (« à coup sûr »), *wu e ŋu* ; et *lèlèɖì* « purification », vu seulement dans une ligne « (?) ».
 - Actes 22, laissés de côté car « (?) » : *bu ŋùmè na*.
-- Actes 23, laissé de côté car « (?) » : *fḭ tofḭ na*.
+- Actes 23, laissé de côté car « (?) » : *fḭ tofḭ na*. Versé depuis : confirmé par 1 Samuel 22:8 (*fḭ ètofḭ na*).
 - Actes 24, laissés de côté car « (?) » : *nya ènu na* (être reconnaissant à). *ègbe dji* (à l'étranger) est versé depuis Tobit 1:2.
 - Actes 25, laissés de côté car « (?) » : *yì èkpavi* (se retirer pour délibérer), *àgbònùgla* (conseiller), *ku yɛyì* (en grande pompe).
 - Actes 26, laissé de côté car « (?) » : *tù àfɔ̀ èhṵa nu* (donner des coups de pied contre l'aiguillon).
@@ -147,6 +147,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - 1 Samuel 15, laissé de côté car « (?) » : *àze* (sorcellerie ? ; la BFC dit « idolâtrie »). 1 Samuel 16 : rien, aucune ligne « (?) ».
 - 1 Samuel 17, laissés de côté car « (?) » : *èhũvi* (cylindre ou navette du tisserand ?), *le jɔ̀* (prendre position ?). 1 Samuel 18, laissé de côté : *ji vɔ* (et encore plus ?).
 - 1 Samuel 19 et 20 : rien, aucune ligne « (?) ».
+- 1 Samuel 21, laissé de côté car « (?) » : *gbe be* dans *èfìɔ be èdɔ kè gbe be dɔ̃ mù ɖoɖaa* (21:9). 1 Samuel 22 : rien, aucune ligne « (?) ».
 - *djiɖùɖu* « victoire » (1 Samuel 14:45) est noté en variante de *èdjiɖùɖu*, pour ne pas créer de doublon avec *djiɖùɖu* « règne ».
 - À trancher par l'autrice : *kpà àbòbo* garde « s'inquiéter » (Actes 20:10) à côté de « pousser de grands cris » (1 Samuel 4:5) ; le premier sens est peut-être à retirer.
 
