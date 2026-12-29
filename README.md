@@ -28,6 +28,8 @@ Site : https://miss-mina-ewe.github.io/dictionnaire-mina/
 
 ## Mettre à jour le site
 - Après chaque modification de `docs/mots.json`, lancer `python3 outils/generer.py` : il écrit les mots directement dans `docs/index.html` (pour que Google les lise), met à jour le nombre de mots et `docs/sitemap.xml`.
+- La note « À lire avant d'utiliser ce dictionnaire » s'écrit à la main dans `docs/index.html` ; elle reste courte (voir `SUIVI.md`).
+- Nouvelle catégorie : l'ajouter dans `ABREV` et dans `LEGENDE` (`docs/index.html`), puis lancer `generer.py`.
 
 ## Police
 - Le site utilise la police **Andika** (SIL International, licence libre OFL), hébergée dans `docs/fonts/` : version complète, qui affiche correctement ɛ, ɔ, ɖ, ŋ et le tilde souscrit (a̰, ɛ̰, ɔ̰).
@@ -42,7 +44,7 @@ Site : https://miss-mina-ewe.github.io/dictionnaire-mina/
 - Exemples : courts extraits (moins de 10 mots) de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014), avec leur référence. Jamais de verset complet.
 - Graphie : *j* et *c* n'existent pas en mina. Là où la Bible Gɛ̃gbe écrit *j* et *c*, on écrit *dj* et *ts* (dans `mot`, `exemple` et les mots mina cités dans `sens`). Le *o* nasal s'écrit *ɔ̰* (comme la Bible), jamais *o̰* : le *õ* de la grammaire devient *ɔ̰*. Tons en **écriture pédagogique** : accent grave = bas, aigu = haut, *ǎ* = montant, *â* = descendant ; **une voyelle sans accent a un ton non vérifié** (la Bible ne note que les bas).
 - Après chaque nouveau chapitre aligné : compléter les articles existants, ajouter les mots nouveaux et sûrs, passer en `confirmé` ce qui le devient (voir « Nouveau chapitre » dans `SUIVI.md`).
-- `cat` : sur la page, la catégorie est abrégée ; la liste « Abréviations » donne leur sens complet, et toucher une abréviation l'affiche. Valeurs : nom, verbe, adjectif, adverbe, pronom, numéral, conjonction, postposition, particule, interjection, idéophone ou expression (tournure de plusieurs mots) ; pronoms, déterminants et particules précisés (ex. `pronom possessif`, `déterminant démonstratif`, `particule de négation`). Sur la page, affichées en abrégé : n., v., a., adv., pr., num., conj., postp., part., intj., id., loc. Suivre l'emploi vu dans l'exemple ; ajouter « ? » en cas de doute (ex. `verbe ?`).
+- `cat` : sur la page, la catégorie est abrégée ; la liste « Abréviations » donne leur sens complet, et toucher une abréviation l'affiche. Valeurs : nom, verbe, adjectif, adverbe, pronom, numéral, conjonction, postposition, particule, interjection, idéophone ou expression (tournure de plusieurs mots) ; pronoms, déterminants et particules précisés (ex. `pronom possessif`, `déterminant démonstratif`, `particule de négation`, `particule de subordination`). Sur la page, affichées en abrégé : n., v., a., adv., pr., num., conj., postp., part., intj., id., loc. Suivre l'emploi vu dans l'exemple ; ajouter « ? » en cas de doute (ex. `verbe ?`).
 - `ref` : un seul verset (ex. `Marc 4:41`), pas une plage ; pour un titre de section, `Genèse 32:23-33 (titre)`.
 - L'exemple doit contenir tous les éléments d'une tournure en plusieurs morceaux (ex. pour *dà ɖo … dji*, l'exemple va jusqu'au *dji*).
 - Ordre alphabétique : a b d ɖ dj e ɛ f g gb ɣ h x i k kp l m n ny ŋ o ɔ p r s t ts u v w y z ; *dj*, *gb*, *kp*, *ny*, *ts* comptent comme une seule lettre (accents et « … » initiaux ignorés). Pas de *ƒ* ni de *ʋ* en mina ; *ɣ* est rare (souvent dit *h*).

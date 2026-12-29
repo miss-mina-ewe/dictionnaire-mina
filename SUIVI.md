@@ -8,10 +8,19 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (29 décembre 2026)
-- **4539 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **4540 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
 - **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14 et 1 Samuel 1-20 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
 - **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel terminé** (chapitres 1 à 31, versés le 29 décembre 2026). **2 Samuel en cours** : chapitres 1 à 7 versés. Prochain : 2 Samuel 8.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
+
+## La note « À lire avant d'utiliser ce dictionnaire » (29 décembre 2026)
+- **Demande de l'autrice :** n'y garder que ce dont le lecteur a réellement besoin. Ne pas y remettre la méthode d'alignement, l'ordre alphabétique, l'origine des tons ni les détails sur l'autrice.
+- **Contenu actuel :** Fiabilité, Orthographe, Tons, Écriture pédagogique et écriture courante, Lire un article, Mina de Lomé, Sources (la mention que la Bible « a été d'une grande aide » reste).
+- **Tons :** le dictionnaire sera, avec le temps, entièrement en écriture pédagogique. En attendant, une voyelle sans accent a un ton pas encore vérifié ; elle n'est pas forcément basse. La règle de l'écriture courante vient de la charte (`4_charte/charte_gbe_nlonlo.md`, dépôt `projet-ewe-mina`).
+- **Retiré de la page :** les six règles de lecture des tons dans une phrase (Ako et de Barros, § 7 et § 125-128). Elles se retrouvent dans l'ancienne page : `git show df22f5d:docs/index.html`. Une petite page à part pour les apprenants a été proposée, sans réponse de l'autrice.
+
+## *à¹* et *à²* (29 décembre 2026)
+La fiche *à* est séparée en deux, avec l'accord de l'autrice : *à¹*, `particule interrogative` (Marc 14:19, Marc 7:18, Actes 12:15) ; *à²*, `particule de subordination` (part. sub.), qui ferme un groupe en « si » ou « quand » (Luc 18:26, Luc 16:27). À vérifier : le nom de la catégorie de *à²* dans la grammaire d'Ako et de Barros, et un exemple de *à²* avec « quand ».
 
 ## Google et la suite du site (28 décembre 2026)
 Décisions de l'autrice : **on continue comme avant, avec le lien GitHub.** Ne pas lui reproposer ces sujets tant qu'elle n'en parle pas.
