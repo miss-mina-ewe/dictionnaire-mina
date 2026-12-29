@@ -7526,7 +7526,8 @@
      "Marc 9:15",
      "Tobit 5:10",
      "Tobit 7:1",
-     "Tobit 9:6"
+     "Tobit 9:6",
+     "1 Samuel 25:5"
     ]
    },
    {
@@ -15125,7 +15126,25 @@
   "exemple": "Ègbɔnɔ èkà àtɔ̰",
   "trad": "deux cents chèvres",
   "ref": "Genèse 32:15",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "deux cents (5 × 40)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 32:15",
+     "1 Samuel 25:13",
+     "1 Samuel 25:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Ègbɔnɔ èkà àtɔ̰",
+      "trad": "deux cents chèvres",
+      "ref": "Genèse 32:15"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èkà èwì vɔ àtɔ̰",
@@ -18492,7 +18511,24 @@
   "exemple": "Wo mu gba̰nà èvò lè àŋùdjati dji ò",
   "trad": "on ne cueille pas de figues sur un buisson d'épines",
   "ref": "Luc 6:44",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "figue",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 6:44",
+     "1 Samuel 25:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo mu gba̰nà èvò lè àŋùdjati dji ò",
+      "trad": "on ne cueille pas de figues sur un buisson d'épines",
+      "ref": "Luc 6:44"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èvo be àyu",
@@ -23236,11 +23272,42 @@
  {
   "mot": "xa",
   "cat": "verbe",
-  "sens": "encercler",
+  "sens": "encercler, traquer (un gibier)",
   "exemple": "ye èdùa mè be àmèwo va xa àxuea",
   "trad": "les gens de la ville vinrent encercler la maison",
   "ref": "Genèse 19:4",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "encercler",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 19:4",
+     "Actes 17:5"
+    ],
+    "exemples": [
+     {
+      "mina": "ye èdùa mè be àmèwo va xa àxuea",
+      "trad": "les gens de la ville vinrent encercler la maison",
+      "ref": "Genèse 19:4"
+     }
+    ]
+   },
+   {
+    "sens": "traquer (un gibier)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 26:20"
+    ],
+    "exemples": [
+     {
+      "mina": "wo le xa mù, sìgbè lekè wo xana tèkle",
+      "trad": "on me traque comme on traque une perdrix",
+      "ref": "1 Samuel 26:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "xà",
@@ -34425,7 +34492,25 @@
   "exemple": "… ènyè ɖèka pɛɛ ye sò Yɔrdàn be ètɔ̀a …",
   "trad": "… j'étais tout seul quand j'ai traversé le Jourdain …",
   "ref": "Genèse 32:11",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tout seul",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 32:11",
+     "1 Samuel 26:8"
+    ],
+    "exemples": [
+     {
+      "mina": "… ènyè ɖèka pɛɛ ye sò Yɔrdàn be ètɔ̀a …",
+      "trad": "… j'étais tout seul quand j'ai traversé le Jourdain …",
+      "ref": "Genèse 32:11"
+     }
+    ],
+    "var": "pɛ"
+   }
+  ]
  },
  {
   "mot": "pɛpɛpɛ",
@@ -42064,7 +42149,24 @@
   "exemple": "… ɖè nène mèa to lè tɔ̀ wòwo dòmè",
   "trad": "… on fera sortir cette personne d'entre les tiens",
   "ref": "Genèse 17:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "les tiens",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 17:14",
+     "1 Samuel 25:6"
+    ],
+    "exemples": [
+     {
+      "mina": "… ɖè nène mèa to lè tɔ̀ wòwo dòmè",
+      "trad": "… on fera sortir cette personne d'entre les tiens",
+      "ref": "Genèse 17:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tɔ … gbɔ̰gblɔ̰",
@@ -58471,11 +58573,42 @@
  {
   "mot": "biɔ … ta",
   "cat": "expression",
-  "sens": "demander après",
+  "sens": "demander après, demander en mariage",
   "exemple": "lè biɔ Simɔ̀n be àxomè ta",
   "trad": "demandaient après la maison de Simon",
   "ref": "Actes 10:17",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "demander après",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 9:11",
+     "Actes 10:17"
+    ],
+    "exemples": [
+     {
+      "mina": "lè biɔ Simɔ̀n be àxomè ta",
+      "trad": "demandaient après la maison de Simon",
+      "ref": "Actes 10:17"
+     }
+    ]
+   },
+   {
+    "sens": "demander en mariage",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:39"
+    ],
+    "exemples": [
+     {
+      "mina": "wo yì biɔ Àbìgaɛl ta",
+      "trad": "on alla demander Abigaïl en mariage",
+      "ref": "1 Samuel 25:39"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èhṵnyra̰nu",
@@ -59305,7 +59438,24 @@
   "exemple": "eye be wɔ̀nà ènu djɔ̀djɔɛa",
   "trad": "et fait ce qui est juste",
   "ref": "Actes 10:35",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chose juste",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 10:35",
+     "1 Samuel 26:23"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be wɔ̀nà ènu djɔ̀djɔɛa",
+      "trad": "et fait ce qui est juste",
+      "ref": "Actes 10:35"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpeɖoŋutɔ",
@@ -59355,7 +59505,7 @@
  {
   "mot": "ènuɖoɖo",
   "cat": "nom",
-  "sens": "créature (litt. chose créée)",
+  "sens": "créature (litt. chose créée), bien, ce qu'on possède",
   "exemple": "ènuɖoɖo kè mè àgbè gbɔ̰gbɔ̰ … lè",
   "trad": "toute créature qui a en elle un souffle de vie",
   "ref": "Genèse 7:15",
@@ -59375,6 +59525,20 @@
      "Tobit 8:5"
     ],
     "statut": "confirmé"
+   },
+   {
+    "sens": "bien, ce qu'on possède",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:21"
+    ],
+    "exemples": [
+     {
+      "mina": "mù lebè na ŋusù kèa be ènuɖoɖowo keŋu",
+      "trad": "j'ai veillé sur tous les biens de cet homme",
+      "ref": "1 Samuel 25:21"
+     }
+    ]
    }
   ]
  },
@@ -60823,10 +60987,28 @@
   "exemple": "àmè kè le kpà èfu na ɛ̀a",
   "trad": "celui qui lui tond la laine",
   "ref": "Actes 8:32",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "kpà",
   "nom": "èfu",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "tondre (litt. couper le poil)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 8:32",
+     "1 Samuel 25:2",
+     "1 Samuel 25:7"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kè le kpà èfu na ɛ̀a",
+      "trad": "celui qui lui tond la laine",
+      "ref": "Actes 8:32"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "le èmɔ yì",
@@ -71202,13 +71384,14 @@
   "exemple": "hṵbonɔa be èvi-ŋusùwo nyi yàkàme",
   "trad": "les fils du prêtre étaient des vauriens",
   "ref": "1 Samuel 2:12",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "vaurien (litt. personne vaine)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 2:12"
+     "1 Samuel 2:12",
+     "1 Samuel 25:25"
     ],
     "exemples": [
      {
@@ -71490,7 +71673,8 @@
     "sens": "chance, bonheur",
     "statut": "attesté",
     "preuves": [
-     "1 Samuel 2:32"
+     "1 Samuel 2:32",
+     "1 Samuel 25:6"
     ],
     "exemples": [
      {
@@ -71498,7 +71682,8 @@
       "trad": "la chance que Dieu donnera à mon peuple",
       "ref": "1 Samuel 2:32"
      }
-    ]
+    ],
+    "var": "djɔ̀gbè nyuɛ̰"
    }
   ]
  },
@@ -76002,13 +76187,14 @@
   "exemple": "vɛ̰ ègò ɖèka",
   "trad": "une outre de vin",
   "ref": "1 Samuel 16:20",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "outre, flacon de vin",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 16:20"
+     "1 Samuel 16:20",
+     "1 Samuel 25:18"
     ],
     "exemples": [
      {
@@ -77415,15 +77601,16 @@
   "exemple": "Ne wò ŋutɔ, wò nya ènua",
   "trad": "si tu as du bon sens",
   "ref": "1 Samuel 20:31",
-  "statut": "attesté",
+  "statut": "confirmé",
   "nom": "ènu",
   "verbe": "nya",
   "acceptions": [
    {
     "sens": "être sage, avoir du bon sens",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 20:31"
+     "1 Samuel 20:31",
+     "1 Samuel 25:3"
     ],
     "exemples": [
      {
@@ -78721,13 +78908,14 @@
   "exemple": "Àmè kɛ yomè ye wò le tḭ ò?",
   "trad": "Qui poursuis-tu ?",
   "ref": "1 Samuel 24:15",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "poursuivre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 24:15"
+     "1 Samuel 24:15",
+     "1 Samuel 26:18"
     ],
     "exemples": [
      {
@@ -78771,13 +78959,14 @@
   "exemple": "nyè mu sù èyɔ̀ɛvi ŋutɔ tsa̰ òa",
   "trad": "je n'égale même pas une puce",
   "ref": "1 Samuel 24:15",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "puce",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 24:15"
+     "1 Samuel 24:15",
+     "1 Samuel 26:20"
     ],
     "exemples": [
      {
@@ -78887,6 +79076,799 @@
       "mina": "eye wò mu la gṵ nyikɔ nyè",
       "trad": "et tu n'effaceras pas mon nom",
       "ref": "1 Samuel 24:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "klàko",
+  "cat": "nom",
+  "sens": "gâteau, galette",
+  "exemple": "èvò-kusɛ̰sɛ̰ klàko èkà àtɔ̰",
+  "trad": "deux cents gâteaux de figues",
+  "ref": "1 Samuel 25:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "gâteau, galette",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:6",
+     "1 Samuel 25:18"
+    ],
+    "exemples": [
+     {
+      "mina": "èvò-kusɛ̰sɛ̰ klàko èkà àtɔ̰",
+      "trad": "deux cents gâteaux de figues",
+      "ref": "1 Samuel 25:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɛ̰ èta mè",
+  "cat": "expression",
+  "sens": "être dur (litt. avoir la tête dure)",
+  "exemple": "Ŋusùa ya sɛ̰na èta mè",
+  "trad": "Le mari, lui, était dur",
+  "ref": "1 Samuel 25:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être dur (litt. avoir la tête dure)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 12:3",
+     "1 Samuel 25:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Ŋusùa ya sɛ̰na èta mè",
+      "trad": "Le mari, lui, était dur",
+      "ref": "1 Samuel 25:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sope",
+  "cat": "nom",
+  "sens": "lieu d'où l'on vient",
+  "exemple": "àmè kèwo be sope nyè mu nya ŋutɔ tsa̰ òa",
+  "trad": "des gens dont je ne sais même pas d'où ils viennent",
+  "ref": "1 Samuel 25:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lieu d'où l'on vient",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 36:40",
+     "1 Samuel 25:11"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kèwo be sope nyè mu nya ŋutɔ tsa̰ òa",
+      "trad": "des gens dont je ne sais même pas d'où ils viennent",
+      "ref": "1 Samuel 25:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè ɖokoe … sinu",
+  "cat": "expression",
+  "sens": "par soi-même (litt. dans sa propre main)",
+  "exemple": "sɔ biɔ èhlɔ̰ lè ɖokoe wò sinu",
+  "trad": "en te vengeant toi-même",
+  "ref": "1 Samuel 25:31",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "par soi-même (litt. dans sa propre main)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 25:31",
+     "1 Samuel 25:33"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ biɔ èhlɔ̰ lè ɖokoe wò sinu",
+      "trad": "en te vengeant toi-même",
+      "ref": "1 Samuel 25:31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èla̰nyìpe",
+  "cat": "nom",
+  "sens": "domaine d'élevage (litt. lieu où l'on élève les bêtes)",
+  "exemple": "kè ɖo èla̰nyìpe ɖo Karmèl nyigba̰a dji",
+  "trad": "qui avait un domaine d'élevage dans le pays de Karmel",
+  "ref": "1 Samuel 25:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "domaine d'élevage (litt. lieu où l'on élève les bêtes)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:2"
+    ],
+    "exemples": [
+     {
+      "mina": "kè ɖo èla̰nyìpe ɖo Karmèl nyigba̰a dji",
+      "trad": "qui avait un domaine d'élevage dans le pays de Karmel",
+      "ref": "1 Samuel 25:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɛ̰-fu kpàkpa",
+  "cat": "nom",
+  "sens": "tonte des moutons",
+  "exemple": "la ɖè lè èla̰ kè mù wù na àlɛ̰-fu kpàkpa nyèa ŋuti",
+  "trad": "prélever de la viande que j'ai tuée pour la tonte de mes moutons",
+  "ref": "1 Samuel 25:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tonte des moutons",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:11"
+    ],
+    "exemples": [
+     {
+      "mina": "la ɖè lè èla̰ kè mù wù na àlɛ̰-fu kpàkpa nyèa ŋuti",
+      "trad": "prélever de la viande que j'ai tuée pour la tonte de mes moutons",
+      "ref": "1 Samuel 25:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "koloe",
+  "cat": "adjectif",
+  "sens": "grillé (en parlant du grain)",
+  "exemple": "èbli koloe djidjenu àtɔ̰",
+  "trad": "cinq mesures de grains grillés",
+  "ref": "1 Samuel 25:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "grillé (en parlant du grain)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:18"
+    ],
+    "exemples": [
+     {
+      "mina": "èbli koloe djidjenu àtɔ̰",
+      "trad": "cinq mesures de grains grillés",
+      "ref": "1 Samuel 25:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkpò",
+  "cat": "nom",
+  "sens": "grappe",
+  "exemple": "vɛ̰ku sia sia èkpò àlɔ̀ ɖèka",
+  "trad": "cent grappes de raisins secs",
+  "ref": "1 Samuel 25:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "grappe",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:18"
+    ],
+    "exemples": [
+     {
+      "mina": "vɛ̰ku sia sia èkpò àlɔ̀ ɖèka",
+      "trad": "cent grappes de raisins secs",
+      "ref": "1 Samuel 25:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sia sia",
+  "cat": "adjectif",
+  "sens": "séché, sec",
+  "exemple": "vɛ̰ku sia sia",
+  "trad": "raisins secs",
+  "ref": "1 Samuel 25:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "séché, sec",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:18"
+    ],
+    "exemples": [
+     {
+      "mina": "vɛ̰ku sia sia",
+      "trad": "raisins secs",
+      "ref": "1 Samuel 25:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɔ̀ ŋùgbe",
+  "cat": "nom",
+  "sens": "dos de la main",
+  "exemple": "Àlɔ̀ ŋùgbe ye be sɔ le do àkpe na mù",
+  "trad": "C'est avec le dos de la main qu'il me remercie",
+  "ref": "1 Samuel 25:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "dos de la main",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Àlɔ̀ ŋùgbe ye be sɔ le do àkpe na mù",
+      "trad": "C'est avec le dos de la main qu'il me remercie",
+      "ref": "1 Samuel 25:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djèɖɛ̀ na",
+  "cat": "expression",
+  "sens": "s'incliner devant",
+  "exemple": "eye be djèɖɛ̀ na David",
+  "trad": "et elle s'inclina devant David",
+  "ref": "1 Samuel 25:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'incliner devant",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:23"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be djèɖɛ̀ na David",
+      "trad": "et elle s'inclina devant David",
+      "ref": "1 Samuel 25:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmè gbalo",
+  "cat": "nom",
+  "sens": "homme de rien",
+  "exemple": "Nabal, àmè gbalo ŋua",
+  "trad": "Nabal, cet homme de rien",
+  "ref": "1 Samuel 25:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "homme de rien",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:25"
+    ],
+    "exemples": [
+     {
+      "mina": "Nabal, àmè gbalo ŋua",
+      "trad": "Nabal, cet homme de rien",
+      "ref": "1 Samuel 25:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xe èmɔ na",
+  "cat": "expression",
+  "sens": "empêcher (litt. barrer le chemin à)",
+  "exemple": "Tɔhonɔ̀ ye xe èmɔ na wò",
+  "trad": "c'est le Seigneur qui t'a empêché",
+  "ref": "1 Samuel 25:26",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "empêcher (litt. barrer le chemin à)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:6",
+     "1 Samuel 25:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ ye xe èmɔ na wò",
+      "trad": "c'est le Seigneur qui t'a empêché",
+      "ref": "1 Samuel 25:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo sòso ɖèka",
+  "cat": "expression",
+  "sens": "avoir le même sort",
+  "exemple": "ku Nabal ne ɖo sòso ɖèka",
+  "trad": "qu'ils aient le même sort que Nabal",
+  "ref": "1 Samuel 25:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avoir le même sort",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:26"
+    ],
+    "exemples": [
+     {
+      "mina": "ku Nabal ne ɖo sòso ɖèka",
+      "trad": "qu'ils aient le même sort que Nabal",
+      "ref": "1 Samuel 25:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bùbu djèsìdo",
+  "cat": "nom",
+  "sens": "marque de respect, cadeau",
+  "exemple": "Àpetɔ nyè ne lɔ̰ bùbu djèsìdo",
+  "trad": "Que mon maître accepte la marque de respect",
+  "ref": "1 Samuel 25:27",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "marque de respect, cadeau",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Àpetɔ nyè ne lɔ̰ bùbu djèsìdo",
+      "trad": "Que mon maître accepte la marque de respect",
+      "ref": "1 Samuel 25:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "klɛ̰ àfɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "trébucher, faire un faux pas",
+  "exemple": "Mu djè be àpetɔ nyè ne klɛ̰ àfɔ̀",
+  "trad": "Il ne faut pas que mon maître trébuche",
+  "ref": "1 Samuel 25:31",
+  "statut": "attesté",
+  "nom": "àfɔ̀",
+  "verbe": "klɛ̰",
+  "acceptions": [
+   {
+    "sens": "trébucher, faire un faux pas",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:31"
+    ],
+    "exemples": [
+     {
+      "mina": "Mu djè be àpetɔ nyè ne klɛ̰ àfɔ̀",
+      "trad": "Il ne faut pas que mon maître trébuche",
+      "ref": "1 Samuel 25:31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mu àhà",
+  "cat": "syntagme verbal",
+  "sens": "être ivre",
+  "exemple": "Nabal lè djìdjɔɛ mè, eye be mu àhà",
+  "trad": "Nabal était dans la joie et il était ivre",
+  "ref": "1 Samuel 25:36",
+  "statut": "confirmé",
+  "nom": "àhà",
+  "verbe": "mu",
+  "acceptions": [
+   {
+    "sens": "être ivre",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:45",
+     "1 Samuel 25:36"
+    ],
+    "exemples": [
+     {
+      "mina": "Nabal lè djìdjɔɛ mè, eye be mu àhà",
+      "trad": "Nabal était dans la joie et il était ivre",
+      "ref": "1 Samuel 25:36"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhà kɔ̀ na",
+  "cat": "expression",
+  "sens": "(àhà kɔ̀ na X) X est dégrisé",
+  "exemple": "ekè àhà a kɔ̀ na Nabal vɔ̀ a",
+  "trad": "quand Nabal fut dégrisé",
+  "ref": "1 Samuel 25:37",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(àhà kɔ̀ na X) X est dégrisé",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:37"
+    ],
+    "exemples": [
+     {
+      "mina": "ekè àhà a kɔ̀ na Nabal vɔ̀ a",
+      "trad": "quand Nabal fut dégrisé",
+      "ref": "1 Samuel 25:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sò èdji na",
+  "cat": "expression",
+  "sens": "donner un choc à (litt. saisir au cœur)",
+  "exemple": "Ènyà a sò èdji na Nabal zè ɖèka",
+  "trad": "L'affaire frappa aussitôt Nabal au cœur",
+  "ref": "1 Samuel 25:37",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "donner un choc à (litt. saisir au cœur)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:37"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènyà a sò èdji na Nabal zè ɖèka",
+      "trad": "L'affaire frappa aussitôt Nabal au cœur",
+      "ref": "1 Samuel 25:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsi tèpe ɖèka",
+  "cat": "expression",
+  "sens": "rester paralysé, sans bouger",
+  "exemple": "àleke be e tsi tèpe ɖèka",
+  "trad": "si bien qu'il resta sur place, sans bouger",
+  "ref": "1 Samuel 25:37",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "rester paralysé, sans bouger",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:37"
+    ],
+    "exemples": [
+     {
+      "mina": "àleke be e tsi tèpe ɖèka",
+      "trad": "si bien qu'il resta sur place, sans bouger",
+      "ref": "1 Samuel 25:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè èta dji na",
+  "cat": "expression",
+  "sens": "retomber sur la tête de",
+  "exemple": "Nabal be èvuɛ̰ wɔ̀wɔa djè èta dji na Nabal ŋutɔ",
+  "trad": "la méchanceté de Nabal est retombée sur sa propre tête",
+  "ref": "1 Samuel 25:39",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "retomber sur la tête de",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 25:39"
+    ],
+    "exemples": [
+     {
+      "mina": "Nabal be èvuɛ̰ wɔ̀wɔa djè èta dji na Nabal ŋutɔ",
+      "trad": "la méchanceté de Nabal est retombée sur sa propre tête",
+      "ref": "1 Samuel 25:39"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "klɔ àfɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "laver les pieds, se laver les pieds",
+  "exemple": "la klɔ àfɔ̀ na àpetɔ nyè be sumɔ̰viwo",
+  "trad": "laver les pieds des serviteurs de mon maître",
+  "ref": "1 Samuel 25:41",
+  "statut": "confirmé",
+  "nom": "àfɔ̀",
+  "verbe": "klɔ",
+  "acceptions": [
+   {
+    "sens": "laver les pieds, se laver les pieds",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:4",
+     "Tobit 6:2",
+     "1 Samuel 25:41"
+    ],
+    "exemples": [
+     {
+      "mina": "la klɔ àfɔ̀ na àpetɔ nyè be sumɔ̰viwo",
+      "trad": "laver les pieds des serviteurs de mon maître",
+      "ref": "1 Samuel 25:41"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bèkpɔɛ",
+  "cat": "nom",
+  "sens": "espion",
+  "exemple": "E dɔ̰ bèkpɔɛwo ɖoɖa",
+  "trad": "Il envoya des espions",
+  "ref": "1 Samuel 26:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "espion",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 26:4"
+    ],
+    "exemples": [
+     {
+      "mina": "E dɔ̰ bèkpɔɛwo ɖoɖa",
+      "trad": "Il envoya des espions",
+      "ref": "1 Samuel 26:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zè ɖèka pɛ kpò",
+  "cat": "expression",
+  "sens": "une seule fois",
+  "exemple": "Zè ɖèka pɛ kpò ma trɔ̰ ɛ̀",
+  "trad": "Je ne le piquerai qu'une seule fois",
+  "ref": "1 Samuel 26:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "une seule fois",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 26:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Zè ɖèka pɛ kpò ma trɔ̰ ɛ̀",
+      "trad": "Je ne le piquerai qu'une seule fois",
+      "ref": "1 Samuel 26:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èsìgo",
+  "cat": "nom",
+  "sens": "cruche, gourde d'eau",
+  "exemple": "David sɔ èhua̰ ku èsìgoa",
+  "trad": "David prit la lance et la cruche d'eau",
+  "ref": "1 Samuel 26:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cruche, gourde d'eau",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 26:11",
+     "1 Samuel 26:12",
+     "1 Samuel 26:16"
+    ],
+    "exemples": [
+     {
+      "mina": "David sɔ èhua̰ ku èsìgoa",
+      "trad": "David prit la lance et la cruche d'eau",
+      "ref": "1 Samuel 26:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do àpa ɖo èto mè na",
+  "cat": "expression",
+  "sens": "crier dans les oreilles de",
+  "exemple": "wò va le do àpa ɖo èto mè na èfìɔa",
+  "trad": "tu viens crier dans les oreilles du roi",
+  "ref": "1 Samuel 26:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "crier dans les oreilles de",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 26:14"
+    ],
+    "exemples": [
+     {
+      "mina": "wò va le do àpa ɖo èto mè na èfìɔa",
+      "trad": "tu viens crier dans les oreilles du roi",
+      "ref": "1 Samuel 26:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sè … be ègbè djèsi",
+  "cat": "expression",
+  "sens": "reconnaître la voix de",
+  "exemple": "Saolò sè David be ègbè djèsi",
+  "trad": "Saül reconnut la voix de David",
+  "ref": "1 Samuel 26:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "reconnaître la voix de",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 26:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò sè David be ègbè djèsi",
+      "trad": "Saül reconnut la voix de David",
+      "ref": "1 Samuel 26:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdjì fa na",
+  "cat": "expression",
+  "sens": "(èdjì fa na X) X s'apaise",
+  "exemple": "ne èdjì ne fa na ɛ̀",
+  "trad": "que son cœur s'apaise",
+  "ref": "1 Samuel 26:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(èdjì fa na X) X s'apaise",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 26:19"
+    ],
+    "exemples": [
+     {
+      "mina": "ne èdjì ne fa na ɛ̀",
+      "trad": "que son cœur s'apaise",
+      "ref": "1 Samuel 26:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tèkle",
+  "cat": "nom",
+  "sens": "perdrix",
+  "exemple": "sìgbè lekè wo xana tèkle, lè èto tamèa nène",
+  "trad": "comme on traque une perdrix sur la montagne",
+  "ref": "1 Samuel 26:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "perdrix",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 26:20"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè lekè wo xana tèkle, lè èto tamèa nène",
+      "trad": "comme on traque une perdrix sur la montagne",
+      "ref": "1 Samuel 26:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "blè ɖokoe",
+  "cat": "syntagme verbal",
+  "sens": "se tromper soi-même",
+  "exemple": "eye mù blè ɖokoe nyè",
+  "trad": "et je me suis trompé moi-même",
+  "ref": "1 Samuel 26:21",
+  "statut": "attesté",
+  "nom": "ɖokoe",
+  "verbe": "blè",
+  "acceptions": [
+   {
+    "sens": "se tromper soi-même",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 26:21"
+    ],
+    "exemples": [
+     {
+      "mina": "eye mù blè ɖokoe nyè",
+      "trad": "et je me suis trompé moi-même",
+      "ref": "1 Samuel 26:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgbè mè nyɔ na",
+  "cat": "expression",
+  "sens": "(àgbè mè nyɔ na X) la vie est bonne pour X",
+  "exemple": "eye àgbè mè la nyɔ na wò",
+  "trad": "et la vie te sera bonne",
+  "ref": "1 Samuel 26:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(àgbè mè nyɔ na X) la vie est bonne pour X",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 26:25"
+    ],
+    "exemples": [
+     {
+      "mina": "eye àgbè mè la nyɔ na wò",
+      "trad": "et la vie te sera bonne",
+      "ref": "1 Samuel 26:25"
      }
     ]
    }
