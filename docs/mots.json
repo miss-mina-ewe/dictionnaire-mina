@@ -1488,11 +1488,33 @@
  {
   "mot": "àhùaga",
   "cat": "nom",
-  "sens": "chef d'armée",
+  "sens": "chef d'armée, officier",
   "exemple": "gbàkudo Pikɔ̀l yebe àhùaga",
   "trad": "et Pikol, son chef d'armée",
   "ref": "Genèse 26:26",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chef d'armée",
+    "exemples": [
+     {
+      "mina": "gbàkudo Pikɔ̀l yebe àhùaga",
+      "trad": "et Pikol, son chef d'armée",
+      "ref": "Genèse 26:26"
+     }
+    ]
+   },
+   {
+    "sens": "officier",
+    "exemples": [
+     {
+      "mina": "àhùaga kè nɔ̀tè ɖo e gbɔa",
+      "trad": "l'officier qui se tenait près de lui",
+      "ref": "Actes 22:25"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àhùakɔ̰",
@@ -7822,9 +7844,10 @@
    },
    {
     "sens": "choisir, désigner",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Luc 10:1"
+     "Luc 10:1",
+     "Actes 21:32"
     ],
     "exemples": [
      {
@@ -21228,7 +21251,7 @@
  {
   "mot": "hɛ̰",
   "cat": "verbe",
-  "sens": "porter, tenir, apporter, emporter, faire vivre, entretenir",
+  "sens": "porter, tenir, apporter, emporter, faire vivre, entretenir, élever (un enfant)",
   "exemple": "kè hɛ̰ tɔ̀mèyìzea",
   "trad": "qui porte une cruche d'eau",
   "ref": "Marc 14:13",
@@ -21281,16 +21304,22 @@
     ]
    },
    {
-    "sens": "faire vivre, entretenir",
-    "statut": "attesté",
+    "sens": "faire vivre, entretenir, élever (un enfant)",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 20:34"
+     "Actes 20:34",
+     "Actes 22:3"
     ],
     "exemples": [
      {
       "mina": "èdɔ kè nyè ŋutɔ mù sɔ àlɔ̀ nyèwo wɔ̀a ye hɛ̰ mù",
       "trad": "c'est le travail que j'ai fait de mes mains qui m'a fait vivre",
       "ref": "Actes 20:34"
+     },
+     {
+      "mina": "Yèruzàlɛm fikèa ke kpò ye wo hɛ̰ mù lè",
+      "trad": "c'est ici même, à Jérusalem, qu'on m'a élevé",
+      "ref": "Actes 22:3"
      }
     ]
    }
@@ -22863,7 +22892,24 @@
   "exemple": "kaka va ɖo wètri èwogɔ̰a dji",
   "trad": "jusqu'au dixième mois",
   "ref": "Genèse 8:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jusqu'à",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 8:5",
+     "Actes 22:22"
+    ],
+    "exemples": [
+     {
+      "mina": "kaka va ɖo wètri èwogɔ̰a dji",
+      "trad": "jusqu'au dixième mois",
+      "ref": "Genèse 8:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kaka va na",
@@ -27466,18 +27512,19 @@
  {
   "mot": "lɔ̰ ɖo … dji",
   "cat": "expression",
-  "sens": "accepter",
+  "sens": "accepter, approuver",
   "exemple": "… mu lɔ̰ ɖo miabe èvo sòso be ènyàa dji …",
   "trad": "… si vous n'acceptez pas notre demande de circoncision …",
   "ref": "Genèse 34:17",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "accepter",
+    "sens": "accepter, approuver",
     "statut": "confirmé",
     "preuves": [
      "Genèse 34:17",
-     "Actes 15:38"
+     "Actes 15:38",
+     "Actes 22:20"
     ],
     "exemples": [
      {
@@ -33370,7 +33417,892 @@
   "exemple": "e sìa nɔ̀viwo lè Kristò mè",
   "trad": "il dit au revoir aux frères en Christ",
   "ref": "Actes 18:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dire au revoir à, prendre congé de",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 18:18",
+     "Actes 21:6"
+    ],
+    "exemples": [
+     {
+      "mina": "e sìa nɔ̀viwo lè Kristò mè",
+      "trad": "il dit au revoir aux frères en Christ",
+      "ref": "Actes 18:18"
+     },
+     {
+      "mina": "mi sìa mia nɔ̀nɔwo",
+      "trad": "nous nous dîmes adieu les uns aux autres",
+      "ref": "Actes 21:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdjì mè trɔtrɔ",
+  "cat": "nom",
+  "sens": "conversion",
+  "exemple": "yebe èdjì mè trɔtrɔ ŋuti",
+  "trad": "au sujet de sa conversion",
+  "ref": "Actes 22:6-16 (titre)",
   "statut": "attesté"
+ },
+ {
+  "mot": "Efesòtɔ",
+  "cat": "nom",
+  "sens": "Éphésien, habitant d'Éphèse",
+  "exemple": "Efesòtɔwo be Artemìs ye nyi ga̰a!",
+  "trad": "l'Artémis des Éphésiens est grande !",
+  "ref": "Actes 19:28",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "Éphésien, habitant d'Éphèse",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 19:28",
+     "Actes 21:29"
+    ],
+    "exemples": [
+     {
+      "mina": "Efesòtɔwo be Artemìs ye nyi ga̰a!",
+      "trad": "l'Artémis des Éphésiens est grande !",
+      "ref": "Actes 19:28"
+     }
+    ]
+   }
+  ],
+  "partie": "biblique"
+ },
+ {
+  "mot": "Romàvi djìdji",
+  "cat": "nom",
+  "sens": "Romain de naissance",
+  "exemple": "Romàvi djìdji ye mù nyi",
+  "trad": "c'est Romain de naissance que je suis",
+  "ref": "Actes 22:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "Romain de naissance",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 22:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Romàvi djìdji ye mù nyi",
+      "trad": "c'est Romain de naissance que je suis",
+      "ref": "Actes 22:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfi dìdì",
+  "cat": "nom",
+  "sens": "lieu lointain, au loin",
+  "exemple": "ɖo àfi dìdì mù la dɔ̰ wò ɖoɖa",
+  "trad": "car c'est au loin que je t'enverrai",
+  "ref": "Actes 22:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lieu lointain, au loin",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 8:3",
+     "Actes 22:21"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo àfi dìdì mù la dɔ̰ wò ɖoɖa",
+      "trad": "car c'est au loin que je t'enverrai",
+      "ref": "Actes 22:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do àpa ɖo … ta",
+  "cat": "expression",
+  "sens": "crier contre",
+  "exemple": "àmèawo le do àpa ɖo e ta",
+  "trad": "les gens criaient contre lui",
+  "ref": "Actes 22:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "crier contre",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 22:24"
+    ],
+    "exemples": [
+     {
+      "mina": "àmèawo le do àpa ɖo e ta",
+      "trad": "les gens criaient contre lui",
+      "ref": "Actes 22:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ àvìmènu",
+  "cat": "syntagme verbal",
+  "sens": "avoir une vision",
+  "exemple": "eye mù kpɔ àvìmènu",
+  "trad": "et j'eus une vision",
+  "ref": "Actes 22:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "avoir une vision",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 16:9",
+     "Actes 22:17"
+    ],
+    "exemples": [
+     {
+      "mina": "eye mù kpɔ àvìmènu",
+      "trad": "et j'eus une vision",
+      "ref": "Actes 22:17"
+     }
+    ]
+   }
+  ],
+  "verbe": "kpɔ",
+  "nom": "àvìmènu"
+ },
+ {
+  "mot": "ɖù ɖase na",
+  "cat": "syntagme verbal",
+  "sens": "témoigner pour",
+  "exemple": "ɖase kè wò la ɖù na mù lè fikèa",
+  "trad": "le témoignage que tu rendras pour moi ici",
+  "ref": "Actes 22:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "témoigner pour",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 10:43",
+     "Actes 22:18"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖase kè wò la ɖù na mù lè fikèa",
+      "trad": "le témoignage que tu rendras pour moi ici",
+      "ref": "Actes 22:18"
+     }
+    ]
+   }
+  ],
+  "verbe": "ɖù",
+  "nom": "ɖase",
+  "suite": "na"
+ },
+ {
+  "mot": "gblɔ̰ … be ènyà nyuɛ̰",
+  "cat": "expression",
+  "sens": "dire du bien de",
+  "exemple": "gblɔ̰nà yebe ènyà nyuɛ̰",
+  "trad": "disaient du bien de lui",
+  "ref": "Actes 22:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "dire du bien de",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 22:12"
+    ],
+    "exemples": [
+     {
+      "mina": "gblɔ̰nà yebe ènyà nyuɛ̰",
+      "trad": "disaient du bien de lui",
+      "ref": "Actes 22:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djɔ̀djɔɛtɔ",
+  "cat": "nom",
+  "sens": "le juste, personne juste",
+  "exemple": "ne wòa kpɔ Mawu be Jɔ̀djɔɛtɔ ɖèka tigɔ̰a",
+  "trad": "pour que tu voies le seul Juste de Dieu",
+  "ref": "Actes 22:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "le juste, personne juste",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 22:14"
+    ],
+    "exemples": [
+     {
+      "mina": "ne wòa kpɔ Mawu be Jɔ̀djɔɛtɔ ɖèka tigɔ̰a",
+      "trad": "pour que tu voies le seul Juste de Dieu",
+      "ref": "Actes 22:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "to nyàwo",
+  "cat": "syntagme verbal",
+  "sens": "dire la vérité",
+  "exemple": "la teŋu ɖù ɖase be mù le to nyàwo",
+  "trad": "pourront témoigner que je dis la vérité",
+  "ref": "Actes 22:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dire la vérité",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 5:33",
+     "Genèse 42:33",
+     "Actes 22:5"
+    ],
+    "exemples": [
+     {
+      "mina": "la teŋu ɖù ɖase be mù le to nyàwo",
+      "trad": "pourront témoigner que je dis la vérité",
+      "ref": "Actes 22:5"
+     }
+    ]
+   }
+  ],
+  "verbe": "to",
+  "nom": "nyàwo"
+ },
+ {
+  "mot": "zḭ tototo",
+  "cat": "expression",
+  "sens": "faire silence complètement",
+  "exemple": "eye àmè sia àmè zḭ tototo",
+  "trad": "et chacun fit silence complètement",
+  "ref": "Actes 21:40",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire silence complètement",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 21:40",
+     "Actes 22:2"
+    ],
+    "exemples": [
+     {
+      "mina": "eye àmè sia àmè zḭ tototo",
+      "trad": "et chacun fit silence complètement",
+      "ref": "Actes 21:40"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Aràmgbe",
+  "cat": "nom",
+  "sens": "langue araméenne, araméen",
+  "exemple": "Aràmgbe mè ye be le gblɔ̰ ènyàa na yèwo lèa",
+  "trad": "que c'est en araméen qu'il leur parlait",
+  "ref": "Actes 22:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "langue araméenne, araméen",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 21:40",
+     "Actes 22:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Aràmgbe mè ye be le gblɔ̰ ènyàa na yèwo lèa",
+      "trad": "que c'est en araméen qu'il leur parlait",
+      "ref": "Actes 22:2"
+     }
+    ],
+    "var": "Aram-gbe"
+   }
+  ]
+ },
+ {
+  "mot": "àtsrɔɛ",
+  "cat": "nom",
+  "sens": "échelle",
+  "exemple": "wo sɔ àtsrɔɛ ɖe tù ànyi",
+  "trad": "une échelle était posée sur la terre",
+  "ref": "Genèse 28:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "échelle",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 28:12"
+    ],
+    "exemples": [
+     {
+      "mina": "wo sɔ àtsrɔɛ ɖe tù ànyi",
+      "trad": "une échelle était posée sur la terre",
+      "ref": "Genèse 28:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àtsrɔkpe",
+  "cat": "nom",
+  "sens": "marche d'escalier",
+  "exemple": "Paolò tɔtè ɖo àtsrɔkpeawo dji",
+  "trad": "Paul se tint debout sur les marches",
+  "ref": "Actes 21:40",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "marche d'escalier",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 21:40"
+    ],
+    "exemples": [
+     {
+      "mina": "Paolò tɔtè ɖo àtsrɔkpeawo dji",
+      "trad": "Paul se tint debout sur les marches",
+      "ref": "Actes 21:40"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hòo",
+  "cat": "idéophone",
+  "sens": "en masse, à grand bruit",
+  "exemple": "àmèawo keŋu kplɔ̀ ɛ̀ do hòo",
+  "trad": "tous les gens le suivaient en masse",
+  "ref": "Actes 21:36",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "en masse, à grand bruit",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 22:47",
+     "Luc 23:48",
+     "Actes 21:36"
+    ],
+    "exemples": [
+     {
+      "mina": "àmèawo keŋu kplɔ̀ ɛ̀ do hòo",
+      "trad": "tous les gens le suivaient en masse",
+      "ref": "Actes 21:36"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ èta na",
+  "cat": "syntagme verbal",
+  "sens": "tirer au clair (une affaire)",
+  "exemple": "àhùagaa mu le kpɔ èta na ènyàa … òa",
+  "trad": "l'officier n'arrivait pas à tirer l'affaire au clair",
+  "ref": "Actes 21:34",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tirer au clair (une affaire)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 21:34"
+    ],
+    "exemples": [
+     {
+      "mina": "àhùagaa mu le kpɔ èta na ènyàa … òa",
+      "trad": "l'officier n'arrivait pas à tirer l'affaire au clair",
+      "ref": "Actes 21:34"
+     }
+    ]
+   }
+  ],
+  "verbe": "kpɔ",
+  "nom": "èta",
+  "suite": "na"
+ },
+ {
+  "mot": "zɔ̰ gogo",
+  "cat": "expression",
+  "sens": "s'approcher de",
+  "exemple": "Àhùaga ga̰a zɔ̰ gogo Paolò",
+  "trad": "le commandant s'approcha de Paul",
+  "ref": "Actes 21:33",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'approcher de",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 21:33"
+    ],
+    "exemples": [
+     {
+      "mina": "Àhùaga ga̰a zɔ̰ gogo Paolò",
+      "trad": "le commandant s'approcha de Paul",
+      "ref": "Actes 21:33"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhùaga ga̰",
+  "cat": "nom",
+  "sens": "commandant",
+  "exemple": "àhùaga ga̰a va Paolò gbɔ",
+  "trad": "le commandant vint auprès de Paul",
+  "ref": "Actes 22:27",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "commandant",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 21:33",
+     "Actes 22:27"
+    ],
+    "exemples": [
+     {
+      "mina": "àhùaga ga̰a va Paolò gbɔ",
+      "trad": "le commandant vint auprès de Paul",
+      "ref": "Actes 22:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dɔ̰ … to lè … mè",
+  "cat": "expression",
+  "sens": "traîner hors de, tirer hors de",
+  "exemple": "wo dɔ̰ ɛ̀ to lè mawuxɔa mè",
+  "trad": "ils le traînèrent hors du temple",
+  "ref": "Actes 21:30",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "traîner hors de, tirer hors de",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 4:29",
+     "Luc 20:15",
+     "Actes 21:30"
+    ],
+    "exemples": [
+     {
+      "mina": "wo dɔ̰ ɛ̀ to lè mawuxɔa mè",
+      "trad": "ils le traînèrent hors du temple",
+      "ref": "Actes 21:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tèpe kɔ̀kɔ̀ɛ",
+  "cat": "nom",
+  "sens": "lieu saint",
+  "exemple": "le gble èkɔ̀do na Tèpe Kɔ̀kɔ̀ɛ kèa!",
+  "trad": "en profanant ce Lieu saint !",
+  "ref": "Actes 21:28",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lieu saint",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 6:13",
+     "Actes 21:28"
+    ],
+    "exemples": [
+     {
+      "mina": "le gble èkɔ̀do na Tèpe Kɔ̀kɔ̀ɛ kèa!",
+      "trad": "en profanant ce Lieu saint !",
+      "ref": "Actes 21:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xɔ̀ na",
+  "cat": "expression",
+  "sens": "secourir",
+  "exemple": "Izràɛlviwo, mì va xɔ̀ na mi!",
+  "trad": "Israélites, venez à notre secours !",
+  "ref": "Actes 21:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "secourir",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 21:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Izràɛlviwo, mì va xɔ̀ na mi!",
+      "trad": "Israélites, venez à notre secours !",
+      "ref": "Actes 21:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gble èkɔ̀do na",
+  "cat": "syntagme verbal",
+  "sens": "profaner",
+  "exemple": "le gble èkɔ̀do na Tèpe Kɔ̀kɔ̀ɛ kèa!",
+  "trad": "en profanant ce Lieu saint !",
+  "ref": "Actes 21:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "profaner",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 21:28"
+    ],
+    "exemples": [
+     {
+      "mina": "le gble èkɔ̀do na Tèpe Kɔ̀kɔ̀ɛ kèa!",
+      "trad": "en profanant ce Lieu saint !",
+      "ref": "Actes 21:28"
+     }
+    ]
+   }
+  ],
+  "verbe": "gble",
+  "nom": "èkɔ̀do",
+  "suite": "na"
+ },
+ {
+  "mot": "tu ègà",
+  "cat": "syntagme verbal",
+  "sens": "payer, verser l'argent",
+  "exemple": "Wò la tu ègà kèwo keŋu mì la za̰ lè funua",
+  "trad": "tu paieras tout l'argent que vous dépenserez là-bas",
+  "ref": "Actes 21:24",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "payer, verser l'argent",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 23:16",
+     "Actes 21:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò la tu ègà kèwo keŋu mì la za̰ lè funua",
+      "trad": "tu paieras tout l'argent que vous dépenserez là-bas",
+      "ref": "Actes 21:24"
+     }
+    ]
+   }
+  ],
+  "verbe": "tu",
+  "nom": "ègà"
+ },
+ {
+  "mot": "lè … ɖì",
+  "cat": "expression",
+  "sens": "purifier ; lè ɖokoe ɖì : se purifier",
+  "exemple": "e lè ye ɖokoe ɖì ku wo",
+  "trad": "il se purifia avec eux",
+  "ref": "Actes 21:26",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "purifier ; lè ɖokoe ɖì : se purifier",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 15:9",
+     "Actes 21:24",
+     "Actes 21:26"
+    ],
+    "exemples": [
+     {
+      "mina": "e lè ye ɖokoe ɖì ku wo",
+      "trad": "il se purifia avec eux",
+      "ref": "Actes 21:26"
+     },
+     {
+      "mina": "E lè woabe èdjìwo ɖì",
+      "trad": "il a purifié leur cœur",
+      "ref": "Actes 15:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyì èkɔ̀do",
+  "cat": "syntagme verbal",
+  "sens": "suivre une coutume",
+  "exemple": "wo mu gbà nyì mia tɔgbewo be èkɔ̀doawo tsa̰ ò",
+  "trad": "de ne plus suivre non plus les coutumes de nos ancêtres",
+  "ref": "Actes 21:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "suivre une coutume",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 21:21"
+    ],
+    "exemples": [
+     {
+      "mina": "wo mu gbà nyì mia tɔgbewo be èkɔ̀doawo tsa̰ ò",
+      "trad": "de ne plus suivre non plus les coutumes de nos ancêtres",
+      "ref": "Actes 21:21"
+     }
+    ]
+   }
+  ],
+  "verbe": "nyì",
+  "nom": "èkɔ̀do"
+ },
+ {
+  "mot": "kito-kito",
+  "cat": "adverbe",
+  "sens": "en détail, exactement",
+  "exemple": "E fiɔ mù mia tɔgbewo be èsea kito-kito",
+  "trad": "il m'a enseigné la loi de nos ancêtres en détail",
+  "ref": "Actes 22:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "en détail, exactement",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 21:19",
+     "Actes 22:3"
+    ],
+    "exemples": [
+     {
+      "mina": "E fiɔ mù mia tɔgbewo be èsea kito-kito",
+      "trad": "il m'a enseigné la loi de nos ancêtres en détail",
+      "ref": "Actes 22:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gba̰ èdjì na",
+  "cat": "syntagme verbal",
+  "sens": "briser le cœur à, décourager",
+  "exemple": "sɔ le gba̰ èdjì na mù nènea",
+  "trad": "en me brisant ainsi le cœur",
+  "ref": "Actes 21:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "briser le cœur à, décourager",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 21:13"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ le gba̰ èdjì na mù nènea",
+      "trad": "en me brisant ainsi le cœur",
+      "ref": "Actes 21:13"
+     }
+    ]
+   }
+  ],
+  "verbe": "gba̰",
+  "nom": "èdjì",
+  "suite": "na"
+ },
+ {
+  "mot": "ègodjiblanu",
+  "cat": "nom",
+  "sens": "ceinture, cordon",
+  "exemple": "e sɔ Paolò be ègodjiblanu",
+  "trad": "il prit la ceinture de Paul",
+  "ref": "Actes 21:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ceinture, cordon",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 21:11",
+     "Genèse 38:25"
+    ],
+    "exemples": [
+     {
+      "mina": "e sɔ Paolò be ègodjiblanu",
+      "trad": "il prit la ceinture de Paul",
+      "ref": "Actes 21:11"
+     },
+     {
+      "mina": "ègodjiblanu ku èkpò kèawo",
+      "trad": "ce cordon et ce bâton",
+      "ref": "Genèse 38:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àŋɛ̀nyuɛ̰dotɔ",
+  "cat": "nom",
+  "sens": "évangéliste (celui qui annonce la bonne nouvelle)",
+  "exemple": "lè Filipò, àŋɛ̀nyuɛ̰dotɔa be àxomè",
+  "trad": "dans la maison de Philippe, l'évangéliste",
+  "ref": "Actes 21:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "évangéliste (celui qui annonce la bonne nouvelle)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 21:8"
+    ],
+    "exemples": [
+     {
+      "mina": "lè Filipò, àŋɛ̀nyuɛ̰dotɔa be àxomè",
+      "trad": "dans la maison de Philippe, l'évangéliste",
+      "ref": "Actes 21:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àpùdji-mɔzɔ̰zɔ̰",
+  "cat": "nom",
+  "sens": "voyage en mer",
+  "exemple": "miabe àpùdji-mɔzɔ̰zɔ̰a wu e nu lè funua",
+  "trad": "notre voyage en mer se termina là",
+  "ref": "Actes 21:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "voyage en mer",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 21:7"
+    ],
+    "exemples": [
+     {
+      "mina": "miabe àpùdji-mɔzɔ̰zɔ̰a wu e nu lè funua",
+      "trad": "notre voyage en mer se termina là",
+      "ref": "Actes 21:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè àgba̰",
+  "cat": "syntagme verbal",
+  "sens": "décharger",
+  "exemple": "funua ye ètɔ̀djihṵa ɖo la ɖè àgba̰ ɖo",
+  "trad": "c'est là que le bateau devait décharger",
+  "ref": "Actes 21:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "décharger",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 21:3"
+    ],
+    "exemples": [
+     {
+      "mina": "funua ye ètɔ̀djihṵa ɖo la ɖè àgba̰ ɖo",
+      "trad": "c'est là que le bateau devait décharger",
+      "ref": "Actes 21:3"
+     }
+    ]
+   }
+  ],
+  "verbe": "ɖè",
+  "nom": "àgba̰"
+ },
+ {
+  "mot": "lìɔ èhṵ ɖo",
+  "cat": "expression",
+  "sens": "accoster à (litt. tirer la barque à)",
+  "exemple": "Mi va lìɔ èhṵa ɖo Tirò",
+  "trad": "nous vînmes accoster à Tyr",
+  "ref": "Actes 21:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "accoster à (litt. tirer la barque à)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 21:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Mi va lìɔ èhṵa ɖo Tirò",
+      "trad": "nous vînmes accoster à Tyr",
+      "ref": "Actes 21:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kèɖì",
+  "cat": "verbe",
+  "sens": "se dépêcher",
+  "exemple": "Kèɖì ne wòa ɖèbla to lè Yèruzàlɛm",
+  "trad": "dépêche-toi de sortir vite de Jérusalem",
+  "ref": "Actes 22:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se dépêcher",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 9:38",
+     "Actes 22:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Kèɖì ne wòa ɖèbla to lè Yèruzàlɛm",
+      "trad": "dépêche-toi de sortir vite de Jérusalem",
+      "ref": "Actes 22:18"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sidù",
@@ -34101,6 +35033,11 @@
       "mina": "mù sɔ̀gbè ne ma yì ègàkpa mè …",
       "trad": "je suis prêt à aller en prison …",
       "ref": "Luc 22:33"
+     },
+     {
+      "mina": "mù gbà sɔ̀gbè ne ma ku lè Yèruzàlɛm",
+      "trad": "je suis aussi prêt à mourir à Jérusalem",
+      "ref": "Actes 21:13"
      }
     ]
    }
@@ -36167,7 +37104,8 @@
      "Luc 24:17",
      "Genèse 24:15",
      "Marc 5:29",
-     "Genèse 45:1"
+     "Genèse 45:1",
+     "Actes 21:32"
     ],
     "exemples": [
      {
@@ -36179,6 +37117,11 @@
       "mina": "Eye àyaa tɔtè",
       "trad": "et le vent s'arrêta",
       "ref": "Marc 4:39"
+     },
+     {
+      "mina": "wo tɔtè Paolò pòpo",
+      "trad": "ils cessèrent de frapper Paul",
+      "ref": "Actes 21:32"
      }
     ]
    },
@@ -38352,7 +39295,24 @@
   "exemple": "le hɛ̰ hṵnyàhṵnyà va miabe èdùa mè",
   "trad": "apportent le désordre dans notre ville",
   "ref": "Actes 16:20",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "désordre, trouble",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 16:20",
+     "Actes 21:34"
+    ],
+    "exemples": [
+     {
+      "mina": "le hɛ̰ hṵnyàhṵnyà va miabe èdùa mè",
+      "trad": "apportent le désordre dans notre ville",
+      "ref": "Actes 16:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "vòkla̰",
@@ -43460,7 +44420,24 @@
   "exemple": "Vɔ̀ mù sè so ŋuti wò be",
   "trad": "mais j'ai entendu dire de toi que",
   "ref": "Genèse 41:15",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "entendre parler de",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:15",
+     "Actes 21:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Vɔ̀ mù sè so ŋuti wò be",
+      "trad": "mais j'ai entendu dire de toi que",
+      "ref": "Genèse 41:15"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "pupu",
@@ -45421,11 +46398,33 @@
  {
   "mot": "veve do ènu",
   "cat": "nom",
-  "sens": "persévérance",
+  "sens": "persévérance, zèle",
   "exemple": "E lenabè na wo, ku veve do ènu",
   "trad": "ils la gardent avec persévérance",
   "ref": "Luc 8:15",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "persévérance, zèle",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 8:15",
+     "Actes 22:3"
+    ],
+    "exemples": [
+     {
+      "mina": "E lenabè na wo, ku veve do ènu",
+      "trad": "ils la gardent avec persévérance",
+      "ref": "Luc 8:15"
+     },
+     {
+      "mina": "mù sɛ̰nà Mawu ku veve do ènu",
+      "trad": "je servais Dieu avec zèle",
+      "ref": "Actes 22:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do xòmè na",
@@ -49765,7 +50764,24 @@
   "exemple": "ye tsa̰ kpɔ gomè lè sumɔ̰vi-dɔ kèa mè",
   "trad": "lui aussi a eu part à ce service",
   "ref": "Actes 1:17",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "service, travail de serviteur",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 1:17",
+     "Actes 21:19"
+    ],
+    "exemples": [
+     {
+      "mina": "ye tsa̰ kpɔ gomè lè sumɔ̰vi-dɔ kèa mè",
+      "trad": "lui aussi a eu part à ce service",
+      "ref": "Actes 1:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èkpeti",
@@ -54200,7 +55216,24 @@
   "exemple": "e lṵ èta lè Kɛ̰ŋukrèa",
   "trad": "il se rasa la tête à Cenchrées",
   "ref": "Actes 18:18",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "raser la tête",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 18:18",
+     "Actes 21:24"
+    ],
+    "exemples": [
+     {
+      "mina": "e lṵ èta lè Kɛ̰ŋukrèa",
+      "trad": "il se rasa la tête à Cenchrées",
+      "ref": "Actes 18:18"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sɔ … do … si",
