@@ -5788,11 +5788,43 @@
  {
   "mot": "tsa̰ … bɔ̀",
   "cat": "expression",
-  "sens": "ramasser, rassembler",
+  "sens": "ramasser, rassembler, se rassembler, se réunir",
   "exemple": "vifɛ̰tɔa tsa̰ yebe ènuwo keŋu bɔ̀",
   "trad": "le plus jeune rassembla tous ses biens",
   "ref": "Luc 15:13",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ramasser, rassembler",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 15:13",
+     "1 Samuel 28:4"
+    ],
+    "exemples": [
+     {
+      "mina": "vifɛ̰tɔa tsa̰ yebe ènuwo keŋu bɔ̀",
+      "trad": "le plus jeune rassembla tous ses biens",
+      "ref": "Luc 15:13"
+     }
+    ],
+    "var": "tsa̰ bɔ̀"
+   },
+   {
+    "sens": "se rassembler, se réunir",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 15:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmèdɔ̰dɔ̰awo ku èhamèmèga̰wo tsa̰ bɔ̀",
+      "trad": "Les apôtres et les anciens se réunirent",
+      "ref": "Actes 15:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "bɔ̀ ɖo",
@@ -6944,7 +6976,24 @@
   "exemple": "àhùawɔ̀nu kèwo ŋuti be donadjì ɖoa",
   "trad": "les armes auxquelles il se fiait",
   "ref": "Luc 11:22",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se fier à",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:22",
+     "1 Samuel 27:5"
+    ],
+    "exemples": [
+     {
+      "mina": "àhùawɔ̀nu kèwo ŋuti be donadjì ɖoa",
+      "trad": "les armes auxquelles il se fiait",
+      "ref": "Luc 11:22"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dogò",
@@ -7612,7 +7661,25 @@
   "exemple": "èse kè Romà-Fìɔga̰a do a",
   "trad": "les lois que l'empereur de Rome a établies",
   "ref": "Actes 17:7",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "établir une loi",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 17:7",
+     "1 Samuel 28:3",
+     "1 Samuel 28:9"
+    ],
+    "exemples": [
+     {
+      "mina": "èse kè Romà-Fìɔga̰a do a",
+      "trad": "les lois que l'empereur de Rome a établies",
+      "ref": "Actes 17:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do èta gṵ",
@@ -11592,9 +11659,10 @@
    },
    {
     "sens": "partir en campagne",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 23:15"
+     "1 Samuel 23:15",
+     "1 Samuel 28:1"
     ],
     "exemples": [
      {
@@ -15386,7 +15454,24 @@
   "exemple": "Nɔà xɔ̀ èpè èkà woeàtɔ̰ (600)",
   "trad": "Noé avait six cents ans",
   "ref": "Genèse 7:6",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "15 × 40 = 600, 600",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 7:6",
+     "1 Samuel 27:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Nɔà xɔ̀ èpè èkà woeàtɔ̰ (600)",
+      "trad": "Noé avait six cents ans",
+      "ref": "Genèse 7:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èkà woènè",
@@ -17350,7 +17435,7 @@
   "acceptions": [
    {
     "sens": "chameau (litt. cheval à bosse)",
-    "var": "èsɔkpovènɔ̀, èsɔ-kpotɔnɔ̀",
+    "var": "èsɔkpovènɔ̀, èsɔ-kpotɔnɔ̀, èsɔ kpotɔnɔ̀",
     "exemples": [
      {
       "mina": "kudo èsɔ kpovènɔ̀wo",
@@ -22482,11 +22567,28 @@
  {
   "mot": "hati",
   "cat": "adjectif",
-  "sens": "pareil, semblable, même, de ce genre",
+  "sens": "pareil, semblable (nom : son semblable, son compagnon), même, de ce genre",
   "exemple": "ènu kèa hati",
   "trad": "une chose comme celle-ci",
   "ref": "Marc 2:12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pareil, semblable (nom : son semblable, son compagnon), même, de ce genre",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:12",
+     "1 Samuel 28:17"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu kèa hati",
+      "trad": "une chose comme celle-ci",
+      "ref": "Marc 2:12"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "hagbè",
@@ -33538,7 +33640,26 @@
   "exemple": "ŋùa̰lì ye yèwo le kpɔ",
   "trad": "c'était un fantôme qu'ils voyaient",
   "ref": "Marc 6:49",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fantôme, apparition",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 6:49",
+     "Luc 24:37",
+     "1 Samuel 28:13"
+    ],
+    "exemples": [
+     {
+      "mina": "ŋùa̰lì ye yèwo le kpɔ",
+      "trad": "c'était un fantôme qu'ils voyaient",
+      "ref": "Marc 6:49"
+     }
+    ],
+    "var": "àŋùa̰lì"
+   }
+  ]
  },
  {
   "mot": "ŋuawo",
@@ -50345,7 +50466,24 @@
   "exemple": "ne nyè mu kplɔ̀ ɛ̀ gbɔ̀ va na wò òa",
   "trad": "si je ne te le ramène pas",
   "ref": "Genèse 43:9",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ramener",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 43:9",
+     "1 Samuel 27:11"
+    ],
+    "exemples": [
+     {
+      "mina": "ne nyè mu kplɔ̀ ɛ̀ gbɔ̀ va na wò òa",
+      "trad": "si je ne te le ramène pas",
+      "ref": "Genèse 43:9"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àgba̰mèka̰nu",
@@ -60195,7 +60333,25 @@
   "exemple": "Faraɔ̀n be èdrɔ̰ kukuwo",
   "trad": "les rêves du Pharaon",
   "ref": "Genèse 41:1-7 (titre)",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rêve, le fait de rêver",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:1-7 (titre)",
+     "1 Samuel 28:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Faraɔ̀n be èdrɔ̰ kukuwo",
+      "trad": "les rêves du Pharaon",
+      "ref": "Genèse 41:1-7 (titre)"
+     }
+    ],
+    "var": "drɔ̰kuku"
+   }
+  ]
  },
  {
   "mot": "èdùdɔ",
@@ -75103,13 +75259,14 @@
   "exemple": "yebe àhùakɔ̰a le pò tìtìtì ku vɔ̰vɔ̰",
   "trad": "son armée tremblait de peur",
   "ref": "1 Samuel 13:7",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "trembler (de peur)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 13:7"
+     "1 Samuel 13:7",
+     "1 Samuel 28:5"
     ],
     "exemples": [
      {
@@ -77191,13 +77348,14 @@
   "exemple": "David sɔ yebe àgbè do àfɔ̀ku mè",
   "trad": "David a risqué sa vie",
   "ref": "1 Samuel 19:5",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "risquer sa vie (litt. mettre sa vie dans le danger)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 19:5"
+     "1 Samuel 19:5",
+     "1 Samuel 28:21"
     ],
     "exemples": [
      {
@@ -79869,6 +80027,496 @@
       "mina": "eye àgbè mè la nyɔ na wò",
       "trad": "et la vie te sera bonne",
       "ref": "1 Samuel 26:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yì ye ɖokoe mè",
+  "cat": "expression",
+  "sens": "réfléchir (litt. aller en soi-même)",
+  "exemple": "David yì ye ɖokoe mè, eye be gblɔ̰ be",
+  "trad": "David réfléchit en lui-même et dit",
+  "ref": "1 Samuel 27:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "réfléchir (litt. aller en soi-même)",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 15:17",
+     "1 Samuel 27:1"
+    ],
+    "exemples": [
+     {
+      "mina": "David yì ye ɖokoe mè, eye be gblɔ̰ be",
+      "trad": "David réfléchit en lui-même et dit",
+      "ref": "1 Samuel 27:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsi … simè",
+  "cat": "expression",
+  "sens": "(ci X simè) périr de la main de X",
+  "exemple": "mù la va tsi Saolò simè",
+  "trad": "je finirai par mourir de la main de Saül",
+  "ref": "1 Samuel 27:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(ci X simè) périr de la main de X",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 27:1"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la va tsi Saolò simè",
+      "trad": "je finirai par mourir de la main de Saül",
+      "ref": "1 Samuel 27:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "to lè … simè",
+  "cat": "expression",
+  "sens": "(to lè X simè) échapper à X (litt. sortir de sa main)",
+  "exemple": "eye mù la to lè e simè",
+  "trad": "et je lui échapperai",
+  "ref": "1 Samuel 27:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(to lè X simè) échapper à X (litt. sortir de sa main)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 27:1"
+    ],
+    "exemples": [
+     {
+      "mina": "eye mù la to lè e simè",
+      "trad": "et je lui échapperai",
+      "ref": "1 Samuel 27:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èfìɔ-dù",
+  "cat": "nom",
+  "sens": "ville royale, ville du roi",
+  "exemple": "Nukɛ ŋuti sumɔ̰vi wò la nɔ̀ èfìɔ-dùa mè ku wò ɖo ò?",
+  "trad": "Pourquoi ton serviteur habiterait-il avec toi dans la ville du roi ?",
+  "ref": "1 Samuel 27:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ville royale, ville du roi",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 27:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Nukɛ ŋuti sumɔ̰vi wò la nɔ̀ èfìɔ-dùa mè ku wò ɖo ò?",
+      "trad": "Pourquoi ton serviteur habiterait-il avec toi dans la ville du roi ?",
+      "ref": "1 Samuel 27:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "so kaka gbè ɖe gbè kea",
+  "cat": "expression",
+  "sens": "depuis très longtemps",
+  "exemple": "kèwo ye lè ànyigba̰ ŋuawo dji, so kaka gbè ɖe gbè kea",
+  "trad": "qui étaient dans ces pays depuis très longtemps",
+  "ref": "1 Samuel 27:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "depuis très longtemps",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 27:8"
+    ],
+    "exemples": [
+     {
+      "mina": "kèwo ye lè ànyigba̰ ŋuawo dji, so kaka gbè ɖe gbè kea",
+      "trad": "qui étaient dans ces pays depuis très longtemps",
+      "ref": "1 Samuel 27:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènudodo",
+  "cat": "nom",
+  "sens": "habit (litt. chose qu'on porte)",
+  "exemple": "àvɔ ku ènudodo buwo",
+  "trad": "des pagnes et d'autres habits",
+  "ref": "1 Samuel 27:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "habit (litt. chose qu'on porte)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 27:9"
+    ],
+    "exemples": [
+     {
+      "mina": "àvɔ ku ènudodo buwo",
+      "trad": "des pagnes et d'autres habits",
+      "ref": "1 Samuel 27:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè … sia na",
+  "cat": "expression",
+  "sens": "dénoncer à",
+  "exemple": "Àmè kèawo be nupo pòpo teŋu va ɖè mi sia na kɛ̰tɔwo",
+  "trad": "Les paroles de ces gens pourraient nous dénoncer aux ennemis",
+  "ref": "1 Samuel 27:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "dénoncer à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 27:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè kèawo be nupo pòpo teŋu va ɖè mi sia na kɛ̰tɔwo",
+      "trad": "Les paroles de ces gens pourraient nous dénoncer aux ennemis",
+      "ref": "1 Samuel 27:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰ àfa̰",
+  "cat": "syntagme verbal",
+  "sens": "consulter l'oracle (Afa)",
+  "exemple": "àmè ɖekpe mu gbà ka̰ àfa̰",
+  "trad": "que plus personne ne consulte l'oracle",
+  "ref": "1 Samuel 28:3",
+  "statut": "confirmé",
+  "nom": "àfa̰",
+  "verbe": "ka̰",
+  "acceptions": [
+   {
+    "sens": "consulter l'oracle (Afa)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 28:3",
+     "1 Samuel 28:9"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè ɖekpe mu gbà ka̰ àfa̰",
+      "trad": "que plus personne ne consulte l'oracle",
+      "ref": "1 Samuel 28:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfa̰ka̰tɔ",
+  "cat": "nom",
+  "sens": "devin (litt. celui qui consulte l'Afa)",
+  "exemple": "Mì dji nyɔ̰nù, àfa̰ka̰tɔ ɖe na mù",
+  "trad": "Cherchez-moi une femme devin",
+  "ref": "1 Samuel 28:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "devin (litt. celui qui consulte l'Afa)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 28:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì dji nyɔ̰nù, àfa̰ka̰tɔ ɖe na mù",
+      "trad": "Cherchez-moi une femme devin",
+      "ref": "1 Samuel 28:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yɔ èxɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "évoquer les morts (litt. appeler la chambre)",
+  "exemple": "Wò la yɔ èxɔ̀ na mù",
+  "trad": "Tu vas évoquer les morts pour moi",
+  "ref": "1 Samuel 28:8",
+  "statut": "confirmé",
+  "nom": "èxɔ̀",
+  "verbe": "yɔ",
+  "acceptions": [
+   {
+    "sens": "évoquer les morts (litt. appeler la chambre)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 28:3",
+     "1 Samuel 28:8",
+     "1 Samuel 28:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò la yɔ èxɔ̀ na mù",
+      "trad": "Tu vas évoquer les morts pour moi",
+      "ref": "1 Samuel 28:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kù … gɔ̰mè kpɔ",
+  "cat": "expression",
+  "sens": "chercher à comprendre, demander conseil sur (litt. creuser le dessous pour voir)",
+  "exemple": "Saolò kù àhùa kè be la wɔ̀a gɔ̰mè kpɔ lè Tɔhonɔ̀ gbɔ",
+  "trad": "Saül demanda conseil au Seigneur sur la guerre qu'il allait faire",
+  "ref": "1 Samuel 28:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chercher à comprendre, demander conseil sur (litt. creuser le dessous pour voir)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 28:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò kù àhùa kè be la wɔ̀a gɔ̰mè kpɔ lè Tɔhonɔ̀ gbɔ",
+      "trad": "Saül demanda conseil au Seigneur sur la guerre qu'il allait faire",
+      "ref": "1 Samuel 28:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ nɔ̀nɔmè",
+  "cat": "expression",
+  "sens": "changer d'apparence, se déguiser",
+  "exemple": "Èfìɔ Saolò do àwù bu, sɔ trɔ nɔ̀nɔmè",
+  "trad": "Le roi Saül mit d'autres vêtements pour changer d'apparence",
+  "ref": "1 Samuel 28:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "changer d'apparence, se déguiser",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 28:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Èfìɔ Saolò do àwù bu, sɔ trɔ nɔ̀nɔmè",
+      "trad": "Le roi Saül mit d'autres vêtements pour changer d'apparence",
+      "ref": "1 Samuel 28:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ètù mè",
+  "cat": "nom",
+  "sens": "profondeurs, entrailles (de la terre)",
+  "exemple": "eye be le to so ànyigba̰ be ètù mè",
+  "trad": "et il sortait du fond de la terre",
+  "ref": "1 Samuel 28:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "profondeurs, entrailles (de la terre)",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 14:10",
+     "1 Samuel 28:13"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be le to so ànyigba̰ be ètù mè",
+      "trad": "et il sortait du fond de la terre",
+      "ref": "1 Samuel 28:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tɔgbe sḭsḭ",
+  "cat": "nom",
+  "sens": "vieillard",
+  "exemple": "Tɔgbe sḭsḭ ɖe ye be nyi",
+  "trad": "C'est un vieillard",
+  "ref": "1 Samuel 28:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vieillard",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 28:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔgbe sḭsḭ ɖe ye be nyi",
+      "trad": "C'est un vieillard",
+      "ref": "1 Samuel 28:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhlò mè sa̰kɔ̰ na",
+  "cat": "expression",
+  "sens": "(èhlò mè sa̰kɔ̰ na X) X est saisi d'angoisse",
+  "exemple": "Mù xixa ŋutɔ, eye èhlò mè sa̰kɔ̰ na mù",
+  "trad": "Je suis dans la détresse et l'angoisse me serre",
+  "ref": "1 Samuel 28:15",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "(èhlò mè sa̰kɔ̰ na X) X est saisi d'angoisse",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 22:44",
+     "1 Samuel 28:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù xixa ŋutɔ, eye èhlò mè sa̰kɔ̰ na mù",
+      "trad": "Je suis dans la détresse et l'angoisse me serre",
+      "ref": "1 Samuel 28:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ ŋùgbe do",
+  "cat": "expression",
+  "sens": "tourner le dos à",
+  "exemple": "Eye Mawu trɔ ŋùgbe do mù",
+  "trad": "et Dieu m'a tourné le dos",
+  "ref": "1 Samuel 28:15",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tourner le dos à",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 28:15",
+     "1 Samuel 28:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye Mawu trɔ ŋùgbe do mù",
+      "trad": "et Dieu m'a tourné le dos",
+      "ref": "1 Samuel 28:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djàkà",
+  "cat": "idéophone",
+  "sens": "de tout son long, lourdement (en parlant de tomber)",
+  "exemple": "eye be djè ànyi djàkà trolo",
+  "trad": "et il s'écroula d'un coup de tout son long",
+  "ref": "1 Samuel 28:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "de tout son long, lourdement (en parlant de tomber)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 28:20"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be djè ànyi djàkà trolo",
+      "trad": "et il s'écroula d'un coup de tout son long",
+      "ref": "1 Samuel 28:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do àmì",
+  "cat": "syntagme verbal",
+  "sens": "être gras, être engraissé",
+  "exemple": "Nyɔ̰nùa le nyì ènyìvi ɖe, ne bèa do àmì",
+  "trad": "La femme élevait un veau, pour l'engraisser",
+  "ref": "1 Samuel 28:24",
+  "statut": "confirmé",
+  "nom": "àmì",
+  "verbe": "do",
+  "acceptions": [
+   {
+    "sens": "être gras, être engraissé",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 2:29",
+     "Luc 15:23",
+     "1 Samuel 28:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Nyɔ̰nùa le nyì ènyìvi ɖe, ne bèa do àmì",
+      "trad": "La femme élevait un veau, pour l'engraisser",
+      "ref": "1 Samuel 28:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èma̰",
+  "cat": "nom",
+  "sens": "pâte (de farine)",
+  "exemple": "sɔ èwɔ, wɔ̀ èma̰",
+  "trad": "elle prit de la farine et fit de la pâte",
+  "ref": "1 Samuel 28:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pâte (de farine)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 28:24"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ èwɔ, wɔ̀ èma̰",
+      "trad": "elle prit de la farine et fit de la pâte",
+      "ref": "1 Samuel 28:24"
      }
     ]
    }
