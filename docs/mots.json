@@ -23374,7 +23374,7 @@
  {
   "mot": "xa",
   "cat": "verbe",
-  "sens": "encercler, traquer (un gibier)",
+  "sens": "encercler, traquer (un gibier), attaquer",
   "exemple": "ye èdùa mè be àmèwo va xa àxuea",
   "trad": "les gens de la ville vinrent encercler la maison",
   "ref": "Genèse 19:4",
@@ -23406,6 +23406,22 @@
       "mina": "wo le xa mù, sìgbè lekè wo xana tèkle",
       "trad": "on me traque comme on traque une perdrix",
       "ref": "1 Samuel 26:20"
+     }
+    ]
+   },
+   {
+    "sens": "attaquer",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 27:8",
+     "1 Samuel 30:1",
+     "1 Samuel 30:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmàlɛk be àhùakɔ̰a va xa Nègev be àgowo dji ku Siklag",
+      "trad": "l'armée d'Amalec était venue attaquer les régions du Néguev et Siclag",
+      "ref": "1 Samuel 30:1"
      }
     ]
    }
@@ -50492,7 +50508,24 @@
   "exemple": "Mì sɔ mia de be àgba̰mèka̰nuwo",
   "trad": "prenez des produits de chez nous en cadeau",
   "ref": "Genèse 43:11",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cadeau",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 43:11",
+     "1 Samuel 30:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì sɔ mia de be àgba̰mèka̰nuwo",
+      "trad": "prenez des produits de chez nous en cadeau",
+      "ref": "Genèse 43:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àŋɔ̀rɔbà",
@@ -51630,7 +51663,24 @@
   "exemple": "eye lè fìɛ̰sia e ma̰ àmɔ̀nyɔ̀nu a",
   "trad": "et le soir il partage le butin",
   "ref": "Genèse 49:27",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "butin",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 49:27",
+     "1 Samuel 30:20"
+    ],
+    "exemples": [
+     {
+      "mina": "eye lè fìɛ̰sia e ma̰ àmɔ̀nyɔ̀nu a",
+      "trad": "et le soir il partage le butin",
+      "ref": "Genèse 49:27"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àkpa̰do",
@@ -60868,7 +60918,24 @@
   "exemple": "dùkɔ̰a kpata la pò èkpe mi wù",
   "trad": "tout le peuple nous tuera à coups de pierres",
   "ref": "Luc 20:6",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lapider (litt. frapper de pierres et tuer)",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 20:6",
+     "1 Samuel 30:6"
+    ],
+    "exemples": [
+     {
+      "mina": "dùkɔ̰a kpata la pò èkpe mi wù",
+      "trad": "tout le peuple nous tuera à coups de pierres",
+      "ref": "Luc 20:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ka̰ ɖo e dji na",
@@ -68115,13 +68182,14 @@
   "exemple": "Ne mù tsi ŋùgbe ŋùkèkè ɖèka pɛa",
   "trad": "si je suis en retard d'un seul jour",
   "ref": "Tobit 9:4",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "être en retard (litt. rester derrière)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 9:4"
+     "Tobit 9:4",
+     "1 Samuel 30:9"
     ],
     "exemples": [
      {
@@ -71018,15 +71086,16 @@
   "exemple": "Ɛlkanà ku yebe xòmèa fɔ̰ èza̰",
   "trad": "Elcana et sa famille se levèrent tôt",
   "ref": "1 Samuel 1:19",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "fɔ̰",
   "nom": "èza̰",
   "acceptions": [
    {
     "sens": "se lever tôt (litt. se lever de nuit)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 1:19"
+     "1 Samuel 1:19",
+     "1 Samuel 29:11"
     ],
     "exemples": [
      {
@@ -74319,15 +74388,16 @@
   "exemple": "mi la to va gbɔ wò, la va na èta",
   "trad": "nous sortirons vers toi et nous nous rendrons",
   "ref": "1 Samuel 11:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "na",
   "nom": "èta",
   "acceptions": [
    {
     "sens": "se rendre (litt. donner la tête)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 11:3"
+     "1 Samuel 11:3",
+     "1 Samuel 29:3"
     ],
     "exemples": [
      {
@@ -77683,13 +77753,14 @@
   "exemple": "wètri djè èdji be èŋùkègbèa",
   "trad": "le lendemain de la nouvelle lune",
   "ref": "1 Samuel 20:27",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "lendemain",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 20:27"
+     "1 Samuel 20:27",
+     "1 Samuel 29:11"
     ],
     "exemples": [
      {
@@ -77697,7 +77768,8 @@
       "trad": "le lendemain de la nouvelle lune",
       "ref": "1 Samuel 20:27"
      }
-    ]
+    ],
+    "var": "yebe ŋùkègbè"
    }
   ]
  },
@@ -79261,7 +79333,8 @@
       "trad": "deux cents gâteaux de figues",
       "ref": "1 Samuel 25:18"
      }
-    ]
+    ],
+    "var": "klako"
    }
   ]
  },
@@ -79425,13 +79498,14 @@
   "exemple": "vɛ̰ku sia sia èkpò àlɔ̀ ɖèka",
   "trad": "cent grappes de raisins secs",
   "ref": "1 Samuel 25:18",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "grappe",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 25:18"
+     "1 Samuel 25:18",
+     "1 Samuel 30:12"
     ],
     "exemples": [
      {
@@ -80517,6 +80591,442 @@
       "mina": "sɔ èwɔ, wɔ̀ èma̰",
       "trad": "elle prit de la farine et fit de la pâte",
       "ref": "1 Samuel 28:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zɔ̰ ɖo ɖoɖonu",
+  "cat": "expression",
+  "sens": "marcher en ordre, défiler",
+  "exemple": "kplɔ̀ woabe àmè èkà èvè takpowo (100) ku èkà èwì vɔ àtɔ̰wo (1000) be àhùakɔ̰wo zɔ̰ ɖo ɖoɖonu",
+  "trad": "conduisaient leurs armées de cent et de mille hommes, qui marchaient en ordre",
+  "ref": "1 Samuel 29:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "marcher en ordre, défiler",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 29:2"
+    ],
+    "exemples": [
+     {
+      "mina": "kplɔ̀ woabe àmè èkà èvè takpowo (100) ku èkà èwì vɔ àtɔ̰wo (1000) be àhùakɔ̰wo zɔ̰ ɖo ɖoɖonu",
+      "trad": "conduisaient leurs armées de cent et de mille hommes, qui marchaient en ordre",
+      "ref": "1 Samuel 29:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖoɖonu",
+  "cat": "nom",
+  "sens": "ordre, mesure",
+  "exemple": "zɔ̰ ɖo ɖoɖonu",
+  "trad": "marcher en ordre",
+  "ref": "1 Samuel 29:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ordre, mesure",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 47:12",
+     "1 Samuel 29:2"
+    ],
+    "exemples": [
+     {
+      "mina": "zɔ̰ ɖo ɖoɖonu",
+      "trad": "marcher en ordre",
+      "ref": "1 Samuel 29:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋùgbesia",
+  "cat": "adverbe",
+  "sens": "en dernier, à l'arrière",
+  "exemple": "nyi àmè kèwo ye zɔ̰ ŋùgbesia",
+  "trad": "étaient ceux qui marchaient en dernier",
+  "ref": "1 Samuel 29:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "en dernier, à l'arrière",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 29:2"
+    ],
+    "exemples": [
+     {
+      "mina": "nyi àmè kèwo ye zɔ̰ ŋùgbesia",
+      "trad": "étaient ceux qui marchaient en dernier",
+      "ref": "1 Samuel 29:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yì àhùa",
+  "cat": "syntagme verbal",
+  "sens": "aller à la guerre",
+  "exemple": "Mu gbà yì àhùa ku mi ò",
+  "trad": "Qu'il n'aille pas à la guerre avec nous",
+  "ref": "1 Samuel 29:4",
+  "statut": "confirmé",
+  "nom": "àhùa",
+  "verbe": "yì",
+  "acceptions": [
+   {
+    "sens": "aller à la guerre",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 29:4",
+     "1 Samuel 29:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Mu gbà yì àhùa ku mi ò",
+      "trad": "Qu'il n'aille pas à la guerre avec nous",
+      "ref": "1 Samuel 29:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "làmɔɛ̰",
+  "cat": "verbe",
+  "sens": "se lamenter",
+  "exemple": "eye wo làmɔɛ̰ kaka ènu tìkɔ̀ na wo",
+  "trad": "et ils se lamentèrent jusqu'à être épuisés",
+  "ref": "1 Samuel 30:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se lamenter",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 8:52",
+     "1 Samuel 30:4"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo làmɔɛ̰ kaka ènu tìkɔ̀ na wo",
+      "trad": "et ils se lamentèrent jusqu'à être épuisés",
+      "ref": "1 Samuel 30:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hèhèhè",
+  "cat": "idéophone",
+  "sens": "à grands sanglots",
+  "exemple": "David ku yebe ŋutimewo fa̰ àvi hèhèhè",
+  "trad": "David et ses compagnons pleurèrent à grands sanglots",
+  "ref": "1 Samuel 30:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "à grands sanglots",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 30:4"
+    ],
+    "exemples": [
+     {
+      "mina": "David ku yebe ŋutimewo fa̰ àvi hèhèhè",
+      "trad": "David et ses compagnons pleurèrent à grands sanglots",
+      "ref": "1 Samuel 30:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wunu",
+  "cat": "adverbe",
+  "sens": "trop",
+  "exemple": "kèwo ènu tìkɔ̀ na wunuawo",
+  "trad": "ceux qui étaient trop épuisés",
+  "ref": "1 Samuel 30:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "trop",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 5:7",
+     "1 Samuel 30:10"
+    ],
+    "exemples": [
+     {
+      "mina": "kèwo ènu tìkɔ̀ na wunuawo",
+      "trad": "ceux qui étaient trop épuisés",
+      "ref": "1 Samuel 30:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "na djìdo",
+  "cat": "syntagme verbal",
+  "sens": "donner confiance à",
+  "exemple": "Tɔhonɔ̀, David be Mawu a gbà na djìdo David",
+  "trad": "le Seigneur, le Dieu de David, redonna confiance à David",
+  "ref": "1 Samuel 30:6",
+  "statut": "attesté",
+  "nom": "djìdo",
+  "verbe": "na",
+  "acceptions": [
+   {
+    "sens": "donner confiance à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 30:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀, David be Mawu a gbà na djìdo David",
+      "trad": "le Seigneur, le Dieu de David, redonna confiance à David",
+      "ref": "1 Samuel 30:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ètɔ̀ sɛ̰sɛ̰",
+  "cat": "nom",
+  "sens": "torrent (litt. eau forte)",
+  "exemple": "kaka va ɖo Besɔr be ètɔ̀ sɛ̰sɛ̰a to",
+  "trad": "jusqu'au bord du torrent du Bessor",
+  "ref": "1 Samuel 30:9",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "torrent (litt. eau forte)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 30:9",
+     "1 Samuel 30:10",
+     "1 Samuel 30:21"
+    ],
+    "exemples": [
+     {
+      "mina": "kaka va ɖo Besɔr be ètɔ̀ sɛ̰sɛ̰a to",
+      "trad": "jusqu'au bord du torrent du Bessor",
+      "ref": "1 Samuel 30:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "la̰mè haya",
+  "cat": "expression",
+  "sens": "reprendre des forces, se remettre",
+  "exemple": "ɖèkadjɛ a be la̰mè haya",
+  "trad": "le jeune homme reprit des forces",
+  "ref": "1 Samuel 30:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "reprendre des forces, se remettre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 30:12"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖèkadjɛ a be la̰mè haya",
+      "trad": "le jeune homme reprit des forces",
+      "ref": "1 Samuel 30:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "la̰mè kɔ̀ na",
+  "cat": "expression",
+  "sens": "(lãmè kɔ̀ na X) X est en bonne santé",
+  "exemple": "la̰mè mu le kɔ̀ na mù ò",
+  "trad": "j'étais malade (je n'étais pas en bonne santé)",
+  "ref": "1 Samuel 30:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(lãmè kɔ̀ na X) X est en bonne santé",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 30:13"
+    ],
+    "exemples": [
+     {
+      "mina": "la̰mè mu le kɔ̀ na mù ò",
+      "trad": "j'étais malade (je n'étais pas en bonne santé)",
+      "ref": "1 Samuel 30:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hùetè",
+  "cat": "verbe",
+  "sens": "manquer",
+  "exemple": "Àmè ɖekpe mu hùetè lè ɖèviawo ku àmè sḭsḭawo dòmè ò",
+  "trad": "Personne ne manquait parmi les enfants et les vieillards",
+  "ref": "1 Samuel 30:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "manquer",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 30:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè ɖekpe mu hùetè lè ɖèviawo ku àmè sḭsḭawo dòmè ò",
+      "trad": "Personne ne manquait parmi les enfants et les vieillards",
+      "ref": "1 Samuel 30:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dogbè na",
+  "cat": "syntagme verbal",
+  "sens": "saluer",
+  "exemple": "David ku àhùakɔ̰a zɔ̰ va dogbè na wo",
+  "trad": "David et l'armée s'avancèrent pour les saluer",
+  "ref": "1 Samuel 30:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "saluer",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 10:4",
+     "1 Samuel 30:21"
+    ],
+    "exemples": [
+     {
+      "mina": "David ku àhùakɔ̰a zɔ̰ va dogbè na wo",
+      "trad": "David et l'armée s'avancèrent pour les saluer",
+      "ref": "1 Samuel 30:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu mà-nya̰tɔ",
+  "cat": "nom",
+  "sens": "ignorant, vaurien (litt. celui qui ne sait rien)",
+  "exemple": "ènu mà-nya̰tɔ ku àmè bàɖà",
+  "trad": "les ignorants et les mauvaises gens",
+  "ref": "1 Samuel 30:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ignorant, vaurien (litt. celui qui ne sait rien)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 30:22"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu mà-nya̰tɔ ku àmè bàɖà",
+      "trad": "les ignorants et les mauvaises gens",
+      "ref": "1 Samuel 30:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yì ègbe dji",
+  "cat": "expression",
+  "sens": "partir en expédition",
+  "exemple": "Ekè àmè kèawo mu yì ègbe a dji ku mi ò a",
+  "trad": "Puisque ces gens ne sont pas partis en expédition avec nous",
+  "ref": "1 Samuel 30:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "partir en expédition",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 30:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè àmè kèawo mu yì ègbe a dji ku mi ò a",
+      "trad": "Puisque ces gens ne sont pas partis en expédition avec nous",
+      "ref": "1 Samuel 30:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "màma̰ ɖèka",
+  "cat": "expression",
+  "sens": "une même part",
+  "exemple": "la ɖo màma̰ ɖèka",
+  "trad": "ils auront une même part",
+  "ref": "1 Samuel 30:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "une même part",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 30:24"
+    ],
+    "exemples": [
+     {
+      "mina": "la ɖo màma̰ ɖèka",
+      "trad": "ils auront une même part",
+      "ref": "1 Samuel 30:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ̀sɔɛ",
+  "cat": "adverbe",
+  "sens": "également, à égalité",
+  "exemple": "Wo la ma̰ ènuawo sɔ̀sɔɛ",
+  "trad": "On partagera les choses à égalité",
+  "ref": "1 Samuel 30:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "également, à égalité",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 30:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo la ma̰ ènuawo sɔ̀sɔɛ",
+      "trad": "On partagera les choses à égalité",
+      "ref": "1 Samuel 30:24"
      }
     ]
    }
