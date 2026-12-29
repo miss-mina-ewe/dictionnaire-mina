@@ -20495,11 +20495,41 @@
  {
   "mot": "gàbǔmè",
   "cat": "adverbe",
-  "sens": "après",
+  "sens": "après, une autre fois, à un autre moment",
   "exemple": "Gàbǔmè, Kofí yì àhómè.",
   "trad": "Après, Kofi est rentré chez lui.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "après",
+    "statut": "grammaire",
+    "preuves": [],
+    "exemples": [
+     {
+      "mina": "Gàbǔmè, Kofí yì àhómè.",
+      "trad": "Après, Kofi est rentré chez lui.",
+      "ref": ""
+     }
+    ]
+   },
+   {
+    "sens": "une autre fois, à un autre moment",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 4:13",
+     "2 Samuel 5:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Filistìtɔwo gbà va ka̰ka̰ ɖo bàlìa mè, lè Refai-nyigba̰ dji, gà bu mè ke",
+      "trad": "Les Philistins revinrent encore se déployer dans la vallée des Refaïtes, une autre fois",
+      "ref": "2 Samuel 5:22"
+     }
+    ],
+    "var": "gà bu mè"
+   }
+  ]
  },
  {
   "mot": "gàɖémè",
@@ -25190,11 +25220,42 @@
  {
   "mot": "kɛ̰klɛ̰",
   "cat": "nom",
-  "sens": "lumière, clarté",
+  "sens": "lumière, clarté, éclat, gloire",
   "exemple": "Kɛ̰klɛ̰",
   "trad": "lumière",
   "ref": "Genèse 1:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lumière, clarté",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:3",
+     "Tobit 10:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Kɛ̰klɛ̰",
+      "trad": "lumière",
+      "ref": "Genèse 1:3"
+     }
+    ]
+   },
+   {
+    "sens": "éclat, gloire",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 5:12"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be na kɛ̰klɛ̰ yèbe èfìɔɖùɖu",
+      "trad": "et qu'il avait donné de l'éclat à son règne",
+      "ref": "2 Samuel 5:12"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kɛ́yàò",
@@ -53960,7 +54021,7 @@
  {
   "mot": "pò èhṵ",
   "cat": "syntagme verbal",
-  "sens": "battre le tambour",
+  "sens": "battre le tambour, être taché de sang",
   "exemple": "e sè wo le pò èhṵ, le ɖu èwè",
   "trad": "il entendit qu'on jouait du tambour et qu'on dansait",
   "ref": "Luc 15:25",
@@ -53983,6 +54044,21 @@
      }
     ],
     "var": "pòhṵ"
+   },
+   {
+    "sens": "être taché de sang",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 37:32",
+     "2 Samuel 4:11"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe èhṵ kè mìabe àlɔ̀ pòa",
+      "trad": "son sang, dont vos mains sont tachées",
+      "ref": "2 Samuel 4:11"
+     }
+    ]
    }
   ]
  },
@@ -54346,7 +54422,7 @@
  {
   "mot": "tsidji",
   "cat": "verbe",
-  "sens": "s'inquiéter",
+  "sens": "s'inquiéter, s'affoler",
   "exemple": "Ào, Martà; wò tsidji",
   "trad": "non, Marthe ; tu es inquiète",
   "ref": "Luc 10:41",
@@ -54366,7 +54442,26 @@
       "ref": "Luc 17:23"
      }
     ],
-    "var": "tsi dji"
+    "var": "tsi dji",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 10:41",
+     "Luc 12:25"
+    ]
+   },
+   {
+    "sens": "s'affoler",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 4:4"
+    ],
+    "exemples": [
+     {
+      "mina": "ekè nyɔ̰nùa le tsidji be yèa sia",
+      "trad": "comme la femme s'affolait pour fuir",
+      "ref": "2 Samuel 4:4"
+     }
+    ]
    }
   ]
  },
@@ -61074,11 +61169,41 @@
  {
   "mot": "sa̰ xoxo",
   "cat": "adverbe",
-  "sens": "depuis longtemps",
+  "sens": "depuis longtemps, autrefois",
   "exemple": "eye wò ɖo ɖɛ, sa̰ xoxo",
   "trad": "et que tu as fixé depuis longtemps",
   "ref": "Actes 4:28",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "depuis longtemps",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 4:28"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wò ɖo ɖɛ, sa̰ xoxo",
+      "trad": "et que tu as fixé depuis longtemps",
+      "ref": "Actes 4:28"
+     }
+    ]
+   },
+   {
+    "sens": "autrefois",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 4:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Sa̰ xoxoa, Beerotvi ɖewo si",
+      "trad": "Autrefois, des gens de Beéroth s'enfuirent",
+      "ref": "2 Samuel 4:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "pò kudo",
@@ -72956,13 +73081,14 @@
   "exemple": "mì sɔ àdjɔ̀ ɖe kpe ɖo e ŋuti",
   "trad": "joignez-y une compensation",
   "ref": "1 Samuel 6:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "joindre à, ajouter à",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 6:3"
+     "1 Samuel 6:3",
+     "2 Samuel 5:11"
     ],
     "exemples": [
      {
@@ -73354,13 +73480,14 @@
   "exemple": "vòdu Baal ku Astartèwo be legbawo",
   "trad": "les statues des dieux Baal et Astarté",
   "ref": "1 Samuel 7:4",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "statue d'un dieu, idole",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 7:4"
+     "1 Samuel 7:4",
+     "2 Samuel 5:21"
     ],
     "exemples": [
      {
@@ -73368,7 +73495,8 @@
       "trad": "les statues des dieux Baal et Astarté",
       "ref": "1 Samuel 7:4"
      }
-    ]
+    ],
+    "var": "legbavi"
    }
   ]
  },
@@ -81083,7 +81211,8 @@
     "preuves": [
      "1 Samuel 30:9",
      "1 Samuel 30:10",
-     "1 Samuel 30:21"
+     "1 Samuel 30:21",
+     "2 Samuel 5:20"
     ],
     "exemples": [
      {
@@ -82121,13 +82250,14 @@
   "exemple": "Saolò ɖo àzìa̰vi ɖe kè wo yɔna be Rispa",
   "trad": "Saül avait une concubine appelée Rispa",
   "ref": "2 Samuel 3:7",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "concubine, épouse de second rang",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 3:7"
+     "2 Samuel 3:7",
+     "2 Samuel 5:13"
     ],
     "exemples": [
      {
@@ -82641,6 +82771,486 @@
       "mina": "Màsɔ̀ màsɔ ɖo Abnɛ̀r ku Isbosɛt dòmè",
       "trad": "Mésentente entre Abner et Ichebaal",
       "ref": "2 Samuel 3:6-11 (titre)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdjòglasu",
+  "cat": "nom",
+  "sens": "pillard, homme d'une bande",
+  "exemple": "Isbosɛt ɖo àdjòglasuwo be èga èvè",
+  "trad": "Ichebaal avait deux chefs de pillards",
+  "ref": "2 Samuel 4:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pillard, homme d'une bande",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 4:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Isbosɛt ɖo àdjòglasuwo be èga èvè",
+      "trad": "Ichebaal avait deux chefs de pillards",
+      "ref": "2 Samuel 4:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kɔ̀tamètɔ",
+  "cat": "nom",
+  "sens": "membre de la tribu",
+  "exemple": "kèwo nyi Rimɔ̀n, Bɛnyamìn be kɔtamètɔ ɖe",
+  "trad": "qui étaient les fils de Rimmon, un membre de la tribu de Benjamin",
+  "ref": "2 Samuel 4:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "membre de la tribu",
+    "var": "kɔtamètɔ",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 4:2"
+    ],
+    "exemples": [
+     {
+      "mina": "kèwo nyi Rimɔ̀n, Bɛnyamìn be kɔtamètɔ ɖe",
+      "trad": "qui étaient les fils de Rimmon, un membre de la tribu de Benjamin",
+      "ref": "2 Samuel 4:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wɔ̀ kɔ̀bɛ na",
+  "cat": "expression",
+  "sens": "attrister, émouvoir",
+  "exemple": "eye be wɔ̀ kɔ̀bɛ na Izràɛlviwo kpata",
+  "trad": "et cela attrista tous les Israélites",
+  "ref": "2 Samuel 4:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "attrister, émouvoir",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 43:30",
+     "2 Samuel 4:1"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be wɔ̀ kɔ̀bɛ na Izràɛlviwo kpata",
+      "trad": "et cela attrista tous les Israélites",
+      "ref": "2 Samuel 4:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èwè sɛ̰ŋu",
+  "cat": "expression",
+  "sens": "le soleil est fort, il fait très chaud",
+  "exemple": "wàlɛbɛ kè èwèa sɛ̰ŋu",
+  "trad": "au moment où le soleil est fort",
+  "ref": "2 Samuel 4:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "le soleil est fort, il fait très chaud",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 4:5"
+    ],
+    "exemples": [
+     {
+      "mina": "wàlɛbɛ kè èwèa sɛ̰ŋu",
+      "trad": "au moment où le soleil est fort",
+      "ref": "2 Samuel 4:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dɔ̰ gà woèvè mè be àlɔ̰",
+  "cat": "expression",
+  "sens": "faire la sieste (litt. dormir le sommeil de midi)",
+  "exemple": "Isbosɛt mlɔ̰ ànyi, le dɔ̰ gà woèvè mè be àlɔ̰",
+  "trad": "Ichebaal était couché et faisait la sieste",
+  "ref": "2 Samuel 4:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faire la sieste (litt. dormir le sommeil de midi)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 4:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Isbosɛt mlɔ̰ ànyi, le dɔ̰ gà woèvè mè be àlɔ̰",
+      "trad": "Ichebaal était couché et faisait la sieste",
+      "ref": "2 Samuel 4:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èxɔ̀ga̰",
+  "cat": "nom",
+  "sens": "chambre, grande pièce",
+  "exemple": "Isbosɛt mlɔ̰ yebe àbàti dji, lè èxɔ̀ga̰ mè",
+  "trad": "Ichebaal était couché sur son lit, dans la chambre",
+  "ref": "2 Samuel 4:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chambre, grande pièce",
+    "var": "èxɔ̀-ga̰",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:3",
+     "2 Samuel 4:7",
+     "2 Samuel 4:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Isbosɛt mlɔ̰ yebe àbàti dji, lè èxɔ̀ga̰ mè",
+      "trad": "Ichebaal était couché sur son lit, dans la chambre",
+      "ref": "2 Samuel 4:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè èta lè … nu",
+  "cat": "expression",
+  "sens": "(ɖè èta lè X nu) couper la tête à X (litt. ôter la tête à X)",
+  "exemple": "Wo wù ì, eye wo ɖe èta lè e nu, sɔ djo",
+  "trad": "Ils le tuèrent, lui coupèrent la tête et l'emportèrent",
+  "ref": "2 Samuel 4:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(ɖè èta lè X nu) couper la tête à X (litt. ôter la tête à X)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 4:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo wù ì, eye wo ɖe èta lè e nu, sɔ djo",
+      "trad": "Ils le tuèrent, lui coupèrent la tête et l'emportèrent",
+      "ref": "2 Samuel 4:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ kù ènu ŋuti",
+  "cat": "expression",
+  "sens": "accrocher à quelque chose, suspendre",
+  "exemple": "wo sò woabe àlɔ̀wo ku àfɔ̀wo, sɔ kù ènu ŋuti",
+  "trad": "on leur coupa les mains et les pieds et on les accrocha",
+  "ref": "2 Samuel 4:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "accrocher à quelque chose, suspendre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 4:12"
+    ],
+    "exemples": [
+     {
+      "mina": "wo sò woabe àlɔ̀wo ku àfɔ̀wo, sɔ kù ènu ŋuti",
+      "trad": "on leur coupa les mains et les pieds et on les accrocha",
+      "ref": "2 Samuel 4:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èpu ku ŋutila̰",
+  "cat": "expression",
+  "sens": "os et chair : du même sang, de la même famille",
+  "exemple": "àpo xòmètɔ kèwo nyi wò ŋutɔ àpo èpu ku ŋutila̰a",
+  "trad": "les gens de ta famille, qui sont tes propres os et ta propre chair",
+  "ref": "2 Samuel 5:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "os et chair : du même sang, de la même famille",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 5:1"
+    ],
+    "exemples": [
+     {
+      "mina": "àpo xòmètɔ kèwo nyi wò ŋutɔ àpo èpu ku ŋutila̰a",
+      "trad": "les gens de ta famille, qui sont tes propres os et ta propre chair",
+      "ref": "2 Samuel 5:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo àfɔ̀ … mè",
+  "cat": "expression",
+  "sens": "mettre le pied dans, entrer dans",
+  "exemple": "David mu la ɖo àfɔ̀ èdùa mè, fikèa ò!",
+  "trad": "David n'entrera pas dans la ville, ici !",
+  "ref": "2 Samuel 5:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mettre le pied dans, entrer dans",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 5:6"
+    ],
+    "exemples": [
+     {
+      "mina": "David mu la ɖo àfɔ̀ èdùa mè, fikèa ò!",
+      "trad": "David n'entrera pas dans la ville, ici !",
+      "ref": "2 Samuel 5:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èsì-mɔ",
+  "cat": "nom",
+  "sens": "conduit d'eau (litt. chemin de l'eau)",
+  "exemple": "àmèa ɖo la to ègṵ mè be èsì-mɔa",
+  "trad": "il doit passer par le conduit d'eau souterrain",
+  "ref": "2 Samuel 5:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "conduit d'eau (litt. chemin de l'eau)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 5:8"
+    ],
+    "exemples": [
+     {
+      "mina": "àmèa ɖo la to ègṵ mè be èsì-mɔa",
+      "trad": "il doit passer par le conduit d'eau souterrain",
+      "ref": "2 Samuel 5:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sedàti",
+  "cat": "nom",
+  "sens": "cèdre",
+  "exemple": "wo sɔ sedàtiwo kpe ɖo èxɔ̀-ti dɔwɔ̀tɔwo ku èkpe-kpàtɔwo ŋuti",
+  "trad": "on joignit des cèdres aux charpentiers et aux tailleurs de pierre",
+  "ref": "2 Samuel 5:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "cèdre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 5:11"
+    ],
+    "exemples": [
+     {
+      "mina": "wo sɔ sedàtiwo kpe ɖo èxɔ̀-ti dɔwɔ̀tɔwo ku èkpe-kpàtɔwo ŋuti",
+      "trad": "on joignit des cèdres aux charpentiers et aux tailleurs de pierre",
+      "ref": "2 Samuel 5:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èxɔ̀-ti dɔwɔ̀tɔ",
+  "cat": "nom",
+  "sens": "charpentier (litt. travailleur du bois de maison)",
+  "exemple": "wo sɔ sedàtiwo kpe ɖo èxɔ̀-ti dɔwɔ̀tɔwo ku èkpe-kpàtɔwo ŋuti",
+  "trad": "on joignit des cèdres aux charpentiers et aux tailleurs de pierre",
+  "ref": "2 Samuel 5:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "charpentier (litt. travailleur du bois de maison)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 5:11"
+    ],
+    "exemples": [
+     {
+      "mina": "wo sɔ sedàtiwo kpe ɖo èxɔ̀-ti dɔwɔ̀tɔwo ku èkpe-kpàtɔwo ŋuti",
+      "trad": "on joignit des cèdres aux charpentiers et aux tailleurs de pierre",
+      "ref": "2 Samuel 5:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkpe-kpàtɔ",
+  "cat": "nom",
+  "sens": "tailleur de pierre",
+  "exemple": "wo sɔ sedàtiwo kpe ɖo èxɔ̀-ti dɔwɔ̀tɔwo ku èkpe-kpàtɔwo ŋuti",
+  "trad": "on joignit des cèdres aux charpentiers et aux tailleurs de pierre",
+  "ref": "2 Samuel 5:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tailleur de pierre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 5:11"
+    ],
+    "exemples": [
+     {
+      "mina": "wo sɔ sedàtiwo kpe ɖo èxɔ̀-ti dɔwɔ̀tɔwo ku èkpe-kpàtɔwo ŋuti",
+      "trad": "on joignit des cèdres aux charpentiers et aux tailleurs de pierre",
+      "ref": "2 Samuel 5:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè àzìa̰vi",
+  "cat": "expression",
+  "sens": "prendre une concubine",
+  "exemple": "e gbà djè àzìa̰viwo, eye be gbà ɖè nyɔ̰nùwo",
+  "trad": "il prit encore des concubines et épousa encore des femmes",
+  "ref": "2 Samuel 5:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "prendre une concubine",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 5:13"
+    ],
+    "exemples": [
+     {
+      "mina": "e gbà djè àzìa̰viwo, eye be gbà ɖè nyɔ̰nùwo",
+      "trad": "il prit encore des concubines et épousa encore des femmes",
+      "ref": "2 Samuel 5:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hṵ èmɔ̰ na",
+  "cat": "expression",
+  "sens": "ouvrir un chemin à",
+  "exemple": "Tɔhonɔ̀ hṵ èmɔ̰ na mù lè èkɛ̰tɔ nyèwo dòmè",
+  "trad": "Le Seigneur m'a ouvert un chemin au milieu de mes ennemis",
+  "ref": "2 Samuel 5:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ouvrir un chemin à",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 5:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ hṵ èmɔ̰ na mù lè èkɛ̰tɔ nyèwo dòmè",
+      "trad": "Le Seigneur m'a ouvert un chemin au milieu de mes ennemis",
+      "ref": "2 Samuel 5:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àti sɛ̰ŋu",
+  "cat": "nom",
+  "sens": "arbre au bois dur",
+  "exemple": "so àti sɛ̰ŋuawo be àvea be ŋùkɔ̀",
+  "trad": "depuis l'avant de la forêt des arbres durs",
+  "ref": "2 Samuel 5:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "arbre au bois dur",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 5:23"
+    ],
+    "exemples": [
+     {
+      "mina": "so àti sɛ̰ŋuawo be àvea be ŋùkɔ̀",
+      "trad": "depuis l'avant de la forêt des arbres durs",
+      "ref": "2 Samuel 5:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfɔ̀ zɔ̰zɔ̰",
+  "cat": "nom",
+  "sens": "bruit de pas",
+  "exemple": "Ne wo sè àfɔ̀ zɔ̰zɔ̰ ɖì lè àtiawo tamèa",
+  "trad": "Quand tu entendras un bruit de pas au sommet des arbres",
+  "ref": "2 Samuel 5:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "bruit de pas",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 5:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne wo sè àfɔ̀ zɔ̰zɔ̰ ɖì lè àtiawo tamèa",
+      "trad": "Quand tu entendras un bruit de pas au sommet des arbres",
+      "ref": "2 Samuel 5:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wɔ̀ kaba",
+  "cat": "expression",
+  "sens": "se dépêcher, faire vite",
+  "exemple": "wòa wɔ̀ kaba",
+  "trad": "dépêche-toi",
+  "ref": "2 Samuel 5:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se dépêcher, faire vite",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 5:24"
+    ],
+    "exemples": [
+     {
+      "mina": "wòa wɔ̀ kaba",
+      "trad": "dépêche-toi",
+      "ref": "2 Samuel 5:24"
      }
     ]
    }
