@@ -17908,7 +17908,24 @@
   "exemple": "eye yebe èvidjìdjia sɛ̰ŋu",
   "trad": "et son accouchement fut dur",
   "ref": "Genèse 35:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "accouchement",
+    "exemples": [
+     {
+      "mina": "eye yebe èvidjìdjia sɛ̰ŋu",
+      "trad": "et son accouchement fut dur",
+      "ref": "Genèse 35:16"
+     }
+    ],
+    "preuves": [
+     "Genèse 35:16",
+     "1 Samuel 4:19"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "èvidjìtɔ",
@@ -25822,7 +25839,24 @@
   "exemple": "Abràham ku tɔgbe ɖo e sḭ xɔ̀ èpè fuu",
   "trad": "Abraham était vieux, avancé en âge",
   "ref": "Genèse 24:1",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "devenir vieillard",
+    "exemples": [
+     {
+      "mina": "Abràham ku tɔgbe ɖo e sḭ xɔ̀ èpè fuu",
+      "trad": "Abraham était vieux, avancé en âge",
+      "ref": "Genèse 24:1"
+     }
+    ],
+    "preuves": [
+     "Genèse 24:1",
+     "1 Samuel 4:18"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "kpà",
@@ -25934,11 +25968,42 @@
  {
   "mot": "kpà àbòbo",
   "cat": "expression",
-  "sens": "s'inquiéter",
+  "sens": "s'inquiéter, pousser de grands cris",
   "exemple": "Mì mu gbà kpà àbòbo ò",
   "trad": "ne vous inquiétez pas",
   "ref": "Actes 20:10",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'inquiéter",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 20:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì mu gbà kpà àbòbo ò",
+      "trad": "ne vous inquiétez pas",
+      "ref": "Actes 20:10"
+     }
+    ]
+   },
+   {
+    "sens": "pousser de grands cris",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 4:5",
+     "1 Samuel 4:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Izràɛlviwo kpata kpà àbòbo",
+      "trad": "tous les Israélites poussèrent de grands cris",
+      "ref": "1 Samuel 4:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpe",
@@ -33057,7 +33122,24 @@
   "exemple": "hlùɛ̰tɔ ŋusɛ̰tɔ",
   "trad": "un sauveur puissant",
   "ref": "Luc 1:69",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "puissant",
+    "exemples": [
+     {
+      "mina": "hlùɛ̰tɔ ŋusɛ̰tɔ",
+      "trad": "un sauveur puissant",
+      "ref": "Luc 1:69"
+     }
+    ],
+    "preuves": [
+     "Luc 1:69",
+     "1 Samuel 4:8"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ŋúsù",
@@ -51368,7 +51450,25 @@
   "exemple": "kpe àhùa kudo yèbe èkɛ̰tɔ",
   "trad": "affronter son ennemi",
   "ref": "Luc 14:31",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "affronter à la guerre",
+    "exemples": [
+     {
+      "mina": "kpe àhùa kudo yèbe èkɛ̰tɔ",
+      "trad": "affronter son ennemi",
+      "ref": "Luc 14:31"
+     }
+    ],
+    "preuves": [
+     "Luc 14:31",
+     "1 Samuel 4:1"
+    ],
+    "statut": "confirmé",
+    "var": "kpe àhùa ku"
+   }
+  ]
  },
  {
   "mot": "kploba",
@@ -51955,7 +52055,24 @@
   "ref": "Luc 23:27",
   "statut": "confirmé",
   "verbe": "na",
-  "nom": "àle"
+  "nom": "àle",
+  "acceptions": [
+   {
+    "sens": "se lamenter",
+    "exemples": [
+     {
+      "mina": "nyɔ̰nù ɖewo … le fa̰ àvi, le na àle",
+      "trad": "des femmes pleuraient et se lamentaient",
+      "ref": "Luc 23:27"
+     }
+    ],
+    "preuves": [
+     "Luc 23:27",
+     "1 Samuel 4:13"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ne ɖe ye",
@@ -53036,7 +53153,25 @@
   "exemple": "Za̰ɖea, àmè bu va kpɔ Petrò …",
   "trad": "un moment après, une autre personne vit Pierre …",
   "ref": "Luc 22:58",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "un moment après",
+    "exemples": [
+     {
+      "mina": "Za̰ɖea, àmè bu va kpɔ Petrò …",
+      "trad": "un moment après, une autre personne vit Pierre …",
+      "ref": "Luc 22:58"
+     }
+    ],
+    "preuves": [
+     "Luc 22:58",
+     "1 Samuel 4:21"
+    ],
+    "statut": "confirmé",
+    "var": "za̰aɖe"
+   }
+  ]
  },
  {
   "mot": "zè nenè",
@@ -55470,7 +55605,8 @@
     "statut": "confirmé",
     "preuves": [
      "Luc 18:4",
-     "Actes 18:17"
+     "Actes 18:17",
+     "1 Samuel 4:20"
     ],
     "exemples": [
      {
@@ -56449,9 +56585,26 @@
   "exemple": "Mawu be ènyàa va kèkè èta ɖo e dji",
   "trad": "la parole de Dieu se répandait de plus en plus",
   "ref": "Actes 6:7",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "kèkè",
-  "nom": "èta"
+  "nom": "èta",
+  "acceptions": [
+   {
+    "sens": "se répandre, s'élargir",
+    "exemples": [
+     {
+      "mina": "Mawu be ènyàa va kèkè èta ɖo e dji",
+      "trad": "la parole de Dieu se répandait de plus en plus",
+      "ref": "Actes 6:7"
+     }
+    ],
+    "preuves": [
+     "Actes 6:7",
+     "1 Samuel 4:2"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "kpadjidje",
@@ -56799,7 +56952,25 @@
   "exemple": "Eye be tɔ̀ na ɛ̀",
   "trad": "et il lui répondit",
   "ref": "Actes 9:10",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "répondre à un appel",
+    "exemples": [
+     {
+      "mina": "Eye be tɔ̀ na ɛ̀",
+      "trad": "et il lui répondit",
+      "ref": "Actes 9:10"
+     }
+    ],
+    "preuves": [
+     "Actes 9:10",
+     "1 Samuel 3:16"
+    ],
+    "statut": "confirmé",
+    "var": "tɔ̀"
+   }
+  ]
  },
  {
   "mot": "biɔ … ta",
@@ -58125,7 +58296,24 @@
   "exemple": "ɖo Sikɛ̀m wɔ̀ bùsunu ga̰ ɖe lè Izràɛl",
   "trad": "car Sichem avait fait une grande abomination en Israël",
   "ref": "Genèse 34:7",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chose abominable",
+    "exemples": [
+     {
+      "mina": "ɖo Sikɛ̀m wɔ̀ bùsunu ga̰ ɖe lè Izràɛl",
+      "trad": "car Sichem avait fait une grande abomination en Israël",
+      "ref": "Genèse 34:7"
+     }
+    ],
+    "preuves": [
+     "Genèse 34:7",
+     "1 Samuel 3:13"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ŋùkpɛ̰nu",
@@ -60046,7 +60234,8 @@
     "statut": "confirmé",
     "preuves": [
      "Actes 12:22",
-     "Actes 2:26"
+     "Actes 2:26",
+     "1 Samuel 4:5"
     ],
     "exemples": [
      {
@@ -65501,7 +65690,8 @@
     "statut": "confirmé",
     "preuves": [
      "Tobit 7:10",
-     "Tobit 7:12"
+     "Tobit 7:12",
+     "1 Samuel 4:21"
     ],
     "exemples": [
      {
@@ -69589,6 +69779,601 @@
       "mina": "mù la gble djìdjimèvi wò ɖèka ɖo àgbè",
       "trad": "je laisserai en vie un de tes descendants",
       "ref": "1 Samuel 2:33"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋùtèga̰-nukpɔkpɔ",
+  "cat": "nom",
+  "sens": "vision",
+  "exemple": "eye ŋùtèga̰-nukpɔkpɔ mu bɔ ò",
+  "trad": "et les visions n'étaient pas fréquentes",
+  "ref": "1 Samuel 3:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vision",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 3:1",
+     "Genèse 15:1"
+    ],
+    "exemples": [
+     {
+      "mina": "eye ŋùtèga̰-nukpɔkpɔ mu bɔ ò",
+      "trad": "et les visions n'étaient pas fréquentes",
+      "ref": "1 Samuel 3:1"
+     }
+    ],
+    "var": "ŋùtèga̰ nukpɔkpɔ"
+   }
+  ]
+ },
+ {
+  "mot": "mlɔ̰pe",
+  "cat": "nom",
+  "sens": "lieu où l'on se couche",
+  "exemple": "Èlìa mlɔ̰ yebe mlɔ̰pea",
+  "trad": "Héli était couché à sa place",
+  "ref": "1 Samuel 3:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "lieu où l'on se couche",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 3:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Èlìa mlɔ̰ yebe mlɔ̰pea",
+      "trad": "Héli était couché à sa place",
+      "ref": "1 Samuel 3:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zòɖùɖu ɖakà",
+  "cat": "nom",
+  "sens": "coffre de l'alliance, arche",
+  "exemple": "lè àfi kè Tɔhonɔ̀ be zòɖùɖu ɖakà a lèa",
+  "trad": "là où se trouvait le coffre de l'alliance du Seigneur",
+  "ref": "1 Samuel 3:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "coffre de l'alliance, arche",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 3:3",
+     "1 Samuel 4:3"
+    ],
+    "exemples": [
+     {
+      "mina": "lè àfi kè Tɔhonɔ̀ be zòɖùɖu ɖakà a lèa",
+      "trad": "là où se trouvait le coffre de l'alliance du Seigneur",
+      "ref": "1 Samuel 3:3"
+     }
+    ],
+    "var": "Zòɖùɖu-Ɖakà"
+   }
+  ]
+ },
+ {
+  "mot": "sè e mè",
+  "cat": "expression",
+  "sens": "comprendre (litt. en entendre l'intérieur)",
+  "exemple": "Èlìa sè e mè be Tɔhonɔ̀ ye le yɔ ɖèvia",
+  "trad": "Héli comprit que c'était le Seigneur qui appelait l'enfant",
+  "ref": "1 Samuel 3:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "comprendre (litt. en entendre l'intérieur)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 3:8",
+     "1 Samuel 4:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Èlìa sè e mè be Tɔhonɔ̀ ye le yɔ ɖèvia",
+      "trad": "Héli comprit que c'était le Seigneur qui appelait l'enfant",
+      "ref": "1 Samuel 3:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènuwuwu",
+  "cat": "nom",
+  "sens": "fin",
+  "exemple": "so gɔ̰mèdjèdje, kaka sɔ yì ènuwuwu",
+  "trad": "du commencement jusqu'à la fin",
+  "ref": "1 Samuel 3:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fin",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 3:12"
+    ],
+    "exemples": [
+     {
+      "mina": "so gɔ̰mèdjèdje, kaka sɔ yì ènuwuwu",
+      "trad": "du commencement jusqu'à la fin",
+      "ref": "1 Samuel 3:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰ àta̰ŋu na",
+  "cat": "expression",
+  "sens": "jurer à, faire serment à",
+  "exemple": "mù le ka̰ àta̰ŋu na Èlìa be xòmèa be",
+  "trad": "je jure à la famille d'Héli que",
+  "ref": "1 Samuel 3:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "jurer à, faire serment à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 3:14"
+    ],
+    "exemples": [
+     {
+      "mina": "mù le ka̰ àta̰ŋu na Èlìa be xòmèa be",
+      "trad": "je jure à la famille d'Héli que",
+      "ref": "1 Samuel 3:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè kunù ɖo … ta",
+  "cat": "expression",
+  "sens": "plaider pour, racheter (une faute)",
+  "exemple": "mu la ɖè kunù ɖo yebe èvuɛ̰ ta ò",
+  "trad": "n'effacera pas sa faute",
+  "ref": "1 Samuel 3:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "plaider pour, racheter (une faute)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 3:14"
+    ],
+    "exemples": [
+     {
+      "mina": "mu la ɖè kunù ɖo yebe èvuɛ̰ ta ò",
+      "trad": "n'effacera pas sa faute",
+      "ref": "1 Samuel 3:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè ku",
+  "cat": "expression",
+  "sens": "être avec, accompagner",
+  "exemple": "eye Tɔhonɔ̀ lè ku ì",
+  "trad": "et le Seigneur était avec lui",
+  "ref": "1 Samuel 3:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être avec, accompagner",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 3:19"
+    ],
+    "exemples": [
+     {
+      "mina": "eye Tɔhonɔ̀ lè ku ì",
+      "trad": "et le Seigneur était avec lui",
+      "ref": "1 Samuel 3:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do àsàɖa",
+  "cat": "syntagme verbal",
+  "sens": "dresser un camp",
+  "exemple": "Wo do àsàɖa ɖo Ebɛn-Ezɛr be èdùa gbɔ",
+  "trad": "ils dressèrent leur camp près de la ville d'Ében-Ézer",
+  "ref": "1 Samuel 4:1",
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "àsàɖa",
+  "acceptions": [
+   {
+    "sens": "dresser un camp",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 4:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo do àsàɖa ɖo Ebɛn-Ezɛr be èdùa gbɔ",
+      "trad": "ils dressèrent leur camp près de la ville d'Ében-Ézer",
+      "ref": "1 Samuel 4:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhùagbe",
+  "cat": "nom",
+  "sens": "champ de bataille",
+  "exemple": "Àhùagbea dji ye mù so",
+  "trad": "je viens du champ de bataille",
+  "ref": "1 Samuel 4:16",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "champ de bataille",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 4:16",
+     "1 Samuel 4:2",
+     "Genèse 14:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Àhùagbea dji ye mù so",
+      "trad": "je viens du champ de bataille",
+      "ref": "1 Samuel 4:16"
+     }
+    ],
+    "var": "àhùa gbe"
+   }
+  ]
+ },
+ {
+  "mot": "ŋusù tɔ̀",
+  "cat": "expression",
+  "sens": "en homme, courageusement",
+  "exemple": "mia wɔ̀ àhùa ku wo ŋusù tɔ̀",
+  "trad": "combattons-les courageusement",
+  "ref": "1 Samuel 4:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "en homme, courageusement",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 4:9"
+    ],
+    "exemples": [
+     {
+      "mina": "mia wɔ̀ àhùa ku wo ŋusù tɔ̀",
+      "trad": "combattons-les courageusement",
+      "ref": "1 Samuel 4:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsi àhùa",
+  "cat": "syntagme verbal",
+  "sens": "mourir au combat (litt. rester à la guerre)",
+  "exemple": "Hɔfnì ku Pineas tsi àhùa",
+  "trad": "Hofni et Pinhas moururent au combat",
+  "ref": "1 Samuel 4:11",
+  "statut": "attesté",
+  "verbe": "tsi",
+  "nom": "àhùa",
+  "acceptions": [
+   {
+    "sens": "mourir au combat (litt. rester à la guerre)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 4:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Hɔfnì ku Pineas tsi àhùa",
+      "trad": "Hofni et Pinhas moururent au combat",
+      "ref": "1 Samuel 4:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mà-vo",
+  "cat": "nom",
+  "sens": "inquiétude (litt. sans être libre)",
+  "exemple": "le nɔ̀tè kpɔ àhùagbe dji yìtɔwo ku mà-vo",
+  "trad": "il attendait avec inquiétude ceux qui étaient partis au combat",
+  "ref": "1 Samuel 4:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "inquiétude (litt. sans être libre)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 4:13"
+    ],
+    "exemples": [
+     {
+      "mina": "le nɔ̀tè kpɔ àhùagbe dji yìtɔwo ku mà-vo",
+      "trad": "il attendait avec inquiétude ceux qui étaient partis au combat",
+      "ref": "1 Samuel 4:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè ènyà nu",
+  "cat": "expression",
+  "sens": "annoncer une nouvelle",
+  "exemple": "Ekè ŋusùa ɖè ènyàa nua",
+  "trad": "quand l'homme annonça la nouvelle",
+  "ref": "1 Samuel 4:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "annoncer une nouvelle",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 4:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè ŋusùa ɖè ènyàa nua",
+      "trad": "quand l'homme annonça la nouvelle",
+      "ref": "1 Samuel 4:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èwli",
+  "cat": "nom",
+  "sens": "cri",
+  "exemple": "èwli ɖì",
+  "trad": "des cris retentirent",
+  "ref": "1 Samuel 4:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "cri",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 4:13"
+    ],
+    "exemples": [
+     {
+      "mina": "èwli ɖì",
+      "trad": "des cris retentirent",
+      "ref": "1 Samuel 4:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àbòbo",
+  "cat": "nom",
+  "sens": "cris de foule, clameur",
+  "exemple": "Ekè Èlìa sè àbòbo a",
+  "trad": "quand Héli entendit les cris",
+  "ref": "1 Samuel 4:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cris de foule, clameur",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 4:14",
+     "1 Samuel 4:6",
+     "1 Samuel 4:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè Èlìa sè àbòbo a",
+      "trad": "quand Héli entendit les cris",
+      "ref": "1 Samuel 4:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "si gbɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "revenir en fuyant",
+  "exemple": "Egbèa kpò mù si gbɔ̀",
+  "trad": "c'est aujourd'hui même que je me suis enfui jusqu'ici",
+  "ref": "1 Samuel 4:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "revenir en fuyant",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 4:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Egbèa kpò mù si gbɔ̀",
+      "trad": "c'est aujourd'hui même que je me suis enfui jusqu'ici",
+      "ref": "1 Samuel 4:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè ŋɛ̰sì",
+  "cat": "expression",
+  "sens": "tomber à la renverse",
+  "exemple": "Èlìa djè ànyi lè yebe àzìkpea dji, djè ŋɛ̰sì",
+  "trad": "Héli tomba de son siège, à la renverse",
+  "ref": "1 Samuel 4:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tomber à la renverse",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 4:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Èlìa djè ànyi lè yebe àzìkpea dji, djè ŋɛ̰sì",
+      "trad": "Héli tomba de son siège, à la renverse",
+      "ref": "1 Samuel 4:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hṵɖòmè",
+  "cat": "nom",
+  "sens": "nuque",
+  "exemple": "gba̰ hṵɖòmè",
+  "trad": "se brisa la nuque",
+  "ref": "1 Samuel 4:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nuque",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 4:18",
+     "Genèse 49:8"
+    ],
+    "exemples": [
+     {
+      "mina": "gba̰ hṵɖòmè",
+      "trad": "se brisa la nuque",
+      "ref": "1 Samuel 4:18"
+     }
+    ],
+    "var": "èhṵɖòmè"
+   }
+  ]
+ },
+ {
+  "mot": "sòga",
+  "cat": "verbe",
+  "sens": "être en travers",
+  "exemple": "sòga ɖo kɔ̀kɔ̀ɛpea be àgboa nu",
+  "trad": "en travers de la porte du sanctuaire",
+  "ref": "1 Samuel 4:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être en travers",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 4:18"
+    ],
+    "exemples": [
+     {
+      "mina": "sòga ɖo kɔ̀kɔ̀ɛpea be àgboa nu",
+      "trad": "en travers de la porte du sanctuaire",
+      "ref": "1 Samuel 4:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nɔ̀ ŋùkɔ̀ na",
+  "cat": "expression",
+  "sens": "être à la tête de, diriger",
+  "exemple": "E nɔ̀ ŋùkɔ̀ na Izràɛlviwo",
+  "trad": "il avait été à la tête des Israélites",
+  "ref": "1 Samuel 4:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être à la tête de, diriger",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 4:18"
+    ],
+    "exemples": [
+     {
+      "mina": "E nɔ̀ ŋùkɔ̀ na Izràɛlviwo",
+      "trad": "il avait été à la tête des Israélites",
+      "ref": "1 Samuel 4:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do gòzo",
+  "cat": "syntagme verbal",
+  "sens": "s'accroupir",
+  "exemple": "e do gòzo",
+  "trad": "elle s'accroupit",
+  "ref": "1 Samuel 4:19",
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "gòzo",
+  "acceptions": [
+   {
+    "sens": "s'accroupir",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 4:19"
+    ],
+    "exemples": [
+     {
+      "mina": "e do gòzo",
+      "trad": "elle s'accroupit",
+      "ref": "1 Samuel 4:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "pò èkubaɖa",
+  "cat": "syntagme verbal",
+  "sens": "agoniser",
+  "exemple": "kè nyɔ̰nùa djo le pò èkubaɖaa",
+  "trad": "alors que la femme agonisait",
+  "ref": "1 Samuel 4:20",
+  "statut": "attesté",
+  "verbe": "pò",
+  "nom": "èkubaɖa",
+  "acceptions": [
+   {
+    "sens": "agoniser",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 4:20"
+    ],
+    "exemples": [
+     {
+      "mina": "kè nyɔ̰nùa djo le pò èkubaɖaa",
+      "trad": "alors que la femme agonisait",
+      "ref": "1 Samuel 4:20"
      }
     ]
    }
