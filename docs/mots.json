@@ -5996,11 +5996,42 @@
  {
   "mot": "dà ɖo … dji",
   "cat": "expression",
-  "sens": "poser sur",
+  "sens": "poser sur, ajouter à",
   "exemple": "… kpata dà ɖo Dinà, Yakɔb be èvi nyɔ̰nùa dji …",
   "trad": "… toute sa pensée sur Dina, la fille de Jacob …",
   "ref": "Genèse 34:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "poser sur",
+    "exemples": [
+     {
+      "mina": "… kpata dà ɖo Dinà, Yakɔb be èvi nyɔ̰nùa dji …",
+      "trad": "… toute sa pensée sur Dina, la fille de Jacob …",
+      "ref": "Genèse 34:3"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 34:3"
+    ],
+    "repris": true
+   },
+   {
+    "sens": "ajouter à",
+    "exemples": [
+     {
+      "mina": "mù la dà ɖo àpo èfɛ̰tua dji",
+      "trad": "j'ajouterai à ton salaire",
+      "ref": "Tobit 5:16"
+     }
+    ],
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:16"
+    ]
+   }
+  ]
  },
  {
   "mot": "dà èdɔ̀ na",
@@ -17202,7 +17233,7 @@
   "statut": "confirmé"
  },
  {
-  "mot": "tɔ̀mèla̰",
+  "mot": "ètɔ̀mèla̰",
   "cat": "nom",
   "sens": "poisson",
   "exemple": "tɔ̀mèla̰ èvè",
@@ -17212,7 +17243,7 @@
   "acceptions": [
    {
     "sens": "poisson",
-    "var": "ètɔ̀mèla̰",
+    "var": "ètɔ̀mèla̰, tɔ̀mèla̰",
     "exemples": [
      {
       "mina": "tɔ̀mèla̰ èvè",
@@ -17223,7 +17254,17 @@
       "mina": "ne èvia biɔ ɛ̀ ètɔ̀mèla̰a …",
       "trad": "si son enfant lui demande un poisson …",
       "ref": "Luc 11:11"
+     },
+     {
+      "mina": "ètɔ̀mèla̰ lòlo ɖe tìkpo so èsìa mè",
+      "trad": "un gros poisson sauta hors de l'eau",
+      "ref": "Tobit 6:2"
      }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 6:38",
+     "Tobit 6:2"
     ]
    }
   ]
@@ -22764,10 +22805,27 @@
   "exemple": "Labàn xɔ̀ ègbèa",
   "trad": "Laban prit la parole",
   "ref": "Genèse 24:50",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "xɔ̀",
   "nom": "ègbè",
-  "litt": "prendre/parole"
+  "litt": "prendre/parole",
+  "acceptions": [
+   {
+    "sens": "prendre la parole, répondre",
+    "exemples": [
+     {
+      "mina": "Labàn xɔ̀ ègbèa",
+      "trad": "Laban prit la parole",
+      "ref": "Genèse 24:50"
+     }
+    ],
+    "preuves": [
+     "Genèse 24:50",
+     "Tobit 5:10"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "xɔ̀ ènyà",
@@ -27514,11 +27572,35 @@
  {
   "mot": "lè … gomè",
   "cat": "expression",
-  "sens": "en matière de",
+  "sens": "en matière de, en ce qui concerne",
   "exemple": "lè èla̰ha gomè",
   "trad": "en troupeaux",
   "ref": "Genèse 13:2",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "en matière de, en ce qui concerne",
+    "exemples": [
+     {
+      "mina": "lè èla̰ha gomè",
+      "trad": "en troupeaux",
+      "ref": "Genèse 13:2"
+     },
+     {
+      "mina": "Lè vevea tɔ̀ gomèa",
+      "trad": "quant à la bile",
+      "ref": "Tobit 6:9"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 13:2",
+     "Tobit 6:9",
+     "Tobit 6:15"
+    ],
+    "var": "lè … tɔ̀ gomè"
+   }
+  ]
  },
  {
   "mot": "lè … mè",
@@ -28042,7 +28124,30 @@
   "exemple": "… la va ɖè è lè àtisògaa ŋuti màa",
   "trad": "… s'il va venir le détacher de la croix",
   "ref": "Marc 15:36",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "particule interrogative",
+    "exemples": [
+     {
+      "mina": "… la va ɖè è lè àtisògaa ŋuti màa",
+      "trad": "… s'il va venir le détacher de la croix",
+      "ref": "Marc 15:36"
+     },
+     {
+      "mina": "la nyi kplɔ̀tɔ na ɛ̀ ma",
+      "trad": "pourras-tu être son guide ?",
+      "ref": "Tobit 5:10"
+     }
+    ],
+    "var": "ma",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 15:36",
+     "Tobit 5:10"
+    ]
+   }
+  ]
  },
  {
   "mot": "màbùmàbǔ",
@@ -33973,13 +34078,14 @@
   "exemple": "Mawu be àmèhlùɛ̰ga̰a be àŋɛ̀a",
   "trad": "la nouvelle du salut de Dieu",
   "ref": "Actes 28:28",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "salut (le fait de sauver les gens)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 28:28"
+     "Actes 28:28",
+     "Tobit 6:18"
     ],
     "exemples": [
      {
@@ -41852,7 +41958,7 @@
  {
   "mot": "veve",
   "cat": "nom",
-  "sens": "douleur, force, goût (salé)",
+  "sens": "douleur, force, goût (salé), bile, fiel",
   "exemple": "veve ɖe",
   "trad": "sévèrement",
   "ref": "Marc 1:25",
@@ -41885,6 +41991,22 @@
       "trad": "si le sel perd son goût",
       "ref": "Luc 14:34"
      }
+    ]
+   },
+   {
+    "sens": "bile, fiel",
+    "exemples": [
+     {
+      "mina": "ɖè vevea, èdjìa ku àgòa",
+      "trad": "il enleva la bile, le cœur et le foie",
+      "ref": "Tobit 6:5"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 6:4",
+     "Tobit 6:5",
+     "Tobit 6:9"
     ]
    }
   ],
@@ -44374,7 +44496,24 @@
   "exemple": "ne wòa sɔ àdègbe yìyi be ènu wòa kpla",
   "trad": "prends tes affaires pour aller à la chasse",
   "ref": "Genèse 27:3",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le fait d'aller",
+    "exemples": [
+     {
+      "mina": "ne wòa sɔ àdègbe yìyi be ènu wòa kpla",
+      "trad": "prends tes affaires pour aller à la chasse",
+      "ref": "Genèse 27:3"
+     }
+    ],
+    "preuves": [
+     "Genèse 27:3",
+     "Tobit 5:17"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "yì dji",
@@ -51272,7 +51411,30 @@
   "exemple": "eye mù tsi djodjodjoe …",
   "trad": "et je suis impatient …",
   "ref": "Luc 12:50",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être anxieux, impatient",
+    "exemples": [
+     {
+      "mina": "eye mù tsi djodjodjoe …",
+      "trad": "et je suis impatient …",
+      "ref": "Luc 12:50"
+     },
+     {
+      "mina": "Mù gbà tsi djodjoe ò",
+      "trad": "ne sois pas inquiète",
+      "ref": "Tobit 5:21"
+     }
+    ],
+    "var": "tsi djodjoe",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:50",
+     "Tobit 5:21"
+    ]
+   }
+  ]
  },
  {
   "mot": "tsi flima",
@@ -54179,7 +54341,29 @@
   "exemple": "yebe àdɔ̀mènuwo keŋu to",
   "trad": "toutes ses entrailles sortirent",
   "ref": "Actes 1:18",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "entrailles",
+    "exemples": [
+     {
+      "mina": "yebe àdɔ̀mènuwo keŋu to",
+      "trad": "toutes ses entrailles sortirent",
+      "ref": "Actes 1:18"
+     },
+     {
+      "mina": "sɔ àdɔ̀mènuwo da̰ ŋùgbe",
+      "trad": "jette les entrailles",
+      "ref": "Tobit 6:4"
+     }
+    ],
+    "preuves": [
+     "Actes 1:18",
+     "Tobit 6:4"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "tsi gbalo",
@@ -57084,7 +57268,24 @@
   "exemple": "Kè àvi fa̰fa̰a be gàmè va yìa",
   "trad": "quand le temps des pleurs fut passé",
   "ref": "Genèse 50:4",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pleurs",
+    "exemples": [
+     {
+      "mina": "Kè àvi fa̰fa̰a be gàmè va yìa",
+      "trad": "quand le temps des pleurs fut passé",
+      "ref": "Genèse 50:4"
+     }
+    ],
+    "preuves": [
+     "Genèse 50:4",
+     "Tobit 5:23"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "èla̰kplɔ̀tɔ",
@@ -57102,7 +57303,24 @@
   "exemple": "ɖo àkpa nyuɛ̰tɔa",
   "trad": "dans la bonne partie",
   "ref": "Genèse 47:6",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le bon, le meilleur",
+    "exemples": [
+     {
+      "mina": "ɖo àkpa nyuɛ̰tɔa",
+      "trad": "dans la bonne partie",
+      "ref": "Genèse 47:6"
+     }
+    ],
+    "preuves": [
+     "Genèse 47:6",
+     "Tobit 5:22"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "Edjiptèvi",
@@ -57382,9 +57600,31 @@
   "exemple": "eye dùkɔ̰wo lè ɖè susu gbalo ɖo ò?",
   "trad": "et les peuples font-ils des projets inutiles ?",
   "ref": "Actes 4:25",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "ɖè",
-  "nom": "susu"
+  "nom": "susu",
+  "acceptions": [
+   {
+    "sens": "former un projet",
+    "exemples": [
+     {
+      "mina": "eye dùkɔ̰wo lè ɖè susu gbalo ɖo ò?",
+      "trad": "et les peuples font-ils des projets inutiles ?",
+      "ref": "Actes 4:25"
+     },
+     {
+      "mina": "Èvi nyè Tobìa ɖè susu be yè la yì Medìa",
+      "trad": "mon fils Tobie a décidé d'aller en Médie",
+      "ref": "Tobit 5:10"
+     }
+    ],
+    "preuves": [
+     "Actes 4:25",
+     "Tobit 5:10"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "xà la",
@@ -60178,19 +60418,25 @@
   "exemple": "èmɔwo mu gbà ɖo ka̰ka̰ɖodji leke ò",
   "trad": "les routes n'avaient plus aucune sécurité",
   "ref": "Tobit 1:15",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "sécurité, confiance",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 1:15"
+     "Tobit 1:15",
+     "Tobit 5:17"
     ],
     "exemples": [
      {
       "mina": "èmɔwo mu gbà ɖo ka̰ka̰ɖodji leke ò",
       "trad": "les routes n'avaient plus aucune sécurité",
       "ref": "Tobit 1:15"
+     },
+     {
+      "mina": "èmɔa ɖo ka̰ka̰ɖodji",
+      "trad": "le chemin est sûr",
+      "ref": "Tobit 5:17"
      }
     ]
    }
@@ -60870,13 +61116,14 @@
   "exemple": "ènu ɣe ŋuawo le gble ènu kpɔkpɔ nyèa",
   "trad": "ces choses blanches abîmaient ma vue",
   "ref": "Tobit 2:10",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "la vue",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 2:10"
+     "Tobit 2:10",
+     "Tobit 5:10"
     ],
     "exemples": [
      {
@@ -61743,19 +61990,25 @@
   "exemple": "na àsà wɔ̀na kpòtoe ɖekpekpe",
   "trad": "à l'écart de toute mauvaise conduite",
   "ref": "Tobit 3:14",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "se tenir à l'écart de",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 3:14"
+     "Tobit 3:14",
+     "Tobit 6:8"
     ],
     "exemples": [
      {
       "mina": "na àsà wɔ̀na kpòtoe ɖekpekpe",
       "trad": "à l'écart de toute mauvaise conduite",
       "ref": "Tobit 3:14"
+     },
+     {
+      "mina": "gbɔ̰gbɔ̰ nyra̰ku kèa la na ɛ̀ àsà trolo",
+      "trad": "cet esprit méchant s'éloignera de lui aussitôt",
+      "ref": "Tobit 6:8"
      }
     ]
    }
@@ -62452,6 +62705,1271 @@
       "mina": "mu gbà bu lè susu mè na wò gbèɖe ò",
       "trad": "qu'elles ne s'effacent jamais de ta mémoire",
       "ref": "Tobit 4:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do èvè na",
+  "cat": "syntagme verbal",
+  "sens": "accompagner",
+  "exemple": "mù la yì do èvè na ɛ̀",
+  "trad": "j'irai l'accompagner",
+  "ref": "Tobit 5:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "accompagner",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 5:3",
+     "Tobit 5:4",
+     "Tobit 5:10",
+     "Tobit 5:17"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la yì do èvè na ɛ̀",
+      "trad": "j'irai l'accompagner",
+      "ref": "Tobit 5:17"
+     }
+    ],
+    "var": "dovè na"
+   }
+  ],
+  "verbe": "do",
+  "nom": "èvè",
+  "suite": "na"
+ },
+ {
+  "mot": "èvèdotɔ",
+  "cat": "nom",
+  "sens": "compagnon de route, accompagnateur",
+  "exemple": "Tobìa kpɔ èvèdotɔ",
+  "trad": "Tobie trouve un compagnon de route",
+  "ref": "Tobit 5:1-23 (titre)",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "compagnon de route, accompagnateur",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:1-23 (titre)"
+    ],
+    "exemples": [
+     {
+      "mina": "Tobìa kpɔ èvèdotɔ",
+      "trad": "Tobie trouve un compagnon de route",
+      "ref": "Tobit 5:1-23 (titre)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖase xoma",
+  "cat": "nom",
+  "sens": "document, acte écrit (litt. papier de témoignage)",
+  "exemple": "Mi ŋlɔ̀ ɖase xoma",
+  "trad": "nous avons écrit un acte",
+  "ref": "Tobit 5:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "document, acte écrit (litt. papier de témoignage)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Mi ŋlɔ̀ ɖase xoma",
+      "trad": "nous avons écrit un acte",
+      "ref": "Tobit 5:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do àsi e mè",
+  "cat": "expression",
+  "sens": "signer (litt. y mettre la main)",
+  "exemple": "Mi ŋlɔ̀ ɖase xoma, do àsi e mè",
+  "trad": "nous avons écrit un acte et nous l'avons signé",
+  "ref": "Tobit 5:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "signer (litt. y mettre la main)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Mi ŋlɔ̀ ɖase xoma, do àsi e mè",
+      "trad": "nous avons écrit un acte et nous l'avons signé",
+      "ref": "Tobit 5:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dàɖɛ",
+  "cat": "adverbe",
+  "sens": "de côté, en réserve, en dépôt",
+  "exemple": "mù sɔ ètsi kèa dàɖɛ",
+  "trad": "j'ai mis cet argent en dépôt",
+  "ref": "Tobit 5:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "de côté, en réserve, en dépôt",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 6:21",
+     "Tobit 5:3",
+     "Tobit 6:18"
+    ],
+    "exemples": [
+     {
+      "mina": "mù sɔ ètsi kèa dàɖɛ",
+      "trad": "j'ai mis cet argent en dépôt",
+      "ref": "Tobit 5:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tɔtrɔ gbɔ̀",
+  "cat": "nom",
+  "sens": "retour",
+  "exemple": "kaka na àpo tɔtrɔ gbɔ",
+  "trad": "jusqu'à ton retour",
+  "ref": "Tobit 5:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "retour",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:3"
+    ],
+    "exemples": [
+     {
+      "mina": "kaka na àpo tɔtrɔ gbɔ",
+      "trad": "jusqu'à ton retour",
+      "ref": "Tobit 5:3"
+     }
+    ],
+    "var": "tɔtrɔ gbɔ"
+   }
+  ]
+ },
+ {
+  "mot": "fiyè",
+  "cat": "adverbe",
+  "sens": "ici",
+  "exemple": "E nyɔ, mù lè fiyè",
+  "trad": "c'est bien, je reste ici",
+  "ref": "Tobit 5:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ici",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 5:5",
+     "Tobit 5:8"
+    ],
+    "exemples": [
+     {
+      "mina": "E nyɔ, mù lè fiyè",
+      "trad": "c'est bien, je reste ici",
+      "ref": "Tobit 5:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "di gàmè",
+  "cat": "syntagme verbal",
+  "sens": "tarder, prendre du temps",
+  "exemple": "mù gbà di gàmè ò",
+  "trad": "ne tarde pas",
+  "ref": "Tobit 5:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tarder, prendre du temps",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:8"
+    ],
+    "exemples": [
+     {
+      "mina": "mù gbà di gàmè ò",
+      "trad": "ne tarde pas",
+      "ref": "Tobit 5:8"
+     }
+    ]
+   }
+  ],
+  "verbe": "di",
+  "nom": "gàmè"
+ },
+ {
+  "mot": "bɔ̀ ɖo e ŋutia",
+  "cat": "expression",
+  "sens": "de plus, en outre",
+  "exemple": "Bɔ̀ ɖo e ŋutia, nyè mu nya èmɔ kèwo",
+  "trad": "de plus, je ne connais pas les chemins",
+  "ref": "Tobit 5:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "de plus, en outre",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Bɔ̀ ɖo e ŋutia, nyè mu nya èmɔ kèwo",
+      "trad": "de plus, je ne connais pas les chemins",
+      "ref": "Tobit 5:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gbàdjàdji",
+  "cat": "nom",
+  "sens": "plaine",
+  "exemple": "mù da̰ lè yebe gbàdjàdji ku ètowo dji",
+  "trad": "j'ai parcouru sa plaine et ses montagnes",
+  "ref": "Tobit 5:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "plaine",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 35:9",
+     "Tobit 5:10"
+    ],
+    "exemples": [
+     {
+      "mina": "mù da̰ lè yebe gbàdjàdji ku ètowo dji",
+      "trad": "j'ai parcouru sa plaine et ses montagnes",
+      "ref": "Tobit 5:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ze be",
+  "cat": "expression",
+  "sens": "il apparaît que",
+  "exemple": "E le ze be nɔ̀vi ɖèka ye wò nyi",
+  "trad": "il apparaît que tu es un frère",
+  "ref": "Tobit 5:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "il apparaît que",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:14"
+    ],
+    "exemples": [
+     {
+      "mina": "E le ze be nɔ̀vi ɖèka ye wò nyi",
+      "trad": "il apparaît que tu es un frère",
+      "ref": "Tobit 5:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "godoo",
+  "cat": "adverbe",
+  "sens": "absolument, forcément",
+  "exemple": "Mù dji la nya ɛ̀ godoo",
+  "trad": "je veux absolument le savoir",
+  "ref": "Tobit 5:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "absolument, forcément",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 27:24",
+     "Tobit 5:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù dji la nya ɛ̀ godoo",
+      "trad": "je veux absolument le savoir",
+      "ref": "Tobit 5:12"
+     }
+    ],
+    "var": "godo"
+   }
+  ]
+ },
+ {
+  "mot": "wòezɔ̰",
+  "cat": "interjection",
+  "sens": "bienvenue",
+  "exemple": "Wòezɔ̰, nɔ̀vi",
+  "trad": "sois le bienvenu, frère",
+  "ref": "Tobit 5:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bienvenue",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 7:45",
+     "Tobit 5:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Wòezɔ̰, nɔ̀vi",
+      "trad": "sois le bienvenu, frère",
+      "ref": "Tobit 5:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do wòezɔ̰ na",
+  "cat": "syntagme verbal",
+  "sens": "souhaiter la bienvenue à",
+  "exemple": "sɔ do wòezɔ̰ na mù ò",
+  "trad": "tu ne m'as pas souhaité la bienvenue",
+  "ref": "Luc 7:45",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "souhaiter la bienvenue à",
+    "statut": "attesté",
+    "preuves": [
+     "Luc 7:45"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ do wòezɔ̰ na mù ò",
+      "trad": "tu ne m'as pas souhaité la bienvenue",
+      "ref": "Luc 7:45"
+     }
+    ]
+   }
+  ],
+  "verbe": "do",
+  "nom": "wòezɔ̰",
+  "suite": "na"
+ },
+ {
+  "mot": "djè ŋùmè",
+  "cat": "adjectif",
+  "sens": "estimable, agréable",
+  "exemple": "so xòmè djè ŋùmè ɖe mè",
+  "trad": "issu d'une famille estimable",
+  "ref": "Tobit 5:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "estimable, agréable",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:14"
+    ],
+    "exemples": [
+     {
+      "mina": "so xòmè djè ŋùmè ɖe mè",
+      "trad": "issu d'une famille estimable",
+      "ref": "Tobit 5:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmèdjɔ̀amè",
+  "cat": "nom",
+  "sens": "homme de bien",
+  "exemple": "Nɔ̀vi wòwo nyi àmèdjɔ̀amèwo",
+  "trad": "tes frères sont des gens de bien",
+  "ref": "Tobit 5:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "homme de bien",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Nɔ̀vi wòwo nyi àmèdjɔ̀amèwo",
+      "trad": "tes frères sont des gens de bien",
+      "ref": "Tobit 5:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègṵnu",
+  "cat": "nom",
+  "sens": "souche, origine",
+  "exemple": "ègṵnu nyuɛ̰ɖe mè ye wò to so",
+  "trad": "tu es de bonne souche",
+  "ref": "Tobit 5:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "souche, origine",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:14"
+    ],
+    "exemples": [
+     {
+      "mina": "ègṵnu nyuɛ̰ɖe mè ye wò to so",
+      "trad": "tu es de bonne souche",
+      "ref": "Tobit 5:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "drakmà",
+  "cat": "nom",
+  "sens": "drachme (pièce de monnaie ancienne)",
+  "exemple": "ègà drakmà ɖèka gbè ɖèka dji",
+  "trad": "une drachme par jour",
+  "ref": "Tobit 5:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "drachme (pièce de monnaie ancienne)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:15"
+    ],
+    "exemples": [
+     {
+      "mina": "ègà drakmà ɖèka gbè ɖèka dji",
+      "trad": "une drachme par jour",
+      "ref": "Tobit 5:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmè djikpɔkpɔ",
+  "cat": "nom",
+  "sens": "entretien, soin d'une personne",
+  "exemple": "àpo àmè djikpɔkpɔa ku èvi nyèa tɔ̀ lè ɖèka",
+  "trad": "ton entretien et celui de mon fils seront pareils",
+  "ref": "Tobit 5:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "entretien, soin d'une personne",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:15"
+    ],
+    "exemples": [
+     {
+      "mina": "àpo àmè djikpɔkpɔa ku èvi nyèa tɔ̀ lè ɖèka",
+      "trad": "ton entretien et celui de mon fils seront pareils",
+      "ref": "Tobit 5:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖeti … ò",
+  "cat": "expression",
+  "sens": "aucun",
+  "exemple": "mù gbà vɔ̰ ènu ɖeti ò",
+  "trad": "ne crains rien",
+  "ref": "Tobit 5:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "aucun",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:36",
+     "Tobit 5:17"
+    ],
+    "exemples": [
+     {
+      "mina": "mù gbà vɔ̰ ènu ɖeti ò",
+      "trad": "ne crains rien",
+      "ref": "Tobit 5:17"
+     }
+    ],
+    "var": "ɖèti … ò"
+   }
+  ]
+ },
+ {
+  "mot": "zɔ̰ nyuɛ̰ ɖe",
+  "cat": "expression",
+  "sens": "bien se passer (litt. bien marcher)",
+  "exemple": "ènu sia ènu la zɔ̰ nyuɛ̰ɖe",
+  "trad": "tout ira bien",
+  "ref": "Tobit 5:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bien se passer (litt. bien marcher)",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 5:17",
+     "Tobit 5:21"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu sia ènu la zɔ̰ nyuɛ̰ɖe",
+      "trad": "tout ira bien",
+      "ref": "Tobit 5:21"
+     }
+    ],
+    "var": "zɔ̰ nyuɛ̰ɖe"
+   }
+  ]
+ },
+ {
+  "mot": "èmɔ ne kɔ̀",
+  "cat": "interjection",
+  "sens": "bon voyage (litt. que le chemin soit clair)",
+  "exemple": "Èmɔ ne kɔ̀",
+  "trad": "bon voyage !",
+  "ref": "Tobit 5:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "bon voyage (litt. que le chemin soit clair)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Èmɔ ne kɔ̀",
+      "trad": "bon voyage !",
+      "ref": "Tobit 5:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lɔ àvi",
+  "cat": "syntagme verbal",
+  "sens": "fondre en larmes",
+  "exemple": "Ènɔa lɔ àvi",
+  "trad": "sa mère fondit en larmes",
+  "ref": "Tobit 5:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fondre en larmes",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènɔa lɔ àvi",
+      "trad": "sa mère fondit en larmes",
+      "ref": "Tobit 5:18"
+     }
+    ]
+   }
+  ],
+  "verbe": "lɔ",
+  "nom": "àvi"
+ },
+ {
+  "mot": "èmɔdji yìyi",
+  "cat": "nom",
+  "sens": "départ en voyage",
+  "exemple": "wò ɖo èvi nyè be èmɔdji yìyi",
+  "trad": "tu as décidé le départ de mon enfant",
+  "ref": "Tobit 5:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "départ en voyage",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:18"
+    ],
+    "exemples": [
+     {
+      "mina": "wò ɖo èvi nyè be èmɔdji yìyi",
+      "trad": "tu as décidé le départ de mon enfant",
+      "ref": "Tobit 5:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dro ɖo",
+  "cat": "expression",
+  "sens": "faire halte, camper",
+  "exemple": "wo dro ɖo Tigrò be ètɔ̀a to",
+  "trad": "ils firent halte au bord du Tigre",
+  "ref": "Tobit 6:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faire halte, camper",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:1"
+    ],
+    "exemples": [
+     {
+      "mina": "wo dro ɖo Tigrò be ètɔ̀a to",
+      "trad": "ils firent halte au bord du Tigre",
+      "ref": "Tobit 6:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zḭ … ɖɛ",
+  "cat": "expression",
+  "sens": "tenir serré, maintenir",
+  "exemple": "Le è eye zḭ ì ɖɛ",
+  "trad": "attrape-le et tiens-le bien",
+  "ref": "Tobit 6:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tenir serré, maintenir",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Le è eye zḭ ì ɖɛ",
+      "trad": "attrape-le et tiens-le bien",
+      "ref": "Tobit 6:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ko",
+  "cat": "verbe",
+  "sens": "ouvrir en fendant, percer",
+  "exemple": "Ɖèkadjɛa ko èla̰a",
+  "trad": "le jeune homme ouvrit le poisson",
+  "ref": "Tobit 6:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ouvrir en fendant, percer",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:4",
+     "Tobit 6:4",
+     "Tobit 6:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Ɖèkadjɛa ko èla̰a",
+      "trad": "le jeune homme ouvrit le poisson",
+      "ref": "Tobit 6:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgò",
+  "cat": "nom",
+  "sens": "foie",
+  "exemple": "ɖè vevea, èdjìa ku àgòa",
+  "trad": "il enleva la bile, le cœur et le foie",
+  "ref": "Tobit 6:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "foie",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 6:4",
+     "Tobit 6:5",
+     "Tobit 6:17"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖè vevea, èdjìa ku àgòa",
+      "trad": "il enleva la bile, le cœur et le foie",
+      "ref": "Tobit 6:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdɔ̀dànu",
+  "cat": "nom",
+  "sens": "remède",
+  "exemple": "vevea, èdjìa ku àgòa nyi èdɔ̀dànu vevewo",
+  "trad": "la bile, le cœur et le foie sont des remèdes importants",
+  "ref": "Tobit 6:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "remède",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 6:4",
+     "Tobit 6:7"
+    ],
+    "exemples": [
+     {
+      "mina": "vevea, èdjìa ku àgòa nyi èdɔ̀dànu vevewo",
+      "trad": "la bile, le cœur et le foie sont des remèdes importants",
+      "ref": "Tobit 6:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mɛ̀",
+  "cat": "verbe",
+  "sens": "griller, rôtir",
+  "exemple": "e mɛ̀ kpɔ̀tɔ̀a be èɖea be ɖù ì",
+  "trad": "il fit griller une part du reste et la mangea",
+  "ref": "Tobit 6:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "griller, rôtir",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:5"
+    ],
+    "exemples": [
+     {
+      "mina": "e mɛ̀ kpɔ̀tɔ̀a be èɖea be ɖù ì",
+      "trad": "il fit griller une part du reste et la mangea",
+      "ref": "Tobit 6:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do èdjè",
+  "cat": "syntagme verbal",
+  "sens": "saler",
+  "exemple": "e sɔ èɖea sɔ do èdjè",
+  "trad": "il mit l'autre part dans le sel",
+  "ref": "Tobit 6:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "saler",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:5"
+    ],
+    "exemples": [
+     {
+      "mina": "e sɔ èɖea sɔ do èdjè",
+      "trad": "il mit l'autre part dans le sel",
+      "ref": "Tobit 6:5"
+     }
+    ]
+   }
+  ],
+  "verbe": "do",
+  "nom": "èdjè"
+ },
+ {
+  "mot": "plu àya",
+  "cat": "syntagme verbal",
+  "sens": "souffler",
+  "exemple": "wòa plu àya ɖo woa dji",
+  "trad": "tu souffleras dessus",
+  "ref": "Tobit 6:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "souffler",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:9"
+    ],
+    "exemples": [
+     {
+      "mina": "wòa plu àya ɖo woa dji",
+      "trad": "tu souffleras dessus",
+      "ref": "Tobit 6:9"
+     }
+    ]
+   }
+  ],
+  "verbe": "plu",
+  "nom": "àya"
+ },
+ {
+  "mot": "sì … ɖo … dji",
+  "cat": "expression",
+  "sens": "étaler sur, enduire",
+  "exemple": "wòa sì ì ɖo ŋùkuviwo dji",
+  "trad": "tu l'étaleras sur les yeux",
+  "ref": "Tobit 6:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "étaler sur, enduire",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:9"
+    ],
+    "exemples": [
+     {
+      "mina": "wòa sì ì ɖo ŋùkuviwo dji",
+      "trad": "tu l'étaleras sur les yeux",
+      "ref": "Tobit 6:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè e mè",
+  "cat": "expression",
+  "sens": "guérir, s'apaiser",
+  "exemple": "eye wo la djè emè",
+  "trad": "et ils guériront",
+  "ref": "Tobit 6:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "guérir, s'apaiser",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:9"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo la djè emè",
+      "trad": "et ils guériront",
+      "ref": "Tobit 6:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tɔgbè",
+  "cat": "verbe",
+  "sens": "s'adresser à, interpeller",
+  "exemple": "Rafàɛl tɔgbè ɖèkadjɛa be",
+  "trad": "Raphaël s'adressa au jeune homme",
+  "ref": "Tobit 6:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'adresser à, interpeller",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Rafàɛl tɔgbè ɖèkadjɛa be",
+      "trad": "Raphaël s'adressa au jeune homme",
+      "ref": "Tobit 6:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yà",
+  "cat": "déterminant démonstratif",
+  "sens": "ce …-ci (moment présent)",
+  "exemple": "Mi ɖo la zɛ̰ Ragùɛl gbɔ fiɛ̰si yà",
+  "trad": "nous devons loger chez Ragouël ce soir",
+  "ref": "Tobit 6:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ce …-ci (moment présent)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 19:34",
+     "Tobit 6:11",
+     "Tobit 6:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Mi ɖo la zɛ̰ Ragùɛl gbɔ fiɛ̰si yà",
+      "trad": "nous devons loger chez Ragouël ce soir",
+      "ref": "Tobit 6:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fɛwuwɔ̀wɔ",
+  "cat": "nom",
+  "sens": "beauté, élégance",
+  "exemple": "fɛwuwɔ̀wɔ lè e si ŋutɔ",
+  "trad": "elle est très belle",
+  "ref": "Tobit 6:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "beauté, élégance",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:12"
+    ],
+    "exemples": [
+     {
+      "mina": "fɛwuwɔ̀wɔ lè e si ŋutɔ",
+      "trad": "elle est très belle",
+      "ref": "Tobit 6:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kòdjosòso",
+  "cat": "nom",
+  "sens": "jugement",
+  "exemple": "zɔ̰ ɖo Mɔsè be xoma be kòdjosòsoa djia",
+  "trad": "selon le jugement du livre de Moïse",
+  "ref": "Tobit 6:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "jugement",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:13"
+    ],
+    "exemples": [
+     {
+      "mina": "zɔ̰ ɖo Mɔsè be xoma be kòdjosòsoa djia",
+      "trad": "selon le jugement du livre de Moïse",
+      "ref": "Tobit 6:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èsrɔ̰ɖèxɔ",
+  "cat": "nom",
+  "sens": "chambre nuptiale",
+  "exemple": "ne wò ɖo èsrɔ̰ɖèxɔa mè vɔ̀a",
+  "trad": "une fois que tu seras entré dans la chambre nuptiale",
+  "ref": "Tobit 6:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chambre nuptiale",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 6:14",
+     "Tobit 6:17"
+    ],
+    "exemples": [
+     {
+      "mina": "ne wò ɖo èsrɔ̰ɖèxɔa mè vɔ̀a",
+      "trad": "une fois que tu seras entré dans la chambre nuptiale",
+      "ref": "Tobit 6:17"
+     }
+    ],
+    "var": "èsrɔ̰ɖèxue"
+   }
+  ]
+ },
+ {
+  "mot": "lè ègo bu mè",
+  "cat": "expression",
+  "sens": "d'autre part",
+  "exemple": "Lè ègo bu mèa, mù nya be",
+  "trad": "d'autre part, je sais que",
+  "ref": "Tobit 6:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "d'autre part",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè ègo bu mèa, mù nya be",
+      "trad": "d'autre part, je sais que",
+      "ref": "Tobit 6:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lififiɔ̰nu",
+  "cat": "nom",
+  "sens": "brûle-encens",
+  "exemple": "dà wo ɖo lififiɔ̰nua be èzòka dji",
+  "trad": "pose-les sur la braise du brûle-encens",
+  "ref": "Tobit 6:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "brûle-encens",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:17"
+    ],
+    "exemples": [
+     {
+      "mina": "dà wo ɖo lififiɔ̰nua be èzòka dji",
+      "trad": "pose-les sur la braise du brûle-encens",
+      "ref": "Tobit 6:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èzòka",
+  "cat": "nom",
+  "sens": "braise",
+  "exemple": "dà wo ɖo lififiɔ̰nua be èzòka dji",
+  "trad": "pose-les sur la braise du brûle-encens",
+  "ref": "Tobit 6:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "braise",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:17"
+    ],
+    "exemples": [
+     {
+      "mina": "dà wo ɖo lififiɔ̰nua be èzòka dji",
+      "trad": "pose-les sur la braise du brûle-encens",
+      "ref": "Tobit 6:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hɔ̰hɔ̰ɛ",
+  "cat": "nom",
+  "sens": "odeur",
+  "exemple": "Hɔ̰hɔ̰ɛa la gba̰ ɖo funu",
+  "trad": "l'odeur se répandra là",
+  "ref": "Tobit 6:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "odeur",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Hɔ̰hɔ̰ɛa la gba̰ ɖo funu",
+      "trad": "l'odeur se répandra là",
+      "ref": "Tobit 6:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "so xoxoxòxò",
+  "cat": "expression",
+  "sens": "depuis très longtemps, depuis toujours",
+  "exemple": "wo tsa̰ ɛ̀ dàɖɛ na so xoxoxòxò",
+  "trad": "on te l'a réservée depuis toujours",
+  "ref": "Tobit 6:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "depuis très longtemps, depuis toujours",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:18"
+    ],
+    "exemples": [
+     {
+      "mina": "wo tsa̰ ɛ̀ dàɖɛ na so xoxoxòxò",
+      "trad": "on te l'a réservée depuis toujours",
+      "ref": "Tobit 6:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djɔ̀ so … mè",
+  "cat": "expression",
+  "sens": "être né de, être issu de",
+  "exemple": "djɔ̀ so ètɔa be kɔ̀ta ku xòmè mèa",
+  "trad": "née de la tribu et de la famille de son père",
+  "ref": "Tobit 6:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être né de, être issu de",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:19"
+    ],
+    "exemples": [
+     {
+      "mina": "djɔ̀ so ètɔa be kɔ̀ta ku xòmè mèa",
+      "trad": "née de la tribu et de la famille de son père",
+      "ref": "Tobit 6:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpa̰mi",
+  "cat": "idéophone",
+  "sens": "fermement (attaché)",
+  "exemple": "yebe èdjìa tɛ ɖo e ŋuti kpa̰mi",
+  "trad": "son cœur s'attacha fermement à elle",
+  "ref": "Tobit 6:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fermement (attaché)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:19"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe èdjìa tɛ ɖo e ŋuti kpa̰mi",
+      "trad": "son cœur s'attacha fermement à elle",
+      "ref": "Tobit 6:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènyè ye kè",
+  "cat": "expression",
+  "sens": "me voici (litt. c'est moi que voici)",
+  "exemple": "E ɖoeŋuti be: Ènyè ye kè",
+  "trad": "il répondit : me voici",
+  "ref": "Tobit 6:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "me voici (litt. c'est moi que voici)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 6:11"
+    ],
+    "exemples": [
+     {
+      "mina": "E ɖoeŋuti be: Ènyè ye kè",
+      "trad": "il répondit : me voici",
+      "ref": "Tobit 6:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fiɛ̰si yà",
+  "cat": "expression",
+  "sens": "ce soir",
+  "exemple": "Mi ɖo la zɛ̰ Ragùɛl gbɔ fiɛ̰si yà",
+  "trad": "nous devons loger chez Ragouël ce soir",
+  "ref": "Tobit 6:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ce soir",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 6:11",
+     "Tobit 6:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Mi ɖo la zɛ̰ Ragùɛl gbɔ fiɛ̰si yà",
+      "trad": "nous devons loger chez Ragouël ce soir",
+      "ref": "Tobit 6:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɛ̰sɛ̰ɖe ku ga̰ga̰ɖe",
+  "cat": "expression",
+  "sens": "sain et sauf",
+  "exemple": "ne kplɔ̀ mì gbɔ̀ sɛ̰sɛ̰ɖe ku ga̰ga̰ɖe",
+  "trad": "qu'il vous ramène sains et saufs",
+  "ref": "Tobit 5:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sain et sauf",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 5:17"
+    ],
+    "exemples": [
+     {
+      "mina": "ne kplɔ̀ mì gbɔ̀ sɛ̰sɛ̰ɖe ku ga̰ga̰ɖe",
+      "trad": "qu'il vous ramène sains et saufs",
+      "ref": "Tobit 5:17"
      }
     ]
    }

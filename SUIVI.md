@@ -8,9 +8,9 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (29 décembre 2026)
-- **3867 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
-- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28 et Tobit 1-4 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Actes terminé** (chapitres 1 à 28). **Tobit en cours** : chapitres 1 à 4 versés le 29 décembre 2026. Prochain : Tobit 5.
+- **3916 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28 et Tobit 1-6 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
+- **Actes terminé** (chapitres 1 à 28). **Tobit en cours** : chapitres 1 à 6 versés le 29 décembre 2026. Prochain : Tobit 7.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
 ## Google et la suite du site (28 décembre 2026)
@@ -83,7 +83,7 @@ Cloner `Projetmina` à côté de ce dépôt (ou définir la variable `PROJETMINA
 
 ### Fausses alertes connues
 - `exemples.py` : 19 signalements (1 Rois 7:31 ×3, Genèse 10:19, Jérémie 49:10, Job 33:23, Luc 10:1, Marc 1:12, 1:22, 1:35, 3:19, 4:33, 4:41 ×2, 6:56 ×3, Psaumes 142:7 ×2). Au-delà de 19, il y a une vraie erreur à chercher.
-- `traductions.py` : 6 signalements (*èdjì mè trɔtrɔ* Actes 22:6, titre ; *ɖo* Genèse 1:1 ; *bubu* Luc 15:1, titre ; *màdjè* Luc 14:15, titre ; *we ènu na* Luc 6:35 ; *hṵ … mè* Luc 9:18, titre).
+- `traductions.py` : 7 signalements (*èvèdotɔ* Tobit 5, titre ; *èdjì mè trɔtrɔ* Actes 22:6, titre ; *ɖo* Genèse 1:1 ; *bubu* Luc 15:1, titre ; *màdjè* Luc 14:15, titre ; *we ènu na* Luc 6:35 ; *hṵ … mè* Luc 9:18, titre).
 
 ## Paires : voyelle du début (trié le 25 décembre 2026)
 Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle, l'autre en variante (`var`, ou `lome` pour l'usage de Lomé).
@@ -113,7 +113,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 ## À revoir plus tard
 - Actes 13:8 : rôle de *ɖo* après *Elimàs kè wo yɔna be ŋùdãdɔwɔ̀tɔa* (« (?) »).
 - *ɖo*, Genèse 1:1 : traduction de l'exemple.
-- Luc 11, laissés de côté car « (?) » : *ɖo ènutè*, *va tù*, *da̰ to*, *djɔ̀ vuɛ̰*, *ɖèti mu … ò*, *nɔ̀ èxa mè na*.
+- Luc 11, laissés de côté car « (?) » : *ɖo ènutè*, *va tù*, *djɔ̀ vuɛ̰*, *nɔ̀ èxa mè na*.
 - Luc 12, laissés de côté car « (?) » : *ɖèkpa*, *ɖì ɖo e mè*, *ɖe xòmèku*, *gbèsɔ̀sɔɛ*, *hɔ̰nuvi*.
 - Luc 13, laissés de côté car « (?) » : *xa gòbà*, *klu*, *àɖìkunuwɔ̀tɔ*.
 - Luc 14, laissé de côté car « (?) » : *ɖe kpò ye*.
@@ -124,12 +124,13 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Actes 24, laissés de côté car « (?) » : *nya ènu na* (être reconnaissant à). *ègbe dji* (à l'étranger) est versé depuis Tobit 1:2.
 - Actes 25, laissés de côté car « (?) » : *yì èkpavi* (se retirer pour délibérer), *àgbònùgla* (conseiller), *ku yɛyì* (en grande pompe).
 - Actes 26, laissé de côté car « (?) » : *tù àfɔ̀ èhṵa nu* (donner des coups de pied contre l'aiguillon).
-- Actes 27, laissés de côté car « (?) » : *lè … be àlɔ̀ji* (du côté de), *godo* (forcément), *tɛ gbãŋu* (se coincer solidement).
+- Actes 27, laissés de côté car « (?) » : *lè … be àlɔ̀ji* (du côté de), *tɛ gbãŋu* (se coincer solidement).
 - Actes 28, laissés de côté car « (?) » : *gblɔ̀ do* (chauffer), *hlɔ̃* (insister, s'efforcer).
 - Tobit 1, laissés de côté car « (?) » : *màkponu* (perpétuel), *àsàfòcɛ* (garde du sceau).
 - Tobit 2, laissés de côté car « (?) » : *le e tɔ ɖo ò ?* (qu'y a-t-il ?), *sàgbàdrɛ̃* (moineau ou autre petit oiseau), *fɛlɛ* (fin, mince), *jè àgo na èkpo* (terminer une pièce de tissu).
 - Tobit 3, laissés de côté car « (?) » : *èhàmèlo* (sujet de raillerie), *màɖo kɔpe* (sans bornes), *màlifi* (éternel), *fɛlɛ* (fin, mince).
-- Tobit 4, laissés de côté car « (?) » : *sùsuiɖe* (largement), *mù lena wòa nya* (je dois te faire savoir). *jajra* « proclamer » (Marc 5:20) reste « (?) » ; *jajra* « orgueil » (Tobit 4:13) est un autre mot.
+- Tobit 4, laissés de côté car « (?) » : *sùsuiɖe* (largement). *jajra* « proclamer » (Marc 5:20) reste « (?) » ; *jajra* « orgueil » (Tobit 4:13) est un autre mot.
+- Tobit 5, laissés de côté car « (?) » : *dosia* (preuve, signe), *kpaji* (dans les parages), *cɛ na* (porter bonheur à). Tobit 6 : rien, aucune ligne « (?) ».
 
 ## Mots de Lomé à verser vendredi (notés le 28 décembre 2026)
 Vus dans un texte en mina que l'autrice a relu. Absents de la Bible et de la grammaire ; tons non vérifiés.
