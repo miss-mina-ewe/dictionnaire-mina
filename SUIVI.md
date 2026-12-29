@@ -8,9 +8,9 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (29 décembre 2026)
-- **3658 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
-- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-22 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Prochain chapitre : Actes 23**, quand il sera aligné dans `Projetmina`.
+- **3690 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-24 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
+- **Prochain chapitre : Actes 25**, quand il sera aligné dans `Projetmina`.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
 ## Google et la suite du site (28 décembre 2026)
@@ -117,8 +117,10 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Luc 13, laissés de côté car « (?) » : *xa gòbà*, *klu*, *àɖìkunuwɔ̀tɔ*.
 - Luc 14, laissé de côté car « (?) » : *ɖe kpò ye*.
 - Luc 18, laissé de côté car « (?) » : *èdjì ɖè lè pò na*.
-- Actes 21, laissés de côté car « (?) » : *le àlɔ̀dji*, *ku edji vɔ*, *kpò ye* (« à coup sûr »), *wu e ŋu* ; et *lèlèɖì* « purification », vu seulement dans une ligne « (?) ».
-- Actes 22, laissés de côté car « (?) » : *ɖè kunù na ɖokoe*, *do … be hùɛ do*, *bu ŋùmè na*, *loo*.
+- Actes 21, laissés de côté car « (?) » : *ku edji vɔ*, *kpò ye* (« à coup sûr »), *wu e ŋu* ; et *lèlèɖì* « purification », vu seulement dans une ligne « (?) ».
+- Actes 22, laissés de côté car « (?) » : *bu ŋùmè na*, *loo*.
+- Actes 23, laissé de côté car « (?) » : *fḭ tofḭ na*.
+- Actes 24, laissés de côté car « (?) » : *nya ènu na* (être reconnaissant à), *ègbe dji* (à l'étranger).
 
 ## Mots de Lomé à verser vendredi (notés le 28 décembre 2026)
 Vus dans un texte en mina que l'autrice a relu. Absents de la Bible et de la grammaire ; tons non vérifiés.

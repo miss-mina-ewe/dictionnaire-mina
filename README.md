@@ -54,6 +54,6 @@ Champ `lome` (facultatif, dans une acception) : forme entendue à Lomé, affich�
 
 La Bible Gɛ̃gbe ne met aucun accent sur les voyelles nasales : une nasale sans accent n'y dit rien du ton (bas compris).
 
-Alignements versés : Marc 1-16, Genèse 1-50, Luc 1-24, Actes 1-22 et passages isolés. Prochaine mise à jour : à partir d'Actes 23.
+Alignements versés : Marc 1-16, Genèse 1-50, Luc 1-24, Actes 1-24 et passages isolés. Prochaine mise à jour : à partir d'Actes 25.
 
-Chapitres vérifiés ligne par ligne : Marc 1-16, Luc 1-19, Actes 11-22. Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés : relevé automatique de toutes les gloses, puis tri à la main (voir `SUIVI.md`). Prochain chapitre : Actes 23, quand il sera aligné.
+Chapitres vérifiés ligne par ligne : Marc 1-16, Luc 1-19, Actes 11-24. Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés : relevé automatique de toutes les gloses, puis tri à la main (voir `SUIVI.md`). Prochain chapitre : Actes 25, quand il sera aligné.

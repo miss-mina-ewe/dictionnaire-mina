@@ -8795,7 +8795,24 @@
   "exemple": "ne yèa ɖè yè ɖokoe nu",
   "trad": "pour qu'il se défende",
   "ref": "Actes 19:33",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "défendre, parler pour (quelqu'un)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 19:33",
+     "Actes 24:1"
+    ],
+    "exemples": [
+     {
+      "mina": "ne yèa ɖè yè ɖokoe nu",
+      "trad": "pour qu'il se défende",
+      "ref": "Actes 19:33"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖè … sia",
@@ -9731,13 +9748,14 @@
   "exemple": "ènu kè ŋuti wo la ɖo èku kòdjo na ɛ̀ ɖo",
   "trad": "une raison de le condamner à mort",
   "ref": "Actes 13:28",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "condamner à mort",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 13:28"
+     "Actes 13:28",
+     "Actes 23:29"
     ],
     "exemples": [
      {
@@ -9963,7 +9981,29 @@
   "exemple": "Yudàviwo ɖo ègbè du",
   "trad": "les Juifs s'accordèrent",
   "ref": "Actes 18:12",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'accorder, s'unir",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 18:12",
+     "Actes 23:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Yudàviwo ɖo ègbè du",
+      "trad": "les Juifs s'accordèrent",
+      "ref": "Actes 18:12"
+     },
+     {
+      "mina": "Mi ɖo ègbè du",
+      "trad": "nous nous sommes mis d'accord",
+      "ref": "Actes 23:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖo … ɖoɖa",
@@ -10227,11 +10267,33 @@
  {
   "mot": "ɖɔ̀lì",
   "cat": "verbe",
-  "sens": "changer, transvaser",
+  "sens": "changer, transvaser, remplacer (quelqu'un)",
   "exemple": "e ɖɔ̀lì àwòbanu nyèwo zè èwo",
   "trad": "il a changé mon salaire dix fois",
   "ref": "Genèse 31:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "changer, transvaser",
+    "exemples": [
+     {
+      "mina": "e ɖɔ̀lì àwòbanu nyèwo zè èwo",
+      "trad": "il a changé mon salaire dix fois",
+      "ref": "Genèse 31:7"
+     }
+    ]
+   },
+   {
+    "sens": "remplacer (quelqu'un)",
+    "exemples": [
+     {
+      "mina": "Pɔrkìo Fɛstò va ɖɔ̀lì Felì",
+      "trad": "Porcius Festus vint remplacer Félix",
+      "ref": "Actes 24:27"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖɔpò",
@@ -13990,7 +14052,24 @@
   "exemple": "… sɔ̀ ku èhùɛ kè va kaka gbɔ nyèa",
   "trad": "… l'accusation parvenue jusqu'à moi",
   "ref": "Genèse 18:21",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "accusation, plainte",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:21",
+     "Actes 24:1"
+    ],
+    "exemples": [
+     {
+      "mina": "… sɔ̀ ku èhùɛ kè va kaka gbɔ nyèa",
+      "trad": "… l'accusation parvenue jusqu'à moi",
+      "ref": "Genèse 18:21"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èhṵ ŋɛ̰ŋɛ̰",
@@ -21596,7 +21675,24 @@
   "exemple": "E le hlùɛ̰ do be, ne yè teŋua̰, yèa ɖo Yèruzàlɛm",
   "trad": "il se hâtait pour, si possible, arriver à Jérusalem",
   "ref": "Actes 20:16",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se hâter, s'efforcer",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 20:16",
+     "Actes 24:16"
+    ],
+    "exemples": [
+     {
+      "mina": "E le hlùɛ̰ do be, ne yè teŋua̰, yèa ɖo Yèruzàlɛm",
+      "trad": "il se hâtait pour, si possible, arriver à Jérusalem",
+      "ref": "Actes 20:16"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "hóhó",
@@ -27057,7 +27153,29 @@
   "exemple": "Mì mu gbà le mù ɖɛ ò !",
   "trad": "ne me retenez pas !",
   "ref": "Genèse 24:56",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "retenir",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 24:56",
+     "Actes 24:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì mu gbà le mù ɖɛ ò !",
+      "trad": "ne me retenez pas !",
+      "ref": "Genèse 24:56"
+     },
+     {
+      "mina": "ne nyè mu gbà le wò ɖɛ, dìdì òa",
+      "trad": "pour ne pas te retenir longtemps",
+      "ref": "Actes 24:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "le … ɖo àsi",
@@ -33442,6 +33560,855 @@
   ]
  },
  {
+  "mot": "àmè ɖokoe dji ɖùɖu",
+  "cat": "nom",
+  "sens": "maîtrise de soi",
+  "exemple": "àgbè nyuɛ̰ za̰za̰, àmè ɖokoe dji ɖùɖu",
+  "trad": "la bonne conduite, la maîtrise de soi",
+  "ref": "Actes 24:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "maîtrise de soi",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 24:25"
+    ],
+    "exemples": [
+     {
+      "mina": "àgbè nyuɛ̰ za̰za̰, àmè ɖokoe dji ɖùɖu",
+      "trad": "la bonne conduite, la maîtrise de soi",
+      "ref": "Actes 24:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dɔ̰ … yì ŋùkɔ̀",
+  "cat": "expression",
+  "sens": "reporter, remettre à plus tard",
+  "exemple": "e dɔ̰ kòdjoɖo-za̰a yì ŋùkɔ̀",
+  "trad": "il reporta le jour du jugement",
+  "ref": "Actes 24:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "reporter, remettre à plus tard",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 24:22"
+    ],
+    "exemples": [
+     {
+      "mina": "e dɔ̰ kòdjoɖo-za̰a yì ŋùkɔ̀",
+      "trad": "il reporta le jour du jugement",
+      "ref": "Actes 24:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mɔ̀nu djè … ŋuti",
+  "cat": "expression",
+  "sens": "bien connaître, être renseigné sur",
+  "exemple": "Ekè Felì mɔnu djè sɛ̰sɛ̰ kèa ŋuti nyuɛ̰ ɖe a",
+  "trad": "comme Félix connaissait bien cette religion",
+  "ref": "Actes 24:22",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bien connaître, être renseigné sur",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 18:25",
+     "Actes 24:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè Felì mɔnu djè sɛ̰sɛ̰ kèa ŋuti nyuɛ̰ ɖe a",
+      "trad": "comme Félix connaissait bien cette religion",
+      "ref": "Actes 24:22"
+     }
+    ],
+    "var": "mɔnu djè … ŋuti"
+   }
+  ]
+ },
+ {
+  "mot": "ɖo ŋùɖo ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "mettre son espérance en",
+  "exemple": "Mù ɖo ŋùɖo ɖo Mawu ŋuti",
+  "trad": "j'ai mis mon espérance en Dieu",
+  "ref": "Actes 24:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mettre son espérance en",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 24:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù ɖo ŋùɖo ɖo Mawu ŋuti",
+      "trad": "j'ai mis mon espérance en Dieu",
+      "ref": "Actes 24:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xɔ̀ ɖo e dji",
+  "cat": "expression",
+  "sens": "admettre, reconnaître (un fait)",
+  "exemple": "Mù xɔ̀ ɖo e dji na wo be",
+  "trad": "je leur accorde que …",
+  "ref": "Actes 24:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "admettre, reconnaître (un fait)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 24:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù xɔ̀ ɖo e dji na wo be",
+      "trad": "je leur accorde que …",
+      "ref": "Actes 24:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè èdjì",
+  "cat": "syntagme verbal",
+  "sens": "avoir confiance, être assuré",
+  "exemple": "Eŋua̰ ŋuti ye mù ɖè èdjì, la gblɔ̰ ènyà",
+  "trad": "c'est pourquoi je parle avec confiance",
+  "ref": "Actes 24:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avoir confiance, être assuré",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 24:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Eŋua̰ ŋuti ye mù ɖè èdjì, la gblɔ̰ ènyà",
+      "trad": "c'est pourquoi je parle avec confiance",
+      "ref": "Actes 24:10"
+     }
+    ]
+   }
+  ],
+  "verbe": "ɖè",
+  "nom": "èdjì"
+ },
+ {
+  "mot": "sɔ ènyà na",
+  "cat": "syntagme verbal",
+  "sens": "donner la parole à",
+  "exemple": "Èdùdjiɖùtɔa sɔ ènyàa na Paolò",
+  "trad": "le gouverneur donna la parole à Paul",
+  "ref": "Actes 24:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "donner la parole à",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 24:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Èdùdjiɖùtɔa sɔ ènyàa na Paolò",
+      "trad": "le gouverneur donna la parole à Paul",
+      "ref": "Actes 24:10"
+     }
+    ]
+   }
+  ],
+  "verbe": "sɔ",
+  "nom": "ènyà",
+  "suite": "na"
+ },
+ {
+  "mot": "sɔ ènyà",
+  "cat": "syntagme verbal",
+  "sens": "prendre la parole",
+  "exemple": "Tɛrtulò sɔ ènyà",
+  "trad": "Tertullus prit la parole",
+  "ref": "Actes 24:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prendre la parole",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 42:22",
+     "Actes 24:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɛrtulò sɔ ènyà",
+      "trad": "Tertullus prit la parole",
+      "ref": "Actes 24:2"
+     }
+    ]
+   }
+  ],
+  "verbe": "sɔ",
+  "nom": "ènyà"
+ },
+ {
+  "mot": "èbèlele",
+  "cat": "nom",
+  "sens": "soin, attention",
+  "exemple": "so àpo èbèlele na dùkɔ̰ kèa mè",
+  "trad": "grâce au soin que tu prends de ce peuple",
+  "ref": "Actes 24:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "soin, attention",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 24:2"
+    ],
+    "exemples": [
+     {
+      "mina": "so àpo èbèlele na dùkɔ̰ kèa mè",
+      "trad": "grâce au soin que tu prends de ce peuple",
+      "ref": "Actes 24:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènudjràɖo",
+  "cat": "nom",
+  "sens": "amélioration, réforme",
+  "exemple": "mi kpɔ fàfa sùgbɔ ku ènudjràɖowo",
+  "trad": "nous avons trouvé beaucoup de paix et des améliorations",
+  "ref": "Actes 24:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "amélioration, réforme",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 24:2"
+    ],
+    "exemples": [
+     {
+      "mina": "mi kpɔ fàfa sùgbɔ ku ènudjràɖowo",
+      "trad": "nous avons trouvé beaucoup de paix et des améliorations",
+      "ref": "Actes 24:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè kunù na ɖokoe",
+  "cat": "syntagme verbal",
+  "sens": "se défendre, se justifier",
+  "exemple": "la sɔ ɖè kunù na ɖokoe nyè",
+  "trad": "pour me défendre",
+  "ref": "Actes 24:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se défendre, se justifier",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 22:1",
+     "Actes 24:10"
+    ],
+    "exemples": [
+     {
+      "mina": "la sɔ ɖè kunù na ɖokoe nyè",
+      "trad": "pour me défendre",
+      "ref": "Actes 24:10"
+     }
+    ]
+   }
+  ],
+  "verbe": "ɖè",
+  "nom": "kunù",
+  "suite": "na ɖokoe"
+ },
+ {
+  "mot": "do … be èhùɛ do",
+  "cat": "expression",
+  "sens": "accuser (quelqu'un) de",
+  "exemple": "Ènu kè be èhùɛ wo le do do mù fifìa",
+  "trad": "ce dont on m'accuse maintenant",
+  "ref": "Actes 24:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "accuser (quelqu'un) de",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 22:1",
+     "Actes 24:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènu kè be èhùɛ wo le do do mù fifìa",
+      "trad": "ce dont on m'accuse maintenant",
+      "ref": "Actes 24:13"
+     }
+    ],
+    "var": "do … be hùɛ do"
+   }
+  ]
+ },
+ {
+  "mot": "djè èhùɛ na",
+  "cat": "syntagme verbal",
+  "sens": "porter plainte auprès de ; djè X be èhùɛ na : porter plainte contre X auprès de",
+  "exemple": "va djè Paolò be èhùɛ na èdùdjiɖùtɔa",
+  "trad": "pour porter plainte contre Paul auprès du gouverneur",
+  "ref": "Actes 24:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "porter plainte auprès de ; djè X be èhùɛ na : porter plainte contre X auprès de",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 24:1"
+    ],
+    "exemples": [
+     {
+      "mina": "va djè Paolò be èhùɛ na èdùdjiɖùtɔa",
+      "trad": "pour porter plainte contre Paul auprès du gouverneur",
+      "ref": "Actes 24:1"
+     }
+    ]
+   }
+  ],
+  "verbe": "djè",
+  "nom": "èhùɛ",
+  "suite": "na"
+ },
+ {
+  "mot": "ènyànuɖètɔ",
+  "cat": "nom",
+  "sens": "avocat",
+  "exemple": "ènyànuɖètɔ kè wo yɔna be Tɛrtulòa",
+  "trad": "un avocat qu'on appelle Tertullus",
+  "ref": "Actes 24:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avocat",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 24:1"
+    ],
+    "exemples": [
+     {
+      "mina": "ènyànuɖètɔ kè wo yɔna be Tɛrtulòa",
+      "trad": "un avocat qu'on appelle Tertullus",
+      "ref": "Actes 24:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Kilikìatɔ",
+  "cat": "nom",
+  "sens": "Cilicien, habitant de Cilicie",
+  "exemple": "Kilikìatɔ ye be nyia",
+  "trad": "que c'est un Cilicien",
+  "ref": "Actes 23:34",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "Cilicien, habitant de Cilicie",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 23:34"
+    ],
+    "exemples": [
+     {
+      "mina": "Kilikìatɔ ye be nyia",
+      "trad": "que c'est un Cilicien",
+      "ref": "Actes 23:34"
+     }
+    ]
+   }
+  ],
+  "partie": "biblique"
+ },
+ {
+  "mot": "yɔ kòdjo",
+  "cat": "syntagme verbal",
+  "sens": "plaider une affaire ; yɔ … kòdjo : citer (quelqu'un) en justice",
+  "exemple": "wo ne va yɔ kòdjoa lè gbɔ wò",
+  "trad": "qu'ils viennent plaider l'affaire chez toi",
+  "ref": "Actes 23:30",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "plaider une affaire ; yɔ … kòdjo : citer (quelqu'un) en justice",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 23:30",
+     "Actes 24:21"
+    ],
+    "exemples": [
+     {
+      "mina": "wo ne va yɔ kòdjoa lè gbɔ wò",
+      "trad": "qu'ils viennent plaider l'affaire chez toi",
+      "ref": "Actes 23:30"
+     },
+     {
+      "mina": "wo yɔ mù kòdjo egbèa",
+      "trad": "qu'on m'a cité en justice aujourd'hui",
+      "ref": "Actes 24:21"
+     }
+    ]
+   }
+  ],
+  "verbe": "yɔ",
+  "nom": "kòdjo"
+ },
+ {
+  "mot": "dji … gɔ̰mè kpɔ",
+  "cat": "expression",
+  "sens": "vérifier",
+  "exemple": "Wò ŋutɔ, wò teŋu dji e gɔ̰mè kpɔ",
+  "trad": "toi-même, tu peux le vérifier",
+  "ref": "Actes 24:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vérifier",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 24:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò ŋutɔ, wò teŋu dji e gɔ̰mè kpɔ",
+      "trad": "toi-même, tu peux le vérifier",
+      "ref": "Actes 24:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dji gɔ̰mè na",
+  "cat": "syntagme verbal",
+  "sens": "enquêter sur, examiner",
+  "exemple": "mù djro be ma dji gɔ̰mè na ènyàa",
+  "trad": "je voulais rechercher le fond de l'affaire",
+  "ref": "Actes 23:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "enquêter sur, examiner",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 23:28"
+    ],
+    "exemples": [
+     {
+      "mina": "mù djro be ma dji gɔ̰mè na ènyàa",
+      "trad": "je voulais rechercher le fond de l'affaire",
+      "ref": "Actes 23:28"
+     }
+    ]
+   }
+  ],
+  "verbe": "dji",
+  "nom": "gɔ̰mè",
+  "suite": "na"
+ },
+ {
+  "mot": "bùbùtɔ ga̰",
+  "cat": "expression",
+  "sens": "Excellence (titre)",
+  "exemple": "Bùbùtɔ ga̰, èdùdjiɖùtɔ Felì",
+  "trad": "Excellence, gouverneur Félix",
+  "ref": "Actes 23:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "Excellence (titre)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 23:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Bùbùtɔ ga̰, èdùdjiɖùtɔ Felì",
+      "trad": "Excellence, gouverneur Félix",
+      "ref": "Actes 23:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhua̰",
+  "cat": "nom",
+  "sens": "lance, arme",
+  "exemple": "gba̰da̰gba̰ kèwo hɛ̰nà èhua̰a",
+  "trad": "les soldats porteurs de lances",
+  "ref": "Actes 23:23",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lance, arme",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 35:5",
+     "Actes 23:23"
+    ],
+    "exemples": [
+     {
+      "mina": "gba̰da̰gba̰ kèwo hɛ̰nà èhua̰a",
+      "trad": "les soldats porteurs de lances",
+      "ref": "Actes 23:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zɔ̰ àfɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "marcher, aller à pied",
+  "exemple": "gba̰da̰gba̰ kèwo zɔ̰ àfɔ̀awo",
+  "trad": "les soldats qui marchaient à pied",
+  "ref": "Actes 23:32",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "marcher, aller à pied",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 9:45",
+     "Actes 23:32"
+    ],
+    "exemples": [
+     {
+      "mina": "gba̰da̰gba̰ kèwo zɔ̰ àfɔ̀awo",
+      "trad": "les soldats qui marchaient à pied",
+      "ref": "Actes 23:32"
+     }
+    ]
+   }
+  ],
+  "verbe": "zɔ̰",
+  "nom": "àfɔ̀"
+ },
+ {
+  "mot": "do èsɔ",
+  "cat": "syntagme verbal",
+  "sens": "monter à cheval, être à cheval",
+  "exemple": "àmè kèwo do èsɔawo",
+  "trad": "ceux qui étaient à cheval",
+  "ref": "Actes 23:32",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "monter à cheval, être à cheval",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 23:32"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kèwo do èsɔawo",
+      "trad": "ceux qui étaient à cheval",
+      "ref": "Actes 23:32"
+     }
+    ]
+   }
+  ],
+  "verbe": "do",
+  "nom": "èsɔ"
+ },
+ {
+  "mot": "èsɔdotɔ",
+  "cat": "nom",
+  "sens": "cavalier",
+  "exemple": "Ekè èsɔdotɔwo yì Kayizarèaa",
+  "trad": "quand les cavaliers arrivèrent à Césarée",
+  "ref": "Actes 23:33",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "cavalier",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 23:33"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè èsɔdotɔwo yì Kayizarèaa",
+      "trad": "quand les cavaliers arrivèrent à Césarée",
+      "ref": "Actes 23:33"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "veve ɖe a",
+  "cat": "expression",
+  "sens": "surtout",
+  "exemple": "Veve ɖe a, mù gbà lɔ̰ ɖo e dji na wo ò",
+  "trad": "surtout, ne sois pas d'accord avec eux",
+  "ref": "Actes 23:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "surtout",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 23:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Veve ɖe a, mù gbà lɔ̰ ɖo e dji na wo ò",
+      "trad": "surtout, ne sois pas d'accord avec eux",
+      "ref": "Actes 23:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nɔ̀ àlɔ̀dji",
+  "cat": "expression",
+  "sens": "se tenir prêt ; lè àlɔ̀dji : être prêt",
+  "exemple": "mi la nɔ̀ àlɔ̀dji, la wù ì",
+  "trad": "nous nous tiendrons prêts à le tuer",
+  "ref": "Actes 23:15",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se tenir prêt ; lè àlɔ̀dji : être prêt",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 21:9",
+     "Actes 23:15",
+     "Actes 23:21"
+    ],
+    "exemples": [
+     {
+      "mina": "mi la nɔ̀ àlɔ̀dji, la wù ì",
+      "trad": "nous nous tiendrons prêts à le tuer",
+      "ref": "Actes 23:15"
+     },
+     {
+      "mina": "Woawo keŋu lè àlɔ̀dji fifìa",
+      "trad": "eux tous sont prêts maintenant",
+      "ref": "Actes 23:21"
+     }
+    ],
+    "var": "lè àlɔ̀dji"
+   }
+  ]
+ },
+ {
+  "mot": "e teŋu nyi be",
+  "cat": "expression",
+  "sens": "il se peut que, peut-être que",
+  "exemple": "e teŋu nyi be gbɔ̰gbɔ̰ ɖe … ye pò nupo na ɛ̀",
+  "trad": "il se peut que ce soit un esprit qui lui a parlé",
+  "ref": "Actes 23:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "il se peut que, peut-être que",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 23:9"
+    ],
+    "exemples": [
+     {
+      "mina": "e teŋu nyi be gbɔ̰gbɔ̰ ɖe … ye pò nupo na ɛ̀",
+      "trad": "il se peut que ce soit un esprit qui lui a parlé",
+      "ref": "Actes 23:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hùɛgbledo",
+  "cat": "nom",
+  "sens": "condamnation, motif de condamnation",
+  "exemple": "Mi mu kpɔ hùɛgbledo ɖekpe lè ŋusù kèa ŋuti ò",
+  "trad": "nous n'avons trouvé aucun motif de condamnation chez cet homme",
+  "ref": "Actes 23:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "condamnation, motif de condamnation",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 23:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Mi mu kpɔ hùɛgbledo ɖekpe lè ŋusù kèa ŋuti ò",
+      "trad": "nous n'avons trouvé aucun motif de condamnation chez cet homme",
+      "ref": "Actes 23:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyìne",
+  "cat": "nom",
+  "sens": "oncle maternel",
+  "exemple": "èse kè wo le bla ɖo nyìnea ŋutia",
+  "trad": "le complot qu'on formait contre son oncle maternel",
+  "ref": "Actes 23:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "oncle maternel",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 23:16"
+    ],
+    "exemples": [
+     {
+      "mina": "èse kè wo le bla ɖo nyìnea ŋutia",
+      "trad": "le complot qu'on formait contre son oncle maternel",
+      "ref": "Actes 23:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àkalo",
+  "cat": "nom",
+  "sens": "chaux",
+  "exemple": "èglìkpo kè wo sì àkalo ɣe do a",
+  "trad": "un mur qu'on a enduit de chaux blanche",
+  "ref": "Actes 23:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chaux",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 23:3"
+    ],
+    "exemples": [
+     {
+      "mina": "èglìkpo kè wo sì àkalo ɣe do a",
+      "trad": "un mur qu'on a enduit de chaux blanche",
+      "ref": "Actes 23:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èse bla",
+  "cat": "nom",
+  "sens": "complot",
+  "exemple": "èse bla kèa be ènyà",
+  "trad": "l'affaire de ce complot",
+  "ref": "Actes 23:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "complot",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 23:22"
+    ],
+    "exemples": [
+     {
+      "mina": "èse bla kèa be ènyà",
+      "trad": "l'affaire de ce complot",
+      "ref": "Actes 23:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bla èse",
+  "cat": "syntagme verbal",
+  "sens": "comploter, former un complot",
+  "exemple": "Yudàvi ɖewo bla èse",
+  "trad": "certains Juifs formèrent un complot",
+  "ref": "Actes 23:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "comploter, former un complot",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 3:6",
+     "Actes 23:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Yudàvi ɖewo bla èse",
+      "trad": "certains Juifs formèrent un complot",
+      "ref": "Actes 23:12"
+     }
+    ]
+   }
+  ],
+  "verbe": "bla",
+  "nom": "èse"
+ },
+ {
+  "mot": "djìdjigbè",
+  "cat": "nom",
+  "sens": "conscience",
+  "exemple": "be ma ɖo djìdjigbè àdodoe",
+  "trad": "d'avoir une conscience droite",
+  "ref": "Actes 24:16",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "conscience",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 23:1",
+     "Actes 24:16"
+    ],
+    "exemples": [
+     {
+      "mina": "be ma ɖo djìdjigbè àdodoe",
+      "trad": "d'avoir une conscience droite",
+      "ref": "Actes 24:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "mot": "èdjì mè trɔtrɔ",
   "cat": "nom",
   "sens": "conversion",
@@ -33983,19 +34950,25 @@
   "exemple": "le gble èkɔ̀do na Tèpe Kɔ̀kɔ̀ɛ kèa!",
   "trad": "en profanant ce Lieu saint !",
   "ref": "Actes 21:28",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "profaner",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 21:28"
+     "Actes 21:28",
+     "Actes 24:6"
     ],
     "exemples": [
      {
       "mina": "le gble èkɔ̀do na Tèpe Kɔ̀kɔ̀ɛ kèa!",
       "trad": "en profanant ce Lieu saint !",
       "ref": "Actes 21:28"
+     },
+     {
+      "mina": "E gbà djro la gble èkɔ̀do na mawuxɔa ŋutɔ tsa̰",
+      "trad": "il a même voulu profaner le temple",
+      "ref": "Actes 24:6"
      }
     ]
    }
@@ -45595,7 +46568,24 @@
   "exemple": "To dji wòa, Izràɛl la gblɔ̰ sìtunya kèa",
   "trad": "par toi, Israël dira cette bénédiction",
   "ref": "Genèse 48:20",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "par toi",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 48:20",
+     "Actes 24:2"
+    ],
+    "exemples": [
+     {
+      "mina": "To dji wòa, Izràɛl la gblɔ̰ sìtunya kèa",
+      "trad": "par toi, Israël dira cette bénédiction",
+      "ref": "Genèse 48:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kplɔ̀ … trɔ va",
@@ -45753,19 +46743,24 @@
  {
   "mot": "ŋùɖo",
   "cat": "nom",
-  "sens": "attente, espoir, souvenir",
+  "sens": "attente, espoir, espérance, souvenir",
   "exemple": "Oò Tɔhonɔ̀ mù lè ŋùɖo mè !",
   "trad": "ô Seigneur, je suis dans l'attente, j'espère !",
   "ref": "Genèse 49:18",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "attente, espoir",
+    "sens": "attente, espoir, espérance",
     "exemples": [
      {
       "mina": "Oò Tɔhonɔ̀ mù lè ŋùɖo mè !",
       "trad": "ô Seigneur, je suis dans l'attente, j'espère !",
       "ref": "Genèse 49:18"
+     },
+     {
+      "mina": "Mù ɖo ŋùɖo ɖo Mawu ŋuti",
+      "trad": "j'ai mis mon espérance en Dieu",
+      "ref": "Actes 24:15"
      }
     ]
    },
@@ -45898,7 +46893,29 @@
   "exemple": "Ètɔ nyè na ye mù tà ènu ɖo dji be",
   "trad": "mon père m'a fait jurer que",
   "ref": "Genèse 50:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jurer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 50:5",
+     "Actes 23:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Ètɔ nyè na ye mù tà ènu ɖo dji be",
+      "trad": "mon père m'a fait jurer que",
+      "ref": "Genèse 50:5"
+     },
+     {
+      "mina": "Mi ɖo ègbè du, tà ènu ɖo e dji be",
+      "trad": "nous nous sommes mis d'accord et avons juré que …",
+      "ref": "Actes 23:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tsa̰mì",
@@ -49351,7 +50368,24 @@
   "exemple": "àdɔ̀ kudo èdɔ̀ vuɛ̰ la to …",
   "trad": "la famine et de mauvaises maladies surviendront …",
   "ref": "Luc 21:11",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "épidémie, maladie grave",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 21:11",
+     "Actes 24:5"
+    ],
+    "exemples": [
+     {
+      "mina": "àdɔ̀ kudo èdɔ̀ vuɛ̰ la to …",
+      "trad": "la famine et de mauvaises maladies surviendront …",
+      "ref": "Luc 21:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èfìɔ nyɔ̰nù",
@@ -51357,7 +52391,24 @@
   "exemple": "sɛ̰sɛ̰ha kè wo yɔna be Sadusiawo",
   "trad": "le groupe religieux appelé sadducéens",
   "ref": "Actes 4:1",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "groupe religieux",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 4:1",
+     "Actes 24:5"
+    ],
+    "exemples": [
+     {
+      "mina": "sɛ̰sɛ̰ha kè wo yɔna be Sadusiawo",
+      "trad": "le groupe religieux appelé sadducéens",
+      "ref": "Actes 4:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èdùnyagblɔ̰ha",
@@ -51457,13 +52508,35 @@
  {
   "mot": "bla àkpà",
   "cat": "syntagme verbal",
-  "sens": "s'armer",
+  "sens": "s'armer, seller, harnacher (un cheval), avec na",
   "exemple": "Ànyigba̰ dji be èfìɔwo bla àkpà",
   "trad": "les rois de la terre se sont armés",
   "ref": "Actes 4:26",
   "statut": "confirmé",
   "verbe": "bla",
-  "nom": "àkpà"
+  "nom": "àkpà",
+  "acceptions": [
+   {
+    "sens": "s'armer",
+    "exemples": [
+     {
+      "mina": "Ànyigba̰ dji be èfìɔwo bla àkpà",
+      "trad": "les rois de la terre se sont armés",
+      "ref": "Actes 4:26"
+     }
+    ]
+   },
+   {
+    "sens": "seller, harnacher (un cheval), avec na",
+    "exemples": [
+     {
+      "mina": "Mì bla àkpà na èsɔ ɖewo",
+      "trad": "sellez des chevaux",
+      "ref": "Actes 23:24"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do vɔ̰vɔ̰ na",
@@ -52114,11 +53187,41 @@
  {
   "mot": "èglìkpo",
   "cat": "nom",
-  "sens": "ruine (mur écroulé)",
+  "sens": "mur, ruine (mur écroulé)",
   "exemple": "la gbà ɖo yebe èglìkpowo",
   "trad": "je relèverai ses ruines",
   "ref": "Actes 15:16-18",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mur",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 23:3"
+    ],
+    "exemples": [
+     {
+      "mina": "èglìkpo kè wo sì àkalo ɣe do a",
+      "trad": "un mur qu'on a enduit de chaux blanche",
+      "ref": "Actes 23:3"
+     }
+    ]
+   },
+   {
+    "sens": "ruine (mur écroulé)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 15:16"
+    ],
+    "exemples": [
+     {
+      "mina": "la gbà ɖo yebe èglìkpowo",
+      "trad": "je relèverai ses ruines",
+      "ref": "Actes 15:16-18"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djrò ènyà mè",
@@ -54671,11 +55774,48 @@
  {
   "mot": "vòvo",
   "cat": "nom",
-  "sens": "liberté",
+  "sens": "liberté, temps libre",
   "exemple": "Nɛftalì nyi vòvo be àvṵgbɛ",
   "trad": "Neftali est une gazelle en liberté",
   "ref": "Genèse 49:21",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "liberté",
+    "var": "vòvò",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 49:21",
+     "Actes 24:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Nɛftalì nyi vòvo be àvṵgbɛ",
+      "trad": "Neftali est une gazelle en liberté",
+      "ref": "Genèse 49:21"
+     },
+     {
+      "mina": "ne na ɛ̀ vòvò",
+      "trad": "de lui laisser de la liberté",
+      "ref": "Actes 24:23"
+     }
+    ]
+   },
+   {
+    "sens": "temps libre",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 24:25"
+    ],
+    "exemples": [
+     {
+      "mina": "ne mù va kpɔ vòvoa",
+      "trad": "quand j'aurai du temps libre",
+      "ref": "Actes 24:25"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè àɖàhù",
