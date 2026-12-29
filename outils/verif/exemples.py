@@ -3,7 +3,7 @@ Usage : python3 outils/verif/exemples.py"""
 import sys,pathlib; sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent)); from chemins import ICI,MOTS,PROJET
 import json,re,sys,unicodedata as U,collections
 src=open(ICI+'base.py').read().split('C=collections')[0]; exec(src)
-B={'Marc':'marc','Genèse':'genese','Luc':'luc','Actes':'actes'}
+B={'Marc':'marc','Genèse':'genese','Luc':'luc','Actes':'actes','Tobit':'tobit'}
 O={'Cantique des cantiques':'cantique','1 Rois':'1-rois','2 Samuel':'2-samuel','Jérémie':'jeremie','Job':'job','Psaumes':'psaumes'}
 VV=collections.defaultdict(str); CH=collections.defaultdict(str)
 for (b,h),(l,rows) in V.items():

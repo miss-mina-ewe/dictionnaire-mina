@@ -8,9 +8,9 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (29 décembre 2026)
-- **3753 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
-- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Actes terminé** (chapitres 1 à 28). Prochain livre : à choisir, puis à aligner dans `Projetmina`.
+- **3817 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28 et Tobit 1-2 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
+- **Actes terminé** (chapitres 1 à 28). **Tobit en cours** : chapitres 1 et 2 versés le 29 décembre 2026. Prochain : Tobit 3.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
 ## Google et la suite du site (28 décembre 2026)
@@ -98,6 +98,8 @@ Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle
 - Dit-on *ŋlɔ̀ àba* pour « rouler la natte » (Marc 2:9, Luc 5:24, marqué « (?) ») ?
 - *kpo* existe-t-il pour « regarder » (Marc 8:33), ou est-ce *kpɔ* ?
 
+- *sàgbàdrɛ̃* (Tobit 2:10) : quel est cet oiseau qui niche dans les murs ? La BFC dit « moineau », mais Luc 12:6 dit *àfixèvi*.
+- *ègbò* (Tobit 1:7) et *èvò* (Luc 6:44), « figue » : est-ce le même mot ? Deux fiches pour l'instant.
 - *do* veut-il dire « sortir » quand il est seul ? Seul *do àmà* (produire des feuilles) l'appuyait : sens retiré de l'article.
 - « Reconnaître » a quatre fiches (*do … djèsi*, *do … djèsìdo*, *kpɔ … djèsi*, *kpɔ … do djèsi*) : les réunir sous *kpɔ … djèsi* ?
 - *do²* et *kpɔ²* (employés après un verbe) : catégorie « particule ? » à confirmer.
@@ -120,11 +122,13 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Actes 21, laissés de côté car « (?) » : *ku edji vɔ*, *kpò ye* (« à coup sûr »), *wu e ŋu* ; et *lèlèɖì* « purification », vu seulement dans une ligne « (?) ».
 - Actes 22, laissés de côté car « (?) » : *bu ŋùmè na*, *loo*.
 - Actes 23, laissé de côté car « (?) » : *fḭ tofḭ na*.
-- Actes 24, laissés de côté car « (?) » : *nya ènu na* (être reconnaissant à), *ègbe dji* (à l'étranger).
+- Actes 24, laissés de côté car « (?) » : *nya ènu na* (être reconnaissant à). *ègbe dji* (à l'étranger) est versé depuis Tobit 1:2.
 - Actes 25, laissés de côté car « (?) » : *yì èkpavi* (se retirer pour délibérer), *àgbònùgla* (conseiller), *ku yɛyì* (en grande pompe).
 - Actes 26, laissé de côté car « (?) » : *tù àfɔ̀ èhṵa nu* (donner des coups de pied contre l'aiguillon).
 - Actes 27, laissés de côté car « (?) » : *lè … be àlɔ̀ji* (du côté de), *godo* (forcément), *tɛ gbãŋu* (se coincer solidement).
 - Actes 28, laissés de côté car « (?) » : *gblɔ̀ do* (chauffer), *hlɔ̃* (insister, s'efforcer).
+- Tobit 1, laissés de côté car « (?) » : *màkponu* (perpétuel), *àsàfòcɛ* (garde du sceau).
+- Tobit 2, laissés de côté car « (?) » : *le e tɔ ɖo ò ?* (qu'y a-t-il ?), *sàgbàdrɛ̃* (moineau ou autre petit oiseau), *fɛlɛ* (fin, mince), *jè àgo na èkpo* (terminer une pièce de tissu).
 
 ## Mots de Lomé à verser vendredi (notés le 28 décembre 2026)
 Vus dans un texte en mina que l'autrice a relu. Absents de la Bible et de la grammaire ; tons non vérifiés.
