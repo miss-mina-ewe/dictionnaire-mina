@@ -4471,7 +4471,25 @@
   "exemple": "àyèmènu ye wo le wɔ̀ ku yèa",
   "trad": "ils agissaient avec ruse envers lui",
   "ref": "Marc 12:15",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ruse, hypocrisie",
+    "exemples": [
+     {
+      "mina": "àyèmènu ye wo le wɔ̀ ku yèa",
+      "trad": "ils agissaient avec ruse envers lui",
+      "ref": "Marc 12:15"
+     }
+    ],
+    "preuves": [
+     "Marc 12:15",
+     "Tobit 14:9"
+    ],
+    "statut": "confirmé",
+    "var": "àyemènu"
+   }
+  ]
  },
  {
   "mot": "àyǐ",
@@ -5017,7 +5035,24 @@
   "exemple": "eye mì na mìabe ka̰ligbɛ̰wo woa nɔ̀ bì",
   "trad": "et que vos lampes restent allumées",
   "ref": "Luc 12:35",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "brûler, être allumé",
+    "exemples": [
+     {
+      "mina": "eye mì na mìabe ka̰ligbɛ̰wo woa nɔ̀ bì",
+      "trad": "et que vos lampes restent allumées",
+      "ref": "Luc 12:35"
+     }
+    ],
+    "preuves": [
+     "Luc 12:35",
+     "Tobit 14:4"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "biɔhlɔ̰",
@@ -8536,11 +8571,42 @@
  {
   "mot": "ɖè àsi lè … ŋuti",
   "cat": "expression",
-  "sens": "lâcher, laisser partir",
+  "sens": "lâcher, laisser partir, abandonner",
   "exemple": "Ɖè àsi lè ŋuti nyè",
   "trad": "lâche-moi",
   "ref": "Genèse 32:27",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lâcher, laisser partir",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 32:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Ɖè àsi lè ŋuti nyè",
+      "trad": "lâche-moi",
+      "ref": "Genèse 32:27"
+     }
+    ],
+    "repris": true
+   },
+   {
+    "sens": "abandonner",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 14:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo la ɖè àsi lè woabe àmèfùflu be ènusɛ̰sɛ̰wo … ŋuti",
+      "trad": "ils abandonneront leurs idoles trompeuses",
+      "ref": "Tobit 14:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖè èfṵ na",
@@ -12017,7 +12083,24 @@
   "exemple": "sìgbè djònukuiwo nène",
   "trad": "comme des perles",
   "ref": "Cantique des cantiques 5:12",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "perle",
+    "exemples": [
+     {
+      "mina": "sìgbè djònukuiwo nène",
+      "trad": "comme des perles",
+      "ref": "Cantique des cantiques 5:12"
+     }
+    ],
+    "preuves": [
+     "Cantique des cantiques 5:12",
+     "Tobit 13:17"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "djo gbɔ̰gbɔ̰ ɖɛ",
@@ -12275,7 +12358,24 @@
   "exemple": "e la ɖo kòdjo na àgbètɔwo keŋu, lè djɔ̀djɔɛnyinyi mè",
   "trad": "il jugera tous les humains avec justice",
   "ref": "Actes 17:31",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "justice, fait d'être juste",
+    "exemples": [
+     {
+      "mina": "e la ɖo kòdjo na àgbètɔwo keŋu, lè djɔ̀djɔɛnyinyi mè",
+      "trad": "il jugera tous les humains avec justice",
+      "ref": "Actes 17:31"
+     }
+    ],
+    "preuves": [
+     "Actes 17:31",
+     "Tobit 13:7"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "djɔ̀djɔmè",
@@ -20798,7 +20898,24 @@
   "exemple": "ɖo gbè kè gbè …",
   "trad": "car le jour où …",
   "ref": "Genèse 2:17",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "« le jour que jour » = le jour où",
+    "exemples": [
+     {
+      "mina": "ɖo gbè kè gbè …",
+      "trad": "car le jour où …",
+      "ref": "Genèse 2:17"
+     }
+    ],
+    "preuves": [
+     "Genèse 2:17",
+     "Tobit 13:6"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "gbè kè gbè … ke",
@@ -21671,7 +21788,14 @@
       "trad": "malheur aux femmes qui seront enceintes",
       "ref": "Luc 21:23"
      }
-    ]
+    ],
+    "preuves": [
+     "Marc 14:21",
+     "Luc 21:23",
+     "Tobit 13:14"
+    ],
+    "statut": "confirmé",
+    "var": "helu na"
    }
   ]
  },
@@ -21958,7 +22082,8 @@
     "preuves": [
      "Marc 14:27",
      "Marc 4:15",
-     "Marc 7:28"
+     "Marc 7:28",
+     "Tobit 14:4"
     ],
     "exemples": [
      {
@@ -21966,7 +22091,8 @@
       "trad": "qui est tombée par terre",
       "ref": "Marc 7:28"
      }
-    ]
+    ],
+    "var": "xlɛ̰"
    }
   ],
   "article": "2026-12-26",
@@ -28097,11 +28223,42 @@
  {
   "mot": "lòlò",
   "cat": "adjectif",
-  "sens": "grand",
+  "sens": "grand, rendre grand, exalter",
   "exemple": "ɖo lè Tohɔnɔ̀ be ŋùmèa, yebe àgɔ̀djèdjea lòlò",
   "trad": "car aux yeux du Seigneur sa faute est grande",
   "ref": "Genèse 19:13",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "grand",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 19:13"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo lè Tohɔnɔ̀ be ŋùmèa, yebe àgɔ̀djèdjea lòlò",
+      "trad": "car aux yeux du Seigneur sa faute est grande",
+      "ref": "Genèse 19:13"
+     }
+    ],
+    "repris": true
+   },
+   {
+    "sens": "rendre grand, exalter",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì lòlò è lè àgbèagbewo be ŋùmè",
+      "trad": "exaltez-le devant les vivants",
+      "ref": "Tobit 13:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ló àló",
@@ -45471,11 +45628,42 @@
  {
   "mot": "zìɔ̰",
   "cat": "verbe",
-  "sens": "être lisse, être plat",
+  "sens": "être lisse, être plat, rendre plat, paver",
   "exemple": "wo la wɔ̀ èmɔ tsàklì tsàklìwo la zìɔ̰",
   "trad": "on rendra lisses les chemins cahoteux",
   "ref": "Luc 3:5",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être lisse, être plat",
+    "statut": "attesté",
+    "preuves": [
+     "Luc 3:5"
+    ],
+    "exemples": [
+     {
+      "mina": "wo la wɔ̀ èmɔ tsàklì tsàklìwo la zìɔ̰",
+      "trad": "on rendra lisses les chemins cahoteux",
+      "ref": "Luc 3:5"
+     }
+    ]
+   },
+   {
+    "sens": "rendre plat, paver",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo la ziɔ̰ Yeruzàlɛm be èmɔwo",
+      "trad": "on pavera les rues de Jérusalem",
+      "ref": "Tobit 13:17"
+     }
+    ],
+    "var": "ziɔ̰"
+   }
+  ]
  },
  {
   "mot": "zḭ … dji",
@@ -48176,7 +48364,24 @@
   "exemple": "Faraɔ̀n be djiɖùɖu gɔ̰mè",
   "trad": "sous l'autorité du Pharaon",
   "ref": "Genèse 41:35",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "règne, autorité",
+    "exemples": [
+     {
+      "mina": "Faraɔ̀n be djiɖùɖu gɔ̰mè",
+      "trad": "sous l'autorité du Pharaon",
+      "ref": "Genèse 41:35"
+     }
+    ],
+    "preuves": [
+     "Genèse 41:35",
+     "Tobit 13:2"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "èdɔdjikpɔtɔ",
@@ -53345,7 +53550,25 @@
   "exemple": "Vɔ̀a, ŋusùa be èdùmètɔwo tsrì ì",
   "trad": "mais les gens du pays de cet homme le haïssaient",
   "ref": "Luc 19:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "habitant du pays, concitoyen",
+    "exemples": [
+     {
+      "mina": "Vɔ̀a, ŋusùa be èdùmètɔwo tsrì ì",
+      "trad": "mais les gens du pays de cet homme le haïssaient",
+      "ref": "Luc 19:14"
+     }
+    ],
+    "preuves": [
+     "Luc 19:14",
+     "Tobit 14:15"
+    ],
+    "statut": "confirmé",
+    "var": "dùmètɔ"
+   }
+  ]
  },
  {
   "mot": "èdùmèvi",
@@ -53874,7 +54097,25 @@
   "exemple": "xɔ̀ èto dɔ̰dɔ̰ ɖèka ŋùkumè",
   "trad": "reçois la même sorte de punition",
   "ref": "Luc 23:40",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "punition",
+    "exemples": [
+     {
+      "mina": "xɔ̀ èto dɔ̰dɔ̰ ɖèka ŋùkumè",
+      "trad": "reçois la même sorte de punition",
+      "ref": "Luc 23:40"
+     }
+    ],
+    "preuves": [
+     "Luc 23:40",
+     "Tobit 13:16"
+    ],
+    "statut": "confirmé",
+    "var": "ètodɔ̰dɔ̰"
+   }
+  ]
  },
  {
   "mot": "èwèɖoxɔ̀pe",
@@ -55972,7 +56213,24 @@
   "exemple": "Ènyà kèa nyɔ ŋùmè na àmèha a keŋu",
   "trad": "cette parole plut à toute la foule",
   "ref": "Actes 6:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "plaire à",
+    "exemples": [
+     {
+      "mina": "Ènyà kèa nyɔ ŋùmè na àmèha a keŋu",
+      "trad": "cette parole plut à toute la foule",
+      "ref": "Actes 6:5"
+     }
+    ],
+    "preuves": [
+     "Actes 6:5",
+     "Tobit 14:8"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "kèkè èta",
@@ -56262,10 +56520,27 @@
   "exemple": "do ŋùklɛ̰ na Tɔhonɔ̀ be nukplaviwo",
   "trad": "menacer les disciples du Seigneur",
   "ref": "Actes 9:1",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "do",
   "nom": "ŋùklɛ̰",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "menacer",
+    "exemples": [
+     {
+      "mina": "do ŋùklɛ̰ na Tɔhonɔ̀ be nukplaviwo",
+      "trad": "menacer les disciples du Seigneur",
+      "ref": "Actes 9:1"
+     }
+    ],
+    "preuves": [
+     "Actes 9:1",
+     "Tobit 13:14"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "pòxla do",
@@ -56413,13 +56688,14 @@
   "exemple": "la gbà ɖo yebe èglìkpowo",
   "trad": "je relèverai ses ruines",
   "ref": "Actes 15:16-18",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "mur",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 23:3"
+     "Actes 23:3",
+     "Tobit 13:14"
     ],
     "exemples": [
      {
@@ -57604,7 +57880,24 @@
   "exemple": "Yakɔb tà ètɔa Izàk be ènusɛ̰sɛ̰a",
   "trad": "Jacob jura par Celui qu'adorait son père Isaac",
   "ref": "Genèse 31:53",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ce qu'on adore",
+    "exemples": [
+     {
+      "mina": "Yakɔb tà ètɔa Izàk be ènusɛ̰sɛ̰a",
+      "trad": "Jacob jura par Celui qu'adorait son père Isaac",
+      "ref": "Genèse 31:53"
+     }
+    ],
+    "preuves": [
+     "Genèse 31:53",
+     "Tobit 14:6"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "àpùtakɔ",
@@ -57631,7 +57924,24 @@
   "exemple": "ɖo e la nyi ŋùkpɛ̰nu na mi",
   "trad": "car ce serait une honte pour nous",
   "ref": "Genèse 34:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chose honteuse",
+    "exemples": [
+     {
+      "mina": "ɖo e la nyi ŋùkpɛ̰nu na mi",
+      "trad": "car ce serait une honte pour nous",
+      "ref": "Genèse 34:14"
+     }
+    ],
+    "preuves": [
+     "Genèse 34:14",
+     "Tobit 14:10"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ètomè gàvi",
@@ -58823,7 +59133,25 @@
   "exemple": "wàlɛbɛ kè be le hànua",
   "trad": "quand il était dans la détresse",
   "ref": "Genèse 42:21",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être en détresse",
+    "exemples": [
+     {
+      "mina": "wàlɛbɛ kè be le hànua",
+      "trad": "quand il était dans la détresse",
+      "ref": "Genèse 42:21"
+     }
+    ],
+    "preuves": [
+     "Genèse 42:21",
+     "Tobit 13:16"
+    ],
+    "statut": "confirmé",
+    "var": "xànu"
+   }
+  ]
  },
  {
   "mot": "gṵ gàmè",
@@ -62587,13 +62915,14 @@
   "exemple": "ne mla̰ wò sɔ yì màvɔ",
   "trad": "qu'elles te louent à jamais",
   "ref": "Tobit 3:11",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "à jamais, sans fin",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 3:11"
+     "Tobit 3:11",
+     "Tobit 13:2"
     ],
     "exemples": [
      {
@@ -66069,13 +66398,14 @@
   "exemple": "Ci ànyi, èvi nyè",
   "trad": "reste, mon fils",
   "ref": "Tobit 10:9",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "rester (sur place)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 10:9"
+     "Tobit 10:9",
+     "Tobit 14:9"
     ],
     "exemples": [
      {
@@ -67091,6 +67421,934 @@
       "mina": "E sɔ̀gbè be wò ɖo la ɖè è",
       "trad": "il convient que tu l'épouses",
       "ref": "Tobit 6:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ku zḭzḭ",
+  "cat": "expression",
+  "sens": "avec honneur, solennellement",
+  "exemple": "Eye wo ɖì ì ku zḭzḭ",
+  "trad": "et on l'enterra avec honneur",
+  "ref": "Tobit 14:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "avec honneur, solennellement",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 14:11",
+     "Tobit 14:2",
+     "Tobit 13:11",
+     "Tobit 12:11",
+     "Tobit 7:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye wo ɖì ì ku zḭzḭ",
+      "trad": "et on l'enterra avec honneur",
+      "ref": "Tobit 14:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsɔ̰tsrɔ̰",
+  "cat": "nom",
+  "sens": "destruction, perte",
+  "exemple": "Ŋutila̰wo kpata be tsɔ̰tsrɔ̰ ɖo fifìa",
+  "trad": "la destruction de toute chair est arrivée",
+  "ref": "Genèse 6:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "destruction, perte",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 6:13",
+     "Tobit 13:2",
+     "Tobit 14:10",
+     "Tobit 14:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Ŋutila̰wo kpata be tsɔ̰tsrɔ̰ ɖo fifìa",
+      "trad": "la destruction de toute chair est arrivée",
+      "ref": "Genèse 6:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gɛ̰ lè … àsi mè",
+  "cat": "expression",
+  "sens": "échapper à (litt. tomber de la main de)",
+  "exemple": "Ènu ɖeti mu gɛ̰na lè yebe àsi mè ò",
+  "trad": "rien n'échappe à sa main",
+  "ref": "Tobit 13:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "échapper à (litt. tomber de la main de)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènu ɖeti mu gɛ̰na lè yebe àsi mè ò",
+      "trad": "rien n'échappe à sa main",
+      "ref": "Tobit 13:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ga̰nyinyi",
+  "cat": "nom",
+  "sens": "grandeur",
+  "exemple": "e na mì kpɔ yebe ga̰nyinyia",
+  "trad": "il vous a fait voir sa grandeur",
+  "ref": "Tobit 13:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "grandeur",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 13:4",
+     "Tobit 13:8",
+     "Tobit 13:9",
+     "Tobit 14:2"
+    ],
+    "exemples": [
+     {
+      "mina": "e na mì kpɔ yebe ga̰nyinyia",
+      "trad": "il vous a fait voir sa grandeur",
+      "ref": "Tobit 13:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènudra̰",
+  "cat": "nom",
+  "sens": "faute, méfait, violence",
+  "exemple": "ɖo mìabe ènudra̰wo ŋuti",
+  "trad": "à cause de vos fautes",
+  "ref": "Tobit 13:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faute, méfait, violence",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 13:5",
+     "Genèse 6:11"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo mìabe ènudra̰wo ŋuti",
+      "trad": "à cause de vos fautes",
+      "ref": "Tobit 13:5"
+     }
+    ],
+    "var": "ènu dra̰"
+   }
+  ]
+ },
+ {
+  "mot": "liloe liloe",
+  "cat": "idéophone",
+  "sens": "à pleine voix",
+  "exemple": "mì kafu ì ku ègbè liloe liloe",
+  "trad": "louez-le à pleine voix",
+  "ref": "Tobit 13:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "à pleine voix",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:7"
+    ],
+    "exemples": [
+     {
+      "mina": "mì kafu ì ku ègbè liloe liloe",
+      "trad": "louez-le à pleine voix",
+      "ref": "Tobit 13:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kè ŋùku kpɔ",
+  "cat": "expression",
+  "sens": "bien regarder (litt. ouvrir les yeux et voir)",
+  "exemple": "mì kè ŋùku kpɔ ènu kè be wɔ̀ na mìa",
+  "trad": "ouvrez les yeux et voyez ce qu'il a fait pour vous",
+  "ref": "Tobit 13:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "bien regarder (litt. ouvrir les yeux et voir)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:7"
+    ],
+    "exemples": [
+     {
+      "mina": "mì kè ŋùku kpɔ ènu kè be wɔ̀ na mìa",
+      "trad": "ouvrez les yeux et voyez ce qu'il a fait pour vous",
+      "ref": "Tobit 13:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmè kɛ nya ne",
+  "cat": "expression",
+  "sens": "qui sait si",
+  "exemple": "Àmè kɛ nya ne e la kè trɔ àdɔ̀mè …",
+  "trad": "qui sait s'il ne tournera pas son cœur …",
+  "ref": "Tobit 13:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "qui sait si",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè kɛ nya ne e la kè trɔ àdɔ̀mè …",
+      "trad": "qui sait s'il ne tournera pas son cœur …",
+      "ref": "Tobit 13:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djròwe",
+  "cat": "verbe",
+  "sens": "exulter, être rempli de joie",
+  "exemple": "mù le djròwe lè djiŋùkusi be Èfìɔa mè",
+  "trad": "j'exulte dans le Roi du ciel",
+  "ref": "Tobit 13:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "exulter, être rempli de joie",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:9"
+    ],
+    "exemples": [
+     {
+      "mina": "mù le djròwe lè djiŋùkusi be Èfìɔa mè",
+      "trad": "j'exulte dans le Roi du ciel",
+      "ref": "Tobit 13:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kafuha",
+  "cat": "nom",
+  "sens": "chant de louange",
+  "exemple": "djì kafuha na Èfìɔ",
+  "trad": "chante des louanges au Roi",
+  "ref": "Tobit 13:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chant de louange",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 13:11",
+     "Tobit 13:15"
+    ],
+    "exemples": [
+     {
+      "mina": "djì kafuha na Èfìɔ",
+      "trad": "chante des louanges au Roi",
+      "ref": "Tobit 13:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gbìgbɔ̀ tù",
+  "cat": "expression",
+  "sens": "rebâtir",
+  "exemple": "wo la gbìgbɔ̀ tù Yeruzàlɛm",
+  "trad": "on rebâtira Jérusalem",
+  "ref": "Tobit 13:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rebâtir",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 13:17",
+     "Tobit 13:11",
+     "Tobit 14:5",
+     "Actes 15:16"
+    ],
+    "exemples": [
+     {
+      "mina": "wo la gbìgbɔ̀ tù Yeruzàlɛm",
+      "trad": "on rebâtira Jérusalem",
+      "ref": "Tobit 13:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "màɖo lipò",
+  "cat": "expression",
+  "sens": "sans limites",
+  "exemple": "yebe lɔlɔ̰ màɖo lipò",
+  "trad": "son amour sans limites",
+  "ref": "Tobit 13:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sans limites",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:12"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe lɔlɔ̰ màɖo lipò",
+      "trad": "son amour sans limites",
+      "ref": "Tobit 13:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hia̰fonɔ̀",
+  "cat": "nom",
+  "sens": "malheureux, personne dans le besoin",
+  "exemple": "fiɔ hia̰fonɔ̀wo kpata",
+  "trad": "qu'il montre à tous les malheureux",
+  "ref": "Tobit 13:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "malheureux, personne dans le besoin",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:12"
+    ],
+    "exemples": [
+     {
+      "mina": "fiɔ hia̰fonɔ̀wo kpata",
+      "trad": "qu'il montre à tous les malheureux",
+      "ref": "Tobit 13:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyɛ̰",
+  "cat": "adjectif",
+  "sens": "éclatant, clair",
+  "exemple": "Kɛ̰klɛ̰ nyɛ̰ ɖe la nɔ klɛ̰",
+  "trad": "une lumière éclatante brillera sans cesse",
+  "ref": "Tobit 13:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "éclatant, clair",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Kɛ̰klɛ̰ nyɛ̰ ɖe la nɔ klɛ̰",
+      "trad": "une lumière éclatante brillera sans cesse",
+      "ref": "Tobit 13:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èɖe djè èbu yomè",
+  "cat": "expression",
+  "sens": "l'un après l'autre",
+  "exemple": "va do djìdjɔɛ va na èwò, èɖe djè èbu yomè",
+  "trad": "viendront te réjouir, l'une après l'autre",
+  "ref": "Tobit 13:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "l'un après l'autre",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:13"
+    ],
+    "exemples": [
+     {
+      "mina": "va do djìdjɔɛ va na èwò, èɖe djè èbu yomè",
+      "trad": "viendront te réjouir, l'une après l'autre",
+      "ref": "Tobit 13:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tawà",
+  "cat": "nom",
+  "sens": "tour (bâtiment)",
+  "exemple": "Wo la tù Yeruzàlɛm be tawàwo ku sìka",
+  "trad": "on bâtira les tours de Jérusalem en or",
+  "ref": "Tobit 13:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tour (bâtiment)",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 13:17",
+     "Tobit 13:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo la tù Yeruzàlɛm be tawàwo ku sìka",
+      "trad": "on bâtira les tours de Jérusalem en or",
+      "ref": "Tobit 13:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè ègbèdji na",
+  "cat": "expression",
+  "sens": "être fidèle à (litt. être sur la parole)",
+  "exemple": "àmè kèwo gbà lè ègbèdji na Mawua",
+  "trad": "ceux qui sont encore fidèles à Dieu",
+  "ref": "Tobit 13:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être fidèle à (litt. être sur la parole)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:15"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kèwo gbà lè ègbèdji na Mawua",
+      "trad": "ceux qui sont encore fidèles à Dieu",
+      "ref": "Tobit 13:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋùtikɔkɔɛ",
+  "cat": "nom",
+  "sens": "gloire (litt. corps clair)",
+  "exemple": "la kpɔ àpo ŋùtikɔkɔɛ",
+  "trad": "verra ta gloire",
+  "ref": "Tobit 13:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "gloire (litt. corps clair)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:17"
+    ],
+    "exemples": [
+     {
+      "mina": "la kpɔ àpo ŋùtikɔkɔɛ",
+      "trad": "verra ta gloire",
+      "ref": "Tobit 13:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdrṵdjònu",
+  "cat": "nom",
+  "sens": "saphir",
+  "exemple": "ku àdrṵdjònu àlo sàfirò",
+  "trad": "avec des saphirs",
+  "ref": "Tobit 13:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "saphir",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:17"
+    ],
+    "exemples": [
+     {
+      "mina": "ku àdrṵdjònu àlo sàfirò",
+      "trad": "avec des saphirs",
+      "ref": "Tobit 13:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖazɛ̰djònu",
+  "cat": "nom",
+  "sens": "émeraude",
+  "exemple": "kudo ɖazɛ̰djònu àlo Emerod",
+  "trad": "et des émeraudes",
+  "ref": "Tobit 13:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "émeraude",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:17"
+    ],
+    "exemples": [
+     {
+      "mina": "kudo ɖazɛ̰djònu àlo Emerod",
+      "trad": "et des émeraudes",
+      "ref": "Tobit 13:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djònu djɛ̰",
+  "cat": "nom",
+  "sens": "rubis (litt. perle rouge)",
+  "exemple": "ku djònu djɛ̰wo",
+  "trad": "de rubis",
+  "ref": "Tobit 13:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "rubis (litt. perle rouge)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:17"
+    ],
+    "exemples": [
+     {
+      "mina": "ku djònu djɛ̰wo",
+      "trad": "de rubis",
+      "ref": "Tobit 13:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àwuyaya",
+  "cat": "nom",
+  "sens": "joie, allégresse",
+  "exemple": "djì àwuyaya be èhàwo",
+  "trad": "chanter des chants de joie",
+  "ref": "Tobit 13:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "joie, allégresse",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 13:18"
+    ],
+    "exemples": [
+     {
+      "mina": "djì àwuyaya be èhàwo",
+      "trad": "chanter des chants de joie",
+      "ref": "Tobit 13:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "so màvɔ yì màvɔ",
+  "cat": "expression",
+  "sens": "pour toujours, pour les siècles des siècles",
+  "exemple": "la pòɖɛ̀ na nyikɔ kɔ̀kɔɛa so màvɔ yì màvɔ",
+  "trad": "béniront le saint nom pour les siècles des siècles",
+  "ref": "Tobit 13:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pour toujours, pour les siècles des siècles",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 13:18",
+     "Tobit 14:15"
+    ],
+    "exemples": [
+     {
+      "mina": "la pòɖɛ̀ na nyikɔ kɔ̀kɔɛa so màvɔ yì màvɔ",
+      "trad": "béniront le saint nom pour les siècles des siècles",
+      "ref": "Tobit 13:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èɖɛ̀pòpo",
+  "cat": "nom",
+  "sens": "bénédiction",
+  "exemple": "Tobì be èɖɛ̀pòpo be ènyàwo",
+  "trad": "les paroles de bénédiction de Tobit",
+  "ref": "Tobit 14:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "bénédiction",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 14:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Tobì be èɖɛ̀pòpo be ènyàwo",
+      "trad": "les paroles de bénédiction de Tobit",
+      "ref": "Tobit 14:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wu enu",
+  "cat": "expression",
+  "sens": "prendre fin, se terminer",
+  "exemple": "Tobì be èɖɛ̀pòpo be ènyàwo wu enu",
+  "trad": "les paroles de bénédiction de Tobit prirent fin",
+  "ref": "Tobit 14:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "prendre fin, se terminer",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 14:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Tobì be èɖɛ̀pòpo be ènyàwo wu enu",
+      "trad": "les paroles de bénédiction de Tobit prirent fin",
+      "ref": "Tobit 14:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu sùamè",
+  "cat": "nom",
+  "sens": "abondance (litt. la chose suffit à la personne)",
+  "exemple": "e nɔ̀ àgbè lè ènu sùamè mè",
+  "trad": "il vécut dans l'abondance",
+  "ref": "Tobit 14:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "abondance (litt. la chose suffit à la personne)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 14:2"
+    ],
+    "exemples": [
+     {
+      "mina": "e nɔ̀ àgbè lè ènu sùamè mè",
+      "trad": "il vécut dans l'abondance",
+      "ref": "Tobit 14:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dèdenɔ̀nɔ",
+  "cat": "nom",
+  "sens": "sécurité",
+  "exemple": "Àmèwo la nɔ̀ dèdenɔ̀nɔ mè lè Medìa",
+  "trad": "on sera en sécurité en Médie",
+  "ref": "Tobit 14:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sécurité",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 14:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmèwo la nɔ̀ dèdenɔ̀nɔ mè lè Medìa",
+      "trad": "on sera en sécurité en Médie",
+      "ref": "Tobit 14:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kui ɖèka … ò",
+  "cat": "expression",
+  "sens": "pas un seul (litt. pas un petit)",
+  "exemple": "gblɔ̰ɖɛtɔwo be ènyà kui ɖèka mu la gɛ̰ ò",
+  "trad": "pas une seule parole des prophètes ne tombera",
+  "ref": "Tobit 14:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pas un seul (litt. pas un petit)",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 14:4",
+     "Genèse 14:23"
+    ],
+    "exemples": [
+     {
+      "mina": "gblɔ̰ɖɛtɔwo be ènyà kui ɖèka mu la gɛ̰ ò",
+      "trad": "pas une seule parole des prophètes ne tombera",
+      "ref": "Tobit 14:4"
+     }
+    ],
+    "var": "kui-ɖèka"
+   }
+  ]
+ },
+ {
+  "mot": "tsi àgba",
+  "cat": "expression",
+  "sens": "rester en ruine",
+  "exemple": "Mawu be àxuea la tsi àgba",
+  "trad": "la maison de Dieu restera en ruine",
+  "ref": "Tobit 14:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "rester en ruine",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 14:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu be àxuea la tsi àgba",
+      "trad": "la maison de Dieu restera en ruine",
+      "ref": "Tobit 14:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bì èzò",
+  "cat": "syntagme verbal",
+  "sens": "brûler, être en feu",
+  "exemple": "Mawu be àxuea la tsi àgba la bì èzò",
+  "trad": "la maison de Dieu restera en ruine et brûlera",
+  "ref": "Tobit 14:4",
+  "statut": "confirmé",
+  "verbe": "bì",
+  "nom": "èzò",
+  "acceptions": [
+   {
+    "sens": "brûler, être en feu",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 14:4",
+     "Marc 12:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu be àxuea la tsi àgba la bì èzò",
+      "trad": "la maison de Dieu restera en ruine et brûlera",
+      "ref": "Tobit 14:4"
+     }
+    ],
+    "var": "bìzò"
+   }
+  ]
+ },
+ {
+  "mot": "àtsɔɖoɖo",
+  "cat": "nom",
+  "sens": "splendeur, parure",
+  "exemple": "tù Yeruzàlɛm lè yebe àtsɔɖoɖo mè",
+  "trad": "rebâtir Jérusalem dans sa splendeur",
+  "ref": "Tobit 14:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "splendeur, parure",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 14:5"
+    ],
+    "exemples": [
+     {
+      "mina": "tù Yeruzàlɛm lè yebe àtsɔɖoɖo mè",
+      "trad": "rebâtir Jérusalem dans sa splendeur",
+      "ref": "Tobit 14:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èŋùmàkpɛ̰tɔ̀",
+  "cat": "adjectif",
+  "sens": "éhonté, sans honte",
+  "exemple": "wo wɔ̀nà àyemènu èŋùmàkpɛ̰tɔ̀",
+  "trad": "on agit avec une ruse éhontée",
+  "ref": "Tobit 14:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "éhonté, sans honte",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 14:9"
+    ],
+    "exemples": [
+     {
+      "mina": "wo wɔ̀nà àyemènu èŋùmàkpɛ̰tɔ̀",
+      "trad": "on agit avec une ruse éhontée",
+      "ref": "Tobit 14:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èmɔ̀",
+  "cat": "nom",
+  "sens": "piège",
+  "exemple": "Àhikàr to lè èku be èmɔ̀ … mè",
+  "trad": "Ahikar est sorti du piège mortel …",
+  "ref": "Tobit 14:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "piège",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 14:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Àhikàr to lè èku be èmɔ̀ … mè",
+      "trad": "Ahikar est sorti du piège mortel …",
+      "ref": "Tobit 14:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tre èmɔ̀ na",
+  "cat": "syntagme verbal",
+  "sens": "tendre un piège à",
+  "exemple": "èmɔ̀ kè Nadàb tre na ɛ̀a",
+  "trad": "le piège que Nadab lui avait tendu",
+  "ref": "Tobit 14:10",
+  "statut": "attesté",
+  "verbe": "tre",
+  "nom": "èmɔ̀",
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "tendre un piège à",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 14:10"
+    ],
+    "exemples": [
+     {
+      "mina": "èmɔ̀ kè Nadàb tre na ɛ̀a",
+      "trad": "le piège que Nadab lui avait tendu",
+      "ref": "Tobit 14:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋùgbenya",
+  "cat": "nom",
+  "sens": "épilogue (litt. parole de derrière)",
+  "exemple": "Ŋùgbenya",
+  "trad": "épilogue",
+  "ref": "Tobit 14:12-15 (titre)",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "épilogue (litt. parole de derrière)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 14:12-15 (titre)"
+    ],
+    "exemples": [
+     {
+      "mina": "Ŋùgbenya",
+      "trad": "épilogue",
+      "ref": "Tobit 14:12-15 (titre)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xɔ̀sè be",
+  "cat": "expression",
+  "sens": "croire que",
+  "exemple": "mù xɔ̀sè be ènu sia ènu kè Mawu gblɔ̰a …",
+  "trad": "je crois que tout ce que Dieu a dit …",
+  "ref": "Tobit 14:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "croire que",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 14:4",
+     "Actes 26:26"
+    ],
+    "exemples": [
+     {
+      "mina": "mù xɔ̀sè be ènu sia ènu kè Mawu gblɔ̰a …",
+      "trad": "je crois que tout ce que Dieu a dit …",
+      "ref": "Tobit 14:4"
      }
     ]
    }
