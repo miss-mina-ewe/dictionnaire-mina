@@ -15586,10 +15586,27 @@
   "exemple": "dànà èkpe sɔ wùnà àmè kèwo …",
   "trad": "et tuez à coups de pierres ceux que …",
   "ref": "Luc 13:34",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "dà",
   "nom": "èkpé",
-  "litt": "lancer/pierre"
+  "litt": "lancer/pierre",
+  "acceptions": [
+   {
+    "sens": "lancer des pierres",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 13:34",
+     "1 Samuel 17:49"
+    ],
+    "exemples": [
+     {
+      "mina": "dànà èkpe sɔ wùnà àmè kèwo …",
+      "trad": "et tuez à coups de pierres ceux que …",
+      "ref": "Luc 13:34"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èkpe-nyigba̰",
@@ -38942,7 +38959,24 @@
   "exemple": "mìa si lè Mawu be kòdjoɖoɖo be àza̰ … nu",
   "trad": "fuir devant le jour du jugement de Dieu …",
   "ref": "Luc 3:7",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fuir devant",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 3:7",
+     "1 Samuel 17:24"
+    ],
+    "exemples": [
+     {
+      "mina": "mìa si lè Mawu be kòdjoɖoɖo be àza̰ … nu",
+      "trad": "fuir devant le jour du jugement de Dieu …",
+      "ref": "Luc 3:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "si mè",
@@ -50689,7 +50723,24 @@
   "exemple": "sìgbè dja̰ŋùta-su nène",
   "trad": "comme un lion",
   "ref": "Genèse 49:9",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lion",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 49:9",
+     "1 Samuel 17:34"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè dja̰ŋùta-su nène",
+      "trad": "comme un lion",
+      "ref": "Genèse 49:9"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dja̰ŋùtavi",
@@ -53071,9 +53122,27 @@
   "exemple": "e sè wo le pò èhṵ, le ɖu èwè",
   "trad": "il entendit qu'on jouait du tambour et qu'on dansait",
   "ref": "Luc 15:25",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "pò",
-  "nom": "èhṵ"
+  "nom": "èhṵ",
+  "acceptions": [
+   {
+    "sens": "battre le tambour",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 15:25",
+     "1 Samuel 18:6"
+    ],
+    "exemples": [
+     {
+      "mina": "e sè wo le pò èhṵ, le ɖu èwè",
+      "trad": "il entendit qu'on jouait du tambour et qu'on dansait",
+      "ref": "Luc 15:25"
+     }
+    ],
+    "var": "pòhṵ"
+   }
+  ]
  },
  {
   "mot": "pòtɛ … ɖɛ",
@@ -53258,7 +53327,24 @@
   "exemple": "kaka woa sɔ djiŋùkusi be ŋusɛ̰a do na mì",
   "trad": "jusqu'à ce qu'on vous revête de la puissance du ciel",
   "ref": "Luc 24:49",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mettre à, revêtir de",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 24:49",
+     "1 Samuel 17:38"
+    ],
+    "exemples": [
+     {
+      "mina": "kaka woa sɔ djiŋùkusi be ŋusɛ̰a do na mì",
+      "trad": "jusqu'à ce qu'on vous revête de la puissance du ciel",
+      "ref": "Luc 24:49"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sɔ … ɖo … nu",
@@ -58541,7 +58627,25 @@
   "exemple": "sìgbè àlekè èla̰ djènà gàmɔ mè …",
   "trad": "comme un animal qui tombe dans un piège …",
   "ref": "Luc 21:35",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "piège",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 21:35",
+     "1 Samuel 18:21"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè àlekè èla̰ djènà gàmɔ mè …",
+      "trad": "comme un animal qui tombe dans un piège …",
+      "ref": "Luc 21:35"
+     }
+    ],
+    "var": "ègàmɔ"
+   }
+  ]
  },
  {
   "mot": "ènu kpòtoe",
@@ -63050,13 +63154,14 @@
   "exemple": "Wo ɖo àsi àdɔ̀kùnu nyèwo kpata dji",
   "trad": "on mit la main sur tous mes biens",
   "ref": "Tobit 1:20",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "mettre la main sur, saisir (des biens)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 1:20"
+     "Tobit 1:20",
+     "1 Samuel 18:21"
     ],
     "exemples": [
      {
@@ -70635,13 +70740,14 @@
   "exemple": "Sumɔvia sɔna gafòa trɔ̰na èla̰a",
   "trad": "le serviteur piquait la viande avec la fourchette",
   "ref": "1 Samuel 2:14",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "piquer",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 2:14"
+     "1 Samuel 2:14",
+     "1 Samuel 18:11"
     ],
     "exemples": [
      {
@@ -73331,13 +73437,14 @@
   "exemple": "ne ma sɔ ɖìgbɔ Izràɛlviwo be dùkɔ̰a keŋu",
   "trad": "pour humilier tout le peuple des Israélites",
   "ref": "1 Samuel 11:2",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "humilier",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 11:2"
+     "1 Samuel 11:2",
+     "1 Samuel 17:36"
     ],
     "exemples": [
      {
@@ -73483,13 +73590,14 @@
   "exemple": "àgbètɔ hotu àlɔ̀ ɖèka-èkàtsi èwo",
   "trad": "trois cent mille personnes (2 000 × 150)",
   "ref": "1 Samuel 11:8",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "100, cent (dans les nombres composés)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 11:8"
+     "1 Samuel 11:8",
+     "1 Samuel 18:25"
     ],
     "exemples": [
      {
@@ -73845,13 +73953,14 @@
   "exemple": "mi wɔ̀ ènu bàɖà",
   "trad": "nous avons fait une mauvaise chose",
   "ref": "1 Samuel 12:19",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "mauvaise action",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 12:19"
+     "1 Samuel 12:19",
+     "1 Samuel 17:29"
     ],
     "exemples": [
      {
@@ -74986,15 +75095,16 @@
   "exemple": "Samuɛl fɔ̰-za̰",
   "trad": "Samuel se leva tôt",
   "ref": "1 Samuel 15:12",
-  "statut": "attesté",
+  "statut": "confirmé",
   "nom": "èza̰",
   "verbe": "fɔ̰",
   "acceptions": [
    {
     "sens": "se lever tôt (litt. se lever de nuit)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 15:12"
+     "1 Samuel 15:12",
+     "1 Samuel 17:20"
     ],
     "exemples": [
      {
@@ -75002,7 +75112,8 @@
       "trad": "Samuel se leva tôt",
       "ref": "1 Samuel 15:12"
      }
-    ]
+    ],
+    "var": "fɔ̰za̰"
    }
   ]
  },
@@ -75409,6 +75520,932 @@
       "mina": "e ɖo Saolò be èdɔ mè",
       "trad": "il entra au service de Saül",
       "ref": "1 Samuel 16:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰lìsuka",
+  "cat": "nom",
+  "sens": "champion",
+  "exemple": "Ka̰lìsuka ɖe to so Filistìtɔwo dòmè",
+  "trad": "un champion sortit du milieu des Philistins",
+  "ref": "1 Samuel 17:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "champion",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Ka̰lìsuka ɖe to so Filistìtɔwo dòmè",
+      "trad": "un champion sortit du milieu des Philistins",
+      "ref": "1 Samuel 17:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰lì",
+  "cat": "nom",
+  "sens": "héros",
+  "exemple": "Filistìtɔwo be ka̰lì kèa",
+  "trad": "le héros des Philistins",
+  "ref": "1 Samuel 17:27",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "héros",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Filistìtɔwo be ka̰lì kèa",
+      "trad": "le héros des Philistins",
+      "ref": "1 Samuel 17:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gàdjɛ̰",
+  "cat": "nom",
+  "sens": "bronze (litt. métal rouge)",
+  "exemple": "E tsɔ̰ gàdjɛ̰ be ègà-kuku",
+  "trad": "il était coiffé d'un casque de bronze",
+  "ref": "1 Samuel 17:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bronze (litt. métal rouge)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:5",
+     "1 Samuel 17:38",
+     "Genèse 4:22"
+    ],
+    "exemples": [
+     {
+      "mina": "E tsɔ̰ gàdjɛ̰ be ègà-kuku",
+      "trad": "il était coiffé d'un casque de bronze",
+      "ref": "1 Samuel 17:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègà-kuku",
+  "cat": "nom",
+  "sens": "casque (litt. chapeau de métal)",
+  "exemple": "E tsɔ̰ gàdjɛ̰ be ègà-kuku",
+  "trad": "il était coiffé d'un casque de bronze",
+  "ref": "1 Samuel 17:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "casque (litt. chapeau de métal)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:5",
+     "1 Samuel 17:38"
+    ],
+    "exemples": [
+     {
+      "mina": "E tsɔ̰ gàdjɛ̰ be ègà-kuku",
+      "trad": "il était coiffé d'un casque de bronze",
+      "ref": "1 Samuel 17:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àkɔta-kpoxɔ̀nu",
+  "cat": "nom",
+  "sens": "cuirasse (litt. protection de poitrine)",
+  "exemple": "be do àkɔta-kpoxɔ̀nu na ɛ̀",
+  "trad": "le revêtit de la cuirasse",
+  "ref": "1 Samuel 17:38",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cuirasse (litt. protection de poitrine)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:5",
+     "1 Samuel 17:38"
+    ],
+    "exemples": [
+     {
+      "mina": "be do àkɔta-kpoxɔ̀nu na ɛ̀",
+      "trad": "le revêtit de la cuirasse",
+      "ref": "1 Samuel 17:38"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àkpoxɔ̀nu",
+  "cat": "nom",
+  "sens": "bouclier, protection",
+  "exemple": "Àmè kè sɔ yebe àkpoxɔ̀nua",
+  "trad": "celui qui portait son bouclier",
+  "ref": "1 Samuel 17:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bouclier, protection",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:7",
+     "1 Samuel 17:41",
+     "Genèse 15:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè kè sɔ yebe àkpoxɔ̀nua",
+      "trad": "celui qui portait son bouclier",
+      "ref": "1 Samuel 17:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègà-wu",
+  "cat": "nom",
+  "sens": "armure (litt. vêtement de métal)",
+  "exemple": "David ɖè ègà-wua keŋu ɖɛ",
+  "trad": "David ôta toute l'armure",
+  "ref": "1 Samuel 17:39",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "armure (litt. vêtement de métal)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:5",
+     "1 Samuel 17:39"
+    ],
+    "exemples": [
+     {
+      "mina": "David ɖè ègà-wua keŋu ɖɛ",
+      "trad": "David ôta toute l'armure",
+      "ref": "1 Samuel 17:39"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhùawu",
+  "cat": "nom",
+  "sens": "tenue de guerre",
+  "exemple": "sɔ ye ŋutɔ be àhùawu do na David",
+  "trad": "fit porter à David sa propre tenue de guerre",
+  "ref": "1 Samuel 17:38",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tenue de guerre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:38"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ ye ŋutɔ be àhùawu do na David",
+      "trad": "fit porter à David sa propre tenue de guerre",
+      "ref": "1 Samuel 17:38"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àtawui",
+  "cat": "nom",
+  "sens": "jambière",
+  "exemple": "E do gàdjɛ̰ be àtawui",
+  "trad": "il portait des jambières de bronze",
+  "ref": "1 Samuel 17:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "jambière",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:6"
+    ],
+    "exemples": [
+     {
+      "mina": "E do gàdjɛ̰ be àtawui",
+      "trad": "il portait des jambières de bronze",
+      "ref": "1 Samuel 17:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àvɔlɔ̰tɔ",
+  "cat": "nom",
+  "sens": "tisserand (litt. celui qui tisse le pagne)",
+  "exemple": "lè sìgbè àvɔlɔ̰tɔ be èhṵvi nène",
+  "trad": "était comme le cylindre d'un tisserand",
+  "ref": "1 Samuel 17:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tisserand (litt. celui qui tisse le pagne)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:7"
+    ],
+    "exemples": [
+     {
+      "mina": "lè sìgbè àvɔlɔ̰tɔ be èhṵvi nène",
+      "trad": "était comme le cylindre d'un tisserand",
+      "ref": "1 Samuel 17:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɛ̰kpɛ̰",
+  "cat": "nom",
+  "sens": "poids",
+  "exemple": "be kpɛ̰kpɛ̰ sù kìlo èkà-takpo",
+  "trad": "le poids atteignait soixante kilos",
+  "ref": "1 Samuel 17:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "poids",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:5",
+     "1 Samuel 17:7"
+    ],
+    "exemples": [
+     {
+      "mina": "be kpɛ̰kpɛ̰ sù kìlo èkà-takpo",
+      "trad": "le poids atteignait soixante kilos",
+      "ref": "1 Samuel 17:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpa̰ ŋùkɔ̀",
+  "cat": "expression",
+  "sens": "faire face à, affronter",
+  "exemple": "ne bèa va kpa̰ ŋùkɔ̀ mù",
+  "trad": "qu'elle vienne m'affronter",
+  "ref": "1 Samuel 17:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire face à, affronter",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:8",
+     "1 Samuel 4:2",
+     "Actes 9:40"
+    ],
+    "exemples": [
+     {
+      "mina": "ne bèa va kpa̰ ŋùkɔ̀ mù",
+      "trad": "qu'elle vienne m'affronter",
+      "ref": "1 Samuel 17:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tɔ ègbè",
+  "cat": "expression",
+  "sens": "lancer un défi à",
+  "exemple": "mù le tɔ ègbè Izràɛl be àhùakɔ̰awo",
+  "trad": "je lance un défi aux armées d'Israël",
+  "ref": "1 Samuel 17:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "lancer un défi à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:10"
+    ],
+    "exemples": [
+     {
+      "mina": "mù le tɔ ègbè Izràɛl be àhùakɔ̰awo",
+      "trad": "je lance un défi aux armées d'Israël",
+      "ref": "1 Samuel 17:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰ àda̰",
+  "cat": "syntagme verbal",
+  "sens": "lancer un défi, menacer",
+  "exemple": "va le ka̰ àda̰",
+  "trad": "vint lancer son défi",
+  "ref": "1 Samuel 17:23",
+  "statut": "attesté",
+  "nom": "àda̰",
+  "verbe": "ka̰",
+  "acceptions": [
+   {
+    "sens": "lancer un défi, menacer",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:23"
+    ],
+    "exemples": [
+     {
+      "mina": "va le ka̰ àda̰",
+      "trad": "vint lancer son défi",
+      "ref": "1 Samuel 17:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpe àkɔ ku",
+  "cat": "expression",
+  "sens": "se mesurer à, affronter (litt. rencontrer la poitrine)",
+  "exemple": "mù la yì kpe àkɔ ku ì",
+  "trad": "j'irai me mesurer à lui",
+  "ref": "1 Samuel 17:32",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se mesurer à, affronter (litt. rencontrer la poitrine)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:23",
+     "1 Samuel 17:32",
+     "1 Samuel 17:55"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la yì kpe àkɔ ku ì",
+      "trad": "j'irai me mesurer à lui",
+      "ref": "1 Samuel 17:32"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsi kpɔ̰",
+  "cat": "expression",
+  "sens": "rester abattu",
+  "exemple": "wo tsi kpɔ̰ ku vɔ̰vɔ̰",
+  "trad": "ils restèrent abattus de peur",
+  "ref": "1 Samuel 17:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rester abattu",
+    "var": "tsi kpɔ̰ɔ̰",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:11",
+     "Genèse 40:6"
+    ],
+    "exemples": [
+     {
+      "mina": "wo tsi kpɔ̰ ku vɔ̰vɔ̰",
+      "trad": "ils restèrent abattus de peur",
+      "ref": "1 Samuel 17:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "babla",
+  "cat": "adjectif",
+  "sens": "caillé, pris en masse (nyìnɔsi babla : fromage)",
+  "exemple": "Sɔ nyìnɔsi babla èwo kèawo",
+  "trad": "porte ces dix fromages",
+  "ref": "1 Samuel 17:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "caillé, pris en masse (nyìnɔsi babla : fromage)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:18",
+     "Genèse 18:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Sɔ nyìnɔsi babla èwo kèawo",
+      "trad": "porte ces dix fromages",
+      "ref": "1 Samuel 17:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ ètsi",
+  "cat": "syntagme verbal",
+  "sens": "devenir riche (litt. trouver de l'argent)",
+  "exemple": "èfìɔa la na àmèa la kpɔ ètsi",
+  "trad": "le roi le fera devenir riche",
+  "ref": "1 Samuel 17:25",
+  "statut": "attesté",
+  "nom": "ètsi",
+  "verbe": "kpɔ",
+  "acceptions": [
+   {
+    "sens": "devenir riche (litt. trouver de l'argent)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:25"
+    ],
+    "exemples": [
+     {
+      "mina": "èfìɔa la na àmèa la kpɔ ètsi",
+      "trad": "le roi le fera devenir riche",
+      "ref": "1 Samuel 17:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "pò àdègbè ɖoɖa",
+  "cat": "expression",
+  "sens": "insulter, provoquer",
+  "exemple": "E to va le pò àdègbè ɖoɖa Izràɛlviwo",
+  "trad": "il sort insulter les Israélites",
+  "ref": "1 Samuel 17:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "insulter, provoquer",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:25"
+    ],
+    "exemples": [
+     {
+      "mina": "E to va le pò àdègbè ɖoɖa Izràɛlviwo",
+      "trad": "il sort insulter les Israélites",
+      "ref": "1 Samuel 17:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dà … ɖo ànyi",
+  "cat": "expression",
+  "sens": "rabaisser (litt. jeter par terre)",
+  "exemple": "kè le dà Mawu àgbèagbèa be àhùakɔ̰ ɖo ànyi",
+  "trad": "qui rabaisse l'armée du Dieu vivant",
+  "ref": "1 Samuel 17:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "rabaisser (litt. jeter par terre)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:26"
+    ],
+    "exemples": [
+     {
+      "mina": "kè le dà Mawu àgbèagbèa be àhùakɔ̰ ɖo ànyi",
+      "trad": "qui rabaisse l'armée du Dieu vivant",
+      "ref": "1 Samuel 17:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àtɔ̀tɔ̀nɔ̀",
+  "cat": "nom",
+  "sens": "incirconcis",
+  "exemple": "Filistì ŋusù àtɔ̀tɔ̀nɔ̀ ŋua",
+  "trad": "ce Philistin incirconcis",
+  "ref": "1 Samuel 17:26",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "incirconcis",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:26",
+     "1 Samuel 17:36",
+     "1 Samuel 14:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Filistì ŋusù àtɔ̀tɔ̀nɔ̀ ŋua",
+      "trad": "ce Philistin incirconcis",
+      "ref": "1 Samuel 17:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àtɔ̀tɔ̀",
+  "cat": "nom",
+  "sens": "prépuce",
+  "exemple": "gba̰da̰gba̰wo be àtɔ̀tɔ̀ àlɔ̀ ɖèka",
+  "trad": "cent prépuces de soldats",
+  "ref": "1 Samuel 18:25",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prépuce",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 18:25",
+     "1 Samuel 18:27"
+    ],
+    "exemples": [
+     {
+      "mina": "gba̰da̰gba̰wo be àtɔ̀tɔ̀ àlɔ̀ ɖèka",
+      "trad": "cent prépuces de soldats",
+      "ref": "1 Samuel 18:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhlò",
+  "cat": "nom",
+  "sens": "gorge",
+  "exemple": "mù lena èhlò na ɛ̀",
+  "trad": "je le saisis à la gorge",
+  "ref": "1 Samuel 17:35",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "gorge",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:35"
+    ],
+    "exemples": [
+     {
+      "mina": "mù lena èhlò na ɛ̀",
+      "trad": "je le saisis à la gorge",
+      "ref": "1 Samuel 17:35"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fèsu",
+  "cat": "nom",
+  "sens": "griffe",
+  "exemple": "dja̰ŋùta ku gbète be fèsuwo mèa",
+  "trad": "des griffes du lion et du loup",
+  "ref": "1 Samuel 17:37",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "griffe",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:37"
+    ],
+    "exemples": [
+     {
+      "mina": "dja̰ŋùta ku gbète be fèsuwo mèa",
+      "trad": "des griffes du lion et du loup",
+      "ref": "1 Samuel 17:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àkpò",
+  "cat": "nom",
+  "sens": "sac, carquois",
+  "exemple": "do yebe àlɛ̰kplɔ̀tɔ be àkpòa mè",
+  "trad": "les mit dans son sac de berger",
+  "ref": "1 Samuel 17:40",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sac, carquois",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:40",
+     "Genèse 27:3"
+    ],
+    "exemples": [
+     {
+      "mina": "do yebe àlɛ̰kplɔ̀tɔ be àkpòa mè",
+      "trad": "les mit dans son sac de berger",
+      "ref": "1 Samuel 17:40"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋuti zɔ̰",
+  "cat": "expression",
+  "sens": "être lisse",
+  "exemple": "èkpe kèwo ŋuti zɔ̰ nyuɛ̰ ɖe",
+  "trad": "des pierres bien lisses",
+  "ref": "1 Samuel 17:40",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être lisse",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:40"
+    ],
+    "exemples": [
+     {
+      "mina": "èkpe kèwo ŋuti zɔ̰ nyuɛ̰ ɖe",
+      "trad": "des pierres bien lisses",
+      "ref": "1 Samuel 17:40"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "rɔbà-tu",
+  "cat": "nom",
+  "sens": "fronde, lance-pierre (litt. fusil en caoutchouc)",
+  "exemple": "David sɔ rɔbà-tu ku èkpe",
+  "trad": "David avec une fronde et une pierre",
+  "ref": "1 Samuel 17:50",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fronde, lance-pierre (litt. fusil en caoutchouc)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:40",
+     "1 Samuel 17:49",
+     "1 Samuel 17:50"
+    ],
+    "exemples": [
+     {
+      "mina": "David sɔ rɔbà-tu ku èkpe",
+      "trad": "David avec une fronde et une pierre",
+      "ref": "1 Samuel 17:50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àkplɔ̀",
+  "cat": "nom",
+  "sens": "javelot, lance",
+  "exemple": "wò sɔ èwui, èhua̰ ku àkplɔ̀",
+  "trad": "avec une épée, une lance et un javelot",
+  "ref": "1 Samuel 17:45",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "javelot, lance",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:45"
+    ],
+    "exemples": [
+     {
+      "mina": "wò sɔ èwui, èhua̰ ku àkplɔ̀",
+      "trad": "avec une épée, une lance et un javelot",
+      "ref": "1 Samuel 17:45"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋùgo",
+  "cat": "nom",
+  "sens": "front",
+  "exemple": "Èkpea ŋɔ ŋùgoa",
+  "trad": "la pierre perça le front",
+  "ref": "1 Samuel 17:49",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "front",
+    "var": "ŋùgonu",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 17:49"
+    ],
+    "exemples": [
+     {
+      "mina": "Èkpea ŋɔ ŋùgoa",
+      "trad": "la pierre perça le front",
+      "ref": "1 Samuel 17:49"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖù èxlɔ̰ be èzò ku",
+  "cat": "expression",
+  "sens": "faire un pacte d'amitié avec",
+  "exemple": "Yonatàn ɖù èxlɔ̰ be èzò ku David",
+  "trad": "Jonatan fit un pacte d'amitié avec David",
+  "ref": "1 Samuel 18:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faire un pacte d'amitié avec",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 18:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Yonatàn ɖù èxlɔ̰ be èzò ku David",
+      "trad": "Jonatan fit un pacte d'amitié avec David",
+      "ref": "1 Samuel 18:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhùakɔ̰ tɔ̀xɛ",
+  "cat": "nom",
+  "sens": "troupe d'élite",
+  "exemple": "ɖo yebe àhùakɔ̰ tɔ̀xɛa nu",
+  "trad": "à la tête de sa troupe d'élite",
+  "ref": "1 Samuel 18:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "troupe d'élite",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 18:5"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo yebe àhùakɔ̰ tɔ̀xɛa nu",
+      "trad": "à la tête de sa troupe d'élite",
+      "ref": "1 Samuel 18:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gli",
+  "cat": "verbe",
+  "sens": "délirer, être hors de soi",
+  "exemple": "eye be gli lè yebe àxomè",
+  "trad": "et il se mit à délirer dans sa maison",
+  "ref": "1 Samuel 18:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "délirer, être hors de soi",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 18:10"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be gli lè yebe àxomè",
+      "trad": "et il se mit à délirer dans sa maison",
+      "ref": "1 Samuel 18:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ̰ … ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "clouer à",
+  "exemple": "trɔ̰ David ɖo èglì ŋuti",
+  "trad": "clouer David au mur",
+  "ref": "1 Samuel 18:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "clouer à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 18:11"
+    ],
+    "exemples": [
+     {
+      "mina": "trɔ̰ David ɖo èglì ŋuti",
+      "trad": "clouer David au mur",
+      "ref": "1 Samuel 18:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lɔ̰ … be ènyà gbɔ",
+  "cat": "expression",
+  "sens": "aimer, être attaché à",
+  "exemple": "lɔ̰nà David be ènyà gbɔ",
+  "trad": "aimait David",
+  "ref": "1 Samuel 18:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "aimer, être attaché à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 18:16"
+    ],
+    "exemples": [
+     {
+      "mina": "lɔ̰nà David be ènyà gbɔ",
+      "trad": "aimait David",
+      "ref": "1 Samuel 18:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgba̰ na èsrɔ̰ɖèɖe",
+  "cat": "expression",
+  "sens": "dot (litt. charge pour le mariage)",
+  "exemple": "mu le dji àgba̰ ɖe na èsrɔ̰ɖèɖea",
+  "trad": "ne cherche pas de dot pour le mariage",
+  "ref": "1 Samuel 18:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "dot (litt. charge pour le mariage)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 18:25"
+    ],
+    "exemples": [
+     {
+      "mina": "mu le dji àgba̰ ɖe na èsrɔ̰ɖèɖea",
+      "trad": "ne cherche pas de dot pour le mariage",
+      "ref": "1 Samuel 18:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wè sia wè kè",
+  "cat": "expression",
+  "sens": "chaque fois que",
+  "exemple": "wè sia wè kè wo kpena àhùa",
+  "trad": "chaque fois qu'ils faisaient la guerre",
+  "ref": "1 Samuel 18:30",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chaque fois que",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 18:30"
+    ],
+    "exemples": [
+     {
+      "mina": "wè sia wè kè wo kpena àhùa",
+      "trad": "chaque fois qu'ils faisaient la guerre",
+      "ref": "1 Samuel 18:30"
      }
     ]
    }
