@@ -17149,7 +17149,25 @@
   "exemple": "ku ètoyɔvia Saraì",
   "trad": "et sa belle-fille Saraï",
   "ref": "Genèse 11:31",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "parent par alliance (belle-fille, gendre)",
+    "exemples": [
+     {
+      "mina": "ku ètoyɔvia Saraì",
+      "trad": "et sa belle-fille Saraï",
+      "ref": "Genèse 11:31"
+     }
+    ],
+    "preuves": [
+     "Genèse 11:31",
+     "Tobit 11:16"
+    ],
+    "statut": "confirmé",
+    "var": "toyɔvi"
+   }
+  ]
  },
  {
   "mot": "èto mè",
@@ -19627,11 +19645,46 @@
  {
   "mot": "ga̰ga̰ ɖe",
   "cat": "adverbe",
-  "sens": "tranquillement",
+  "sens": "tranquillement, sain et sauf",
   "exemple": "yebe ènunɔ̀amèsiwo nɔ̀nà ànyi ga̰ga̰ ɖe",
   "trad": "ses biens restent bien tranquilles",
   "ref": "Luc 11:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tranquillement",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:21"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe ènunɔ̀amèsiwo nɔ̀nà ànyi ga̰ga̰ ɖe",
+      "trad": "ses biens restent bien tranquilles",
+      "ref": "Luc 11:21"
+     }
+    ],
+    "repris": true
+   },
+   {
+    "sens": "sain et sauf",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 12:3",
+     "Tobit 5:17",
+     "Tobit 5:21",
+     "Tobit 5:22"
+    ],
+    "exemples": [
+     {
+      "mina": "E kplɔ̀ mù gbɔ̀ ga̰ga̰ɖe",
+      "trad": "il m'a ramené sain et sauf",
+      "ref": "Tobit 12:3"
+     }
+    ],
+    "var": "ga̰ga̰ɖe"
+   }
+  ]
  },
  {
   "mot": "ga̰ke",
@@ -25992,11 +26045,43 @@
  {
   "mot": "kplɔ̀tɔ",
   "cat": "nom",
-  "sens": "celui qui tire, conduit, celui qui conduit, chef",
+  "sens": "celui qui tire, conduit, celui qui conduit, chef, guide",
   "exemple": "àgbètɔ kplɔ̀tɔwo",
   "trad": "pêcheurs d'hommes",
   "ref": "Marc 1:17",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "celui qui tire, conduit, celui qui conduit, chef",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:17"
+    ],
+    "exemples": [
+     {
+      "mina": "àgbètɔ kplɔ̀tɔwo",
+      "trad": "pêcheurs d'hommes",
+      "ref": "Marc 1:17"
+     }
+    ],
+    "repris": true
+   },
+   {
+    "sens": "guide",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 11:16",
+     "Tobit 5:10"
+    ],
+    "exemples": [
+     {
+      "mina": "le yì màɖo kplɔ̀tɔa",
+      "trad": "marcher sans guide",
+      "ref": "Tobit 11:16"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kplikpa̰",
@@ -26487,7 +26572,25 @@
   "exemple": "kpɔ̀tɛawo",
   "trad": "les autres",
   "ref": "Marc 4:13",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "reste, dernier, ce qui reste, le reste, les autres",
+    "exemples": [
+     {
+      "mina": "kpɔ̀tɛawo",
+      "trad": "les autres",
+      "ref": "Marc 4:13"
+     }
+    ],
+    "preuves": [
+     "Marc 4:13",
+     "Tobit 11:3"
+    ],
+    "statut": "confirmé",
+    "var": "kpɔ̀tɔɛ"
+   }
+  ]
  },
  {
   "mot": "kpɔ̀tɔ̀",
@@ -28449,9 +28552,20 @@
       "mina": "àpe àdɔ̀kùnuwo kpata be màmamè",
       "trad": "la moitié de tous mes biens",
       "ref": "Tobit 8:21"
+     },
+     {
+      "mina": "ènu kèwo kpata wò hɛ̰ gbɔ̀a be mama mè",
+      "trad": "la moitié de tout ce que tu as rapporté",
+      "ref": "Tobit 12:5"
      }
     ],
-    "var": "màmamè"
+    "var": "màmamè, mama mè",
+    "preuves": [
+     "1 Rois 7:31",
+     "Tobit 8:21",
+     "Tobit 12:5"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -47287,7 +47401,24 @@
   "exemple": "eye e ɖè è gblɔ̰ na fòfoawo",
   "trad": "et il le raconta à ses frères",
   "ref": "Genèse 37:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "raconter, exposer",
+    "exemples": [
+     {
+      "mina": "eye e ɖè è gblɔ̰ na fòfoawo",
+      "trad": "et il le raconta à ses frères",
+      "ref": "Genèse 37:5"
+     }
+    ],
+    "preuves": [
+     "Genèse 37:5",
+     "Tobit 11:16"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "gbe ènyà na",
@@ -48311,7 +48442,24 @@
   "exemple": "Ekèa ye mù la sɔ do mì kpɔ",
   "trad": "voici comment je vais vous éprouver",
   "ref": "Genèse 42:15",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mettre à l'épreuve",
+    "exemples": [
+     {
+      "mina": "Ekèa ye mù la sɔ do mì kpɔ",
+      "trad": "voici comment je vais vous éprouver",
+      "ref": "Genèse 42:15"
+     }
+    ],
+    "preuves": [
+     "Genèse 42:15",
+     "Tobit 12:13"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ku àdɔ̀",
@@ -48866,7 +49014,24 @@
   "exemple": "eye Bɛnyamìn tsa̰ le fa̰ àvi kù kpla fòfoa",
   "trad": "et Benjamin aussi pleurait, enlaçant son aîné",
   "ref": "Genèse 45:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "enlacer",
+    "exemples": [
+     {
+      "mina": "eye Bɛnyamìn tsa̰ le fa̰ àvi kù kpla fòfoa",
+      "trad": "et Benjamin aussi pleurait, enlaçant son aîné",
+      "ref": "Genèse 45:14"
+     }
+    ],
+    "preuves": [
+     "Genèse 45:14",
+     "Tobit 11:9"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "sè vivi",
@@ -49470,7 +49635,29 @@
   "exemple": "eye yebe àlɔ̀zɛ̰wo fla èkpa djè e godo",
   "trad": "et ses branches franchissent la clôture",
   "ref": "Genèse 49:22",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "franchir",
+    "exemples": [
+     {
+      "mina": "eye yebe àlɔ̀zɛ̰wo fla èkpa djè e godo",
+      "trad": "et ses branches franchissent la clôture",
+      "ref": "Genèse 49:22"
+     },
+     {
+      "mina": "e djè àgbàgba fla àwa be àgboa",
+      "trad": "il s'efforça de franchir la porte de la cour",
+      "ref": "Tobit 11:10"
+     }
+    ],
+    "preuves": [
+     "Genèse 49:22",
+     "Tobit 11:10"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "wɔ̀ àdjrè",
@@ -49535,7 +49722,24 @@
   "exemple": "kè kpa̰ŋùkɔ̀ Màmrà",
   "trad": "qui fait face à Mamré",
   "ref": "Genèse 49:30",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire face à",
+    "exemples": [
+     {
+      "mina": "kè kpa̰ŋùkɔ̀ Màmrà",
+      "trad": "qui fait face à Mamré",
+      "ref": "Genèse 49:30"
+     }
+    ],
+    "preuves": [
+     "Genèse 49:30",
+     "Tobit 11:1"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "àmèɖìpe",
@@ -55411,7 +55615,7 @@
  {
   "mot": "djè àgo",
   "cat": "expression",
-  "sens": "débarquer, accoster",
+  "sens": "débarquer, accoster, prendre fin, arriver à son terme",
   "exemple": "va djè àgo",
   "trad": "ils accostèrent",
   "ref": "Marc 6:53",
@@ -55429,6 +55633,20 @@
       "mina": "va djè àgo",
       "trad": "ils accostèrent",
       "ref": "Marc 6:53"
+     }
+    ]
+   },
+   {
+    "sens": "prendre fin, arriver à son terme",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:1"
+    ],
+    "exemples": [
+     {
+      "mina": "èsrɔ̰ɖèɖe za̰ ɖùɖu djè àgoa",
+      "trad": "la fête du mariage prit fin",
+      "ref": "Tobit 12:1"
      }
     ]
    }
@@ -63964,13 +64182,14 @@
   "exemple": "wòa plu àya ɖo woa dji",
   "trad": "tu souffleras dessus",
   "ref": "Tobit 6:9",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "souffler",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 6:9"
+     "Tobit 6:9",
+     "Tobit 11:11"
     ],
     "exemples": [
      {
@@ -64942,13 +65161,14 @@
   "exemple": "wo tɔ kuefa̰fa̰ ku blìbɔ̀ blɩ̀bɔa",
   "trad": "ils se mirent à prier et à supplier",
   "ref": "Tobit 8:5",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "le fait de prier, prière",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 8:5"
+     "Tobit 8:5",
+     "Tobit 12:8"
     ],
     "exemples": [
      {
@@ -65483,13 +65703,14 @@
   "exemple": "la kè ŋùku ɖo èmɔ … dji",
   "trad": "pour observer le chemin …",
   "ref": "Tobit 10:7",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "observer (litt. ouvrir les yeux sur)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 10:7"
+     "Tobit 10:7",
+     "Tobit 11:5"
     ],
     "exemples": [
      {
@@ -65497,7 +65718,8 @@
       "trad": "pour observer le chemin …",
       "ref": "Tobit 10:7"
      }
-    ]
+    ],
+    "var": "kè ŋùku ɖoɖa … dji"
    }
   ]
  },
@@ -65910,6 +66132,965 @@
       "mina": "ne va e mè be ma teŋu kpɔ àpo èviwo",
       "trad": "qu'il me soit donné de voir tes enfants",
       "ref": "Tobit 10:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɔ̀ sɔpe",
+  "cat": "nom",
+  "sens": "portée de la main (litt. lieu où la main prend)",
+  "exemple": "Vevea ne nɔ̀ àlɔ̀ sɔpe na wò",
+  "trad": "que la bile soit à portée de ta main",
+  "ref": "Tobit 11:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "portée de la main (litt. lieu où la main prend)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 11:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Vevea ne nɔ̀ àlɔ̀ sɔpe na wò",
+      "trad": "que la bile soit à portée de ta main",
+      "ref": "Tobit 11:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kplɔ̀dotɔ",
+  "cat": "nom",
+  "sens": "compagnon (litt. celui qui suit)",
+  "exemple": "èvi wòa gba̰nà ku yebe kplɔ̀dotɔa",
+  "trad": "ton fils arrive avec son compagnon",
+  "ref": "Tobit 11:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "compagnon (litt. celui qui suit)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 11:6"
+    ],
+    "exemples": [
+     {
+      "mina": "èvi wòa gba̰nà ku yebe kplɔ̀dotɔa",
+      "trad": "ton fils arrive avec son compagnon",
+      "ref": "Tobit 11:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "pònu na",
+  "cat": "expression",
+  "sens": "parler à",
+  "exemple": "Rafàɛl pònu na Tobìa",
+  "trad": "Raphaël parla à Tobie",
+  "ref": "Tobit 11:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "parler à",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 11:7",
+     "Actes 7:44"
+    ],
+    "exemples": [
+     {
+      "mina": "Rafàɛl pònu na Tobìa",
+      "trad": "Raphaël parla à Tobie",
+      "ref": "Tobit 11:7"
+     }
+    ],
+    "var": "pò nu na"
+   }
+  ]
+ },
+ {
+  "mot": "ètsro",
+  "cat": "nom",
+  "sens": "écaille, croûte",
+  "exemple": "yebe ŋùkuviwo dji be ètsrowo la fo djo",
+  "trad": "les écailles de ses yeux s'enlèveront",
+  "ref": "Tobit 11:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "écaille, croûte",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 11:8",
+     "Tobit 11:12"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe ŋùkuviwo dji be ètsrowo la fo djo",
+      "trad": "les écailles de ses yeux s'enlèveront",
+      "ref": "Tobit 11:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fo … djo",
+  "cat": "expression",
+  "sens": "enlever, ôter, s'enlever",
+  "exemple": "Nɔà fo àɖakàhṵa be èta mè djo",
+  "trad": "Noé enleva le toit de l'arche",
+  "ref": "Genèse 8:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "enlever, ôter, s'enlever",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 8:13",
+     "Tobit 11:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Nɔà fo àɖakàhṵa be èta mè djo",
+      "trad": "Noé enleva le toit de l'arche",
+      "ref": "Genèse 8:13"
+     }
+    ],
+    "var": "fo djo"
+   }
+  ]
+ },
+ {
+  "mot": "ku fà",
+  "cat": "expression",
+  "sens": "mourir en paix, apaisé",
+  "exemple": "so fifìa mù teŋu ku fà",
+  "trad": "dès maintenant, je peux mourir apaisée",
+  "ref": "Tobit 11:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mourir en paix, apaisé",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 11:9"
+    ],
+    "exemples": [
+     {
+      "mina": "so fifìa mù teŋu ku fà",
+      "trad": "dès maintenant, je peux mourir apaisée",
+      "ref": "Tobit 11:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "klɛ̰nu",
+  "cat": "verbe",
+  "sens": "trébucher (litt. heurter quelque chose)",
+  "exemple": "Tobì sitè, e le klɛ̰nu",
+  "trad": "Tobit se leva ; il trébuchait",
+  "ref": "Tobit 11:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "trébucher (litt. heurter quelque chose)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 11:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Tobì sitè, e le klɛ̰nu",
+      "trad": "Tobit se leva ; il trébuchait",
+      "ref": "Tobit 11:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋùkuvito",
+  "cat": "nom",
+  "sens": "coin de l'œil",
+  "exemple": "ɖè ètsrowo lè yebe ŋùkuvitowo mè",
+  "trad": "il ôta les écailles du coin de ses yeux",
+  "ref": "Tobit 11:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "coin de l'œil",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 11:12"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖè ètsrowo lè yebe ŋùkuvitowo mè",
+      "trad": "il ôta les écailles du coin de ses yeux",
+      "ref": "Tobit 11:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hɛ̰ gbɔ̀",
+  "cat": "expression",
+  "sens": "rapporter, ramener (une chose)",
+  "exemple": "be yè hɛ̰ ètsia gbɔ̀",
+  "trad": "qu'il rapportait l'argent",
+  "ref": "Tobit 11:15",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rapporter, ramener (une chose)",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 11:15",
+     "Tobit 12:3",
+     "Tobit 12:5"
+    ],
+    "exemples": [
+     {
+      "mina": "be yè hɛ̰ ètsia gbɔ̀",
+      "trad": "qu'il rapportait l'argent",
+      "ref": "Tobit 11:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hɛ̰ ɖo àsi",
+  "cat": "expression",
+  "sens": "tenir en main, avoir sur soi",
+  "exemple": "ku ètɔ̀mèla̰ be veve kè be hɛ̰ ɖo àsia",
+  "trad": "avec la bile du poisson qu'il tenait en main",
+  "ref": "Tobit 11:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tenir en main, avoir sur soi",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 11:11",
+     "Marc 8:14"
+    ],
+    "exemples": [
+     {
+      "mina": "ku ètɔ̀mèla̰ be veve kè be hɛ̰ ɖo àsia",
+      "trad": "avec la bile du poisson qu'il tenait en main",
+      "ref": "Tobit 11:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyìnɛyɔvi",
+  "cat": "nom",
+  "sens": "neveu, nièce (d'un oncle maternel)",
+  "exemple": "Tobì be nyìnɛyɔviwo tsa̰ va e gbɔ",
+  "trad": "les neveux de Tobit vinrent aussi chez lui",
+  "ref": "Tobit 11:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "neveu, nièce (d'un oncle maternel)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 11:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Tobì be nyìnɛyɔviwo tsa̰ va e gbɔ",
+      "trad": "les neveux de Tobit vinrent aussi chez lui",
+      "ref": "Tobit 11:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰ yà",
+  "cat": "syntagme verbal",
+  "sens": "être étonné, stupéfait",
+  "exemple": "eye àmèwo kpata ka̰ yàa",
+  "trad": "et tous les gens furent étonnés",
+  "ref": "Marc 5:20",
+  "statut": "confirmé",
+  "verbe": "ka̰",
+  "nom": "yà",
+  "acceptions": [
+   {
+    "sens": "être étonné, stupéfait",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 5:20",
+     "Tobit 11:16",
+     "Marc 6:2"
+    ],
+    "exemples": [
+     {
+      "mina": "eye àmèwo kpata ka̰ yàa",
+      "trad": "et tous les gens furent étonnés",
+      "ref": "Marc 5:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bù tamè",
+  "cat": "syntagme verbal",
+  "sens": "réfléchir, penser à",
+  "exemple": "bù tamè sɔ tufɛ̰ na àpo èmɔzɔ̰ kuamètɔa",
+  "trad": "pense à payer ton compagnon de voyage",
+  "ref": "Tobit 12:1",
+  "statut": "attesté",
+  "verbe": "bù",
+  "nom": "tamè",
+  "acceptions": [
+   {
+    "sens": "réfléchir, penser à",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:1"
+    ],
+    "exemples": [
+     {
+      "mina": "bù tamè sɔ tufɛ̰ na àpo èmɔzɔ̰ kuamètɔa",
+      "trad": "pense à payer ton compagnon de voyage",
+      "ref": "Tobit 12:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tufɛ̰",
+  "cat": "nom",
+  "sens": "salaire, paiement",
+  "exemple": "sɔ tufɛ̰ na àpo èmɔzɔ̰ kuamètɔa",
+  "trad": "donne son salaire à ton compagnon de voyage",
+  "ref": "Tobit 12:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "salaire, paiement",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:1"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ tufɛ̰ na àpo èmɔzɔ̰ kuamètɔa",
+      "trad": "donne son salaire à ton compagnon de voyage",
+      "ref": "Tobit 12:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èmɔzɔ̰ kuamètɔ",
+  "cat": "nom",
+  "sens": "compagnon de voyage (litt. celui avec qui on fait la route)",
+  "exemple": "sɔ tufɛ̰ na àpo èmɔzɔ̰ kuamètɔa",
+  "trad": "donne son salaire à ton compagnon de voyage",
+  "ref": "Tobit 12:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "compagnon de voyage (litt. celui avec qui on fait la route)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:1"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ tufɛ̰ na àpo èmɔzɔ̰ kuamètɔa",
+      "trad": "donne son salaire à ton compagnon de voyage",
+      "ref": "Tobit 12:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènugugu",
+  "cat": "nom",
+  "sens": "perte, dommage",
+  "exemple": "mu nyi ènugugu na mù ò",
+  "trad": "ce n'est pas une perte pour moi",
+  "ref": "Tobit 12:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "perte, dommage",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:2"
+    ],
+    "exemples": [
+     {
+      "mina": "mu nyi ènugugu na mù ò",
+      "trad": "ce n'est pas une perte pour moi",
+      "ref": "Tobit 12:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ne … ŋutɔ tsa̰",
+  "cat": "expression",
+  "sens": "même si",
+  "exemple": "Ne mù sɔ … mama mè ŋutɔ tsa̰ sɔ na ɛ̀a",
+  "trad": "même si je lui donne la moitié …",
+  "ref": "Tobit 12:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "même si",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne mù sɔ … mama mè ŋutɔ tsa̰ sɔ na ɛ̀a",
+      "trad": "même si je lui donne la moitié …",
+      "ref": "Tobit 12:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do … ɖo èdji",
+  "cat": "expression",
+  "sens": "exalter, glorifier (litt. mettre en haut)",
+  "exemple": "mì do è ɖo èdji lè àgbèagbewo kpata be ŋùmè",
+  "trad": "exaltez-le devant tous les vivants",
+  "ref": "Tobit 12:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "exalter, glorifier (litt. mettre en haut)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:6"
+    ],
+    "exemples": [
+     {
+      "mina": "mì do è ɖo èdji lè àgbèagbewo kpata be ŋùmè",
+      "trad": "exaltez-le devant tous les vivants",
+      "ref": "Tobit 12:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè èha",
+  "cat": "syntagme verbal",
+  "sens": "proclamer, faire connaître",
+  "exemple": "le ɖè èha ènu kèwo keŋu Yesù wɔ̀ na ɛ̀",
+  "trad": "il proclama tout ce que Jésus avait fait pour lui",
+  "ref": "Luc 8:39",
+  "statut": "confirmé",
+  "verbe": "ɖè",
+  "nom": "èha",
+  "acceptions": [
+   {
+    "sens": "proclamer, faire connaître",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 8:39",
+     "Tobit 12:6"
+    ],
+    "exemples": [
+     {
+      "mina": "le ɖè èha ènu kèwo keŋu Yesù wɔ̀ na ɛ̀",
+      "trad": "il proclama tout ce que Jésus avait fait pour lui",
+      "ref": "Luc 8:39"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wìmè",
+  "cat": "adverbe",
+  "sens": "en secret",
+  "exemple": "ènu ɖekpe mu lè wìmè …",
+  "trad": "rien n'est secret …",
+  "ref": "Luc 8:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "en secret",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 8:17",
+     "Tobit 12:7"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu ɖekpe mu lè wìmè …",
+      "trad": "rien n'est secret …",
+      "ref": "Luc 8:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wìmènu",
+  "cat": "nom",
+  "sens": "secret (litt. chose secrète)",
+  "exemple": "èfìɔ be wìmènu",
+  "trad": "le secret d'un roi",
+  "ref": "Tobit 12:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "secret (litt. chose secrète)",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 12:7",
+     "Tobit 12:11"
+    ],
+    "exemples": [
+     {
+      "mina": "èfìɔ be wìmènu",
+      "trad": "le secret d'un roi",
+      "ref": "Tobit 12:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè bèbemè",
+  "cat": "expression",
+  "sens": "en cachette",
+  "exemple": "sɔ èfìɔ be wìmènu le ɖɛ lè bèbemè",
+  "trad": "garder cachés les secrets d'un roi",
+  "ref": "Tobit 12:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "en cachette",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 12:7",
+     "Tobit 12:11"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ èfìɔ be wìmènu le ɖɛ lè bèbemè",
+      "trad": "garder cachés les secrets d'un roi",
+      "ref": "Tobit 12:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdɔ̀mèfàa",
+  "cat": "nom",
+  "sens": "générosité, bonté (litt. ventre frais)",
+  "exemple": "Kuefa̰fa̰ àdodoe ku àdɔ̀mèfàa",
+  "trad": "la prière sincère et la générosité",
+  "ref": "Tobit 12:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "générosité, bonté (litt. ventre frais)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Kuefa̰fa̰ àdodoe ku àdɔ̀mèfàa",
+      "trad": "la prière sincère et la générosité",
+      "ref": "Tobit 12:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sìka-kɔ̰",
+  "cat": "nom",
+  "sens": "tas d'or",
+  "exemple": "Ènu nana wɔ̀amènɔ̀ nyɔ wu sìka-kɔ̰ bɔ̀bɔ",
+  "trad": "donner aux pauvres vaut mieux qu'amasser des tas d'or",
+  "ref": "Tobit 12:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tas d'or",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènu nana wɔ̀amènɔ̀ nyɔ wu sìka-kɔ̰ bɔ̀bɔ",
+      "trad": "donner aux pauvres vaut mieux qu'amasser des tas d'or",
+      "ref": "Tobit 12:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè … lè … si",
+  "cat": "expression",
+  "sens": "délivrer de (litt. ôter de la main de)",
+  "exemple": "ɖènà àmè lè èku si",
+  "trad": "délivre de la mort",
+  "ref": "Tobit 12:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "délivrer de (litt. ôter de la main de)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:9"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖènà àmè lè èku si",
+      "trad": "délivre de la mort",
+      "ref": "Tobit 12:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋùɖoɖɛ",
+  "cat": "nom",
+  "sens": "rappel, souvenir",
+  "exemple": "sɔ mìabe kuefa̰ be ŋùɖoɖɛa",
+  "trad": "présenter le rappel de votre prière",
+  "ref": "Tobit 12:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "rappel, souvenir",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:12"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ mìabe kuefa̰ be ŋùɖoɖɛa",
+      "trad": "présenter le rappel de votre prière",
+      "ref": "Tobit 12:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sàvò",
+  "cat": "verbe",
+  "sens": "être bouleversé, effrayé",
+  "exemple": "Woa àmè èvèawo sàvò",
+  "trad": "tous les deux furent bouleversés",
+  "ref": "Tobit 12:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être bouleversé, effrayé",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Woa àmè èvèawo sàvò",
+      "trad": "tous les deux furent bouleversés",
+      "ref": "Tobit 12:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ fɔ̰",
+  "cat": "expression",
+  "sens": "se relever",
+  "exemple": "Wo trɔ fɔ̰",
+  "trad": "ils se relevèrent",
+  "ref": "Tobit 12:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se relever",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo trɔ fɔ̰",
+      "trad": "ils se relevèrent",
+      "ref": "Tobit 12:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu djɔ̀asu",
+  "cat": "nom",
+  "sens": "merveille, prodige",
+  "exemple": "ɖo ènu djɔ̀asu kèwo kpata be wɔ̀",
+  "trad": "pour toutes les merveilles qu'il avait faites",
+  "ref": "Tobit 12:22",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "merveille, prodige",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 12:22",
+     "Actes 2:22"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo ènu djɔ̀asu kèwo kpata be wɔ̀",
+      "trad": "pour toutes les merveilles qu'il avait faites",
+      "ref": "Tobit 12:22"
+     }
+    ],
+    "var": "ènu djɔ̀ àsu"
+   }
+  ]
+ },
+ {
+  "mot": "eya ye",
+  "cat": "expression",
+  "sens": "c'est lui que, c'est elle que",
+  "exemple": "eya ye mi ɖo la djì èhà na",
+  "trad": "c'est lui que vous devez chanter",
+  "ref": "Tobit 12:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "c'est lui que, c'est elle que",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 12:18"
+    ],
+    "exemples": [
+     {
+      "mina": "eya ye mi ɖo la djì èhà na",
+      "trad": "c'est lui que vous devez chanter",
+      "ref": "Tobit 12:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖùnu",
+  "cat": "verbe",
+  "sens": "manger, prendre un repas",
+  "exemple": "le ɖùnu ku Yosɛ̀f lè àkpa ɖèka",
+  "trad": "mangeaient avec Joseph d'un côté",
+  "ref": "Genèse 43:32",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "manger, prendre un repas",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 43:32",
+     "Tobit 12:19"
+    ],
+    "exemples": [
+     {
+      "mina": "le ɖùnu ku Yosɛ̀f lè àkpa ɖèka",
+      "trad": "mangeaient avec Joseph d'un côté",
+      "ref": "Genèse 43:32"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "pòɖɛ̀ na",
+  "cat": "expression",
+  "sens": "bénir (quelqu'un)",
+  "exemple": "Pòɖɛ̀ na Tɔhonɔ̀ àpo Mawu wè sia wè",
+  "trad": "bénis le Seigneur ton Dieu en tout temps",
+  "ref": "Tobit 4:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bénir (quelqu'un)",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 4:19",
+     "Tobit 9:6",
+     "Tobit 10:14",
+     "Tobit 11:17",
+     "Tobit 12:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Pòɖɛ̀ na Tɔhonɔ̀ àpo Mawu wè sia wè",
+      "trad": "bénis le Seigneur ton Dieu en tout temps",
+      "ref": "Tobit 4:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sìtu na",
+  "cat": "expression",
+  "sens": "béni soit (litt. bénédiction à)",
+  "exemple": "Sìtu na ètɔ wò",
+  "trad": "béni soit ton père",
+  "ref": "Tobit 11:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "béni soit (litt. bénédiction à)",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 11:17",
+     "Tobit 7:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Sìtu na ètɔ wò",
+      "trad": "béni soit ton père",
+      "ref": "Tobit 11:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kafu na",
+  "cat": "expression",
+  "sens": "louange à, loué soit",
+  "exemple": "Kafu na yebe nyikɔ ga̰",
+  "trad": "louange à son grand nom",
+  "ref": "Tobit 11:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "louange à, loué soit",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 11:14",
+     "Tobit 11:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Kafu na yebe nyikɔ ga̰",
+      "trad": "louange à son grand nom",
+      "ref": "Tobit 11:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kplɔ̀ … gbɔ̀",
+  "cat": "expression",
+  "sens": "ramener (quelqu'un)",
+  "exemple": "E kplɔ̀ mù gbɔ̀ ga̰ga̰ɖe",
+  "trad": "il m'a ramené sain et sauf",
+  "ref": "Tobit 12:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ramener (quelqu'un)",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 12:3",
+     "Tobit 5:17",
+     "Genèse 46:4"
+    ],
+    "exemples": [
+     {
+      "mina": "E kplɔ̀ mù gbɔ̀ ga̰ga̰ɖe",
+      "trad": "il m'a ramené sain et sauf",
+      "ref": "Tobit 12:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nɔ̀ kudo",
+  "cat": "expression",
+  "sens": "être avec, rester avec",
+  "exemple": "Ŋutifafa ne nɔ̀ kudo mì",
+  "trad": "que la paix soit avec vous",
+  "ref": "Tobit 12:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être avec, rester avec",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 12:17",
+     "Tobit 12:18",
+     "Actes 7:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Ŋutifafa ne nɔ̀ kudo mì",
+      "trad": "que la paix soit avec vous",
+      "ref": "Tobit 12:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ̀gbè be",
+  "cat": "expression",
+  "sens": "convenir que, être juste que",
+  "exemple": "E sɔ̀gbè be wò ɖo la ɖè è",
+  "trad": "il convient que tu l'épouses",
+  "ref": "Tobit 6:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "convenir que, être juste que",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 6:13",
+     "Tobit 12:4"
+    ],
+    "exemples": [
+     {
+      "mina": "E sɔ̀gbè be wò ɖo la ɖè è",
+      "trad": "il convient que tu l'épouses",
+      "ref": "Tobit 6:13"
      }
     ]
    }
