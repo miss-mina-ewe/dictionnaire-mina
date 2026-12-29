@@ -17,7 +17,7 @@ for e in L:
         if not a['exemples'] and a.get('statut') in ('confirmé','attesté') and (e.get('ref') or '')[:4]!='Gram': dire(e['mot'],a['sens'],': pas d\'exemple')
         for r in p:
             if any(x.get('ref')==r for x in a['exemples']): continue   # déjà contrôlé par exemples.py
-            m=re.match(r'(.+?) (\d+):(\d+)$',r); b=m and B.get(m[1]); f=f'{b}-{int(m[2]):02d}' if b else m and O.get(m[1],m[1])
+            m=re.match(r'(.+?) (\d+):(\d+)$',r); b=m and B.get(m[1]); f=m and fich(m)
             t=VV.get((f,int(m[3])),'') if m else ''
             if r.startswith(('Grammaire','Cantique')): continue
             if len(morceaux)>1 and all(x in no(t) for x in morceaux): continue   # expression : tous ses morceaux

@@ -945,7 +945,7 @@
  {
   "mot": "àgò",
   "cat": "interjection",
-  "sens": "pardon, attention",
+  "sens": "pardon, attention, oui (réponse quand on est appelé)",
   "exemple": "Àgò, nyè múkpɔ́ wò ò.",
   "trad": "Pardon, je ne t'avais pas vu.",
   "ref": "",
@@ -959,6 +959,20 @@
       "mina": "Àgò, nyè múkpɔ́ wò ò.",
       "trad": "Pardon, je ne t'avais pas vu.",
       "ref": ""
+     }
+    ]
+   },
+   {
+    "sens": "oui (réponse quand on est appelé)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù tɔ̀ be: “Àgo, èfìɔ bùbùtɔ!”",
+      "trad": "Je répondis : « Oui, honorable roi ! »",
+      "ref": "2 Samuel 1:7"
      }
     ]
    }
@@ -4375,7 +4389,25 @@
   "exemple": "Mi do àvi ha ɖoɖa",
   "trad": "nous avons entonné un chant de deuil",
   "ref": "Luc 7:32",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chant de deuil",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 7:32",
+     "2 Samuel 1:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Mi do àvi ha ɖoɖa",
+      "trad": "nous avons entonné un chant de deuil",
+      "ref": "Luc 7:32"
+     }
+    ],
+    "var": "àvi-hà"
+   }
+  ]
  },
  {
   "mot": "àvɔ",
@@ -14765,7 +14797,24 @@
   "exemple": "ku èhàwo lè djìdjɔɛ mè",
   "trad": "avec des chants, dans la joie",
   "ref": "Genèse 31:27",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chant",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:27",
+     "1 Samuel 18:7"
+    ],
+    "exemples": [
+     {
+      "mina": "ku èhàwo lè djìdjɔɛ mè",
+      "trad": "avec des chants, dans la joie",
+      "ref": "Genèse 31:27"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èha",
@@ -19840,7 +19889,24 @@
   "exemple": "eye wo sɔ àŋùdja lɔ̰ fìɔkuku ɖe",
   "trad": "et ils tressèrent une couronne d'épines",
   "ref": "Marc 15:17",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "couronne",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 15:17",
+     "2 Samuel 1:10"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo sɔ àŋùdja lɔ̰ fìɔkuku ɖe",
+      "trad": "et ils tressèrent une couronne d'épines",
+      "ref": "Marc 15:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fiɔ àsi na",
@@ -26714,11 +26780,42 @@
  {
   "mot": "kpà",
   "cat": "verbe",
-  "sens": "tailler ; èfu kpà : tondre",
+  "sens": "tailler ; èfu kpà : tondre, composer (un chant)",
   "exemple": "Labàn yì èfu kpà gbe na yebe àlɛ̰ha",
   "trad": "Laban était allé tondre son troupeau",
   "ref": "Genèse 31:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tailler ; èfu kpà : tondre",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:19",
+     "Actes 8:32"
+    ],
+    "exemples": [
+     {
+      "mina": "Labàn yì èfu kpà gbe na yebe àlɛ̰ha",
+      "trad": "Laban était allé tondre son troupeau",
+      "ref": "Genèse 31:19"
+     }
+    ]
+   },
+   {
+    "sens": "composer (un chant)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye David kpà àlena-hà kèa",
+      "trad": "Et David composa cette complainte",
+      "ref": "2 Samuel 1:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpàsà … do",
@@ -55477,11 +55574,41 @@
  {
   "mot": "àwùdodo",
   "cat": "nom",
-  "sens": "le fait de porter un habit",
+  "sens": "le fait de porter un habit, habit (qu'on porte)",
   "exemple": "àmètia tsa̰ xɔ̀ àsì wu àwùdodo …",
   "trad": "le corps aussi vaut plus que les vêtements …",
   "ref": "Luc 12:23",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "le fait de porter un habit",
+    "statut": "attesté",
+    "preuves": [
+     "Luc 12:23"
+    ],
+    "exemples": [
+     {
+      "mina": "àmètia tsa̰ xɔ̀ àsì wu àwùdodo …",
+      "trad": "le corps aussi vaut plus que les vêtements …",
+      "ref": "Luc 12:23"
+     }
+    ]
+   },
+   {
+    "sens": "habit (qu'on porte)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò kè sɔna sìkanuwo djrànà mìabe àwùdodowo ɖoa",
+      "trad": "Saül qui ornait vos habits avec des bijoux en or",
+      "ref": "2 Samuel 1:24"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àxàda",
@@ -60039,18 +60166,24 @@
   "exemple": "ku sìka lɔ̀ga èvè …",
   "trad": "et deux bracelets d'or …",
   "ref": "Genèse 24:22",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "bracelet",
-    "var": "àlɔ̀ga",
+    "var": "àlɔ̀ga, àlɔ̀ga, àlɔ̀gà",
     "exemples": [
      {
       "mina": "ku sìka lɔ̀ga èvè …",
       "trad": "et deux bracelets d'or …",
       "ref": "Genèse 24:22"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 24:22",
+     "Genèse 38:18",
+     "2 Samuel 1:10"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -61767,7 +61900,24 @@
   "exemple": "e lìɔ èwui to lè àku mè",
   "trad": "il tira son épée du fourreau",
   "ref": "Actes 16:27",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tirer, dégainer (une épée)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 16:27",
+     "1 Samuel 31:4"
+    ],
+    "exemples": [
+     {
+      "mina": "e lìɔ èwui to lè àku mè",
+      "trad": "il tira son épée du fourreau",
+      "ref": "Actes 16:27"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lipò",
@@ -68650,13 +68800,14 @@
   "exemple": "Mù la dɔ̰ àŋɛ̀dotɔwo ɖoɖa ètɔ wò",
   "trad": "j'enverrai des messagers à ton père",
   "ref": "Tobit 10:9",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "messager",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 10:9"
+     "Tobit 10:9",
+     "2 Samuel 1:15"
     ],
     "exemples": [
      {
@@ -72232,15 +72383,16 @@
   "exemple": "Hɔfnì ku Pineas tsi àhùa",
   "trad": "Hofni et Pinhas moururent au combat",
   "ref": "1 Samuel 4:11",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "tsi",
   "nom": "àhùa",
   "acceptions": [
    {
     "sens": "mourir au combat (litt. rester à la guerre)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 4:11"
+     "1 Samuel 4:11",
+     "2 Samuel 1:27"
     ],
     "exemples": [
      {
@@ -73157,13 +73309,14 @@
   "exemple": "eye wo blanu gbè ŋua gbè",
   "trad": "et ils jeûnèrent ce jour-là",
   "ref": "1 Samuel 7:6",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "jeûner (litt. attacher la bouche)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 7:6"
+     "1 Samuel 7:6",
+     "1 Samuel 31:13"
     ],
     "exemples": [
      {
@@ -74369,7 +74522,9 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 11:2",
-     "1 Samuel 17:36"
+     "1 Samuel 17:36",
+     "1 Samuel 31:4",
+     "2 Samuel 1:21"
     ],
     "exemples": [
      {
@@ -76461,17 +76616,18 @@
  {
   "mot": "ka̰lìsuka",
   "cat": "nom",
-  "sens": "champion",
+  "sens": "champion, homme vaillant",
   "exemple": "Ka̰lìsuka ɖe to so Filistìtɔwo dòmè",
   "trad": "un champion sortit du milieu des Philistins",
   "ref": "1 Samuel 17:4",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "champion",
-    "statut": "attesté",
+    "sens": "champion, homme vaillant",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 17:4"
+     "1 Samuel 17:4",
+     "1 Samuel 31:12"
     ],
     "exemples": [
      {
@@ -76490,13 +76646,14 @@
   "exemple": "Filistìtɔwo be ka̰lì kèa",
   "trad": "le héros des Philistins",
   "ref": "1 Samuel 17:27",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "héros",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 17:27"
+     "1 Samuel 17:27",
+     "2 Samuel 1:22"
     ],
     "exemples": [
      {
@@ -77237,7 +77394,7 @@
  {
   "mot": "gli",
   "cat": "verbe",
-  "sens": "délirer, être hors de soi",
+  "sens": "délirer, être hors de soi, bondir, exulter",
   "exemple": "eye be gli lè yebe àxomè",
   "trad": "et il se mit à délirer dans sa maison",
   "ref": "1 Samuel 18:10",
@@ -77254,6 +77411,21 @@
       "mina": "eye be gli lè yebe àxomè",
       "trad": "et il se mit à délirer dans sa maison",
       "ref": "1 Samuel 18:10"
+     }
+    ]
+   },
+   {
+    "sens": "bondir, exulter",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 2:1",
+     "2 Samuel 1:20"
+    ],
+    "exemples": [
+     {
+      "mina": "eye àgbàlè kèawo be tùgbɛ̀djɛviwo la nɔ gli ku gogo",
+      "trad": "et les jeunes filles de ces païens bondiraient de joie et de gloire",
+      "ref": "2 Samuel 1:20"
      }
     ]
    }
@@ -78289,17 +78461,18 @@
  {
   "mot": "banìti",
   "cat": "nom",
-  "sens": "un grand arbre (la BFC dit « tamaris »)",
+  "sens": "tamaris (grand arbre)",
   "exemple": "E va bɔ̀bɔ̀ nɔ̀ ànyi ɖo banìti kè lè Gibeaa be ètoa djia gɔ̰mè",
   "trad": "Il était venu s'asseoir sous l'arbre qui est sur la colline de Guibéa",
   "ref": "1 Samuel 22:6",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "un grand arbre (la BFC dit « tamaris »)",
-    "statut": "attesté",
+    "sens": "tamaris (grand arbre)",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 22:6"
+     "1 Samuel 22:6",
+     "1 Samuel 31:13"
     ],
     "exemples": [
      {
@@ -79574,13 +79747,15 @@
   "exemple": "eye be djèɖɛ̀ na David",
   "trad": "et elle s'inclina devant David",
   "ref": "1 Samuel 25:23",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "s'incliner devant",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 25:23"
+     "1 Samuel 25:23",
+     "1 Samuel 1:19",
+     "2 Samuel 1:2"
     ],
     "exemples": [
      {
@@ -79588,7 +79763,8 @@
       "trad": "et elle s'inclina devant David",
       "ref": "1 Samuel 25:23"
      }
-    ]
+    ],
+    "var": "djè èɖɛ̀ na"
    }
   ]
  },
@@ -81027,6 +81203,569 @@
       "mina": "Wo la ma̰ ènuawo sɔ̀sɔɛ",
       "trad": "On partagera les choses à égalité",
       "ref": "1 Samuel 30:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "e va va e mè be",
+  "cat": "expression",
+  "sens": "il arriva que, il s'est trouvé que",
+  "exemple": "E va va e mè be mù lè Gilbòa be ètoa dji",
+  "trad": "Il s'est trouvé que j'étais sur le mont Guilboa",
+  "ref": "2 Samuel 1:6",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "il arriva que, il s'est trouvé que",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 31:1",
+     "2 Samuel 1:6"
+    ],
+    "exemples": [
+     {
+      "mina": "E va va e mè be mù lè Gilbòa be ètoa dji",
+      "trad": "Il s'est trouvé que j'étais sur le mont Guilboa",
+      "ref": "2 Samuel 1:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àŋùtu dàtɔ",
+  "cat": "nom",
+  "sens": "tireur à l'arc",
+  "exemple": "Kè be kpɔ be àŋùtu dàtɔwo va kè ɖo yè ŋutia",
+  "trad": "Quand il vit que des tireurs à l'arc l'avaient trouvé",
+  "ref": "1 Samuel 31:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tireur à l'arc",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 31:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Kè be kpɔ be àŋùtu dàtɔwo va kè ɖo yè ŋutia",
+      "trad": "Quand il vit que des tireurs à l'arc l'avaient trouvé",
+      "ref": "1 Samuel 31:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vòdu sumɔtɔ",
+  "cat": "nom",
+  "sens": "adorateur d'idoles (litt. celui qui sert les vodous)",
+  "exemple": "àtɔ̀tɔ̀nɔ̀, vòdu sumɔtɔ kèawo",
+  "trad": "ces incirconcis, ces adorateurs d'idoles",
+  "ref": "1 Samuel 31:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "adorateur d'idoles (litt. celui qui sert les vodous)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 31:4"
+    ],
+    "exemples": [
+     {
+      "mina": "àtɔ̀tɔ̀nɔ̀, vòdu sumɔtɔ kèawo",
+      "trad": "ces incirconcis, ces adorateurs d'idoles",
+      "ref": "1 Samuel 31:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ ye ɖokoe trɔ̰ … nu",
+  "cat": "expression",
+  "sens": "se jeter sur la pointe de, se transpercer",
+  "exemple": "ye tsa̰ sɔ ye ɖokoe trɔ̰ yebe èwui nu",
+  "trad": "lui aussi se jeta sur la pointe de son épée",
+  "ref": "1 Samuel 31:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se jeter sur la pointe de, se transpercer",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 31:4",
+     "1 Samuel 31:5"
+    ],
+    "exemples": [
+     {
+      "mina": "ye tsa̰ sɔ ye ɖokoe trɔ̰ yebe èwui nu",
+      "trad": "lui aussi se jeta sur la pointe de son épée",
+      "ref": "1 Samuel 31:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènuza̰za̰",
+  "cat": "nom",
+  "sens": "affaires (litt. choses dont on se sert)",
+  "exemple": "la ɖè ènuza̰za̰wo lè àmè kèwo kuawo ŋutia",
+  "trad": "pour enlever leurs affaires aux morts",
+  "ref": "1 Samuel 31:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "affaires (litt. choses dont on se sert)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 31:8"
+    ],
+    "exemples": [
+     {
+      "mina": "la ɖè ènuza̰za̰wo lè àmè kèwo kuawo ŋutia",
+      "trad": "pour enlever leurs affaires aux morts",
+      "ref": "1 Samuel 31:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰ka̰ ènyà",
+  "cat": "expression",
+  "sens": "répandre une nouvelle",
+  "exemple": "ne woa ka̰ka̰ ènyà nyuɛ̰ kèa",
+  "trad": "pour répandre cette bonne nouvelle",
+  "ref": "1 Samuel 31:9",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "répandre une nouvelle",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 7:36",
+     "1 Samuel 31:9",
+     "2 Samuel 1:20"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa ka̰ka̰ ènyà nyuɛ̰ kèa",
+      "trad": "pour répandre cette bonne nouvelle",
+      "ref": "1 Samuel 31:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zìɔ̰ ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "s'appuyer contre, sur",
+  "exemple": "Mù kpɔ Saolò zìɔ̰ ɖo yebe èhua̰ ŋuti",
+  "trad": "J'ai vu Saül appuyé sur sa lance",
+  "ref": "2 Samuel 1:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'appuyer contre, sur",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù kpɔ Saolò zìɔ̰ ɖo yebe èhua̰ ŋuti",
+      "trad": "J'ai vu Saül appuyé sur sa lance",
+      "ref": "2 Samuel 1:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè èkɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "tourner la tête (litt. sortir le cou)",
+  "exemple": "Kè Saolò ɖè èkɔ̀a, e kpɔ mù",
+  "trad": "Quand Saül tourna la tête, il me vit",
+  "ref": "2 Samuel 1:7",
+  "statut": "attesté",
+  "nom": "èkɔ̀",
+  "verbe": "ɖè",
+  "acceptions": [
+   {
+    "sens": "tourner la tête (litt. sortir le cou)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Kè Saolò ɖè èkɔ̀a, e kpɔ mù",
+      "trad": "Quand Saül tourna la tête, il me vit",
+      "ref": "2 Samuel 1:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gble do",
+  "cat": "expression",
+  "sens": "(gble do X) mal tourner pour X",
+  "exemple": "ekè àhùaa gble do èa",
+  "trad": "le combat ayant mal tourné pour lui",
+  "ref": "2 Samuel 1:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(gble do X) mal tourner pour X",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:10"
+    ],
+    "exemples": [
+     {
+      "mina": "ekè àhùaa gble do èa",
+      "trad": "le combat ayant mal tourné pour lui",
+      "ref": "2 Samuel 1:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmèsìamìna",
+  "cat": "nom",
+  "sens": "personne ointe, celui que Dieu a choisi",
+  "exemple": "Ènyè ye wù Tɔhonɔ̀ be àmèsìamìnaa",
+  "trad": "C'est moi qui ai tué celui que le Seigneur a oint",
+  "ref": "2 Samuel 1:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "personne ointe, celui que Dieu a choisi",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènyè ye wù Tɔhonɔ̀ be àmèsìamìnaa",
+      "trad": "C'est moi qui ai tué celui que le Seigneur a oint",
+      "ref": "2 Samuel 1:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlena-hà",
+  "cat": "nom",
+  "sens": "complainte, chant de lamentation",
+  "exemple": "Eye David kpà àlena-hà kèa",
+  "trad": "Et David composa cette complainte",
+  "ref": "2 Samuel 1:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "complainte, chant de lamentation",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye David kpà àlena-hà kèa",
+      "trad": "Et David composa cette complainte",
+      "ref": "2 Samuel 1:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰lìsu",
+  "cat": "nom",
+  "sens": "héros, homme vaillant",
+  "exemple": "Ka̰lìsuwo tsi àhùa",
+  "trad": "Les héros sont restés au combat",
+  "ref": "2 Samuel 1:27",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "héros, homme vaillant",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 1:19",
+     "2 Samuel 1:21",
+     "2 Samuel 1:25",
+     "2 Samuel 1:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Ka̰lìsuwo tsi àhùa",
+      "trad": "Les héros sont restés au combat",
+      "ref": "2 Samuel 1:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhùawɔ̀tɔ",
+  "cat": "nom",
+  "sens": "combattant (litt. celui qui fait la guerre)",
+  "exemple": "Àpo gogo be àhùawɔ̀tɔwo tsi ètokɔ̰ɛwo tamè",
+  "trad": "Tes glorieux combattants sont restés au sommet des collines",
+  "ref": "2 Samuel 1:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "combattant (litt. celui qui fait la guerre)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Àpo gogo be àhùawɔ̀tɔwo tsi ètokɔ̰ɛwo tamè",
+      "trad": "Tes glorieux combattants sont restés au sommet des collines",
+      "ref": "2 Samuel 1:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gbawɛ",
+  "cat": "nom",
+  "sens": "rosée",
+  "exemple": "eye gbawɛ mu gbà wu mì ke ò",
+  "trad": "que la rosée ne descende plus sur vous",
+  "ref": "2 Samuel 1:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "rosée",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:21"
+    ],
+    "exemples": [
+     {
+      "mina": "eye gbawɛ mu gbà wu mì ke ò",
+      "trad": "que la rosée ne descende plus sur vous",
+      "ref": "2 Samuel 1:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gìdìga̰",
+  "cat": "adjectif",
+  "sens": "puissant, vigoureux",
+  "exemple": "lè ka̰lì djɔ̀ àsu, gìdìga̰wo be ŋùkɔ̀a",
+  "trad": "devant les héros extraordinaires et puissants",
+  "ref": "2 Samuel 1:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "puissant, vigoureux",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:22"
+    ],
+    "exemples": [
+     {
+      "mina": "lè ka̰lì djɔ̀ àsu, gìdìga̰wo be ŋùkɔ̀a",
+      "trad": "devant les héros extraordinaires et puissants",
+      "ref": "2 Samuel 1:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yì ŋùgbe",
+  "cat": "expression",
+  "sens": "reculer, aller en arrière",
+  "exemple": "Yonatàn be àŋùdàti mu tètènà yì ŋùgbe ò",
+  "trad": "l'arc de Jonatan ne reculait pas",
+  "ref": "2 Samuel 1:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "reculer, aller en arrière",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Yonatàn be àŋùdàti mu tètènà yì ŋùgbe ò",
+      "trad": "l'arc de Jonatan ne reculait pas",
+      "ref": "2 Samuel 1:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "puplu",
+  "cat": "adverbe",
+  "sens": "à vide, pour rien",
+  "exemple": "eye Saolò be èwui mu gbɔ̀nà puplu",
+  "trad": "et l'épée de Saül ne revenait pas à vide",
+  "ref": "2 Samuel 1:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "à vide, pour rien",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:22"
+    ],
+    "exemples": [
+     {
+      "mina": "eye Saolò be èwui mu gbɔ̀nà puplu",
+      "trad": "et l'épée de Saül ne revenait pas à vide",
+      "ref": "2 Samuel 1:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èsì to … dòmè",
+  "cat": "expression",
+  "sens": "(èsì to X dòmè) X sont séparés (litt. l'eau passe entre eux)",
+  "exemple": "èsì mu to woa dòmè, lè èku mè tsa̰ ò",
+  "trad": "rien ne les a séparés, même dans la mort",
+  "ref": "2 Samuel 1:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(èsì to X dòmè) X sont séparés (litt. l'eau passe entre eux)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:23"
+    ],
+    "exemples": [
+     {
+      "mina": "èsì mu to woa dòmè, lè èku mè tsa̰ ò",
+      "trad": "rien ne les a séparés, même dans la mort",
+      "ref": "2 Samuel 1:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhɔ̰",
+  "cat": "nom",
+  "sens": "aigle",
+  "exemple": "Woawo kèwo be èsɔwo, èhɔ̰ tsa̰ mu teŋu xena ò",
+  "trad": "Eux dont les chevaux, même l'aigle ne pouvait pas les rattraper",
+  "ref": "2 Samuel 1:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "aigle",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Woawo kèwo be èsɔwo, èhɔ̰ tsa̰ mu teŋu xena ò",
+      "trad": "Eux dont les chevaux, même l'aigle ne pouvait pas les rattraper",
+      "ref": "2 Samuel 1:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wɔ̀ ka̰lì",
+  "cat": "syntagme verbal",
+  "sens": "être vaillant, faire preuve de courage",
+  "exemple": "woawo kè wɔ̀nà ka̰lì wu dja̰ŋùtaa",
+  "trad": "eux qui étaient plus vaillants que le lion",
+  "ref": "2 Samuel 1:23",
+  "statut": "attesté",
+  "nom": "ka̰lì",
+  "verbe": "wɔ̀",
+  "acceptions": [
+   {
+    "sens": "être vaillant, faire preuve de courage",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:23"
+    ],
+    "exemples": [
+     {
+      "mina": "woawo kè wɔ̀nà ka̰lì wu dja̰ŋùtaa",
+      "trad": "eux qui étaient plus vaillants que le lion",
+      "ref": "2 Samuel 1:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kakaa",
+  "cat": "adverbe",
+  "sens": "longuement, beaucoup",
+  "exemple": "Èwò kè mù lɔ̰ kakaa!",
+  "trad": "Toi que j'aimais tant !",
+  "ref": "2 Samuel 1:26",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "longuement, beaucoup",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 15:7",
+     "Actes 28:18",
+     "2 Samuel 1:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Èwò kè mù lɔ̰ kakaa!",
+      "trad": "Toi que j'aimais tant !",
+      "ref": "2 Samuel 1:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gbidii",
+  "cat": "idéophone",
+  "sens": "complètement",
+  "exemple": "Eye àhùawɔ̀nuawo tsa̰ tsrɔ̰ gbidii!",
+  "trad": "Et les armes aussi ont péri complètement !",
+  "ref": "2 Samuel 1:27",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "complètement",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 1:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye àhùawɔ̀nuawo tsa̰ tsrɔ̰ gbidii!",
+      "trad": "Et les armes aussi ont péri complètement !",
+      "ref": "2 Samuel 1:27"
      }
     ]
    }

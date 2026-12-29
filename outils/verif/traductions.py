@@ -18,7 +18,7 @@ for e in L:
     for x,t,r in dict.fromkeys([(e['exemple'],e['trad'],e['ref'])]+[(x.get('mina'),x.get('trad'),x.get('ref')) for a in e.get('acceptions',[]) for x in a.get('exemples',[])]):
         m=re.match(r'(.+?) (\d+):(\d+)',r or '')
         if not m or not t: continue
-        b=B.get(m[1]); f=f'{b}-{int(m[2]):02d}' if b else O.get(m[1],m[1]); v=fr.get((f,int(m[3])))
+        b=B.get(m[1]); f=fich(m); v=fr.get((f,int(m[3])))
         if not v: continue
         W=w5(t); 
         if W and len(W&v)/len(W)<.5: n0+=1; print(e['mot'],'|',x,'|',t,'|',r,'|',round(len(W&v)/len(W),2))

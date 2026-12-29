@@ -3,8 +3,8 @@ Usage : python3 outils/verif/exemples.py"""
 import sys,pathlib; sys.path.insert(0,str(pathlib.Path(__file__).resolve().parent)); from chemins import ICI,MOTS,PROJET
 import json,re,sys,unicodedata as U,collections
 src=open(ICI+'base.py').read().split('C=collections')[0]; exec(src)
-B={'Marc':'marc','Genèse':'genese','Luc':'luc','Actes':'actes','Tobit':'tobit','1 Samuel':'1-samuel'}
-O={'Cantique des cantiques':'cantique','1 Rois':'1-rois','2 Samuel':'2-samuel','Jérémie':'jeremie','Job':'job','Psaumes':'psaumes'}
+B={'Marc':'marc','Genèse':'genese','Luc':'luc','Actes':'actes','Tobit':'tobit','1 Samuel':'1-samuel','2 Samuel':'2-samuel'}
+O={'Cantique des cantiques':'cantique','1 Rois':'1-rois','Jérémie':'jeremie','Job':'job','Psaumes':'psaumes'}
 VV=collections.defaultdict(str); CH=collections.defaultdict(str)
 for (b,h),(l,rows) in V.items():
     m=re.match(r'#+ .*?(?:Versets?|verset) (\d+)(?:\s*[-–]\s*(\d+))?',h)
@@ -15,6 +15,9 @@ W=collections.defaultdict(str)
 for (b,h),(l,rows) in V.items(): W[b]+=' '+conv(' '.join(rows))
 import glob
 FULL={os.path.basename(f)[:-3]:conv(open(f,encoding='utf-8').read()) for f in glob.glob(R+'*/*.md')}
+def fich(m):   # fichier du chapitre, sinon fichier des passages isolés du livre (2-samuel.md)
+    b=B.get(m[1]); f=f'{b}-{int(m[2]):02d}' if b else O.get(m[1],m[1])
+    return f if f in FULL or b not in FULL else b
 no=lambda s:s.replace('\u0300','')
 res=collections.defaultdict(list); ok=collections.Counter(); tot=collections.Counter()
 order=[]
@@ -23,7 +26,7 @@ for e in L:
     for x,r in dict.fromkeys(xs):
         m=re.match(r'(.+?) (\d+):(\d+)',r or '')
         if not m or not x: continue
-        b=B.get(m[1]); f=f'{b}-{int(m[2]):02d}' if b else O.get(m[1],m[1]); n=int(m[3])
+        b=B.get(m[1]); f=fich(m); n=int(m[3])
         tot[f]+=1
         parts=[conv(p) for p in re.split(r'…|\[|\]|\(…\)',x) if conv(p)]
         v=VV[f,n]; t=FULL.get(f,'')
