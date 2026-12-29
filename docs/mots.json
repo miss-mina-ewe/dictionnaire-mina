@@ -51012,26 +51012,35 @@
  {
   "mot": "kpa̰ŋùkɔ̀",
   "cat": "verbe",
-  "sens": "faire face à",
+  "sens": "faire face à, affronter",
   "exemple": "kè kpa̰ŋùkɔ̀ Màmrà",
   "trad": "qui fait face à Mamré",
   "ref": "Genèse 49:30",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "faire face à",
+    "sens": "faire face à, affronter",
     "exemples": [
      {
       "mina": "kè kpa̰ŋùkɔ̀ Màmrà",
       "trad": "qui fait face à Mamré",
       "ref": "Genèse 49:30"
+     },
+     {
+      "mina": "ne bèa va kpa̰ ŋùkɔ̀ mù",
+      "trad": "qu'elle vienne m'affronter",
+      "ref": "1 Samuel 17:8"
      }
     ],
     "preuves": [
      "Genèse 49:30",
-     "Tobit 11:1"
+     "Tobit 11:1",
+     "1 Samuel 17:8",
+     "1 Samuel 4:2",
+     "Actes 9:40"
     ],
-    "statut": "confirmé"
+    "statut": "confirmé",
+    "var": "kpa̰ ŋùkɔ̀"
    }
   ]
  },
@@ -75803,33 +75812,6 @@
       "mina": "be kpɛ̰kpɛ̰ sù kìlo èkà-takpo",
       "trad": "le poids atteignait soixante kilos",
       "ref": "1 Samuel 17:5"
-     }
-    ]
-   }
-  ]
- },
- {
-  "mot": "kpa̰ ŋùkɔ̀",
-  "cat": "expression",
-  "sens": "faire face à, affronter",
-  "exemple": "ne bèa va kpa̰ ŋùkɔ̀ mù",
-  "trad": "qu'elle vienne m'affronter",
-  "ref": "1 Samuel 17:8",
-  "statut": "confirmé",
-  "acceptions": [
-   {
-    "sens": "faire face à, affronter",
-    "statut": "confirmé",
-    "preuves": [
-     "1 Samuel 17:8",
-     "1 Samuel 4:2",
-     "Actes 9:40"
-    ],
-    "exemples": [
-     {
-      "mina": "ne bèa va kpa̰ ŋùkɔ̀ mù",
-      "trad": "qu'elle vienne m'affronter",
-      "ref": "1 Samuel 17:8"
      }
     ]
    }
