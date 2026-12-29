@@ -26590,7 +26590,29 @@
   "exemple": "ɖè àsi lè mia ŋuti, lè wawla mè",
   "trad": "nous relâcher en cachette",
   "ref": "Actes 16:37",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "en cachette",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 16:37",
+     "Actes 26:26"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖè àsi lè mia ŋuti, lè wawla mè",
+      "trad": "nous relâcher en cachette",
+      "ref": "Actes 16:37"
+     },
+     {
+      "mina": "wo mu djɔ̀ lè wawla mè ò",
+      "trad": "elles ne se sont pas passées en cachette",
+      "ref": "Actes 26:26"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lè sɛ̰sɛ̰ ɖe",
@@ -33560,6 +33582,532 @@
   ]
  },
  {
+  "mot": "Dàmaskòtɔ",
+  "cat": "nom",
+  "sens": "habitant de Damas",
+  "exemple": "yì gblɔ̰ mawunyaa na Dàmaskòtɔwo",
+  "trad": "aller dire la parole de Dieu aux gens de Damas",
+  "ref": "Actes 26:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "habitant de Damas",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 26:20"
+    ],
+    "exemples": [
+     {
+      "mina": "yì gblɔ̰ mawunyaa na Dàmaskòtɔwo",
+      "trad": "aller dire la parole de Dieu aux gens de Damas",
+      "ref": "Actes 26:20"
+     }
+    ]
+   }
+  ],
+  "partie": "biblique"
+ },
+ {
+  "mot": "ènyà mè ɖèɖe",
+  "cat": "nom",
+  "sens": "explication",
+  "exemple": "to àpo ènyà mè ɖèɖe djia",
+  "trad": "par ton explication",
+  "ref": "Actes 26:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "explication",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 26:28"
+    ],
+    "exemples": [
+     {
+      "mina": "to àpo ènyà mè ɖèɖe djia",
+      "trad": "par ton explication",
+      "ref": "Actes 26:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gble èta gbɔ na",
+  "cat": "syntagme verbal",
+  "sens": "déranger la tête à, rendre fou",
+  "exemple": "le gble èta gbɔ na wò",
+  "trad": "te dérange la tête",
+  "ref": "Actes 26:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "déranger la tête à, rendre fou",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 26:24"
+    ],
+    "exemples": [
+     {
+      "mina": "le gble èta gbɔ na wò",
+      "trad": "te dérange la tête",
+      "ref": "Actes 26:24"
+     }
+    ]
+   }
+  ],
+  "verbe": "gble",
+  "nom": "èta gbɔ",
+  "suite": "na"
+ },
+ {
+  "mot": "xoma nyanya",
+  "cat": "nom",
+  "sens": "instruction, savoir (litt. le fait de connaître les livres)",
+  "exemple": "Àpo xoma nyanya sùgbɔa",
+  "trad": "ton grand savoir",
+  "ref": "Actes 26:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "instruction, savoir (litt. le fait de connaître les livres)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 26:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Àpo xoma nyanya sùgbɔa",
+      "trad": "ton grand savoir",
+      "ref": "Actes 26:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ̀ ku",
+  "cat": "expression",
+  "sens": "correspondre à, être égal à",
+  "exemple": "èdɔ kèwo sɔ̀ ku èdɛ̰ ɖɔ̀lìa",
+  "trad": "des œuvres qui correspondent à ce changement de conduite",
+  "ref": "Actes 26:20",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "correspondre à, être égal à",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:21",
+     "Actes 26:20"
+    ],
+    "exemples": [
+     {
+      "mina": "èdɔ kèwo sɔ̀ ku èdɛ̰ ɖɔ̀lìa",
+      "trad": "des œuvres qui correspondent à ce changement de conduite",
+      "ref": "Actes 26:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tɔ e dji",
+  "cat": "expression",
+  "sens": "commencer",
+  "exemple": "Vɔ̀a, mù tɔ e dji",
+  "trad": "mais je commençai",
+  "ref": "Actes 26:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "commencer",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 26:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Vɔ̀a, mù tɔ e dji",
+      "trad": "mais je commençai",
+      "ref": "Actes 26:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ku èto ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "faire la sourde oreille à",
+  "exemple": "nyè mu ku èto ɖo ènu kèwo Mawu sɔ fiɔ mùawo ŋuti ò",
+  "trad": "je n'ai pas fait la sourde oreille à ce que Dieu m'avait montré",
+  "ref": "Actes 26:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faire la sourde oreille à",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 26:19"
+    ],
+    "exemples": [
+     {
+      "mina": "nyè mu ku èto ɖo ènu kèwo Mawu sɔ fiɔ mùawo ŋuti ò",
+      "trad": "je n'ai pas fait la sourde oreille à ce que Dieu m'avait montré",
+      "ref": "Actes 26:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "klɛ̰ pòxla",
+  "cat": "expression",
+  "sens": "briller autour de",
+  "exemple": "va klɛ̰ pòxla nyè",
+  "trad": "vint briller autour de moi",
+  "ref": "Actes 26:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "briller autour de",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 22:6",
+     "Actes 26:13"
+    ],
+    "exemples": [
+     {
+      "mina": "va klɛ̰ pòxla nyè",
+      "trad": "vint briller autour de moi",
+      "ref": "Actes 26:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gṵ èta na",
+  "cat": "syntagme verbal",
+  "sens": "combattre, s'opposer à",
+  "exemple": "sɔ gṵ èta na Yesù Nazarɛttɔ̀a be nyikɔ",
+  "trad": "pour combattre le nom de Jésus de Nazareth",
+  "ref": "Actes 26:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "combattre, s'opposer à",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 26:9"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ gṵ èta na Yesù Nazarɛttɔ̀a be nyikɔ",
+      "trad": "pour combattre le nom de Jésus de Nazareth",
+      "ref": "Actes 26:9"
+     }
+    ]
+   }
+  ],
+  "verbe": "gṵ",
+  "nom": "èta",
+  "suite": "na"
+ },
+ {
+  "mot": "vevedonu",
+  "cat": "nom",
+  "sens": "zèle, persévérance",
+  "exemple": "wo sɛ̰nà Mawu ku vevedonu",
+  "trad": "elles servent Dieu avec zèle",
+  "ref": "Actes 26:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "zèle, persévérance",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 26:7"
+    ],
+    "exemples": [
+     {
+      "mina": "wo sɛ̰nà Mawu ku vevedonu",
+      "trad": "elles servent Dieu avec zèle",
+      "ref": "Actes 26:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "e mè vava",
+  "cat": "nom",
+  "sens": "accomplissement, réalisation",
+  "exemple": "la kpɔ àdjɔ̀gbè kèa be e mè vava",
+  "trad": "voir l'accomplissement de cette promesse",
+  "ref": "Actes 26:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "accomplissement, réalisation",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 26:7"
+    ],
+    "exemples": [
+     {
+      "mina": "la kpɔ àdjɔ̀gbè kèa be e mè vava",
+      "trad": "voir l'accomplissement de cette promesse",
+      "ref": "Actes 26:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "za̰ àgbè",
+  "cat": "syntagme verbal",
+  "sens": "mener sa vie",
+  "exemple": "Àlekè mù za̰ àgbè nyè ɖo",
+  "trad": "comment j'ai mené ma vie",
+  "ref": "Actes 26:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mener sa vie",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 17:30",
+     "Actes 26:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Àlekè mù za̰ àgbè nyè ɖo",
+      "trad": "comment j'ai mené ma vie",
+      "ref": "Actes 26:4"
+     }
+    ]
+   }
+  ],
+  "verbe": "za̰",
+  "nom": "àgbè"
+ },
+ {
+  "mot": "èhùɛdodo",
+  "cat": "nom",
+  "sens": "accusation, le fait d'accuser",
+  "exemple": "wò mɔ̀nu djè Yudàviwo be èhùɛdodo ŋuti",
+  "trad": "tu connais bien les accusations des Juifs",
+  "ref": "Actes 26:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "accusation, le fait d'accuser",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 26:3"
+    ],
+    "exemples": [
+     {
+      "mina": "wò mɔ̀nu djè Yudàviwo be èhùɛdodo ŋuti",
+      "trad": "tu connais bien les accusations des Juifs",
+      "ref": "Actes 26:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do èhùɛ do",
+  "cat": "expression",
+  "sens": "porter une accusation contre",
+  "exemple": "èhùɛ kè àmèwo lè do do mùa",
+  "trad": "l'accusation que les gens portent contre moi",
+  "ref": "Actes 25:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "porter une accusation contre",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 25:11"
+    ],
+    "exemples": [
+     {
+      "mina": "èhùɛ kè àmèwo lè do do mùa",
+      "trad": "l'accusation que les gens portent contre moi",
+      "ref": "Actes 25:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu mè-gbè",
+  "cat": "nom",
+  "sens": "voix, parole (de quelqu'un)",
+  "exemple": "mù djro la sè ŋusùa be ènu mè-gbè",
+  "trad": "je veux entendre la voix de cet homme",
+  "ref": "Actes 25:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "voix, parole (de quelqu'un)",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 25:22"
+    ],
+    "exemples": [
+     {
+      "mina": "mù djro la sè ŋusùa be ènu mè-gbè",
+      "trad": "je veux entendre la voix de cet homme",
+      "ref": "Actes 25:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "na ègbèta",
+  "cat": "syntagme verbal",
+  "sens": "rendre une décision",
+  "exemple": "Romà-Fìɔga̰a la na ègbèta ɖe",
+  "trad": "l'empereur de Rome rendra une décision",
+  "ref": "Actes 25:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "rendre une décision",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 25:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Romà-Fìɔga̰a la na ègbèta ɖe",
+      "trad": "l'empereur de Rome rendra une décision",
+      "ref": "Actes 25:21"
+     }
+    ]
+   }
+  ],
+  "verbe": "na",
+  "nom": "ègbèta"
+ },
+ {
+  "mot": "yɔ kòdjo ga̰",
+  "cat": "syntagme verbal",
+  "sens": "faire appel (à une plus haute autorité)",
+  "exemple": "Vɔ̀a, Paolò yɔ kòdjo ga̰",
+  "trad": "mais Paul fit appel",
+  "ref": "Actes 25:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire appel (à une plus haute autorité)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 25:21",
+     "Actes 26:32"
+    ],
+    "exemples": [
+     {
+      "mina": "Vɔ̀a, Paolò yɔ kòdjo ga̰",
+      "trad": "mais Paul fit appel",
+      "ref": "Actes 25:21"
+     }
+    ],
+    "var": "yɔ kòdjoga̰"
+   }
+  ],
+  "verbe": "yɔ",
+  "nom": "kòdjo ga̰"
+ },
+ {
+  "mot": "ka̰ … be ènyà ta na",
+  "cat": "expression",
+  "sens": "exposer l'affaire de (quelqu'un) à",
+  "exemple": "Fɛstò ka̰ Paolò be ènyàa ta na èfìɔa",
+  "trad": "Festus exposa au roi l'affaire de Paul",
+  "ref": "Actes 25:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "exposer l'affaire de (quelqu'un) à",
+    "statut": "attesté",
+    "preuves": [
+     "Actes 25:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Fɛstò ka̰ Paolò be ènyàa ta na èfìɔa",
+      "trad": "Festus exposa au roi l'affaire de Paul",
+      "ref": "Actes 25:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hùɛ̰yi",
+  "cat": "adjectif",
+  "sens": "noble, notable",
+  "exemple": "Ŋusù hùɛ̰yi ɖe yì èdù màsɔɛ ɖe mè",
+  "trad": "un homme noble partit dans un pays lointain",
+  "ref": "Luc 19:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "noble, notable",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 19:12",
+     "Actes 25:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Ŋusù hùɛ̰yi ɖe yì èdù màsɔɛ ɖe mè",
+      "trad": "un homme noble partit dans un pays lointain",
+      "ref": "Luc 19:12"
+     },
+     {
+      "mina": "àhùagawo kudo èdùmè-hùɛ̰yiwo",
+      "trad": "les officiers et les notables de la ville",
+      "ref": "Actes 25:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ̀sɔɛ ɖe",
+  "cat": "adverbe",
+  "sens": "bientôt",
+  "exemple": "yè la yì funua, sɔ̀sɔɛ ɖe kèa",
+  "trad": "lui-même irait bientôt là-bas",
+  "ref": "Actes 25:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bientôt",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:32",
+     "Actes 25:4"
+    ],
+    "exemples": [
+     {
+      "mina": "yè la yì funua, sɔ̀sɔɛ ɖe kèa",
+      "trad": "lui-même irait bientôt là-bas",
+      "ref": "Actes 25:4"
+     }
+    ],
+    "var": "sɔ̀sɔɛɖe"
+   }
+  ]
+ },
+ {
   "mot": "àmè ɖokoe dji ɖùɖu",
   "cat": "nom",
   "sens": "maîtrise de soi",
@@ -40218,19 +40766,25 @@
   "exemple": "vevetɔa, àlekè ye Mawu hṵ xɔ̀sè be àgbo …",
   "trad": "surtout, comment Dieu avait ouvert la porte de la foi …",
   "ref": "Actes 14:27",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "surtout",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 14:27"
+     "Actes 14:27",
+     "Actes 25:26"
     ],
     "exemples": [
      {
       "mina": "vevetɔa, àlekè ye Mawu hṵ xɔ̀sè be àgbo …",
       "trad": "surtout, comment Dieu avait ouvert la porte de la foi …",
       "ref": "Actes 14:27"
+     },
+     {
+      "mina": "vevetɔa, èwò èfìɔ Agripà be ŋùkɔ̀",
+      "trad": "surtout devant toi, roi Agrippa",
+      "ref": "Actes 25:26"
      }
     ]
    }
@@ -45721,17 +46275,18 @@
  {
   "mot": "ka̰ka̰ ɖo e dji",
   "cat": "expression",
-  "sens": "assurance",
+  "sens": "assurance, confiance",
   "exemple": "Wo dona àŋɛ̀a ku ka̰ka̰ ɖo e dji",
   "trad": "ils annonçaient la nouvelle avec assurance",
   "ref": "Actes 14:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "assurance",
-    "statut": "attesté",
+    "sens": "assurance, confiance",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 14:3"
+     "Actes 14:3",
+     "Actes 26:26"
     ],
     "exemples": [
      {
@@ -47360,7 +47915,24 @@
   "exemple": "mu wɔ̀ ènu ɖe kè djè na èku …",
   "trad": "n'a rien fait qui mérite la mort …",
   "ref": "Luc 23:15",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mériter la mort",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 23:15",
+     "Actes 25:11"
+    ],
+    "exemples": [
+     {
+      "mina": "mu wɔ̀ ènu ɖe kè djè na èku …",
+      "trad": "n'a rien fait qui mérite la mort …",
+      "ref": "Luc 23:15"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè … si mè",
@@ -47690,7 +48262,24 @@
   "exemple": "le dji la kpɔ ɛ̀ fifìa, e dìdì …",
   "trad": "cherchait à le voir depuis longtemps …",
   "ref": "Luc 23:8",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "il y a longtemps",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 23:8",
+     "Actes 26:5"
+    ],
+    "exemples": [
+     {
+      "mina": "le dji la kpɔ ɛ̀ fifìa, e dìdì …",
+      "trad": "cherchait à le voir depuis longtemps …",
+      "ref": "Luc 23:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "mu dìdì ò",
@@ -48197,7 +48786,24 @@
   "exemple": "E kɔ àlɔ̀ yì dji, tusì na wo …",
   "trad": "il leva les mains et les bénit …",
   "ref": "Luc 24:50",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lever les mains",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 24:50",
+     "Actes 26:1"
+    ],
+    "exemples": [
+     {
+      "mina": "E kɔ àlɔ̀ yì dji, tusì na wo …",
+      "trad": "il leva les mains et les bénit …",
+      "ref": "Luc 24:50"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kɔ èta yì dji",
@@ -48620,11 +49226,33 @@
  {
   "mot": "ne ɖe ye",
   "cat": "expression",
-  "sens": "si seulement",
+  "sens": "si seulement, avec mu … òa, … kè … : si … n'avait pas …, … aurait …",
   "exemple": "Ne ɖe ye … èwò tsa̰ wò nya …",
   "trad": "si seulement tu savais, toi aussi …",
   "ref": "Luc 19:42",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "si seulement",
+    "exemples": [
+     {
+      "mina": "Ne ɖe ye … èwò tsa̰ wò nya …",
+      "trad": "si seulement tu savais, toi aussi …",
+      "ref": "Luc 19:42"
+     }
+    ]
+   },
+   {
+    "sens": "avec mu … òa, … kè … : si … n'avait pas …, … aurait …",
+    "exemples": [
+     {
+      "mina": "Ne ɖe ye ŋusù kèa mu yɔ kòdjo ga̰ … òa, wo kè ɖè àsi lè e ŋuti",
+      "trad": "si cet homme n'avait pas fait appel, on l'aurait relâché",
+      "ref": "Actes 26:32"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nukpòpe",
@@ -52353,9 +52981,26 @@
   "exemple": "ɖè gbèfa̰ ènu kèwo mi le kpɔ egbèawoa",
   "trad": "a proclamé ce que nous voyons aujourd'hui",
   "ref": "Actes 3:24",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "ɖè",
-  "nom": "gbèfa̰"
+  "nom": "gbèfa̰",
+  "acceptions": [
+   {
+    "sens": "proclamer",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 3:24",
+     "Actes 26:16"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖè gbèfa̰ ènu kèwo mi le kpɔ egbèawoa",
+      "trad": "a proclamé ce que nous voyons aujourd'hui",
+      "ref": "Actes 3:24"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fìa̰fìa̰",
@@ -55824,19 +56469,25 @@
   "exemple": "Wò le djè àɖàhùa ye à?",
   "trad": "es-tu en train de devenir folle ?",
   "ref": "Actes 12:15",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "devenir fou",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 12:15"
+     "Actes 12:15",
+     "Actes 26:24"
     ],
     "exemples": [
      {
       "mina": "Wò le djè àɖàhùa ye à?",
       "trad": "es-tu en train de devenir folle ?",
       "ref": "Actes 12:15"
+     },
+     {
+      "mina": "nyè mu lè djè àɖàhùa ò",
+      "trad": "je ne suis pas en train de devenir fou",
+      "ref": "Actes 26:25"
      }
     ]
    }
