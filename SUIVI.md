@@ -8,9 +8,9 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (29 décembre 2026)
-- **3941 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
-- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28 et Tobit 1-8 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Actes terminé** (chapitres 1 à 28). **Tobit en cours** : chapitres 1 à 8 versés le 29 décembre 2026. Prochain : Tobit 9.
+- **3973 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28 et Tobit 1-10 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
+- **Actes terminé** (chapitres 1 à 28). **Tobit en cours** : chapitres 1 à 10 versés le 29 décembre 2026. Prochain : Tobit 11.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
 ## Google et la suite du site (28 décembre 2026)
@@ -102,6 +102,7 @@ Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle
 - *ègbò* (Tobit 1:7) et *èvò* (Luc 6:44), « figue » : est-ce le même mot ? Deux fiches pour l'instant.
 - *do* veut-il dire « sortir » quand il est seul ? Seul *do àmà* (produire des feuilles) l'appuyait : sens retiré de l'article.
 - « Reconnaître » a quatre fiches (*do … djèsi*, *do … djèsìdo*, *kpɔ … djèsi*, *kpɔ … do djèsi*) : les réunir sous *kpɔ … djèsi* ?
+- *vlàvò* : à Lomé, « peut-être » (Tobit 10:2) ou « rarement » (grammaire) ? Et connaît-elle *kùxe* (Tobit 10:6), « empêchement, problème » ?
 - *do²* et *kpɔ²* (employés après un verbe) : catégorie « particule ? » à confirmer.
 
 ## Sens retirés puis remis (26 décembre 2026)
@@ -132,7 +133,8 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Tobit 4, laissés de côté car « (?) » : *sùsuiɖe* (largement). *jajra* « proclamer » (Marc 5:20) reste « (?) » ; *jajra* « orgueil » (Tobit 4:13) est un autre mot.
 - Tobit 5, laissés de côté car « (?) » : *dosia* (preuve, signe), *cɛ na* (porter bonheur à). Tobit 6 : rien, aucune ligne « (?) ».
 - Tobit 7, laissés de côté car « (?) » : *zĩzĩ* (empressement), *wlui yɛyì* (prendre du bon temps).
-- Tobit 8, laissés de côté car « (?) » : *Kplà* en tête de phrase (puis, or), *ɖù blibo* (parfait).
+- Tobit 8, laissés de côté car « (?) » : *Kplà* en tête de phrase (puis, or), *ɖù blibo* (parfait). Tobit 9 : rien, aucune ligne « (?) ».
+- Tobit 10, laissés de côté car « (?) » : *vlàvò* « peut-être » (10:2 ; la grammaire donne « rarement », seul sens de la fiche), *kùxe* (empêchement ?), *kpoe* (seulement ?), *nyi kù* (retenir ?).
 
 ## Mots de Lomé à verser vendredi (notés le 28 décembre 2026)
 Vus dans un texte en mina que l'autrice a relu. Absents de la Bible et de la grammaire ; tons non vérifiés.

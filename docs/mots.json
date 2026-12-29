@@ -3783,7 +3783,24 @@
   "exemple": "e be gɔ̰mè ye nyi Àta̰ŋuka̰ka̰ be vudo",
   "trad": "dont le sens est « puits du serment »",
   "ref": "Genèse 26:33",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "serment",
+    "exemples": [
+     {
+      "mina": "e be gɔ̰mè ye nyi Àta̰ŋuka̰ka̰ be vudo",
+      "trad": "dont le sens est « puits du serment »",
+      "ref": "Genèse 26:33"
+     }
+    ],
+    "preuves": [
+     "Genèse 26:33",
+     "Tobit 9:4"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "àtàví",
@@ -7226,7 +7243,7 @@
  {
   "mot": "do ègbè na",
   "cat": "syntagme verbal",
-  "sens": "saluer",
+  "sens": "saluer, dire au revoir à",
   "exemple": "Mùvá dó gbè ná dàdàwò.",
   "trad": "Je suis venue saluer ta mère.",
   "ref": "",
@@ -7248,6 +7265,27 @@
       "mina": "be yèwoa do ègbè na ɛ̀",
       "trad": "pour le saluer",
       "ref": "Marc 9:15"
+     }
+    ],
+    "var": "dogbè na",
+    "preuves": [
+     "Marc 9:15",
+     "Tobit 5:10",
+     "Tobit 7:1",
+     "Tobit 9:6"
+    ]
+   },
+   {
+    "sens": "dire au revoir à",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:11"
+    ],
+    "exemples": [
+     {
+      "mina": "E dogbè na Tobìa",
+      "trad": "il dit au revoir à Tobie",
+      "ref": "Tobit 10:11"
      }
     ],
     "var": "dogbè na"
@@ -9608,7 +9646,8 @@
     ],
     "preuves": [
      "Genèse 2:2",
-     "Actes 12:25"
+     "Actes 12:25",
+     "Tobit 10:7"
     ],
     "var": "ɖo àsi tè",
     "statut": "confirmé"
@@ -11225,7 +11264,24 @@
   "exemple": "… la na èmɔ̰zɔ̰zɔ̰ wòa la djè e dji",
   "trad": "… il fera réussir ton voyage",
   "ref": "Genèse 24:40",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "réussir, « tomber dessus »",
+    "exemples": [
+     {
+      "mina": "… la na èmɔ̰zɔ̰zɔ̰ wòa la djè e dji",
+      "trad": "… il fera réussir ton voyage",
+      "ref": "Genèse 24:40"
+     }
+    ],
+    "preuves": [
+     "Genèse 24:40",
+     "Tobit 10:14"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "djè na",
@@ -16954,13 +17010,14 @@
   "exemple": "Ètónyè múvá ò.",
   "trad": "Mon beau-père n'est pas venu.",
   "ref": "",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "beau-père",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Genèse 38:13"
+     "Genèse 38:13",
+     "Tobit 10:12"
     ],
     "exemples": [
      {
@@ -21786,7 +21843,8 @@
      "Genèse 16:10",
      "Luc 2:1",
      "Genèse 15:5",
-     "Genèse 13:16"
+     "Genèse 13:16",
+     "Tobit 10:1"
     ],
     "exemples": [
      {
@@ -21799,7 +21857,8 @@
       "trad": "compte les étoiles",
       "ref": "Genèse 15:5"
      }
-    ]
+    ],
+    "var": "xlɛ̰"
    },
    {
     "sens": "lire",
@@ -32878,7 +32937,13 @@
       "ref": "Tobit 7:13"
      }
     ],
-    "var": "ŋutifafa"
+    "var": "ŋutifafa",
+    "preuves": [
+     "Genèse 34:21",
+     "Tobit 7:13",
+     "Tobit 10:13"
+    ],
+    "statut": "confirmé"
    },
    {
     "sens": "bien-être, bonne santé",
@@ -32888,7 +32953,12 @@
       "trad": "va en paix, en bonne santé",
       "ref": "Luc 8:48"
      }
-    ]
+    ],
+    "preuves": [
+     "Luc 8:48"
+    ],
+    "statut": "confirmé",
+    "repris": true
    }
   ]
  },
@@ -34231,19 +34301,25 @@
   "exemple": "e ɖè ènumè na wo",
   "trad": "il leur donna des explications",
   "ref": "Actes 28:23",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "expliquer à",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 28:23"
+     "Actes 28:23",
+     "Tobit 10:8"
     ],
     "exemples": [
      {
       "mina": "e ɖè ènumè na wo",
       "trad": "il leur donna des explications",
       "ref": "Actes 28:23"
+     },
+     {
+      "mina": "mù ɖè ènu mè na wò vɔ̀",
+      "trad": "je t'ai déjà expliqué",
+      "ref": "Tobit 10:8"
      }
     ],
     "var": "ɖè ènumè na"
@@ -47255,11 +47331,41 @@
  {
   "mot": "ènutrenu",
   "cat": "nom",
-  "sens": "baume, résine (litt. « chose qui colle »)",
+  "sens": "baume, résine (litt. « chose qui colle »), sceau, cachet",
   "exemple": "ènutrenu ku làdanùm be àgba̰",
   "trad": "une charge de résine et de ladanum",
   "ref": "Genèse 37:25",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "baume, résine (litt. « chose qui colle »)",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 37:25"
+    ],
+    "exemples": [
+     {
+      "mina": "ènutrenu ku làdanùm be àgba̰",
+      "trad": "une charge de résine et de ladanum",
+      "ref": "Genèse 37:25"
+     }
+    ]
+   },
+   {
+    "sens": "sceau, cachet",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 9:5"
+    ],
+    "exemples": [
+     {
+      "mina": "woabe ènutrenua gbà lè woa ŋuti",
+      "trad": "leurs sceaux étaient encore dessus",
+      "ref": "Tobit 9:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do àgba̰ na",
@@ -47686,7 +47792,7 @@
  {
   "mot": "tsi siayi",
   "cat": "expression",
-  "sens": "être abattu, triste, être troublé",
+  "sens": "être abattu, triste, être troublé, s'inquiéter",
   "exemple": "mì tsi siayi egbèa",
   "trad": "vous êtes tristes, abattus aujourd'hui",
   "ref": "Genèse 40:7",
@@ -47700,16 +47806,31 @@
       "trad": "vous êtes tristes, abattus aujourd'hui",
       "ref": "Genèse 40:7"
      }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 40:7",
+     "Marc 14:33"
     ]
    },
    {
-    "sens": "être troublé",
+    "sens": "être troublé, s'inquiéter (pour : ɖo … ŋuti)",
     "exemples": [
      {
       "mina": "mì mu gbà tsi siayi …",
       "trad": "ne soyez pas troublés …",
       "ref": "Luc 12:11"
+     },
+     {
+      "mina": "Mù gbà tsi siayi ɖo e ŋuti ò",
+      "trad": "ne t'inquiète pas pour lui",
+      "ref": "Tobit 10:6"
      }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:11",
+     "Tobit 10:6"
     ]
    }
   ]
@@ -48539,7 +48660,30 @@
   "exemple": "Àpetɔ nyè, tɔ̀wòdjɔ̀ !",
   "trad": "mon maître, je t'en prie !",
   "ref": "Genèse 44:18",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "je t'en prie, par pitié",
+    "exemples": [
+     {
+      "mina": "Àpetɔ nyè, tɔ̀wòdjɔ̀ !",
+      "trad": "mon maître, je t'en prie !",
+      "ref": "Genèse 44:18"
+     },
+     {
+      "mina": "Kpao, tɔ̀ wò djɔ̀",
+      "trad": "non, je t'en prie",
+      "ref": "Tobit 10:9"
+     }
+    ],
+    "preuves": [
+     "Genèse 44:18",
+     "Tobit 10:9"
+    ],
+    "statut": "confirmé",
+    "var": "tɔ̀ wò djɔ̀"
+   }
+  ]
  },
  {
   "mot": "ɖè èmɔ̰ na",
@@ -48859,11 +49003,44 @@
  {
   "mot": "hɛ̰hlɛ̰",
   "cat": "nom",
-  "sens": "nombre, compte",
+  "sens": "nombre, compte, le fait de compter",
   "exemple": "Èvia ŋusù ku nyɔ̰nùawo kpata be hɛ̰hlɛ̰ mè",
   "trad": "le nombre de tous ses fils et filles",
   "ref": "Genèse 46:15",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nombre, compte",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 46:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Èvia ŋusù ku nyɔ̰nùawo kpata be hɛ̰hlɛ̰ mè",
+      "trad": "le nombre de tous ses fils et filles",
+      "ref": "Genèse 46:15"
+     }
+    ],
+    "repris": true
+   },
+   {
+    "sens": "le fait de compter",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 9:5",
+     "Tobit 9:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Gabàɛl tɔ kòtòkuwo xɛ̰xlɛ̰",
+      "trad": "Gabaël se mit à compter les sacs",
+      "ref": "Tobit 9:5"
+     }
+    ],
+    "var": "xɛ̰xlɛ̰"
+   }
+  ]
  },
  {
   "mot": "tìkpo",
@@ -50093,7 +50270,25 @@
   "exemple": "Nyè mu dà lè èse wò ɖe dji …",
   "trad": "je n'ai enfreint aucun de tes ordres …",
   "ref": "Luc 15:29",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire du tort à ; enfreindre",
+    "exemples": [
+     {
+      "mina": "Nyè mu dà lè èse wò ɖe dji …",
+      "trad": "je n'ai enfreint aucun de tes ordres …",
+      "ref": "Luc 15:29"
+     }
+    ],
+    "preuves": [
+     "Luc 15:29",
+     "Tobit 9:4"
+    ],
+    "statut": "confirmé",
+    "var": "dà … dji"
+   }
+  ]
  },
  {
   "mot": "dà èwui",
@@ -51401,7 +51596,24 @@
   "exemple": "so fifìa, nyè mu gbà la nù vɛ̰ ɖe …",
   "trad": "dès maintenant, je ne boirai plus de vin …",
   "ref": "Luc 22:18",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dès maintenant",
+    "exemples": [
+     {
+      "mina": "so fifìa, nyè mu gbà la nù vɛ̰ ɖe …",
+      "trad": "dès maintenant, je ne boirai plus de vin …",
+      "ref": "Luc 22:18"
+     }
+    ],
+    "preuves": [
+     "Luc 22:18",
+     "Tobit 10:12"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "so … gbɔ",
@@ -53408,7 +53620,30 @@
   "exemple": "èsɔ-kponɔ̀ ne bèa to àbùi be èdo mè",
   "trad": "un chameau, passer par le trou d'une aiguille",
   "ref": "Luc 18:25",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chameau",
+    "exemples": [
+     {
+      "mina": "èsɔ-kponɔ̀ ne bèa to àbùi be èdo mè",
+      "trad": "un chameau, passer par le trou d'une aiguille",
+      "ref": "Luc 18:25"
+     },
+     {
+      "mina": "sumɔvi ènè ku èsɔkpotɔnɔ̀ èvè",
+      "trad": "quatre serviteurs et deux chameaux",
+      "ref": "Tobit 9:2"
+     }
+    ],
+    "preuves": [
+     "Luc 18:25",
+     "Tobit 9:2"
+    ],
+    "statut": "confirmé",
+    "var": "èsɔkpotɔnɔ̀"
+   }
+  ]
  },
  {
   "mot": "èsɔ-àkɛtɛvi",
@@ -60976,13 +61211,14 @@
   "exemple": "Tatà, wo pò mia detɔ ɖèka wù",
   "trad": "Papa, on a tué l'un des nôtres",
   "ref": "Tobit 2:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "papa",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 2:3"
+     "Tobit 2:3",
+     "Tobit 10:8"
     ],
     "exemples": [
      {
@@ -60990,7 +61226,8 @@
       "trad": "Papa, on a tué l'un des nôtres",
       "ref": "Tobit 2:3"
      }
-    ]
+    ],
+    "var": "tata"
    }
   ]
  },
@@ -63000,7 +63237,8 @@
     "statut": "confirmé",
     "preuves": [
      "Tobit 5:3",
-     "Tobit 7:14"
+     "Tobit 7:14",
+     "Tobit 9:3"
     ],
     "exemples": [
      {
@@ -63409,13 +63647,14 @@
   "exemple": "àpo àmè djikpɔkpɔa ku èvi nyèa tɔ̀ lè ɖèka",
   "trad": "ton entretien et celui de mon fils seront pareils",
   "ref": "Tobit 5:15",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "entretien, soin d'une personne",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 5:15"
+     "Tobit 5:15",
+     "Tobit 10:13"
     ],
     "exemples": [
      {
@@ -63423,7 +63662,8 @@
       "trad": "ton entretien et celui de mon fils seront pareils",
       "ref": "Tobit 5:15"
      }
-    ]
+    ],
+    "var": "àmèdjikpɔkpɔ"
    }
   ]
  },
@@ -63488,13 +63728,14 @@
   "exemple": "Èmɔ ne kɔ̀",
   "trad": "bon voyage !",
   "ref": "Tobit 5:17",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "bon voyage (litt. que le chemin soit clair)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 5:17"
+     "Tobit 5:17",
+     "Tobit 10:11"
     ],
     "exemples": [
      {
@@ -64289,13 +64530,14 @@
   "exemple": "Ragùɛl sitè piam",
   "trad": "Ragouël se leva d'un bond",
   "ref": "Tobit 7:6",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "d'un bond",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 7:6"
+     "Tobit 7:6",
+     "Tobit 9:6"
     ],
     "exemples": [
      {
@@ -64839,6 +65081,835 @@
       "mina": "gbà kpɔ̀tɔ̀ lè gbèsì gɔ̰mèa",
       "trad": "qui est encore sous le poids du malheur",
       "ref": "Tobit 8:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsi ŋùgbe",
+  "cat": "expression",
+  "sens": "être en retard (litt. rester derrière)",
+  "exemple": "Ne mù tsi ŋùgbe ŋùkèkè ɖèka pɛa",
+  "trad": "si je suis en retard d'un seul jour",
+  "ref": "Tobit 9:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être en retard (litt. rester derrière)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 9:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne mù tsi ŋùgbe ŋùkèkè ɖèka pɛa",
+      "trad": "si je suis en retard d'un seul jour",
+      "ref": "Tobit 9:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do … ŋuzḭzḭtɔ",
+  "cat": "expression",
+  "sens": "faire de la peine à, rendre malheureux",
+  "exemple": "ma do è ŋuzḭzḭtɔ ŋutɔ",
+  "trad": "je lui ferai beaucoup de peine",
+  "ref": "Tobit 9:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire de la peine à, rendre malheureux",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 9:4",
+     "Tobit 10:13"
+    ],
+    "exemples": [
+     {
+      "mina": "ma do è ŋuzḭzḭtɔ ŋutɔ",
+      "trad": "je lui ferai beaucoup de peine",
+      "ref": "Tobit 9:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mu djìdjɔ … ò",
+  "cat": "expression",
+  "sens": "ne cesser de",
+  "exemple": "mu le djìdjɔ ŋùkèkèwo be xɛ̰xlɛ̰ ò",
+  "trad": "il ne cesse de compter les jours",
+  "ref": "Tobit 9:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ne cesser de",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 9:4",
+     "Genèse 6:5"
+    ],
+    "exemples": [
+     {
+      "mina": "mu le djìdjɔ ŋùkèkèwo be xɛ̰xlɛ̰ ò",
+      "trad": "il ne cesse de compter les jours",
+      "ref": "Tobit 9:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè go bu mè",
+  "cat": "expression",
+  "sens": "d'autre part",
+  "exemple": "Lè go bu mèa, wò kpɔ be …",
+  "trad": "d'autre part, tu vois que …",
+  "ref": "Tobit 9:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "d'autre part",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 9:4",
+     "Tobit 6:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè go bu mèa, wò kpɔ be …",
+      "trad": "d'autre part, tu vois que …",
+      "ref": "Tobit 9:4"
+     }
+    ],
+    "var": "lè ègo bu mè"
+   }
+  ]
+ },
+ {
+  "mot": "èsrɔ̰ɖèpe",
+  "cat": "nom",
+  "sens": "noce, lieu où l'on se marie",
+  "exemple": "eye wo yì èsrɔ̰ɖèpea",
+  "trad": "et ils allèrent à la noce",
+  "ref": "Tobit 9:6",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "noce, lieu où l'on se marie",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 9:6",
+     "Tobit 9:5"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo yì èsrɔ̰ɖèpea",
+      "trad": "et ils allèrent à la noce",
+      "ref": "Tobit 9:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dro … ɖo … dji",
+  "cat": "expression",
+  "sens": "charger sur",
+  "exemple": "wo dro wo ɖo èsɔkpotɔnɔ̀awo dji",
+  "trad": "on les chargea sur les chameaux",
+  "ref": "Tobit 9:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "charger sur",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 9:5"
+    ],
+    "exemples": [
+     {
+      "mina": "wo dro wo ɖo èsɔkpotɔnɔ̀awo dji",
+      "trad": "on les chargea sur les chameaux",
+      "ref": "Tobit 9:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmèti ŋutɔ",
+  "cat": "expression",
+  "sens": "en personne (litt. le corps même)",
+  "exemple": "nɔ̀vi nyè Tobì àmètia ŋutɔ",
+  "trad": "mon frère Tobit en personne",
+  "ref": "Tobit 9:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "en personne (litt. le corps même)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 9:6"
+    ],
+    "exemples": [
+     {
+      "mina": "nɔ̀vi nyè Tobì àmètia ŋutɔ",
+      "trad": "mon frère Tobit en personne",
+      "ref": "Tobit 9:6"
+     }
+    ],
+    "var": "àmètia ŋutɔ"
+   }
+  ]
+ },
+ {
+  "mot": "siayitsitsi",
+  "cat": "nom",
+  "sens": "inquiétude, angoisse",
+  "exemple": "Tobì be siayitsitsi",
+  "trad": "l'inquiétude de Tobit",
+  "ref": "Tobit 10:1-7 (titre)",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "inquiétude, angoisse",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:1-7 (titre)"
+    ],
+    "exemples": [
+     {
+      "mina": "Tobì be siayitsitsi",
+      "trad": "l'inquiétude de Tobit",
+      "ref": "Tobit 10:1-7 (titre)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ze èta",
+  "cat": "syntagme verbal",
+  "sens": "se montrer, apparaître (en parlant d'une personne)",
+  "exemple": "èvia mu kpɔ ze èta ò",
+  "trad": "son fils ne s'était pas encore montré",
+  "ref": "Tobit 10:1",
+  "statut": "attesté",
+  "verbe": "ze",
+  "nom": "èta",
+  "acceptions": [
+   {
+    "sens": "se montrer, apparaître (en parlant d'une personne)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:1"
+    ],
+    "exemples": [
+     {
+      "mina": "èvia mu kpɔ ze èta ò",
+      "trad": "son fils ne s'était pas encore montré",
+      "ref": "Tobit 10:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yìyi ku gbɔ̀gbɔ̀",
+  "cat": "expression",
+  "sens": "l'aller et le retour",
+  "exemple": "ŋùkèkèwo na èmɔa dji yìyi ku gbɔ̀gbɔ̀a",
+  "trad": "les jours du voyage, l'aller et le retour",
+  "ref": "Tobit 10:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "l'aller et le retour",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 10:1",
+     "Tobit 5:17",
+     "Tobit 5:21"
+    ],
+    "exemples": [
+     {
+      "mina": "ŋùkèkèwo na èmɔa dji yìyi ku gbɔ̀gbɔ̀a",
+      "trad": "les jours du voyage, l'aller et le retour",
+      "ref": "Tobit 10:1"
+     }
+    ],
+    "var": "yìyi ku gbɔ̀gbɔ"
+   }
+  ]
+ },
+ {
+  "mot": "àdjìvi",
+  "cat": "nom",
+  "sens": "enfant (que l'on a mis au monde)",
+  "exemple": "Bàbà na mù, àdjìvi nyè",
+  "trad": "malheur à moi, mon enfant",
+  "ref": "Tobit 10:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "enfant (que l'on a mis au monde)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Bàbà na mù, àdjìvi nyè",
+      "trad": "malheur à moi, mon enfant",
+      "ref": "Tobit 10:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tagba̰",
+  "cat": "nom",
+  "sens": "peine, souffrance",
+  "exemple": "Mawu tu àpe tagba̰wo be èfɛ̰ na mù",
+  "trad": "Dieu m'a dédommagé de mes peines",
+  "ref": "Genèse 41:51",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "peine, souffrance",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:51",
+     "Tobit 10:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu tu àpe tagba̰wo be èfɛ̰ na mù",
+      "trad": "Dieu m'a dédommagé de mes peines",
+      "ref": "Genèse 41:51"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do tagba̰ na",
+  "cat": "syntagme verbal",
+  "sens": "tourmenter, donner de la peine à",
+  "exemple": "mu gbà do tagba̰ na ɖokoe wò ò",
+  "trad": "ne te tourmente pas",
+  "ref": "Tobit 10:6",
+  "statut": "attesté",
+  "verbe": "do",
+  "nom": "tagba̰",
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "tourmenter, donner de la peine à",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:6"
+    ],
+    "exemples": [
+     {
+      "mina": "mu gbà do tagba̰ na ɖokoe wò ò",
+      "trad": "ne te tourmente pas",
+      "ref": "Tobit 10:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yì ènyà dji",
+  "cat": "expression",
+  "sens": "continuer à parler",
+  "exemple": "Mù gbà yì ènyà dji ò",
+  "trad": "ne continue pas à parler",
+  "ref": "Tobit 10:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "continuer à parler",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù gbà yì ènyà dji ò",
+      "trad": "ne continue pas à parler",
+      "ref": "Tobit 10:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bèble",
+  "cat": "nom",
+  "sens": "le fait de tromper, tromperie",
+  "exemple": "ɖo àsi tè na àmè bèble",
+  "trad": "cesse de tromper les gens",
+  "ref": "Tobit 10:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "le fait de tromper, tromperie",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:7"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo àsi tè na àmè bèble",
+      "trad": "cesse de tromper les gens",
+      "ref": "Tobit 10:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kè ŋùku ɖo … dji",
+  "cat": "expression",
+  "sens": "observer (litt. ouvrir les yeux sur)",
+  "exemple": "la kè ŋùku ɖo èmɔ … dji",
+  "trad": "pour observer le chemin …",
+  "ref": "Tobit 10:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "observer (litt. ouvrir les yeux sur)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:7"
+    ],
+    "exemples": [
+     {
+      "mina": "la kè ŋùku ɖo èmɔ … dji",
+      "trad": "pour observer le chemin …",
+      "ref": "Tobit 10:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɔ̰màdɔ̰",
+  "cat": "adverbe",
+  "sens": "sans dormir",
+  "exemple": "èza̰ blibo mè àlɔ̰màdɔ̰",
+  "trad": "toute la nuit, sans dormir",
+  "ref": "Tobit 10:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sans dormir",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:7"
+    ],
+    "exemples": [
+     {
+      "mina": "èza̰ blibo mè àlɔ̰màdɔ̰",
+      "trad": "toute la nuit, sans dormir",
+      "ref": "Tobit 10:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo djìdo be",
+  "cat": "expression",
+  "sens": "avoir confiance que, espérer que",
+  "exemple": "mu gbà ɖo djìdo be yèwo la kpɔ mù ò",
+  "trad": "ils n'ont plus l'espoir de me voir",
+  "ref": "Tobit 10:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avoir confiance que, espérer que",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:8"
+    ],
+    "exemples": [
+     {
+      "mina": "mu gbà ɖo djìdo be yèwo la kpɔ mù ò",
+      "trad": "ils n'ont plus l'espoir de me voir",
+      "ref": "Tobit 10:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àŋɛ̀dotɔ",
+  "cat": "nom",
+  "sens": "messager",
+  "exemple": "Mù la dɔ̰ àŋɛ̀dotɔwo ɖoɖa ètɔ wò",
+  "trad": "j'enverrai des messagers à ton père",
+  "ref": "Tobit 10:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "messager",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù la dɔ̰ àŋɛ̀dotɔwo ɖoɖa ètɔ wò",
+      "trad": "j'enverrai des messagers à ton père",
+      "ref": "Tobit 10:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɛ̰gbɔ",
+  "cat": "nom",
+  "sens": "mouton",
+  "exemple": "ènyì-suwo ku àlɛ̰gbɔwo",
+  "trad": "des bœufs et des moutons",
+  "ref": "Tobit 10:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mouton",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:10"
+    ],
+    "exemples": [
+     {
+      "mina": "ènyì-suwo ku àlɛ̰gbɔwo",
+      "trad": "des bœufs et des moutons",
+      "ref": "Tobit 10:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ kplɔ̀",
+  "cat": "expression",
+  "sens": "ramener",
+  "exemple": "mù la trɔ kplɔ̀ ɛ̀ gbɔ̀ va na wò",
+  "trad": "je te le ramènerai",
+  "ref": "Genèse 42:37",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ramener",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 42:37",
+     "Tobit 10:13"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la trɔ kplɔ̀ ɛ̀ gbɔ̀ va na wò",
+      "trad": "je te le ramènerai",
+      "ref": "Genèse 42:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ èmɔ",
+  "cat": "syntagme verbal",
+  "sens": "prendre la route, prendre un chemin",
+  "exemple": "Eŋua Tobìa sɔ èmɔ",
+  "trad": "alors Tobie prit la route",
+  "ref": "Tobit 10:14",
+  "statut": "confirmé",
+  "verbe": "sɔ",
+  "nom": "èmɔ",
+  "acceptions": [
+   {
+    "sens": "prendre la route, prendre un chemin",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 10:14",
+     "Actes 14:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Eŋua Tobìa sɔ èmɔ",
+      "trad": "alors Tobie prit la route",
+      "ref": "Tobit 10:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "so egbè dji",
+  "cat": "expression",
+  "sens": "à partir d'aujourd'hui",
+  "exemple": "So egbè djia, mù nyi ènɔ̀ na wò",
+  "trad": "à partir d'aujourd'hui, je suis une mère pour toi",
+  "ref": "Tobit 10:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "à partir d'aujourd'hui",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 10:13",
+     "Tobit 7:12"
+    ],
+    "exemples": [
+     {
+      "mina": "So egbè djia, mù nyi ènɔ̀ na wò",
+      "trad": "à partir d'aujourd'hui, je suis une mère pour toi",
+      "ref": "Tobit 10:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ ɖàgbè",
+  "cat": "syntagme verbal",
+  "sens": "avoir du bonheur, trouver faveur",
+  "exemple": "Ne na be mia kpata mia kpɔ ɖàgbè kèa",
+  "trad": "qu'il fasse que nous ayons tous ce bonheur",
+  "ref": "Tobit 10:13",
+  "statut": "confirmé",
+  "verbe": "kpɔ",
+  "nom": "ɖàgbè",
+  "acceptions": [
+   {
+    "sens": "avoir du bonheur, trouver faveur",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 10:13",
+     "Tobit 10:14",
+     "Tobit 1:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne na be mia kpata mia kpɔ ɖàgbè kèa",
+      "trad": "qu'il fasse que nous ayons tous ce bonheur",
+      "ref": "Tobit 10:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "la̰mèsɛ̰ loo",
+  "cat": "interjection",
+  "sens": "bonne santé ! (formule d'adieu)",
+  "exemple": "La̰mèsɛ̰ loo, èvi nyè",
+  "trad": "bonne santé, mon fils",
+  "ref": "Tobit 10:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "bonne santé ! (formule d'adieu)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:11"
+    ],
+    "exemples": [
+     {
+      "mina": "La̰mèsɛ̰ loo, èvi nyè",
+      "trad": "bonne santé, mon fils",
+      "ref": "Tobit 10:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xixe kplògòdò",
+  "cat": "expression",
+  "sens": "le monde entier",
+  "exemple": "xixe kplògòdòa be Èfìɔ",
+  "trad": "le roi du monde entier",
+  "ref": "Tobit 10:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le monde entier",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 10:14",
+     "Marc 8:36",
+     "Luc 9:25",
+     "Actes 17:6"
+    ],
+    "exemples": [
+     {
+      "mina": "xixe kplògòdòa be Èfìɔ",
+      "trad": "le roi du monde entier",
+      "ref": "Tobit 10:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gbè ɖekpekpe gbè",
+  "cat": "expression",
+  "sens": "chaque jour",
+  "exemple": "gbè ɖekpekpe gbèa, Tobì xlɛ̰nà ŋùkèkèwo",
+  "trad": "chaque jour, Tobit comptait les jours",
+  "ref": "Tobit 10:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chaque jour",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:1"
+    ],
+    "exemples": [
+     {
+      "mina": "gbè ɖekpekpe gbèa, Tobì xlɛ̰nà ŋùkèkèwo",
+      "trad": "chaque jour, Tobit comptait les jours",
+      "ref": "Tobit 10:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vɔ̀ ga̰kea",
+  "cat": "expression",
+  "sens": "cependant, pourtant",
+  "exemple": "Vɔ̀ ga̰kea, èvi nyè, …",
+  "trad": "pourtant, mon fils, …",
+  "ref": "Tobit 7:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cependant, pourtant",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 7:10",
+     "Tobit 10:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Vɔ̀ ga̰kea, èvi nyè, …",
+      "trad": "pourtant, mon fils, …",
+      "ref": "Tobit 7:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsi … gbɔ",
+  "cat": "expression",
+  "sens": "rester chez, rester avec",
+  "exemple": "ne bèa tsi woa gbɔ",
+  "trad": "pour rester avec eux",
+  "ref": "Luc 24:29",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rester chez, rester avec",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 24:29",
+     "Tobit 10:9"
+    ],
+    "exemples": [
+     {
+      "mina": "ne bèa tsi woa gbɔ",
+      "trad": "pour rester avec eux",
+      "ref": "Luc 24:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsi ànyi",
+  "cat": "expression",
+  "sens": "rester (sur place)",
+  "exemple": "Ci ànyi, èvi nyè",
+  "trad": "reste, mon fils",
+  "ref": "Tobit 10:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "rester (sur place)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Ci ànyi, èvi nyè",
+      "trad": "reste, mon fils",
+      "ref": "Tobit 10:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè èkplɔ̰ ŋuti",
+  "cat": "expression",
+  "sens": "être à table",
+  "exemple": "wo kpɔ Tobìa lè èkplɔ̰a ŋuti",
+  "trad": "ils virent Tobie à table",
+  "ref": "Tobit 9:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être à table",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 9:6"
+    ],
+    "exemples": [
+     {
+      "mina": "wo kpɔ Tobìa lè èkplɔ̰a ŋuti",
+      "trad": "ils virent Tobie à table",
+      "ref": "Tobit 9:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ne va e mè be",
+  "cat": "expression",
+  "sens": "qu'il arrive que, qu'il soit donné de (souhait)",
+  "exemple": "ne va e mè be ma teŋu kpɔ àpo èviwo",
+  "trad": "qu'il me soit donné de voir tes enfants",
+  "ref": "Tobit 10:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "qu'il arrive que, qu'il soit donné de (souhait)",
+    "statut": "attesté",
+    "preuves": [
+     "Tobit 10:11"
+    ],
+    "exemples": [
+     {
+      "mina": "ne va e mè be ma teŋu kpɔ àpo èviwo",
+      "trad": "qu'il me soit donné de voir tes enfants",
+      "ref": "Tobit 10:11"
      }
     ]
    }
