@@ -61404,32 +61404,6 @@
   ]
  },
  {
-  "mot": "gbè ŋua gbè",
-  "cat": "expression",
-  "sens": "ce jour-là",
-  "exemple": "Gbè ŋua gbèa, Tobì ɖoŋù ègà",
-  "trad": "ce jour-là, Tobit se souvint de l'argent",
-  "ref": "Tobit 4:1",
-  "statut": "confirmé",
-  "acceptions": [
-   {
-    "sens": "ce jour-là",
-    "statut": "confirmé",
-    "preuves": [
-     "Tobit 3:10",
-     "Tobit 4:1"
-    ],
-    "exemples": [
-     {
-      "mina": "Gbè ŋua gbèa, Tobì ɖoŋù ègà",
-      "trad": "ce jour-là, Tobit se souvint de l'argent",
-      "ref": "Tobit 4:1"
-     }
-    ]
-   }
-  ]
- },
- {
   "mot": "sɔ … na àsu",
   "cat": "expression",
   "sens": "donner en mariage (une femme)",
