@@ -4048,11 +4048,30 @@
  {
   "mot": "àti kpàkpa",
   "cat": "expression",
-  "sens": "bois taillé, idole",
+  "sens": "bois taillé, statue de bois, idole",
   "exemple": "ètɔa Labàn be àti kpàkpawo",
   "trad": "les statuettes taillées de son père Laban",
   "ref": "Genèse 31:19",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bois taillé, statue de bois, idole",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:19",
+     "1 Samuel 19:13",
+     "1 Samuel 19:16"
+    ],
+    "exemples": [
+     {
+      "mina": "ètɔa Labàn be àti kpàkpawo",
+      "trad": "les statuettes taillées de son père Laban",
+      "ref": "Genèse 31:19"
+     }
+    ],
+    "var": "àtikpàkpa"
+   }
+  ]
  },
  {
   "mot": "àtɔ̰́gɔ̰́á",
@@ -56633,7 +56652,24 @@
   "exemple": "Yebe àxue ne tsi gbalo",
   "trad": "que sa maison reste vide",
   "ref": "Actes 1:20",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rester vide",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 1:20",
+     "1 Samuel 20:25"
+    ],
+    "exemples": [
+     {
+      "mina": "Yebe àxue ne tsi gbalo",
+      "trad": "que sa maison reste vide",
+      "ref": "Actes 1:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "mu la dìdì ò",
@@ -58686,11 +58722,29 @@
  {
   "mot": "gòdodo",
   "cat": "nom",
-  "sens": "rencontre, réunion",
+  "sens": "rencontre, réunion, rendez-vous",
   "exemple": "wo yɔ Izràɛl be àmèga̰wo na dùnyagblɔ̰haa be gòdodo",
   "trad": "ils appelèrent les anciens d'Israël pour la réunion du Conseil",
   "ref": "Actes 5:21",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rencontre, réunion, rendez-vous",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 5:21",
+     "1 Samuel 20:39"
+    ],
+    "exemples": [
+     {
+      "mina": "wo yɔ Izràɛl be àmèga̰wo na dùnyagblɔ̰haa be gòdodo",
+      "trad": "ils appelèrent les anciens d'Israël pour la réunion du Conseil",
+      "ref": "Actes 5:21"
+     }
+    ],
+    "var": "ègòdodo"
+   }
+  ]
  },
  {
   "mot": "gòdope",
@@ -60801,7 +60855,24 @@
   "exemple": "ɖo èvuɛ̰ kèwo keŋu mi wɔ̀ do èa",
   "trad": "pour tout le mal que nous lui avons fait",
   "ref": "Genèse 50:15",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire du mal à",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 50:15",
+     "1 Samuel 20:1"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo èvuɛ̰ kèwo keŋu mi wɔ̀ do èa",
+      "trad": "pour tout le mal que nous lui avons fait",
+      "ref": "Genèse 50:15"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sɔ àgɔ̀ kè",
@@ -62586,7 +62657,7 @@
  {
   "mot": "gbɔfu",
   "cat": "nom",
-  "sens": "laine",
+  "sens": "laine, (ègbɔfu) poil de chèvre",
   "exemple": "àlɛ̰nɔwo be gbɔfu tsutsugba̰tɔ̀wo",
   "trad": "la première laine des brebis",
   "ref": "Tobit 1:6",
@@ -62603,6 +62674,21 @@
       "mina": "àlɛ̰nɔwo be gbɔfu tsutsugba̰tɔ̀wo",
       "trad": "la première laine des brebis",
       "ref": "Tobit 1:6"
+     }
+    ]
+   },
+   {
+    "sens": "(ègbɔfu) poil de chèvre",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 19:13",
+     "1 Samuel 19:16"
+    ],
+    "exemples": [
+     {
+      "mina": "eye ègbɔfu lè èta na ɛ̀",
+      "trad": "et elle avait du poil de chèvre sur la tête",
+      "ref": "1 Samuel 19:16"
      }
     ]
    }
@@ -63239,19 +63325,25 @@
   "exemple": "Eŋua Àhikàr xɔ̀ ènyà ɖo èta nyè",
   "trad": "alors Ahikar intervint en ma faveur",
   "ref": "Tobit 1:22",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "intervenir en faveur de, défendre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 1:22"
+     "Tobit 1:22",
+     "1 Samuel 19:1-7 (titre)"
     ],
     "exemples": [
      {
       "mina": "Eŋua Àhikàr xɔ̀ ènyà ɖo èta nyè",
       "trad": "alors Ahikar intervint en ma faveur",
       "ref": "Tobit 1:22"
+     },
+     {
+      "mina": "Yonatàn xɔ̀ ènyà ɖo David ta",
+      "trad": "Jonatan intervient pour David",
+      "ref": "1 Samuel 19:1-7 (titre)"
      }
     ]
    }
@@ -68729,13 +68821,14 @@
   "exemple": "ɖènà àmè lè èku si",
   "trad": "délivre de la mort",
   "ref": "Tobit 12:9",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "délivrer de (litt. ôter de la main de)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 12:9"
+     "Tobit 12:9",
+     "1 Samuel 20:16"
     ],
     "exemples": [
      {
@@ -76265,13 +76358,14 @@
   "exemple": "Yonatàn ɖù èxlɔ̰ be èzò ku David",
   "trad": "Jonatan fit un pacte d'amitié avec David",
   "ref": "1 Samuel 18:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "faire un pacte d'amitié avec",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 18:3"
+     "1 Samuel 18:3",
+     "1 Samuel 20:23"
     ],
     "exemples": [
      {
@@ -76279,7 +76373,8 @@
       "trad": "Jonatan fit un pacte d'amitié avec David",
       "ref": "1 Samuel 18:3"
      }
-    ]
+    ],
+    "var": "ɖù èxlɔ̰ be èzò"
    }
   ]
  },
@@ -76340,13 +76435,14 @@
   "exemple": "trɔ̰ David ɖo èglì ŋuti",
   "trad": "clouer David au mur",
   "ref": "1 Samuel 18:11",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "clouer à",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 18:11"
+     "1 Samuel 18:11",
+     "1 Samuel 19:10"
     ],
     "exemples": [
      {
@@ -76428,6 +76524,518 @@
       "mina": "wè sia wè kè wo kpena àhùa",
       "trad": "chaque fois qu'ils faisaient la guerre",
       "ref": "1 Samuel 18:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nɔ̀ àyè dji",
+  "cat": "expression",
+  "sens": "être sur ses gardes",
+  "exemple": "wòa nɔ̀ àyè dji",
+  "trad": "sois sur tes gardes",
+  "ref": "1 Samuel 19:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être sur ses gardes",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 19:2"
+    ],
+    "exemples": [
+     {
+      "mina": "wòa nɔ̀ àyè dji",
+      "trad": "sois sur tes gardes",
+      "ref": "1 Samuel 19:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bèbèpe",
+  "cat": "nom",
+  "sens": "cachette (litt. lieu où l'on se cache)",
+  "exemple": "ne wòa dji bèbèpe ɖe",
+  "trad": "cherche une cachette",
+  "ref": "1 Samuel 19:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "cachette (litt. lieu où l'on se cache)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 19:2"
+    ],
+    "exemples": [
+     {
+      "mina": "ne wòa dji bèbèpe ɖe",
+      "trad": "cherche une cachette",
+      "ref": "1 Samuel 19:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ … àgbè do àfɔ̀ku mè",
+  "cat": "expression",
+  "sens": "risquer sa vie (litt. mettre sa vie dans le danger)",
+  "exemple": "David sɔ yebe àgbè do àfɔ̀ku mè",
+  "trad": "David a risqué sa vie",
+  "ref": "1 Samuel 19:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "risquer sa vie (litt. mettre sa vie dans le danger)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 19:5"
+    ],
+    "exemples": [
+     {
+      "mina": "David sɔ yebe àgbè do àfɔ̀ku mè",
+      "trad": "David a risqué sa vie",
+      "ref": "1 Samuel 19:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖì to",
+  "cat": "expression",
+  "sens": "descendre par",
+  "exemple": "Mikàl na David ɖì to flɛsɛ̀ nu",
+  "trad": "Mikal fit descendre David par la fenêtre",
+  "ref": "1 Samuel 19:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "descendre par",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 19:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Mikàl na David ɖì to flɛsɛ̀ nu",
+      "trad": "Mikal fit descendre David par la fenêtre",
+      "ref": "1 Samuel 19:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gbɔ̰gbɔ̰ pò",
+  "cat": "expression",
+  "sens": "(gbɔ̰gbɔ̰ pò X) l'esprit saisit X (litt. frappe X)",
+  "exemple": "eye gbɔ̰gbɔ̰a gbà pò woawo tsa̰",
+  "trad": "et l'esprit les saisit encore, eux aussi",
+  "ref": "1 Samuel 19:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "(gbɔ̰gbɔ̰ pò X) l'esprit saisit X (litt. frappe X)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 19:20",
+     "1 Samuel 19:21",
+     "1 Samuel 19:24"
+    ],
+    "exemples": [
+     {
+      "mina": "eye gbɔ̰gbɔ̰a gbà pò woawo tsa̰",
+      "trad": "et l'esprit les saisit encore, eux aussi",
+      "ref": "1 Samuel 19:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfɔ̀ɖèɖe",
+  "cat": "nom",
+  "sens": "pas",
+  "exemple": "àfɔ̀ɖèɖe ɖèka kpò",
+  "trad": "un seul pas",
+  "ref": "1 Samuel 20:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pas",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 20:3"
+    ],
+    "exemples": [
+     {
+      "mina": "àfɔ̀ɖèɖe ɖèka kpò",
+      "trad": "un seul pas",
+      "ref": "1 Samuel 20:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wètri djè èdji be àza̰",
+  "cat": "nom",
+  "sens": "fête de la nouvelle lune",
+  "exemple": "Lè wètri djè èdji be àza̰a gbèa",
+  "trad": "le jour de la fête de la nouvelle lune",
+  "ref": "1 Samuel 20:24",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fête de la nouvelle lune",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 20:5",
+     "1 Samuel 20:18",
+     "1 Samuel 20:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè wètri djè èdji be àza̰a gbèa",
+      "trad": "le jour de la fête de la nouvelle lune",
+      "ref": "1 Samuel 20:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "biɔ èta",
+  "cat": "expression",
+  "sens": "(biɔ èta X) demander après X",
+  "exemple": "Ne ètɔ wò biɔ èta nyèa",
+  "trad": "si ton père demande après moi",
+  "ref": "1 Samuel 20:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(biɔ èta X) demander après X",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 20:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne ètɔ wò biɔ èta nyèa",
+      "trad": "si ton père demande après moi",
+      "ref": "1 Samuel 20:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "biɔ … ègbè",
+  "cat": "expression",
+  "sens": "demander la permission à",
+  "exemple": "David va biɔ mù ègbè",
+  "trad": "David est venu me demander la permission",
+  "ref": "1 Samuel 20:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "demander la permission à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 20:6"
+    ],
+    "exemples": [
+     {
+      "mina": "David va biɔ mù ègbè",
+      "trad": "David est venu me demander la permission",
+      "ref": "1 Samuel 20:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èpè mè-kɔ̀nu",
+  "cat": "nom",
+  "sens": "cérémonie annuelle",
+  "exemple": "ne bèa yì wɔ̀ èpè mè-kɔ̀nu",
+  "trad": "pour faire la cérémonie de l'année",
+  "ref": "1 Samuel 20:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "cérémonie annuelle",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 20:6"
+    ],
+    "exemples": [
+     {
+      "mina": "ne bèa yì wɔ̀ èpè mè-kɔ̀nu",
+      "trad": "pour faire la cérémonie de l'année",
+      "ref": "1 Samuel 20:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ àda̰ klɛ̰ŋùku do",
+  "cat": "expression",
+  "sens": "menacer avec colère",
+  "exemple": "sɔ àda̰ klɛ̰ŋùku do wòa",
+  "trad": "te menace avec colère",
+  "ref": "1 Samuel 20:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "menacer avec colère",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 20:10"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ àda̰ klɛ̰ŋùku do wòa",
+      "trad": "te menace avec colère",
+      "ref": "1 Samuel 20:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdɔ̀mè kɔ̀ ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "(X be àdɔ̀mè kɔ̀ …) être bien disposé envers",
+  "exemple": "ètɔ nyè be àdɔ̀mè kɔ̀ ɖo David ŋutia",
+  "trad": "mon père est bien disposé envers David",
+  "ref": "1 Samuel 20:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(X be àdɔ̀mè kɔ̀ …) être bien disposé envers",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 20:12"
+    ],
+    "exemples": [
+     {
+      "mina": "ètɔ nyè be àdɔ̀mè kɔ̀ ɖo David ŋutia",
+      "trad": "mon père est bien disposé envers David",
+      "ref": "1 Samuel 20:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖì àbù",
+  "cat": "expression",
+  "sens": "descendre (une pente)",
+  "exemple": "wò la ɖì àbù a yì",
+  "trad": "tu descendras",
+  "ref": "1 Samuel 20:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "descendre (une pente)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 20:19",
+     "Luc 10:31"
+    ],
+    "exemples": [
+     {
+      "mina": "wò la ɖì àbù a yì",
+      "trad": "tu descendras",
+      "ref": "1 Samuel 20:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àŋùti",
+  "cat": "nom",
+  "sens": "flèche",
+  "exemple": "mù la dà àŋùti ètɔ̰",
+  "trad": "je tirerai trois flèches",
+  "ref": "1 Samuel 20:20",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "flèche",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 20:20",
+     "Genèse 27:3"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la dà àŋùti ètɔ̰",
+      "trad": "je tirerai trois flèches",
+      "ref": "1 Samuel 20:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dà àŋùti",
+  "cat": "syntagme verbal",
+  "sens": "tirer une flèche",
+  "exemple": "eye Yonatàn dà àŋùtia",
+  "trad": "et Jonatan tira la flèche",
+  "ref": "1 Samuel 20:36",
+  "statut": "confirmé",
+  "nom": "àŋùti",
+  "verbe": "dà",
+  "acceptions": [
+   {
+    "sens": "tirer une flèche",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 20:20",
+     "1 Samuel 20:36"
+    ],
+    "exemples": [
+     {
+      "mina": "eye Yonatàn dà àŋùtia",
+      "trad": "et Jonatan tira la flèche",
+      "ref": "1 Samuel 20:36"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èŋùkègbè",
+  "cat": "nom",
+  "sens": "lendemain",
+  "exemple": "wètri djè èdji be èŋùkègbèa",
+  "trad": "le lendemain de la nouvelle lune",
+  "ref": "1 Samuel 20:27",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "lendemain",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 20:27"
+    ],
+    "exemples": [
+     {
+      "mina": "wètri djè èdji be èŋùkègbèa",
+      "trad": "le lendemain de la nouvelle lune",
+      "ref": "1 Samuel 20:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tra̰mɔ",
+  "cat": "adjectif",
+  "sens": "dévoyé (litt. qui s'écarte du chemin)",
+  "exemple": "nyɔ̰nù tra̰mɔ be èvi kèa",
+  "trad": "fils d'une femme dévoyée",
+  "ref": "1 Samuel 20:30",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "dévoyé (litt. qui s'écarte du chemin)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 20:30"
+    ],
+    "exemples": [
+     {
+      "mina": "nyɔ̰nù tra̰mɔ be èvi kèa",
+      "trad": "fils d'une femme dévoyée",
+      "ref": "1 Samuel 20:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè èxlɔ̰",
+  "cat": "expression",
+  "sens": "(djè èxlɔ̰ X) devenir l'ami de X",
+  "exemple": "wò djè èxlɔ̰ Jesè be èvia",
+  "trad": "tu es l'ami du fils de Jessé",
+  "ref": "1 Samuel 20:30",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "(djè èxlɔ̰ X) devenir l'ami de X",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 20:30",
+     "Luc 16:9"
+    ],
+    "exemples": [
+     {
+      "mina": "wò djè èxlɔ̰ Jesè be èvia",
+      "trad": "tu es l'ami du fils de Jessé",
+      "ref": "1 Samuel 20:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nya ènu",
+  "cat": "syntagme verbal",
+  "sens": "être sage, avoir du bon sens",
+  "exemple": "Ne wò ŋutɔ, wò nya ènua",
+  "trad": "si tu as du bon sens",
+  "ref": "1 Samuel 20:31",
+  "statut": "attesté",
+  "nom": "ènu",
+  "verbe": "nya",
+  "acceptions": [
+   {
+    "sens": "être sage, avoir du bon sens",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 20:31"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne wò ŋutɔ, wò nya ènua",
+      "trad": "si tu as du bon sens",
+      "ref": "1 Samuel 20:31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tì",
+  "cat": "verbe",
+  "sens": "lasser, épuiser",
+  "exemple": "wo fa̰ àvi kaka be tì wo",
+  "trad": "ils pleurèrent jusqu'à n'en plus pouvoir",
+  "ref": "1 Samuel 20:41",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "lasser, épuiser",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 20:41"
+    ],
+    "exemples": [
+     {
+      "mina": "wo fa̰ àvi kaka be tì wo",
+      "trad": "ils pleurèrent jusqu'à n'en plus pouvoir",
+      "ref": "1 Samuel 20:41"
      }
     ]
    }
