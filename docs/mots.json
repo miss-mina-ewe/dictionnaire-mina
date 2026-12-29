@@ -10871,7 +10871,24 @@
   "exemple": "Ma ɖùzò ku mì",
   "trad": "je ferai alliance avec vous",
   "ref": "Genèse 9:11",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire alliance",
+    "exemples": [
+     {
+      "mina": "Ma ɖùzò ku mì",
+      "trad": "je ferai alliance avec vous",
+      "ref": "Genèse 9:11"
+     }
+    ],
+    "preuves": [
+     "Genèse 9:11",
+     "1 Samuel 11:2"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ɖù àɖuklui",
@@ -19999,6 +20016,32 @@
   "trad": "petits et grands",
   "ref": "Genèse 6:7",
   "statut": "confirmé"
+ },
+ {
+  "mot": "ga̰ga̰",
+  "cat": "nom",
+  "sens": "sécurité, le fait d'être sauvé",
+  "exemple": "eye mì va nɔ̀ ànyi lè ga̰ga̰ blibo mè",
+  "trad": "et vous avez fini par vivre en pleine sécurité",
+  "ref": "1 Samuel 12:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sécurité, le fait d'être sauvé",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 12:11",
+     "Actes 27:34"
+    ],
+    "exemples": [
+     {
+      "mina": "eye mì va nɔ̀ ànyi lè ga̰ga̰ blibo mè",
+      "trad": "et vous avez fini par vivre en pleine sécurité",
+      "ref": "1 Samuel 12:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ga̰ga̰ ɖe",
@@ -31512,11 +31555,42 @@
  {
   "mot": "nɔ̀ … dji",
   "cat": "expression",
-  "sens": "être sur",
+  "sens": "être sur, assiéger (litt. rester sur)",
   "exemple": "la nɔ̀ èsrɔ̰ wò dji",
   "trad": "sera tournée vers ton mari",
   "ref": "Genèse 3:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être sur",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 3:16"
+    ],
+    "exemples": [
+     {
+      "mina": "la nɔ̀ èsrɔ̰ wò dji",
+      "trad": "sera tournée vers ton mari",
+      "ref": "Genèse 3:16"
+     }
+    ],
+    "repris": true
+   },
+   {
+    "sens": "assiéger (litt. rester sur)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 11:1"
+    ],
+    "exemples": [
+     {
+      "mina": "va nɔ̀ Yabɛ̀s be èdùa dji",
+      "trad": "vint assiéger la ville de Yabech",
+      "ref": "1 Samuel 11:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nu",
@@ -34585,7 +34659,24 @@
   "statut": "confirmé",
   "verbe": "sè",
   "nom": "ètonu",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "obéir à",
+    "exemples": [
+     {
+      "mina": "E sènà ètonu na wo",
+      "trad": "il leur obéissait",
+      "ref": "Luc 2:51"
+     }
+    ],
+    "preuves": [
+     "Luc 2:51",
+     "1 Samuel 12:15"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "sè gɔ̰mè",
@@ -37960,7 +38051,8 @@
     "statut": "confirmé",
     "preuves": [
      "Actes 21:28",
-     "1 Samuel 7:12"
+     "1 Samuel 7:12",
+     "1 Samuel 11:3"
     ],
     "exemples": [
      {
@@ -44815,7 +44907,24 @@
   "exemple": "Mù la trɔ wɔ̀ zòɖùɖu ku wò",
   "trad": "mais moi, je ferai alliance avec toi",
   "ref": "Genèse 6:18",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire alliance avec",
+    "exemples": [
+     {
+      "mina": "Mù la trɔ wɔ̀ zòɖùɖu ku wò",
+      "trad": "mais moi, je ferai alliance avec toi",
+      "ref": "Genèse 6:18"
+     }
+    ],
+    "preuves": [
+     "Genèse 6:18",
+     "1 Samuel 11:1"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "wɔ̀ … kluvi",
@@ -49724,7 +49833,24 @@
   "exemple": "E le do hèhè",
   "trad": "il sanglotait, pleurait à grands cris",
   "ref": "Genèse 45:2",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sangloter",
+    "exemples": [
+     {
+      "mina": "E le do hèhè",
+      "trad": "il sanglotait, pleurait à grands cris",
+      "ref": "Genèse 45:2"
+     }
+    ],
+    "preuves": [
+     "Genèse 45:2",
+     "1 Samuel 11:4"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ètɔvi",
@@ -53478,7 +53604,24 @@
   "exemple": "Mawu ŋɛ̰ ŋùkuvi pu woa dji",
   "trad": "Dieu a fermé les yeux sur elles",
   "ref": "Actes 17:30",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fermer les yeux sur",
+    "exemples": [
+     {
+      "mina": "Mawu ŋɛ̰ ŋùkuvi pu woa dji",
+      "trad": "Dieu a fermé les yeux sur elles",
+      "ref": "Actes 17:30"
+     }
+    ],
+    "preuves": [
+     "Actes 17:30",
+     "1 Samuel 12:3"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "yàkà yàkà",
@@ -61259,7 +61402,8 @@
     "statut": "confirmé",
     "preuves": [
      "Actes 11:23",
-     "Actes 8:10"
+     "Actes 8:10",
+     "1 Samuel 12:14"
     ],
     "exemples": [
      {
@@ -69532,13 +69676,14 @@
   "exemple": "ne woa yì, wɔ̀ àkpedo vɔsa",
   "trad": "pour aller offrir le sacrifice d'action de grâce",
   "ref": "1 Samuel 1:21",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "sacrifice d'action de grâce",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 1:21"
+     "1 Samuel 1:21",
+     "1 Samuel 11:15"
     ],
     "exemples": [
      {
@@ -71717,15 +71862,16 @@
   "exemple": "wo ɖùnà èza̰nu",
   "trad": "ils acceptaient des pots-de-vin",
   "ref": "1 Samuel 8:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "ɖù",
   "nom": "èza̰nu",
   "acceptions": [
    {
     "sens": "accepter un pot-de-vin, se laisser corrompre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 8:3"
+     "1 Samuel 8:3",
+     "1 Samuel 12:3"
     ],
     "exemples": [
      {
@@ -71751,7 +71897,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 8:5",
-     "1 Samuel 8:22"
+     "1 Samuel 8:22",
+     "1 Samuel 12:17"
     ],
     "exemples": [
      {
@@ -72676,6 +72823,666 @@
       "mina": "Èfìɔ bùbùtɔa ne nɔ̀ àgbè",
       "trad": "vive le roi honorable",
       "ref": "1 Samuel 10:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fɔ̰ àhùa",
+  "cat": "syntagme verbal",
+  "sens": "partir en guerre (litt. lever la guerre)",
+  "exemple": "Nahas fɔ̰ àhùa",
+  "trad": "Nahach partit en guerre",
+  "ref": "1 Samuel 11:1",
+  "statut": "attesté",
+  "verbe": "fɔ̰",
+  "nom": "àhùa",
+  "acceptions": [
+   {
+    "sens": "partir en guerre (litt. lever la guerre)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 11:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Nahas fɔ̰ àhùa",
+      "trad": "Nahach partit en guerre",
+      "ref": "1 Samuel 11:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bɔ̀bɔ̀ … ɖokoe na",
+  "cat": "expression",
+  "sens": "se soumettre à (litt. s'abaisser devant)",
+  "exemple": "ne mia bɔ̀bɔ̀ mia ɖokoe na wò",
+  "trad": "pour que nous nous soumettions à toi",
+  "ref": "1 Samuel 11:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se soumettre à (litt. s'abaisser devant)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 11:1"
+    ],
+    "exemples": [
+     {
+      "mina": "ne mia bɔ̀bɔ̀ mia ɖokoe na wò",
+      "trad": "pour que nous nous soumettions à toi",
+      "ref": "1 Samuel 11:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋɔ",
+  "cat": "verbe",
+  "sens": "percer, crever",
+  "exemple": "mù ɖo la ŋɔ ɖùsi mè be ŋùkuvia",
+  "trad": "je dois crever l'œil droit",
+  "ref": "1 Samuel 11:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "percer, crever",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 11:2",
+     "Genèse 7:11"
+    ],
+    "exemples": [
+     {
+      "mina": "mù ɖo la ŋɔ ɖùsi mè be ŋùkuvia",
+      "trad": "je dois crever l'œil droit",
+      "ref": "1 Samuel 11:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖìgbɔ",
+  "cat": "verbe",
+  "sens": "humilier",
+  "exemple": "ne ma sɔ ɖìgbɔ Izràɛlviwo be dùkɔ̰a keŋu",
+  "trad": "pour humilier tout le peuple des Israélites",
+  "ref": "1 Samuel 11:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "humilier",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 11:2"
+    ],
+    "exemples": [
+     {
+      "mina": "ne ma sɔ ɖìgbɔ Izràɛlviwo be dùkɔ̰a keŋu",
+      "trad": "pour humilier tout le peuple des Israélites",
+      "ref": "1 Samuel 11:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "na èta",
+  "cat": "syntagme verbal",
+  "sens": "se rendre (litt. donner la tête)",
+  "exemple": "mi la to va gbɔ wò, la va na èta",
+  "trad": "nous sortirons vers toi et nous nous rendrons",
+  "ref": "1 Samuel 11:3",
+  "statut": "attesté",
+  "verbe": "na",
+  "nom": "èta",
+  "acceptions": [
+   {
+    "sens": "se rendre (litt. donner la tête)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 11:3"
+    ],
+    "exemples": [
+     {
+      "mina": "mi la to va gbɔ wò, la va na èta",
+      "trad": "nous sortirons vers toi et nous nous rendrons",
+      "ref": "1 Samuel 11:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè àmània na",
+  "cat": "expression",
+  "sens": "raconter à, faire un rapport à",
+  "exemple": "eye wo ɖè àmània na Gibea be èdùamètɔwo",
+  "trad": "et ils racontèrent l'affaire aux habitants de Guibéa",
+  "ref": "1 Samuel 11:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "raconter à, faire un rapport à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 11:4"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo ɖè àmània na Gibea be èdùamètɔwo",
+      "trad": "et ils racontèrent l'affaire aux habitants de Guibéa",
+      "ref": "1 Samuel 11:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "flì",
+  "cat": "verbe",
+  "sens": "découper, couper en morceaux",
+  "exemple": "Saolò le ènyì èvè, flì wo",
+  "trad": "Saül prit deux bœufs et les découpa",
+  "ref": "1 Samuel 11:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "découper, couper en morceaux",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 11:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò le ènyì èvè, flì wo",
+      "trad": "Saül prit deux bœufs et les découpa",
+      "ref": "1 Samuel 11:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fìflì",
+  "cat": "nom",
+  "sens": "morceau découpé",
+  "exemple": "sɔ fìflìawo do àsi na àmèdɔ̰dɔ̰wo",
+  "trad": "remit les morceaux aux messagers",
+  "ref": "1 Samuel 11:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "morceau découpé",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 11:7"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ fìflìawo do àsi na àmèdɔ̰dɔ̰wo",
+      "trad": "remit les morceaux aux messagers",
+      "ref": "1 Samuel 11:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àŋɛ̀do",
+  "cat": "nom",
+  "sens": "annonce",
+  "exemple": "ku àŋɛ̀do be",
+  "trad": "avec cette annonce",
+  "ref": "1 Samuel 11:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "annonce",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 11:7"
+    ],
+    "exemples": [
+     {
+      "mina": "ku àŋɛ̀do be",
+      "trad": "avec cette annonce",
+      "ref": "1 Samuel 11:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɔ̀ ɖèka",
+  "cat": "numéral",
+  "sens": "100, cent (dans les nombres composés)",
+  "exemple": "àgbètɔ hotu àlɔ̀ ɖèka-èkàtsi èwo",
+  "trad": "trois cent mille personnes (2 000 × 150)",
+  "ref": "1 Samuel 11:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "100, cent (dans les nombres composés)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 11:8"
+    ],
+    "exemples": [
+     {
+      "mina": "àgbètɔ hotu àlɔ̀ ɖèka-èkàtsi èwo",
+      "trad": "trois cent mille personnes (2 000 × 150)",
+      "ref": "1 Samuel 11:8"
+     }
+    ],
+    "var": "àlɔ̀"
+   }
+  ]
+ },
+ {
+  "mot": "xixe mè xɔ̀zò",
+  "cat": "expression",
+  "sens": "il fait chaud",
+  "exemple": "wàlɛbɛ kè xixea mè la xɔ̀zò wua",
+  "trad": "au moment où il fera le plus chaud",
+  "ref": "1 Samuel 11:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "il fait chaud",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 11:9"
+    ],
+    "exemples": [
+     {
+      "mina": "wàlɛbɛ kè xixea mè la xɔ̀zò wua",
+      "trad": "au moment où il fera le plus chaud",
+      "ref": "1 Samuel 11:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dɔ̰ŋùkusu djàse",
+  "cat": "expression",
+  "sens": "grande chaleur du jour, vers midi",
+  "exemple": "kaka va na dɔ̰ŋùkusu djàse",
+  "trad": "jusqu'à la grande chaleur du jour",
+  "ref": "1 Samuel 11:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "grande chaleur du jour, vers midi",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 11:11",
+     "Genèse 18:1"
+    ],
+    "exemples": [
+     {
+      "mina": "kaka va na dɔ̰ŋùkusu djàse",
+      "trad": "jusqu'à la grande chaleur du jour",
+      "ref": "1 Samuel 11:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdjiɖùɖu",
+  "cat": "nom",
+  "sens": "victoire",
+  "exemple": "Tɔhonɔ̀ na èdjiɖùɖu ga̰ ɖe Izràɛl-dùkɔ̰a",
+  "trad": "le Seigneur a donné une grande victoire au peuple d'Israël",
+  "ref": "1 Samuel 11:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "victoire",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 11:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ na èdjiɖùɖu ga̰ ɖe Izràɛl-dùkɔ̰a",
+      "trad": "le Seigneur a donné une grande victoire au peuple d'Israël",
+      "ref": "1 Samuel 11:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo èkpe … dji",
+  "cat": "expression",
+  "sens": "confirmer, fixer (litt. mettre une pierre sur)",
+  "exemple": "ne mia ɖo èkpe Saolò be èfìɔɖùɖua dji",
+  "trad": "pour confirmer la royauté de Saül",
+  "ref": "1 Samuel 11:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "confirmer, fixer (litt. mettre une pierre sur)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 11:14",
+     "Genèse 41:32"
+    ],
+    "exemples": [
+     {
+      "mina": "ne mia ɖo èkpe Saolò be èfìɔɖùɖua dji",
+      "trad": "pour confirmer la royauté de Saül",
+      "ref": "1 Samuel 11:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èta ɣe na",
+  "cat": "expression",
+  "sens": "avoir les cheveux blancs (la personne est complément)",
+  "exemple": "eye èta ɣe na mù",
+  "trad": "et mes cheveux ont blanchi",
+  "ref": "1 Samuel 12:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avoir les cheveux blancs (la personne est complément)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 12:2"
+    ],
+    "exemples": [
+     {
+      "mina": "eye èta ɣe na mù",
+      "trad": "et mes cheveux ont blanchi",
+      "ref": "1 Samuel 12:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè klalò",
+  "cat": "expression",
+  "sens": "être prêt",
+  "exemple": "mù lè klalò, la tu èfɛ̰",
+  "trad": "je suis prêt à dédommager",
+  "ref": "1 Samuel 12:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être prêt",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 12:3"
+    ],
+    "exemples": [
+     {
+      "mina": "mù lè klalò, la tu èfɛ̰",
+      "trad": "je suis prêt à dédommager",
+      "ref": "1 Samuel 12:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖùblu lè … dji",
+  "cat": "expression",
+  "sens": "faire du tort à, abuser de",
+  "exemple": "Wò mu ɖùblu lè àmè ɖe dji ò",
+  "trad": "tu n'as fait de tort à personne",
+  "ref": "1 Samuel 12:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faire du tort à, abuser de",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 12:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò mu ɖùblu lè àmè ɖe dji ò",
+      "trad": "tu n'as fait de tort à personne",
+      "ref": "1 Samuel 12:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ àgɔ̀djèdje na",
+  "cat": "expression",
+  "sens": "reprocher une faute à",
+  "exemple": "mì mu le sɔ àgɔ̀djèdje ɖe na mù ò",
+  "trad": "vous ne me reprochez aucune faute",
+  "ref": "1 Samuel 12:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "reprocher une faute à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 12:5"
+    ],
+    "exemples": [
+     {
+      "mina": "mì mu le sɔ àgɔ̀djèdje ɖe na mù ò",
+      "trad": "vous ne me reprochez aucune faute",
+      "ref": "1 Samuel 12:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖoŋù … dji na",
+  "cat": "expression",
+  "sens": "rappeler (quelque chose) à",
+  "exemple": "ne ma ɖoŋù àdɔ̀mè nyuɛ̰ kèwo keŋu be wɔ̀ na mìa ku mìa tɔgbewoa dji na mì",
+  "trad": "que je vous rappelle tous les bienfaits qu'il a accordés à vous et à vos ancêtres",
+  "ref": "1 Samuel 12:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "rappeler (quelque chose) à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 12:7"
+    ],
+    "exemples": [
+     {
+      "mina": "ne ma ɖoŋù àdɔ̀mè nyuɛ̰ kèwo keŋu be wɔ̀ na mìa ku mìa tɔgbewoa dji na mì",
+      "trad": "que je vous rappelle tous les bienfaits qu'il a accordés à vous et à vos ancêtres",
+      "ref": "1 Samuel 12:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do àpa yɔ",
+  "cat": "expression",
+  "sens": "appeler en criant",
+  "exemple": "Izràɛlviwo do àpa yɔ Tɔhonɔ̀",
+  "trad": "les Israélites appelèrent le Seigneur en criant",
+  "ref": "1 Samuel 12:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "appeler en criant",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 12:8",
+     "1 Samuel 12:10",
+     "Luc 16:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Izràɛlviwo do àpa yɔ Tɔhonɔ̀",
+      "trad": "les Israélites appelèrent le Seigneur en criant",
+      "ref": "1 Samuel 12:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nùkunu",
+  "cat": "nom",
+  "sens": "prodige, merveille",
+  "exemple": "ne mìa kpɔ nùkunu ga̰ kè Tɔhonɔ̀ la wɔ̀ fifì",
+  "trad": "pour voir le grand prodige que le Seigneur va faire maintenant",
+  "ref": "1 Samuel 12:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "prodige, merveille",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 12:16"
+    ],
+    "exemples": [
+     {
+      "mina": "ne mìa kpɔ nùkunu ga̰ kè Tɔhonɔ̀ la wɔ̀ fifì",
+      "trad": "pour voir le grand prodige que le Seigneur va faire maintenant",
+      "ref": "1 Samuel 12:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ku ènu na",
+  "cat": "expression",
+  "sens": "stupéfier, laisser sans voix (litt. faire mourir la bouche à)",
+  "exemple": "eye be la ku ènu na àmè sia àmè kè la sè èa",
+  "trad": "et elle laissera sans voix toute personne qui l'apprendra",
+  "ref": "1 Samuel 3:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "stupéfier, laisser sans voix (litt. faire mourir la bouche à)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 3:11"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be la ku ènu na àmè sia àmè kè la sè èa",
+      "trad": "et elle laissera sans voix toute personne qui l'apprendra",
+      "ref": "1 Samuel 3:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èlù yàya",
+  "cat": "nom",
+  "sens": "moisson du blé",
+  "exemple": "Mu nyi èlù yàya hùenu ye mi lè fifì òa",
+  "trad": "n'est-ce pas le temps de la moisson du blé ?",
+  "ref": "1 Samuel 12:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "moisson du blé",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 12:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Mu nyi èlù yàya hùenu ye mi lè fifì òa",
+      "trad": "n'est-ce pas le temps de la moisson du blé ?",
+      "ref": "1 Samuel 12:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu bàɖà",
+  "cat": "nom",
+  "sens": "mauvaise action",
+  "exemple": "mi wɔ̀ ènu bàɖà",
+  "trad": "nous avons fait une mauvaise chose",
+  "ref": "1 Samuel 12:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mauvaise action",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 12:19"
+    ],
+    "exemples": [
+     {
+      "mina": "mi wɔ̀ ènu bàɖà",
+      "trad": "nous avons fait une mauvaise chose",
+      "ref": "1 Samuel 12:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ pu … dji",
+  "cat": "expression",
+  "sens": "ajouter à (litt. jeter sur)",
+  "exemple": "sɔ pu miabe ènuvuɛ̰ gbogbowo dji",
+  "trad": "qui s'ajoute à nos nombreux péchés",
+  "ref": "1 Samuel 12:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ajouter à (litt. jeter sur)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 12:19"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ pu miabe ènuvuɛ̰ gbogbowo dji",
+      "trad": "qui s'ajoute à nos nombreux péchés",
+      "ref": "1 Samuel 12:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ànùkuawɔ̀wɔ",
+  "cat": "nom",
+  "sens": "fidélité, le fait d'agir avec fidélité",
+  "exemple": "mì sumɔ ɛ̀ lè ànùkuawɔ̀wɔ mè",
+  "trad": "servez-le avec fidélité",
+  "ref": "1 Samuel 12:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fidélité, le fait d'agir avec fidélité",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 12:24"
+    ],
+    "exemples": [
+     {
+      "mina": "mì sumɔ ɛ̀ lè ànùkuawɔ̀wɔ mè",
+      "trad": "servez-le avec fidélité",
+      "ref": "1 Samuel 12:24"
      }
     ]
    }

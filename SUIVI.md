@@ -8,9 +8,9 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (29 décembre 2026)
-- **4177 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
-- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14 et 1 Samuel 1-10 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel en cours** : chapitres 1 à 10 versés le 29 décembre 2026. Prochain : 1 Samuel 11.
+- **4204 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14 et 1 Samuel 1-12 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
+- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel en cours** : chapitres 1 à 12 versés le 29 décembre 2026. Prochain : 1 Samuel 13.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
 ## Google et la suite du site (28 décembre 2026)
@@ -140,8 +140,8 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Tobit 13, laissé de côté car « (?) » : *ègũ tito* (profondeur ?).
 - Tobit 14, laissés de côté car « (?) » : *ci toto* (rester vide ?), *ètù* (entrailles ?), *èvuɛ̃ jɔ̀jɔ* (méchanceté ?).
 - 1 Samuel 1 : rien, aucune ligne « (?) ». 1 Samuel 2, laissés de côté car « (?) » : *gli* (bondir de joie ?), *àlɛ̃ŋudà be àkɔta-dàbla* (pagne de prêtre, en laine ou en lin ?).
-- 1 Samuel 3, laissés de côté car « (?) » : *kpàtà-kpàtà* au sens de « facilement, souvent », *ku ènu na* (stupéfier ?). 1 Samuel 4 : rien, aucune ligne « (?) ».
-- 1 Samuel 5, laissé de côté car « (?) » : *wunu* (trop ?). 1 Samuel 6 à 8 et 10 : rien, aucune ligne « (?) ». 1 Samuel 9, laissé de côté : *X si àlɔ̀mè lè* (avoir des moyens ?).
+- 1 Samuel 3, laissés de côté car « (?) » : *kpàtà-kpàtà* au sens de « facilement, souvent » (*ku ènu na*, stupéfier, versé depuis : confirmé par *nùkunu*, 1 Samuel 12:16). 1 Samuel 4 : rien, aucune ligne « (?) ».
+- 1 Samuel 5, laissé de côté car « (?) » : *wunu* (trop ?). 1 Samuel 6 à 8 et 10 : rien, aucune ligne « (?) ». 1 Samuel 9, laissé de côté : *X si àlɔ̀mè lè* (avoir des moyens ?). 1 Samuel 11 : rien. 1 Samuel 12, laissés de côté : *àɖùflui tɔ̀* (sans salaire ?), *sɛ̃ èta mè ɖo … ŋuti* (être dur envers ?), *jro* au sens de « seulement ».
 - À trancher par l'autrice : *kpà àbòbo* garde « s'inquiéter » (Actes 20:10) à côté de « pousser de grands cris » (1 Samuel 4:5) ; le premier sens est peut-être à retirer.
 
 ## Mots de Lomé à verser vendredi (notés le 28 décembre 2026)
