@@ -12166,7 +12166,7 @@
  {
   "mot": "djo",
   "cat": "verbe",
-  "sens": "partir",
+  "sens": "partir, en venir à, se mettre à (suivi d'un verbe)",
   "exemple": "djo lè e dji",
   "trad": "la quitta",
   "ref": "Marc 1:31",
@@ -12186,6 +12186,22 @@
       "mina": "djo lè e dji",
       "trad": "la quitta",
       "ref": "Marc 1:31"
+     }
+    ]
+   },
+   {
+    "sens": "en venir à, se mettre à (suivi d'un verbe)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 10:2",
+     "1 Samuel 9:5",
+     "Marc 14:37"
+    ],
+    "exemples": [
+     {
+      "mina": "vɔ̀a e djo le xànu ɖo mìa ta",
+      "trad": "mais il s'est mis à s'inquiéter pour vous",
+      "ref": "1 Samuel 10:2"
      }
     ]
    }
@@ -14063,7 +14079,24 @@
   "exemple": "lè àlùbatrò be ègòvi mèa",
   "trad": "dans un petit flacon d'albâtre",
   "ref": "Luc 7:37",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "petit flacon",
+    "exemples": [
+     {
+      "mina": "lè àlùbatrò be ègòvi mèa",
+      "trad": "dans un petit flacon d'albâtre",
+      "ref": "Luc 7:37"
+     }
+    ],
+    "preuves": [
+     "Luc 7:37",
+     "1 Samuel 10:1"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ègṵ",
@@ -23900,7 +23933,25 @@
   "exemple": "nɔ pò àsihṵvi kudo kàsa̰ŋùgu",
   "trad": "en jouant du tambourin et de la lyre",
   "ref": "Genèse 31:27",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lyre, instrument à cordes",
+    "exemples": [
+     {
+      "mina": "nɔ pò àsihṵvi kudo kàsa̰ŋùgu",
+      "trad": "en jouant du tambourin et de la lyre",
+      "ref": "Genèse 31:27"
+     }
+    ],
+    "preuves": [
+     "Genèse 31:27",
+     "1 Samuel 10:5"
+    ],
+    "statut": "confirmé",
+    "var": "èkàsa̰ŋùgu"
+   }
+  ]
  },
  {
   "mot": "kàtɔ̰̀",
@@ -28566,7 +28617,25 @@
   "exemple": "kaka yì Mɔ̀re be lokòtia gbɔ",
   "trad": "jusqu'au chêne de Moré",
   "ref": "Genèse 12:6",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "grand arbre, chêne",
+    "exemples": [
+     {
+      "mina": "kaka yì Mɔ̀re be lokòtia gbɔ",
+      "trad": "jusqu'au chêne de Moré",
+      "ref": "Genèse 12:6"
+     }
+    ],
+    "preuves": [
+     "Genèse 12:6",
+     "1 Samuel 10:3"
+    ],
+    "statut": "confirmé",
+    "var": "logòti"
+   }
+  ]
  },
  {
   "mot": "lòlò",
@@ -36445,7 +36514,8 @@
     "statut": "confirmé",
     "preuves": [
      "Luc 19:12",
-     "Actes 25:23"
+     "Actes 25:23",
+     "1 Samuel 9:1"
     ],
     "exemples": [
      {
@@ -37778,13 +37848,14 @@
   "exemple": "Àhùaga ga̰a zɔ̰ gogo Paolò",
   "trad": "le commandant s'approcha de Paul",
   "ref": "Actes 21:33",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "s'approcher de",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 21:33"
+     "Actes 21:33",
+     "1 Samuel 9:18"
     ],
     "exemples": [
      {
@@ -53938,7 +54009,7 @@
   "exemple": "Yesù do èlo na àmè kpekpeawo",
   "trad": "Jésus dit une parabole aux invités",
   "ref": "Luc 14:7",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "invité",
@@ -53954,7 +54025,13 @@
       "trad": "va dire aux invités de venir",
       "ref": "Luc 14:17"
      }
-    ]
+    ],
+    "preuves": [
+     "Luc 14:7",
+     "Luc 14:17",
+     "1 Samuel 9:13"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -54380,7 +54457,13 @@
       "trad": "les premières villes de son royaume",
       "ref": "Genèse 10:10"
      }
-    ]
+    ],
+    "preuves": [
+     "Luc 21:10",
+     "Genèse 10:10",
+     "1 Samuel 10:18"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -58914,7 +58997,25 @@
   "exemple": "ku èlù be àgba̰ na èsɔ àkɛtɛ-nɔ àtɔ̰",
   "trad": "et cinq ânesses de blé",
   "ref": "Genèse 45:23",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ânesse",
+    "exemples": [
+     {
+      "mina": "ku èlù be àgba̰ na èsɔ àkɛtɛ-nɔ àtɔ̰",
+      "trad": "et cinq ânesses de blé",
+      "ref": "Genèse 45:23"
+     }
+    ],
+    "preuves": [
+     "Genèse 45:23",
+     "1 Samuel 9:3"
+    ],
+    "statut": "confirmé",
+    "var": "èsɔ-àkɛtɛ-nɔ"
+   }
+  ]
  },
  {
   "mot": "da̰gba̰-da̰gba̰",
@@ -61723,7 +61824,7 @@
  {
   "mot": "tsa̰tsa̰",
   "cat": "adjectif",
-  "sens": "choisi",
+  "sens": "choisi, choix",
   "exemple": "E nyi èdù tsa̰tsa̰",
   "trad": "c'est la ville choisie",
   "ref": "Tobit 1:4",
@@ -61741,6 +61842,21 @@
       "mina": "E nyi èdù tsa̰tsa̰",
       "trad": "c'est la ville choisie",
       "ref": "Tobit 1:4"
+     }
+    ]
+   },
+   {
+    "sens": "choix",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 10:20",
+     "1 Samuel 10:21"
+    ],
+    "exemples": [
+     {
+      "mina": "tsa̰tsa̰a va djè Bɛnyamìn be kɔ̀taa dji",
+      "trad": "le choix tomba sur la tribu de Benjamin",
+      "ref": "1 Samuel 10:20"
      }
     ]
    }
@@ -69601,13 +69717,14 @@
   "exemple": "Ka̰lìwɔ̀tɔwo be àŋùdàtiwo ŋɛ̰",
   "trad": "les arcs des guerriers se sont brisés",
   "ref": "1 Samuel 2:4",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "guerrier puissant, brave",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 2:4"
+     "1 Samuel 2:4",
+     "1 Samuel 10:26"
     ],
     "exemples": [
      {
@@ -70139,13 +70256,14 @@
   "exemple": "Ɖe ye Tɔhonɔ̀ djro be ye à tsrɔ̰ wo",
   "trad": "c'est que le Seigneur voulait les faire périr",
   "ref": "1 Samuel 2:25",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "c'est que (explication)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 2:25"
+     "1 Samuel 2:25",
+     "1 Samuel 10:11"
     ],
     "exemples": [
      {
@@ -70419,13 +70537,14 @@
   "exemple": "eye Tɔhonɔ̀ lè ku ì",
   "trad": "et le Seigneur était avec lui",
   "ref": "1 Samuel 3:19",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "être avec, accompagner",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 3:19"
+     "1 Samuel 3:19",
+     "1 Samuel 10:7"
     ],
     "exemples": [
      {
@@ -71297,13 +71416,14 @@
   "exemple": "sɔ wɔ̀ ɖèkawɔ̀wɔ vɔsa na Tɔhonɔ̀",
   "trad": "pour en faire un sacrifice de communion pour le Seigneur",
   "ref": "1 Samuel 6:15",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "sacrifice de communion",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 6:15"
+     "1 Samuel 6:15",
+     "1 Samuel 10:8"
     ],
     "exemples": [
      {
@@ -71657,7 +71777,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 8:10",
-     "1 Samuel 8:21"
+     "1 Samuel 8:21",
+     "1 Samuel 9:27"
     ],
     "exemples": [
      {
@@ -71780,13 +71901,14 @@
   "exemple": "yebe ènuɖàtɔwo ku kpɔ̰nɔmètɔwo",
   "trad": "ses cuisinières et ses boulangères",
   "ref": "1 Samuel 8:13",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "cuisinier, cuisinière",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 8:13"
+     "1 Samuel 8:13",
+     "1 Samuel 9:23"
     ],
     "exemples": [
      {
@@ -71893,6 +72015,667 @@
       "mina": "na ye ŋutɔ be za̰za̰",
       "trad": "pour son propre usage",
       "ref": "1 Samuel 8:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè ɖèkadjɛ",
+  "cat": "expression",
+  "sens": "être un beau jeune homme",
+  "exemple": "Kis ɖo ŋusùvi djè ɖèkadjɛ ɖe",
+  "trad": "Quich avait un fils, un beau jeune homme",
+  "ref": "1 Samuel 9:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être un beau jeune homme",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 9:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Kis ɖo ŋusùvi djè ɖèkadjɛ ɖe",
+      "trad": "Quich avait un fils, un beau jeune homme",
+      "ref": "1 Samuel 9:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ̀ èta ku",
+  "cat": "expression",
+  "sens": "être de la même taille que (litt. égal de tête)",
+  "exemple": "àlo, sɔ̀ èta ku ì ò",
+  "trad": "ni de la même taille que lui",
+  "ref": "1 Samuel 9:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être de la même taille que (litt. égal de tête)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 9:2"
+    ],
+    "exemples": [
+     {
+      "mina": "àlo, sɔ̀ èta ku ì ò",
+      "trad": "ni de la même taille que lui",
+      "ref": "1 Samuel 9:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɛ̰ àbɔta na",
+  "cat": "expression",
+  "sens": "arriver à l'épaule de",
+  "exemple": "àmè ɖekpe mu sɛ̰ àbɔta na ɛ̀ ò",
+  "trad": "personne ne lui arrivait à l'épaule",
+  "ref": "1 Samuel 10:23",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "arriver à l'épaule de",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 10:23",
+     "1 Samuel 9:2"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè ɖekpe mu sɛ̰ àbɔta na ɛ̀ ò",
+      "trad": "personne ne lui arrivait à l'épaule",
+      "ref": "1 Samuel 10:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpe ɖo ŋutitɔ",
+  "cat": "nom",
+  "sens": "compagnon, aide",
+  "exemple": "Saolò ku yebe kpe ɖo ŋutitɔa",
+  "trad": "Saül et son compagnon",
+  "ref": "1 Samuel 9:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "compagnon, aide",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 9:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò ku yebe kpe ɖo ŋutitɔa",
+      "trad": "Saül et son compagnon",
+      "ref": "1 Samuel 9:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xànu ɖo … ta",
+  "cat": "expression",
+  "sens": "s'inquiéter pour",
+  "exemple": "e djo le xànu ɖo mìa ta",
+  "trad": "il s'est mis à s'inquiéter pour vous",
+  "ref": "1 Samuel 10:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'inquiéter pour",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 10:2",
+     "1 Samuel 9:5"
+    ],
+    "exemples": [
+     {
+      "mina": "e djo le xànu ɖo mìa ta",
+      "trad": "il s'est mis à s'inquiéter pour vous",
+      "ref": "1 Samuel 10:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mama̰ ènègɔ̰",
+  "cat": "nom",
+  "sens": "quart (litt. quatrième part)",
+  "exemple": "Klòsalò-ga be mama̰ ènègɔ̰a be ɖe lè àsi nyè",
+  "trad": "j'ai sur moi un quart de pièce d'argent",
+  "ref": "1 Samuel 9:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "quart (litt. quatrième part)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 9:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Klòsalò-ga be mama̰ ènègɔ̰a be ɖe lè àsi nyè",
+      "trad": "j'ai sur moi un quart de pièce d'argent",
+      "ref": "1 Samuel 9:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènumèkpɔtɔ",
+  "cat": "nom",
+  "sens": "voyant (litt. celui qui voit dans les choses)",
+  "exemple": "Ènyè ye nyi ènumèkpɔtɔa",
+  "trad": "c'est moi, le voyant",
+  "ref": "1 Samuel 9:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "voyant (litt. celui qui voit dans les choses)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 9:19",
+     "1 Samuel 9:9",
+     "1 Samuel 9:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènyè ye nyi ènumèkpɔtɔa",
+      "trad": "c'est moi, le voyant",
+      "ref": "1 Samuel 9:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "… be ènyà lè e mè",
+  "cat": "expression",
+  "sens": "avoir raison (litt. sa parole est dedans)",
+  "exemple": "Àpo ènyà lè e mè",
+  "trad": "tu as raison",
+  "ref": "1 Samuel 9:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avoir raison (litt. sa parole est dedans)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 9:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Àpo ènyà lè e mè",
+      "trad": "tu as raison",
+      "ref": "1 Samuel 9:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfɔ̀ ne sɔ̀ na",
+  "cat": "expression",
+  "sens": "dépêche-toi, dépêchez-vous (litt. que le pied soit rapide)",
+  "exemple": "Àfɔ̀ ne sɔ̀ na mì",
+  "trad": "dépêchez-vous",
+  "ref": "1 Samuel 9:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "dépêche-toi, dépêchez-vous (litt. que le pied soit rapide)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 9:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Àfɔ̀ ne sɔ̀ na mì",
+      "trad": "dépêchez-vous",
+      "ref": "1 Samuel 9:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sìa … dàɖɛ",
+  "cat": "expression",
+  "sens": "prévenir d'avance",
+  "exemple": "Tɔhonɔ̀ sìa Samuɛl dàɖɛ",
+  "trad": "le Seigneur avait prévenu Samuel d'avance",
+  "ref": "1 Samuel 9:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "prévenir d'avance",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 9:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ sìa Samuɛl dàɖɛ",
+      "trad": "le Seigneur avait prévenu Samuel d'avance",
+      "ref": "1 Samuel 9:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tàflatsɛ",
+  "cat": "interjection",
+  "sens": "pardon, s'il te plaît",
+  "exemple": "Tàflatsɛ, djè ŋùkɔ̀ na mù",
+  "trad": "s'il te plaît, passe devant moi",
+  "ref": "1 Samuel 9:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pardon, s'il te plaît",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 9:19",
+     "Luc 14:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Tàflatsɛ, djè ŋùkɔ̀ na mù",
+      "trad": "s'il te plaît, passe devant moi",
+      "ref": "1 Samuel 9:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hɛ̰nu mèvi",
+  "cat": "nom",
+  "sens": "membre du clan",
+  "exemple": "Bɛnyamìn be hɛ̰nu mèvi kpò mù nyi",
+  "trad": "je ne suis qu'un membre du clan de Benjamin",
+  "ref": "1 Samuel 9:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "membre du clan",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 9:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Bɛnyamìn be hɛ̰nu mèvi kpò mù nyi",
+      "trad": "je ne suis qu'un membre du clan de Benjamin",
+      "ref": "1 Samuel 9:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènuɖùxɔ",
+  "cat": "nom",
+  "sens": "salle à manger",
+  "exemple": "yì ènuɖùxɔa mè",
+  "trad": "dans la salle à manger",
+  "ref": "1 Samuel 9:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "salle à manger",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 9:22"
+    ],
+    "exemples": [
+     {
+      "mina": "yì ènuɖùxɔa mè",
+      "trad": "dans la salle à manger",
+      "ref": "1 Samuel 9:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bùbu tèpe",
+  "cat": "nom",
+  "sens": "place d'honneur",
+  "exemple": "wo nɔ̀ ànyi ɖo bùbu tèpe",
+  "trad": "ils s'assirent à la place d'honneur",
+  "ref": "1 Samuel 9:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "place d'honneur",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 9:22"
+    ],
+    "exemples": [
+     {
+      "mina": "wo nɔ̀ ànyi ɖo bùbu tèpe",
+      "trad": "ils s'assirent à la place d'honneur",
+      "ref": "1 Samuel 9:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èxɔ̀ tamè",
+  "cat": "nom",
+  "sens": "toit (litt. dessus de la maison)",
+  "exemple": "nɔ̀ èxɔ̀ tamè gbàdjà dji",
+  "trad": "restèrent sur le toit en terrasse",
+  "ref": "1 Samuel 9:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "toit (litt. dessus de la maison)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 9:25"
+    ],
+    "exemples": [
+     {
+      "mina": "nɔ̀ èxɔ̀ tamè gbàdjà dji",
+      "trad": "restèrent sur le toit en terrasse",
+      "ref": "1 Samuel 9:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yì ŋùkɔ̀ vi ɖe",
+  "cat": "expression",
+  "sens": "avancer un peu",
+  "exemple": "Ne wò so funu, yì ŋùkɔ̀ vi ɖe a",
+  "trad": "quand tu seras parti de là et que tu auras avancé un peu",
+  "ref": "1 Samuel 10:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avancer un peu",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 10:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne wò so funu, yì ŋùkɔ̀ vi ɖe a",
+      "trad": "quand tu seras parti de là et que tu auras avancé un peu",
+      "ref": "1 Samuel 10:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɛ̰pe",
+  "cat": "nom",
+  "sens": "lieu de culte",
+  "exemple": "le yì Mawu sɛ̰pe le Betɛ̀l",
+  "trad": "allant au lieu de culte de Dieu à Béthel",
+  "ref": "1 Samuel 10:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "lieu de culte",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 10:3"
+    ],
+    "exemples": [
+     {
+      "mina": "le yì Mawu sɛ̰pe le Betɛ̀l",
+      "trad": "allant au lieu de culte de Dieu à Béthel",
+      "ref": "1 Samuel 10:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègbɔvi",
+  "cat": "nom",
+  "sens": "chevreau",
+  "exemple": "Woa dòmètɔ ɖèka la hɛ̰ ègbɔvi ètɔ̰",
+  "trad": "l'un d'eux portera trois chevreaux",
+  "ref": "1 Samuel 10:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chevreau",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 10:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Woa dòmètɔ ɖèka la hɛ̰ ègbɔvi ètɔ̰",
+      "trad": "l'un d'eux portera trois chevreaux",
+      "ref": "1 Samuel 10:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhṵpòpo",
+  "cat": "nom",
+  "sens": "le fait de battre le tambour, musique de tambour",
+  "exemple": "Èhṵpòpo, èkpɛ̰kuku, èkàsa̰ŋùguwo la nɔ ɖì",
+  "trad": "des tambours, des flûtes et des lyres résonneront",
+  "ref": "1 Samuel 10:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "le fait de battre le tambour, musique de tambour",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 10:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Èhṵpòpo, èkpɛ̰kuku, èkàsa̰ŋùguwo la nɔ ɖì",
+      "trad": "des tambours, des flûtes et des lyres résonneront",
+      "ref": "1 Samuel 10:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkpɛ̰",
+  "cat": "nom",
+  "sens": "trompe, flûte",
+  "exemple": "ku èkpɛ̰wo",
+  "trad": "et les flûtes",
+  "ref": "Genèse 4:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "trompe, flûte",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 4:21",
+     "1 Samuel 10:5"
+    ],
+    "exemples": [
+     {
+      "mina": "ku èkpɛ̰wo",
+      "trad": "et les flûtes",
+      "ref": "Genèse 4:21"
+     }
+    ],
+    "var": "èkpɛ̰kuku"
+   }
+  ]
+ },
+ {
+  "mot": "gblɔ̰ ènyà ɖɛ",
+  "cat": "expression",
+  "sens": "prophétiser",
+  "exemple": "eye wo la nɔ gblɔ̰ ènyà ɖɛ",
+  "trad": "et ils prophétiseront",
+  "ref": "1 Samuel 10:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prophétiser",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 10:5",
+     "1 Samuel 10:11",
+     "Actes 2:17"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo la nɔ gblɔ̰ ènyà ɖɛ",
+      "trad": "et ils prophétiseront",
+      "ref": "1 Samuel 10:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èlodonyà",
+  "cat": "nom",
+  "sens": "proverbe",
+  "exemple": "Ekèa ye trɔ zṵ èlodonyà",
+  "trad": "c'est cela qui est devenu un proverbe",
+  "ref": "1 Samuel 10:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "proverbe",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 10:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekèa ye trɔ zṵ èlodonyà",
+      "trad": "c'est cela qui est devenu un proverbe",
+      "ref": "1 Samuel 10:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "biɔ e mè sè",
+  "cat": "expression",
+  "sens": "se renseigner",
+  "exemple": "yì biɔ e mè sè",
+  "trad": "pour nous renseigner",
+  "ref": "1 Samuel 10:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se renseigner",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 10:14"
+    ],
+    "exemples": [
+     {
+      "mina": "yì biɔ e mè sè",
+      "trad": "pour nous renseigner",
+      "ref": "1 Samuel 10:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zḭ … ɖo ànyi",
+  "cat": "expression",
+  "sens": "opprimer (litt. presser à terre)",
+  "exemple": "èfìɔdu kèwo keŋu le zḭ mì ɖo ànyiawo",
+  "trad": "tous les royaumes qui vous opprimaient",
+  "ref": "1 Samuel 10:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "opprimer (litt. presser à terre)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 10:18"
+    ],
+    "exemples": [
+     {
+      "mina": "èfìɔdu kèwo keŋu le zḭ mì ɖo ànyiawo",
+      "trad": "tous les royaumes qui vous opprimaient",
+      "ref": "1 Samuel 10:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djɔ̀ àsu",
+  "cat": "expression",
+  "sens": "être extraordinaire, impressionnant",
+  "exemple": "Saolò be àmètia djɔ̀ àsu",
+  "trad": "le corps de Saül était extraordinaire",
+  "ref": "1 Samuel 10:23",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être extraordinaire, impressionnant",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 10:23",
+     "Actes 2:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò be àmètia djɔ̀ àsu",
+      "trad": "le corps de Saül était extraordinaire",
+      "ref": "1 Samuel 10:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bùbùtɔ",
+  "cat": "adjectif",
+  "sens": "honorable",
+  "exemple": "Èfìɔ bùbùtɔa ne nɔ̀ àgbè",
+  "trad": "vive le roi honorable",
+  "ref": "1 Samuel 10:24",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "honorable",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 10:24",
+     "Actes 26:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Èfìɔ bùbùtɔa ne nɔ̀ àgbè",
+      "trad": "vive le roi honorable",
+      "ref": "1 Samuel 10:24"
      }
     ]
    }
