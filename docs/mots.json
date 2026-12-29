@@ -24559,7 +24559,25 @@
   "exemple": "e sɔ èzòdonua ku kàkla ɖo àsi",
   "trad": "il prit en main le feu et le couteau",
   "ref": "Genèse 22:6",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "couteau",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 22:6",
+     "Genèse 22:10",
+     "2 Samuel 3:27"
+    ],
+    "exemples": [
+     {
+      "mina": "e sɔ èzòdonua ku kàkla ɖo àsi",
+      "trad": "il prit en main le feu et le couteau",
+      "ref": "Genèse 22:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "Kaldeatɔ",
@@ -26803,9 +26821,10 @@
    },
    {
     "sens": "composer (un chant)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 1:17"
+     "2 Samuel 1:17",
+     "2 Samuel 3:33"
     ],
     "exemples": [
      {
@@ -35208,7 +35227,8 @@
       "ref": "Marc 10:17"
      }
     ],
-    "lome": "púdjù"
+    "lome": "púdjù",
+    "var": "pudù"
    }
   ]
  },
@@ -41407,9 +41427,26 @@
   "exemple": "Levì tɛ èkplɔ̰ ga̰ ɖe na Yesù",
   "trad": "Lévi offrit un grand repas à Jésus",
   "ref": "Luc 5:29",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "tɛ",
-  "nom": "èkplɔ̰"
+  "nom": "èkplɔ̰",
+  "acceptions": [
+   {
+    "sens": "dresser la table, offrir un repas",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 5:29",
+     "2 Samuel 3:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Levì tɛ èkplɔ̰ ga̰ ɖe na Yesù",
+      "trad": "Lévi offrit un grand repas à Jésus",
+      "ref": "Luc 5:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tíkèxɔ̀pé",
@@ -59088,7 +59125,24 @@
   "exemple": "e gɔ̰mè ye nyi “Èzḭ.”",
   "trad": "cela veut dire « gazelle »",
   "ref": "Actes 9:36",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "gazelle, antilope",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 9:36",
+     "2 Samuel 2:18"
+    ],
+    "exemples": [
+     {
+      "mina": "e gɔ̰mè ye nyi “Èzḭ.”",
+      "trad": "cela veut dire « gazelle »",
+      "ref": "Actes 9:36"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àsukusi",
@@ -72201,13 +72255,14 @@
   "exemple": "so gɔ̰mèdjèdje, kaka sɔ yì ènuwuwu",
   "trad": "du commencement jusqu'à la fin",
   "ref": "1 Samuel 3:12",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "fin",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 3:12"
+     "1 Samuel 3:12",
+     "2 Samuel 2:26"
     ],
     "exemples": [
      {
@@ -72897,7 +72952,7 @@
  {
   "mot": "sɔ … kpe ɖo … ŋuti",
   "cat": "expression",
-  "sens": "joindre à, ajouter à",
+  "sens": "joindre à, ajouter à, en plus de",
   "exemple": "mì sɔ àdjɔ̀ ɖe kpe ɖo e ŋuti",
   "trad": "joignez-y une compensation",
   "ref": "1 Samuel 6:3",
@@ -72914,6 +72969,21 @@
       "mina": "mì sɔ àdjɔ̀ ɖe kpe ɖo e ŋuti",
       "trad": "joignez-y une compensation",
       "ref": "1 Samuel 6:3"
+     }
+    ]
+   },
+   {
+    "sens": "en plus de",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 31:6",
+     "2 Samuel 2:30"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ kpe ɖo Asahɛl ŋuti",
+      "trad": "en plus d'Assaël",
+      "ref": "2 Samuel 2:30"
      }
     ]
    }
@@ -76514,7 +76584,7 @@
  {
   "mot": "àgbà",
   "cat": "nom",
-  "sens": "stature, carrure",
+  "sens": "stature, carrure, corps (du défunt)",
   "exemple": "nɔ̀nɔmè ku yebe àgbà",
   "trad": "apparence et sa stature",
   "ref": "1 Samuel 16:7",
@@ -76532,6 +76602,20 @@
       "mina": "nɔ̀nɔmè ku yebe àgbà",
       "trad": "apparence et sa stature",
       "ref": "1 Samuel 16:7"
+     }
+    ]
+   },
+   {
+    "sens": "corps (du défunt)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:31"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye, èfìɔ David zɔ̰ lè Abnɛ̀r be àgbàa yomè",
+      "trad": "Et le roi David marcha derrière le corps d'Abner",
+      "ref": "2 Samuel 3:31"
      }
     ]
    }
@@ -77668,13 +77752,14 @@
   "exemple": "àfɔ̀ɖèɖe ɖèka kpò",
   "trad": "un seul pas",
   "ref": "1 Samuel 20:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "pas",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 20:3"
+     "1 Samuel 20:3",
+     "2 Samuel 3:25"
     ],
     "exemples": [
      {
@@ -78887,7 +78972,8 @@
     "statut": "confirmé",
     "preuves": [
      "Luc 12:3",
-     "1 Samuel 24:5"
+     "1 Samuel 24:5",
+     "2 Samuel 3:27"
     ],
     "exemples": [
      {
@@ -78895,7 +78981,8 @@
       "trad": "Les hommes de David lui chuchotèrent",
       "ref": "1 Samuel 24:5"
      }
-    ]
+    ],
+    "var": "ɖè èkpa"
    }
   ]
  },
@@ -79931,13 +80018,14 @@
   "exemple": "ekè àhà a kɔ̀ na Nabal vɔ̀ a",
   "trad": "quand Nabal fut dégrisé",
   "ref": "1 Samuel 25:37",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "(àhà kɔ̀ na X) X est dégrisé",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 25:37"
+     "1 Samuel 25:37",
+     "Genèse 9:24"
     ],
     "exemples": [
      {
@@ -81064,13 +81152,14 @@
   "exemple": "Àmè ɖekpe mu hùetè lè ɖèviawo ku àmè sḭsḭawo dòmè ò",
   "trad": "Personne ne manquait parmi les enfants et les vieillards",
   "ref": "1 Samuel 30:19",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "manquer",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 30:19"
+     "1 Samuel 30:19",
+     "2 Samuel 2:30"
     ],
     "exemples": [
      {
@@ -81699,15 +81788,16 @@
   "exemple": "woawo kè wɔ̀nà ka̰lì wu dja̰ŋùtaa",
   "trad": "eux qui étaient plus vaillants que le lion",
   "ref": "2 Samuel 1:23",
-  "statut": "attesté",
+  "statut": "confirmé",
   "nom": "ka̰lì",
   "verbe": "wɔ̀",
   "acceptions": [
    {
     "sens": "être vaillant, faire preuve de courage",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 1:23"
+     "2 Samuel 1:23",
+     "2 Samuel 2:7"
     ],
     "exemples": [
      {
@@ -81766,6 +81856,791 @@
       "mina": "Eye àhùawɔ̀nuawo tsa̰ tsrɔ̰ gbidii!",
       "trad": "Et les armes aussi ont péri complètement !",
       "ref": "2 Samuel 1:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tè èka̰mè",
+  "cat": "syntagme verbal",
+  "sens": "lutter corps à corps",
+  "exemple": "ne woa tè èka̰mè lè woa nɔ̀nɔwo dòmè",
+  "trad": "et qu'ils luttent entre eux",
+  "ref": "2 Samuel 2:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "lutter corps à corps",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 2:14"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa tè èka̰mè lè woa nɔ̀nɔwo dòmè",
+      "trad": "et qu'ils luttent entre eux",
+      "ref": "2 Samuel 2:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èfìɔɖùpe",
+  "cat": "nom",
+  "sens": "royaume (litt. lieu où règne le roi)",
+  "exemple": "Ènyè ku àpe èfìɔɖùpea",
+  "trad": "Moi et mon royaume",
+  "ref": "2 Samuel 3:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "royaume (litt. lieu où règne le roi)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènyè ku àpe èfìɔɖùpea",
+      "trad": "Moi et mon royaume",
+      "ref": "2 Samuel 3:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "pò pòdo na",
+  "cat": "expression",
+  "sens": "frapper au ventre",
+  "exemple": "Eye Abnɛ̀r dà yebe èhua̰a, pò pòdo na Asahɛl",
+  "trad": "Alors Abner lança sa lance et frappa Assaël au ventre",
+  "ref": "2 Samuel 2:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "frapper au ventre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 2:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye Abnɛ̀r dà yebe èhua̰a, pò pòdo na Asahɛl",
+      "trad": "Alors Abner lança sa lance et frappa Assaël au ventre",
+      "ref": "2 Samuel 2:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tà Mawu na",
+  "cat": "expression",
+  "sens": "jurer par Dieu à",
+  "exemple": "Mù tà Mawu na wò be",
+  "trad": "Je te jure par Dieu",
+  "ref": "2 Samuel 2:27",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jurer par Dieu à",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 21:23",
+     "2 Samuel 2:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù tà Mawu na wò be",
+      "trad": "Je te jure par Dieu",
+      "ref": "2 Samuel 2:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tɔtè … yomè tḭtḭ",
+  "cat": "expression",
+  "sens": "cesser de poursuivre",
+  "exemple": "eye yebe gba̰da̰gba̰wo tɔtè Izràɛlviwo yomè tḭtḭ",
+  "trad": "et ses soldats cessèrent de poursuivre les Israélites",
+  "ref": "2 Samuel 2:28",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cesser de poursuivre",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 27:4",
+     "2 Samuel 2:28"
+    ],
+    "exemples": [
+     {
+      "mina": "eye yebe gba̰da̰gba̰wo tɔtè Izràɛlviwo yomè tḭtḭ",
+      "trad": "et ses soldats cessèrent de poursuivre les Israélites",
+      "ref": "2 Samuel 2:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nu tsi",
+  "cat": "expression",
+  "sens": "(X nu tsi) X s'arrête, prend fin (litt. la bouche de X s'éteint)",
+  "exemple": "eye àhùaa nu tsi",
+  "trad": "et la guerre s'arrêta",
+  "ref": "2 Samuel 2:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(X nu tsi) X s'arrête, prend fin (litt. la bouche de X s'éteint)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 2:28"
+    ],
+    "exemples": [
+     {
+      "mina": "eye àhùaa nu tsi",
+      "trad": "et la guerre s'arrêta",
+      "ref": "2 Samuel 2:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "woeàsiɖèkɛ",
+  "cat": "numéral",
+  "sens": "dix-neuf",
+  "exemple": "Àmè woeàsiɖèkɛ hùetè lè David be àmèwo dòmè",
+  "trad": "Dix-neuf hommes manquaient parmi les gens de David",
+  "ref": "2 Samuel 2:30",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "dix-neuf",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 2:30"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè woeàsiɖèkɛ hùetè lè David be àmèwo dòmè",
+      "trad": "Dix-neuf hommes manquaient parmi les gens de David",
+      "ref": "2 Samuel 2:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ … be ŋùmè",
+  "cat": "expression",
+  "sens": "regarder en face (litt. voir le visage de)",
+  "exemple": "mù la gbà teŋu kpɔ fòfo wò, Yoab be ŋùmè a?",
+  "trad": "pourrai-je encore regarder en face ton frère aîné Joab ?",
+  "ref": "2 Samuel 2:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "regarder en face (litt. voir le visage de)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 2:22"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la gbà teŋu kpɔ fòfo wò, Yoab be ŋùmè a?",
+      "trad": "pourrai-je encore regarder en face ton frère aîné Joab ?",
+      "ref": "2 Samuel 2:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gba̰gba̰",
+  "cat": "nom",
+  "sens": "ruine, effondrement (litt. le fait de se briser)",
+  "exemple": "eye Saolò be àxuea be gba̰gba̰ le yì e dji",
+  "trad": "et la ruine de la maison de Saül avançait",
+  "ref": "2 Samuel 3:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ruine, effondrement (litt. le fait de se briser)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:1"
+    ],
+    "exemples": [
+     {
+      "mina": "eye Saolò be àxuea be gba̰gba̰ le yì e dji",
+      "trad": "et la ruine de la maison de Saül avançait",
+      "ref": "2 Samuel 3:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènègɔ̰",
+  "cat": "numéral",
+  "sens": "quatrième",
+  "exemple": "David be èvi ènègɔ̰a, Àdonìa nyi Hagit be èvi",
+  "trad": "Le quatrième enfant de David, Adonia, était le fils de Haguite",
+  "ref": "2 Samuel 3:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "quatrième",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 15:16",
+     "2 Samuel 3:4"
+    ],
+    "exemples": [
+     {
+      "mina": "David be èvi ènègɔ̰a, Àdonìa nyi Hagit be èvi",
+      "trad": "Le quatrième enfant de David, Adonia, était le fils de Haguite",
+      "ref": "2 Samuel 3:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àzìa̰vi",
+  "cat": "nom",
+  "sens": "concubine, épouse de second rang",
+  "exemple": "Saolò ɖo àzìa̰vi ɖe kè wo yɔna be Rispa",
+  "trad": "Saül avait une concubine appelée Rispa",
+  "ref": "2 Samuel 3:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "concubine, épouse de second rang",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò ɖo àzìa̰vi ɖe kè wo yɔna be Rispa",
+      "trad": "Saül avait une concubine appelée Rispa",
+      "ref": "2 Samuel 3:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djo susu be",
+  "cat": "expression",
+  "sens": "s'imaginer que",
+  "exemple": "Wò djo susu be àvṵ mù nyi",
+  "trad": "T'imagines-tu que je suis un chien",
+  "ref": "2 Samuel 3:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'imaginer que",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò djo susu be àvṵ mù nyi",
+      "trad": "T'imagines-tu que je suis un chien",
+      "ref": "2 Samuel 3:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰ ŋùku mè na",
+  "cat": "expression",
+  "sens": "faire des reproches à, réprimander",
+  "exemple": "Fifìa, wò va le ka̰ ŋùku mè na mù",
+  "trad": "Et maintenant, tu viens me faire des reproches",
+  "ref": "2 Samuel 3:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faire des reproches à, réprimander",
+    "var": "ka̰ ŋùkumè na",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 9:55",
+     "2 Samuel 3:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Fifìa, wò va le ka̰ ŋùku mè na mù",
+      "trad": "Et maintenant, tu viens me faire des reproches",
+      "ref": "2 Samuel 3:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo ènyà ɖo … be èto mè",
+  "cat": "expression",
+  "sens": "faire entendre une parole à (litt. poser une parole dans les oreilles de)",
+  "exemple": "Abnɛ̀r ɖo ènyà kèa ɖo Bɛnyamìn be djìdjimèviwo be èto mè",
+  "trad": "Abner fit entendre cette parole aux descendants de Benjamin",
+  "ref": "2 Samuel 3:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faire entendre une parole à (litt. poser une parole dans les oreilles de)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Abnɛ̀r ɖo ènyà kèa ɖo Bɛnyamìn be djìdjimèviwo be èto mè",
+      "trad": "Abner fit entendre cette parole aux descendants de Benjamin",
+      "ref": "2 Samuel 3:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "le ènyà kpɔ",
+  "cat": "expression",
+  "sens": "examiner une affaire, en discuter",
+  "exemple": "Abnɛ̀r le ènyà kpɔ ku Izràɛl be àmèsḭsḭwo",
+  "trad": "Abner examina l'affaire avec les anciens d'Israël",
+  "ref": "2 Samuel 3:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "examiner une affaire, en discuter",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 4:15",
+     "Actes 24:22",
+     "2 Samuel 3:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Abnɛ̀r le ènyà kpɔ ku Izràɛl be àmèsḭsḭwo",
+      "trad": "Abner examina l'affaire avec les anciens d'Israël",
+      "ref": "2 Samuel 3:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdù-kpa",
+  "cat": "nom",
+  "sens": "enceinte de la ville",
+  "exemple": "Yoab yɔ ɛ̀ yì àzɔ̀ge, lè èdù-kpaa be àgbo nu",
+  "trad": "Joab l'appela à l'écart, à la porte de la ville",
+  "ref": "2 Samuel 3:27",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "enceinte de la ville",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Yoab yɔ ɛ̀ yì àzɔ̀ge, lè èdù-kpaa be àgbo nu",
+      "trad": "Joab l'appela à l'écart, à la porte de la ville",
+      "ref": "2 Samuel 3:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tɔ kàkla àdɔ̀mè na",
+  "cat": "expression",
+  "sens": "donner un coup de couteau au ventre à",
+  "exemple": "Yoab tɔ kàkla àdɔ̀mè na Abnɛ̀r",
+  "trad": "Joab donna un coup de couteau au ventre d'Abner",
+  "ref": "2 Samuel 3:27",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "donner un coup de couteau au ventre à",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Yoab tɔ kàkla àdɔ̀mè na Abnɛ̀r",
+      "trad": "Joab donna un coup de couteau au ventre d'Abner",
+      "ref": "2 Samuel 3:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kplɔ̀ àbɔ, kplɔ̀ àta lè … mè",
+  "cat": "expression",
+  "sens": "être innocent de, n'avoir rien à voir dans",
+  "exemple": "mi kplɔ̀ àbɔ, kplɔ̀ àta, lè Abnɛ̀r, Ner be èvia be èku mè",
+  "trad": "nous n'avons rien à voir dans la mort d'Abner, le fils de Ner",
+  "ref": "2 Samuel 3:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être innocent de, n'avoir rien à voir dans",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:28"
+    ],
+    "exemples": [
+     {
+      "mina": "mi kplɔ̀ àbɔ, kplɔ̀ àta, lè Abnɛ̀r, Ner be èvia be èku mè",
+      "trad": "nous n'avons rien à voir dans la mort d'Abner, le fils de Ner",
+      "ref": "2 Samuel 3:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhṵ nɔ̀ èkɔ̀ na",
+  "cat": "expression",
+  "sens": "(èhṵ nɔ̀ èkɔ̀ na X) X est responsable de la mort (litt. le sang reste au cou de X)",
+  "exemple": "Abnɛ̀r be èhṵ ne nɔ̀ èkɔ̀ na Yoab",
+  "trad": "Que le sang d'Abner reste sur le cou de Joab",
+  "ref": "2 Samuel 3:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(èhṵ nɔ̀ èkɔ̀ na X) X est responsable de la mort (litt. le sang reste au cou de X)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:29"
+    ],
+    "exemples": [
+     {
+      "mina": "Abnɛ̀r be èhṵ ne nɔ̀ èkɔ̀ na Yoab",
+      "trad": "Que le sang d'Abner reste sur le cou de Joab",
+      "ref": "2 Samuel 3:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èsì gbegble",
+  "cat": "nom",
+  "sens": "écoulement impur (litt. eau gâtée)",
+  "exemple": "Ŋusù kèwo ŋuti èsì gbegble la nɔ to lèawo",
+  "trad": "Les hommes dont coule une eau gâtée",
+  "ref": "2 Samuel 3:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "écoulement impur (litt. eau gâtée)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:29"
+    ],
+    "exemples": [
+     {
+      "mina": "Ŋusù kèwo ŋuti èsì gbegble la nɔ to lèawo",
+      "trad": "Les hommes dont coule une eau gâtée",
+      "ref": "2 Samuel 3:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyɔ̰nù-me",
+  "cat": "nom",
+  "sens": "homme efféminé",
+  "exemple": "Ŋusù kèwo la nyi nyɔ̰nù-mewo",
+  "trad": "Des hommes qui seront efféminés",
+  "ref": "2 Samuel 3:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "homme efféminé",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:29"
+    ],
+    "exemples": [
+     {
+      "mina": "Ŋusù kèwo la nyi nyɔ̰nù-mewo",
+      "trad": "Des hommes qui seront efféminés",
+      "ref": "2 Samuel 3:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zògbèku-me",
+  "cat": "nom",
+  "sens": "personne morte de mort violente (litt. de la mort du désert)",
+  "exemple": "zògbèku-mewo ku àdɔ̀wuinɔ̀wo",
+  "trad": "des gens morts de mort violente et des affamés",
+  "ref": "2 Samuel 3:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "personne morte de mort violente (litt. de la mort du désert)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:29"
+    ],
+    "exemples": [
+     {
+      "mina": "zògbèku-mewo ku àdɔ̀wuinɔ̀wo",
+      "trad": "des gens morts de mort violente et des affamés",
+      "ref": "2 Samuel 3:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdɔ̀wuinɔ̀",
+  "cat": "nom",
+  "sens": "affamé",
+  "exemple": "zògbèku-mewo ku àdɔ̀wuinɔ̀wo",
+  "trad": "des gens morts de mort violente et des affamés",
+  "ref": "2 Samuel 3:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "affamé",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:29"
+    ],
+    "exemples": [
+     {
+      "mina": "zògbèku-mewo ku àdɔ̀wuinɔ̀wo",
+      "trad": "des gens morts de mort violente et des affamés",
+      "ref": "2 Samuel 3:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yàkà tɔ̀",
+  "cat": "expression",
+  "sens": "en vaurien, pour rien",
+  "exemple": "Abnɛ̀r, nukɛ ŋuti wò la ku yàkà tɔ̀ ɖo ò?",
+  "trad": "Abner, pourquoi devais-tu mourir d'une mort de vaurien ?",
+  "ref": "2 Samuel 3:33",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "en vaurien, pour rien",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:33"
+    ],
+    "exemples": [
+     {
+      "mina": "Abnɛ̀r, nukɛ ŋuti wò la ku yàkà tɔ̀ ɖo ò?",
+      "trad": "Abner, pourquoi devais-tu mourir d'une mort de vaurien ?",
+      "ref": "2 Samuel 3:33"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bla àlɔ̀ na",
+  "cat": "expression",
+  "sens": "attacher les mains à",
+  "exemple": "Wo mu bla àlɔ̀ na wò ò",
+  "trad": "On ne t'avait pas attaché les mains",
+  "ref": "2 Samuel 3:34",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "attacher les mains à",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:34"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo mu bla àlɔ̀ na wò ò",
+      "trad": "On ne t'avait pas attaché les mains",
+      "ref": "2 Samuel 3:34"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè ènu mè na",
+  "cat": "expression",
+  "sens": "(djè ènu mè na X) tomber dans la bouche de X, être mangé par X",
+  "exemple": "ne ènu ɖe djè ènu mè na mù",
+  "trad": "si quelque chose tombe dans ma bouche",
+  "ref": "2 Samuel 3:35",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "(djè ènu mè na X) tomber dans la bouche de X, être mangé par X",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 10:14",
+     "2 Samuel 3:35"
+    ],
+    "exemples": [
+     {
+      "mina": "ne ènu ɖe djè ènu mè na mù",
+      "trad": "si quelque chose tombe dans ma bouche",
+      "ref": "2 Samuel 3:35"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɔ̀ mu lè … mè ò",
+  "cat": "expression",
+  "sens": "(X be àlɔ̀ mu lè … mè ò) X n'y est pour rien (litt. sa main n'est pas dedans)",
+  "exemple": "èfìɔ David be àlɔ̀ mu lè Ner be èvi, Abnɛ̀r be èkua mè ò",
+  "trad": "le roi David n'est pour rien dans la mort d'Abner, le fils de Ner",
+  "ref": "2 Samuel 3:37",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(X be àlɔ̀ mu lè … mè ò) X n'y est pour rien (litt. sa main n'est pas dedans)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:37"
+    ],
+    "exemples": [
+     {
+      "mina": "èfìɔ David be àlɔ̀ mu lè Ner be èvi, Abnɛ̀r be èkua mè ò",
+      "trad": "le roi David n'est pour rien dans la mort d'Abner, le fils de Ner",
+      "ref": "2 Samuel 3:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gṵ na",
+  "cat": "expression",
+  "sens": "être perdu pour",
+  "exemple": "ŋùkɔ̀nɔ̀tɔ ga̰ ɖe ye gṵ na Izràɛl dùkɔ̰a",
+  "trad": "un grand chef est perdu pour le peuple d'Israël",
+  "ref": "2 Samuel 3:38",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être perdu pour",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:38"
+    ],
+    "exemples": [
+     {
+      "mina": "ŋùkɔ̀nɔ̀tɔ ga̰ ɖe ye gṵ na Izràɛl dùkɔ̰a",
+      "trad": "un grand chef est perdu pour le peuple d'Israël",
+      "ref": "2 Samuel 3:38"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmè vuɛ̰",
+  "cat": "nom",
+  "sens": "méchant",
+  "exemple": "Tɔhonɔ̀ ŋutɔ ne dɔ̰ èto na àmè vuɛ̰ a",
+  "trad": "Que le Seigneur lui-même punisse le méchant",
+  "ref": "2 Samuel 3:39",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "méchant",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:39"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ ŋutɔ ne dɔ̰ èto na àmè vuɛ̰ a",
+      "trad": "Que le Seigneur lui-même punisse le méchant",
+      "ref": "2 Samuel 3:39"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èvuɛ̰ wɔ̀wɔ",
+  "cat": "nom",
+  "sens": "méchanceté, le fait de mal agir",
+  "exemple": "àmè vuɛ̰ a be èvuɛ̰ wɔ̀wɔ nu",
+  "trad": "à cause de la méchanceté du méchant",
+  "ref": "2 Samuel 3:39",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "méchanceté, le fait de mal agir",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:39",
+     "1 Samuel 25:39",
+     "2 Samuel 3:39"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè vuɛ̰ a be èvuɛ̰ wɔ̀wɔ nu",
+      "trad": "à cause de la méchanceté du méchant",
+      "ref": "2 Samuel 3:39"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "màsɔ̀ màsɔ",
+  "cat": "nom",
+  "sens": "mésentente, désaccord",
+  "exemple": "Màsɔ̀ màsɔ ɖo Abnɛ̀r ku Isbosɛt dòmè",
+  "trad": "Mésentente entre Abner et Ichebaal",
+  "ref": "2 Samuel 3:6-11 (titre)",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mésentente, désaccord",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 3:6-11 (titre)"
+    ],
+    "exemples": [
+     {
+      "mina": "Màsɔ̀ màsɔ ɖo Abnɛ̀r ku Isbosɛt dòmè",
+      "trad": "Mésentente entre Abner et Ichebaal",
+      "ref": "2 Samuel 3:6-11 (titre)"
      }
     ]
    }
