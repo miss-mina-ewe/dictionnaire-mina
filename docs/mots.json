@@ -615,7 +615,24 @@
   "exemple": "Àséá lé àfḭ̀ɖé.",
   "trad": "Le chat a attrapé une souris.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "souris",
+    "exemples": [
+     {
+      "mina": "Àséá lé àfḭ̀ɖé.",
+      "trad": "Le chat a attrapé une souris.",
+      "ref": ""
+     }
+    ],
+    "preuves": [
+     "1 Samuel 6:4"
+    ],
+    "statut": "attesté",
+    "var": "àfḭ"
+   }
+  ]
  },
  {
   "mot": "àfíɖé",
@@ -9679,7 +9696,24 @@
   "exemple": "e la fɔ̰ àmè sùgbɔ ɖotè",
   "trad": "il relèvera beaucoup de gens",
   "ref": "Luc 2:34",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "remettre debout, relever",
+    "exemples": [
+     {
+      "mina": "e la fɔ̰ àmè sùgbɔ ɖotè",
+      "trad": "il relèvera beaucoup de gens",
+      "ref": "Luc 2:34"
+     }
+    ],
+    "preuves": [
+     "Luc 2:34",
+     "1 Samuel 5:3"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ɖovò",
@@ -13079,7 +13113,24 @@
   "exemple": "Àmè sia àmè lè yebe èdù-nyigba̰ dji",
   "trad": "chacun dans son pays",
   "ref": "Genèse 10:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pays, territoire",
+    "exemples": [
+     {
+      "mina": "Àmè sia àmè lè yebe èdù-nyigba̰ dji",
+      "trad": "chacun dans son pays",
+      "ref": "Genèse 10:5"
+     }
+    ],
+    "preuves": [
+     "Genèse 10:5",
+     "1 Samuel 6:18"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "èɖà",
@@ -16152,7 +16203,24 @@
   "exemple": "sɔ wɔ̀ ènumème vɔsa ɖo èvia tèpe",
   "trad": "et en fit un holocauste à la place de son fils",
   "ref": "Genèse 22:13",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sacrifice de chose brûlée",
+    "exemples": [
+     {
+      "mina": "sɔ wɔ̀ ènumème vɔsa ɖo èvia tèpe",
+      "trad": "et en fit un holocauste à la place de son fils",
+      "ref": "Genèse 22:13"
+     }
+    ],
+    "preuves": [
+     "Genèse 22:13",
+     "1 Samuel 6:14"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "ènunya",
@@ -43156,7 +43224,25 @@
   "exemple": "mù kpɔ vòduxɔ sùgbɔ",
   "trad": "j'ai vu beaucoup de temples",
   "ref": "Actes 17:23",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "temple d'un dieu",
+    "exemples": [
+     {
+      "mina": "mù kpɔ vòduxɔ sùgbɔ",
+      "trad": "j'ai vu beaucoup de temples",
+      "ref": "Actes 17:23"
+     }
+    ],
+    "preuves": [
+     "Actes 17:23",
+     "1 Samuel 5:3"
+    ],
+    "statut": "confirmé",
+    "var": "vòdu-xɔ"
+   }
+  ]
  },
  {
   "mot": "vevetɔ",
@@ -48015,7 +48101,24 @@
   "exemple": "eye e lòfṵ na èvia",
   "trad": "et il porta le deuil de son fils",
   "ref": "Genèse 37:34",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "porter le deuil",
+    "exemples": [
+     {
+      "mina": "eye e lòfṵ na èvia",
+      "trad": "et il porta le deuil de son fils",
+      "ref": "Genèse 37:34"
+     }
+    ],
+    "preuves": [
+     "Genèse 37:34",
+     "1 Samuel 6:19"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "fakɔ na",
@@ -51165,11 +51268,43 @@
  {
   "mot": "fòtro",
   "cat": "nom",
-  "sens": "trésor",
+  "sens": "trésor, coffre, caisse",
   "exemple": "Ɖo fikè mìabe fòtrowo lèa",
   "trad": "car là où sont vos trésors",
   "ref": "Luc 12:34",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "trésor",
+    "statut": "attesté",
+    "preuves": [
+     "Luc 12:34"
+    ],
+    "exemples": [
+     {
+      "mina": "Ɖo fikè mìabe fòtrowo lèa",
+      "trad": "car là où sont vos trésors",
+      "ref": "Luc 12:34"
+     }
+    ]
+   },
+   {
+    "sens": "coffre, caisse",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 6:8",
+     "1 Samuel 6:11",
+     "1 Samuel 6:15"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo fòtro viɖe mè",
+      "trad": "dans un petit coffre",
+      "ref": "1 Samuel 6:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fɔ̰ so èku",
@@ -52013,7 +52148,25 @@
   "exemple": "Mɛmlɛ̰ nua, nyɔ̰nùa …",
   "trad": "à la fin, la femme …",
   "ref": "Luc 20:32",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "à la fin",
+    "exemples": [
+     {
+      "mina": "Mɛmlɛ̰ nua, nyɔ̰nùa …",
+      "trad": "à la fin, la femme …",
+      "ref": "Luc 20:32"
+     }
+    ],
+    "preuves": [
+     "Luc 20:32",
+     "1 Samuel 6:2"
+    ],
+    "statut": "confirmé",
+    "var": "mɛmlɛ̰nua"
+   }
+  ]
  },
  {
   "mot": "na àkɔ̰ŋùta",
@@ -52598,7 +52751,24 @@
   "exemple": "Nyɔ̰nùawo vɔ̰, tsɔ̰ ŋùmè ànyi",
   "trad": "les femmes eurent peur et baissèrent le visage contre terre",
   "ref": "Luc 24:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se prosterner, mettre le visage contre terre",
+    "exemples": [
+     {
+      "mina": "Nyɔ̰nùawo vɔ̰, tsɔ̰ ŋùmè ànyi",
+      "trad": "les femmes eurent peur et baissèrent le visage contre terre",
+      "ref": "Luc 24:5"
+     }
+    ],
+    "preuves": [
+     "Luc 24:5",
+     "1 Samuel 5:4"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "tu èhɔ̰",
@@ -52806,7 +52976,8 @@
     "statut": "confirmé",
     "preuves": [
      "Luc 14:2",
-     "Actes 28:6"
+     "Actes 28:6",
+     "1 Samuel 5:6"
     ],
     "exemples": [
      {
@@ -56818,7 +56989,24 @@
   "exemple": "dɔ̀nɔ̀kplibɔ sùgbɔ xaya",
   "trad": "beaucoup de paralysés furent guéris",
   "ref": "Actes 8:7",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "guérir, se rétablir",
+    "exemples": [
+     {
+      "mina": "dɔ̀nɔ̀kplibɔ sùgbɔ xaya",
+      "trad": "beaucoup de paralysés furent guéris",
+      "ref": "Actes 8:7"
+     }
+    ],
+    "preuves": [
+     "Actes 8:7",
+     "1 Samuel 6:3"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "da̰ŋù do",
@@ -58225,7 +58413,24 @@
   "exemple": "Ɖèkawɔ̀wɔ lè Labàn ku Yakɔb dòmè",
   "trad": "l'accord entre Laban et Jacob",
   "ref": "Genèse 31:24-54 (titre)",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "accord, le fait de s'unir",
+    "exemples": [
+     {
+      "mina": "Ɖèkawɔ̀wɔ lè Labàn ku Yakɔb dòmè",
+      "trad": "l'accord entre Laban et Jacob",
+      "ref": "Genèse 31:24-54 (titre)"
+     }
+    ],
+    "preuves": [
+     "Genèse 31:24-54 (titre)",
+     "1 Samuel 6:15"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "àsihṵvi",
@@ -59355,7 +59560,24 @@
   "exemple": "zɔ̰ tɛ̰ɛ, yì Samɔtrakè",
   "trad": "allâmes tout droit à Samothrace",
   "ref": "Actes 16:11",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tout droit, directement",
+    "exemples": [
+     {
+      "mina": "zɔ̰ tɛ̰ɛ, yì Samɔtrakè",
+      "trad": "allâmes tout droit à Samothrace",
+      "ref": "Actes 16:11"
+     }
+    ],
+    "preuves": [
+     "Actes 16:11",
+     "1 Samuel 6:12"
+    ],
+    "statut": "confirmé"
+   }
+  ]
  },
  {
   "mot": "sò èkɔ̀ na",
@@ -59504,7 +59726,25 @@
   "exemple": "kè wo ɖè to lè ègàkpamè kpàtà-kpàtà a",
   "trad": "qu'on fit sortir en hâte de la prison",
   "ref": "Genèse 41:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vite, en hâte",
+    "exemples": [
+     {
+      "mina": "kè wo ɖè to lè ègàkpamè kpàtà-kpàtà a",
+      "trad": "qu'on fit sortir en hâte de la prison",
+      "ref": "Genèse 41:14"
+     }
+    ],
+    "preuves": [
+     "Genèse 41:14",
+     "1 Samuel 5:10"
+    ],
+    "statut": "confirmé",
+    "var": "kpàtà kpàtà"
+   }
+  ]
  },
  {
   "mot": "àdɔ̀ to",
@@ -70374,6 +70614,568 @@
       "mina": "kè nyɔ̰nùa djo le pò èkubaɖaa",
       "trad": "alors que la femme agonisait",
       "ref": "1 Samuel 4:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpòti mlìgò",
+  "cat": "nom",
+  "sens": "tronc, corps sans membres",
+  "exemple": "yebe kpòti mlìgòa kpò ye kpɔ̀tɔ̀",
+  "trad": "il ne restait que son tronc",
+  "ref": "1 Samuel 5:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tronc, corps sans membres",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 5:4"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe kpòti mlìgòa kpò ye kpɔ̀tɔ̀",
+      "trad": "il ne restait que son tronc",
+      "ref": "1 Samuel 5:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpoku",
+  "cat": "nom",
+  "sens": "seuil",
+  "exemple": "mu ɖona àfɔ̀ Dagɔ̀n be èxɔ̀a be kpoku dji ò",
+  "trad": "ne posent pas le pied sur le seuil de la maison de Dagon",
+  "ref": "1 Samuel 5:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "seuil",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 5:5"
+    ],
+    "exemples": [
+     {
+      "mina": "mu ɖona àfɔ̀ Dagɔ̀n be èxɔ̀a be kpoku dji ò",
+      "trad": "ne posent pas le pied sur le seuil de la maison de Dagon",
+      "ref": "1 Samuel 5:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do vevesèse na",
+  "cat": "expression",
+  "sens": "faire souffrir",
+  "exemple": "e do vevesèse na wo",
+  "trad": "il les fit souffrir",
+  "ref": "1 Samuel 5:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faire souffrir",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 5:6"
+    ],
+    "exemples": [
+     {
+      "mina": "e do vevesèse na wo",
+      "trad": "il les fit souffrir",
+      "ref": "1 Samuel 5:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu tɛ̰",
+  "cat": "expression",
+  "sens": "avoir une enflure (la personne est complément)",
+  "exemple": "E na ènu tɛ̰ Asdɔ̀dtɔwo",
+  "trad": "il fit enfler les gens d'Asdod",
+  "ref": "1 Samuel 5:6",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "avoir une enflure (la personne est complément)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 5:6",
+     "1 Samuel 5:12"
+    ],
+    "exemples": [
+     {
+      "mina": "E na ènu tɛ̰ Asdɔ̀dtɔwo",
+      "trad": "il fit enfler les gens d'Asdod",
+      "ref": "1 Samuel 5:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènutɛ̰tɛ̰",
+  "cat": "nom",
+  "sens": "enflure",
+  "exemple": "àfḭ ku ènutɛ̰tɛ̰ be tataawo",
+  "trad": "les images des souris et des enflures",
+  "ref": "1 Samuel 6:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "enflure",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 6:11",
+     "1 Samuel 5:9",
+     "1 Samuel 6:5"
+    ],
+    "exemples": [
+     {
+      "mina": "àfḭ ku ènutɛ̰tɛ̰ be tataawo",
+      "trad": "les images des souris et des enflures",
+      "ref": "1 Samuel 6:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kòko",
+  "cat": "nom",
+  "sens": "hémorroïdes",
+  "exemple": "Tɔhonɔ̀ sɔ kòko be ènutɛ̰tɛ̰ pò woa kpataa",
+  "trad": "le Seigneur les frappa tous d'hémorroïdes",
+  "ref": "1 Samuel 5:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "hémorroïdes",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 5:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ sɔ kòko be ènutɛ̰tɛ̰ pò woa kpataa",
+      "trad": "le Seigneur les frappa tous d'hémorroïdes",
+      "ref": "1 Samuel 5:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgbònùgla",
+  "cat": "nom",
+  "sens": "chef, conseiller",
+  "exemple": "wo yɔ woabe àgbònùglawo keŋu va bɔ̀",
+  "trad": "ils firent rassembler tous leurs chefs",
+  "ref": "1 Samuel 5:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chef, conseiller",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 5:8",
+     "1 Samuel 6:4",
+     "Actes 25:12"
+    ],
+    "exemples": [
+     {
+      "mina": "wo yɔ woabe àgbònùglawo keŋu va bɔ̀",
+      "trad": "ils firent rassembler tous leurs chefs",
+      "ref": "1 Samuel 5:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènuka̰tɔ",
+  "cat": "nom",
+  "sens": "devin",
+  "exemple": "woabe hṵbonɔwo ku woabe ènuka̰tɔwo",
+  "trad": "leurs prêtres et leurs devins",
+  "ref": "1 Samuel 6:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "devin",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 6:2",
+     "1 Samuel 6:3"
+    ],
+    "exemples": [
+     {
+      "mina": "woabe hṵbonɔwo ku woabe ènuka̰tɔwo",
+      "trad": "leurs prêtres et leurs devins",
+      "ref": "1 Samuel 6:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ … kpe ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "joindre à, ajouter à",
+  "exemple": "mì sɔ àdjɔ̀ ɖe kpe ɖo e ŋuti",
+  "trad": "joignez-y une compensation",
+  "ref": "1 Samuel 6:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "joindre à, ajouter à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 6:3"
+    ],
+    "exemples": [
+     {
+      "mina": "mì sɔ àdjɔ̀ ɖe kpe ɖo e ŋuti",
+      "trad": "joignez-y une compensation",
+      "ref": "1 Samuel 6:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kɛ ŋùku mè",
+  "cat": "expression",
+  "sens": "quelle sorte de",
+  "exemple": "àdjɔ̀ kɛ ŋùku mè ye mi la na ɛ̀ ò",
+  "trad": "quelle sorte de compensation lui donnerons-nous",
+  "ref": "1 Samuel 6:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "quelle sorte de",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 6:4"
+    ],
+    "exemples": [
+     {
+      "mina": "àdjɔ̀ kɛ ŋùku mè ye mi la na ɛ̀ ò",
+      "trad": "quelle sorte de compensation lui donnerons-nous",
+      "ref": "1 Samuel 6:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sḭka̰",
+  "cat": "verbe",
+  "sens": "s'obstiner",
+  "exemple": "Mì mu gbà sḭka̰",
+  "trad": "ne vous obstinez pas",
+  "ref": "1 Samuel 6:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'obstiner",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 6:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì mu gbà sḭka̰",
+      "trad": "ne vous obstinez pas",
+      "ref": "1 Samuel 6:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgba̰sɔkèkevi",
+  "cat": "nom",
+  "sens": "chariot",
+  "exemple": "mì la wɔ̀ àgba̰sɔkèkevi yeye",
+  "trad": "vous ferez un chariot neuf",
+  "ref": "1 Samuel 6:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chariot",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 6:7",
+     "1 Samuel 6:14"
+    ],
+    "exemples": [
+     {
+      "mina": "mì la wɔ̀ àgba̰sɔkèkevi yeye",
+      "trad": "vous ferez un chariot neuf",
+      "ref": "1 Samuel 6:7"
+     }
+    ],
+    "var": "kèkevi"
+   }
+  ]
+ },
+ {
+  "mot": "èkɔ̀kùti",
+  "cat": "nom",
+  "sens": "joug (litt. bois du cou)",
+  "exemple": "wo mu do èkɔ̀kùti na kpɔ òa",
+  "trad": "à qui l'on n'a jamais mis le joug",
+  "ref": "1 Samuel 6:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "joug (litt. bois du cou)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 6:7",
+     "Genèse 27:40"
+    ],
+    "exemples": [
+     {
+      "mina": "wo mu do èkɔ̀kùti na kpɔ òa",
+      "trad": "à qui l'on n'a jamais mis le joug",
+      "ref": "1 Samuel 6:7"
+     }
+    ],
+    "var": "kɔ̀kùti"
+   }
+  ]
+ },
+ {
+  "mot": "ènyìkpa",
+  "cat": "nom",
+  "sens": "étable, enclos à bœufs",
+  "exemple": "kplɔ̀ woabe èviawo yì do ènyìkpa mè",
+  "trad": "conduirez leurs petits dans l'étable",
+  "ref": "1 Samuel 6:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "étable, enclos à bœufs",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 6:7"
+    ],
+    "exemples": [
+     {
+      "mina": "kplɔ̀ woabe èviawo yì do ènyìkpa mè",
+      "trad": "conduirez leurs petits dans l'étable",
+      "ref": "1 Samuel 6:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu kpò be nyi",
+  "cat": "expression",
+  "sens": "c'est un simple hasard",
+  "exemple": "be ènu kpò be nyi, djɔ̀ ɖo mia dji",
+  "trad": "que c'est un simple hasard qui nous est arrivé",
+  "ref": "1 Samuel 6:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "c'est un simple hasard",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 6:9"
+    ],
+    "exemples": [
+     {
+      "mina": "be ènu kpò be nyi, djɔ̀ ɖo mia dji",
+      "trad": "que c'est un simple hasard qui nous est arrivé",
+      "ref": "1 Samuel 6:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zɛ̰ yì",
+  "cat": "expression",
+  "sens": "se détourner vers, tourner à",
+  "exemple": "wo mu zɛ̰ yì ɖùsi, àlo èmìɔ̰ mè ò",
+  "trad": "elles ne tournèrent ni à droite ni à gauche",
+  "ref": "1 Samuel 6:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se détourner vers, tourner à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 6:12"
+    ],
+    "exemples": [
+     {
+      "mina": "wo mu zɛ̰ yì ɖùsi, àlo èmìɔ̰ mè ò",
+      "trad": "elles ne tournèrent ni à droite ni à gauche",
+      "ref": "1 Samuel 6:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yà èlù",
+  "cat": "syntagme verbal",
+  "sens": "moissonner le blé",
+  "exemple": "le yà èlù, lè bàlìa mè",
+  "trad": "en train de moissonner le blé dans la vallée",
+  "ref": "1 Samuel 6:13",
+  "statut": "attesté",
+  "verbe": "yà",
+  "nom": "èlù",
+  "acceptions": [
+   {
+    "sens": "moissonner le blé",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 6:13"
+    ],
+    "exemples": [
+     {
+      "mina": "le yà èlù, lè bàlìa mè",
+      "trad": "en train de moissonner le blé dans la vallée",
+      "ref": "1 Samuel 6:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fɛ̰",
+  "cat": "verbe",
+  "sens": "fendre (du bois)",
+  "exemple": "Àgblèa mètɔwo fɛ̰ àti",
+  "trad": "les gens du champ fendirent le bois",
+  "ref": "1 Samuel 6:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fendre (du bois)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 6:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Àgblèa mètɔwo fɛ̰ àti",
+      "trad": "les gens du champ fendirent le bois",
+      "ref": "1 Samuel 6:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖèkawɔ̀wɔ vɔsa",
+  "cat": "nom",
+  "sens": "sacrifice de communion",
+  "exemple": "sɔ wɔ̀ ɖèkawɔ̀wɔ vɔsa na Tɔhonɔ̀",
+  "trad": "pour en faire un sacrifice de communion pour le Seigneur",
+  "ref": "1 Samuel 6:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sacrifice de communion",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 6:15"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ wɔ̀ ɖèkawɔ̀wɔ vɔsa na Tɔhonɔ̀",
+      "trad": "pour en faire un sacrifice de communion pour le Seigneur",
+      "ref": "1 Samuel 6:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgbògbò-dù",
+  "cat": "nom",
+  "sens": "ville fortifiée",
+  "exemple": "èdù ga̰wo, àgbògbò-dùwo",
+  "trad": "les grandes villes, les villes fortifiées",
+  "ref": "1 Samuel 6:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ville fortifiée",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 6:18"
+    ],
+    "exemples": [
+     {
+      "mina": "èdù ga̰wo, àgbògbò-dùwo",
+      "trad": "les grandes villes, les villes fortifiées",
+      "ref": "1 Samuel 6:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ŋùkuɖodjinu",
+  "cat": "nom",
+  "sens": "souvenir, mémorial",
+  "exemple": "gbà nyi ènu kèa be ŋùkuɖodjinu",
+  "trad": "est encore le souvenir de cette chose",
+  "ref": "1 Samuel 6:18",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "souvenir, mémorial",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 6:18"
+    ],
+    "exemples": [
+     {
+      "mina": "gbà nyi ènu kèa be ŋùkuɖodjinu",
+      "trad": "est encore le souvenir de cette chose",
+      "ref": "1 Samuel 6:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "pò … pu ànyi",
+  "cat": "expression",
+  "sens": "abattre, frapper à mort",
+  "exemple": "Tɔhonɔ̀ pò àmè lè Bɛt-Semèk ŋusùwo dòmè pu ànyi",
+  "trad": "le Seigneur abattit des gens parmi les hommes de Beth-Chémech",
+  "ref": "1 Samuel 6:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "abattre, frapper à mort",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 6:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ pò àmè lè Bɛt-Semèk ŋusùwo dòmè pu ànyi",
+      "trad": "le Seigneur abattit des gens parmi les hommes de Beth-Chémech",
+      "ref": "1 Samuel 6:19"
      }
     ]
    }
