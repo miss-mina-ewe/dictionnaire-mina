@@ -8,9 +8,9 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (29 décembre 2026)
-- **4348 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **4373 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
 - **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14 et 1 Samuel 1-20 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel en cours** : chapitres 1 à 22 versés le 29 décembre 2026. Prochain : 1 Samuel 23.
+- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel en cours** : chapitres 1 à 24 versés le 29 décembre 2026. Prochain : 1 Samuel 25.
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
 ## Google et la suite du site (28 décembre 2026)
@@ -115,7 +115,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Actes 13:8 : rôle de *ɖo* après *Elimàs kè wo yɔna be ŋùdãdɔwɔ̀tɔa* (« (?) »).
 - *ɖo*, Genèse 1:1 : traduction de l'exemple.
 - Luc 11, laissés de côté car « (?) » : *ɖo ènutè*, *va tù*, *djɔ̀ vuɛ̰*, *nɔ̀ èxa mè na*.
-- Luc 12, laissés de côté car « (?) » : *ɖèkpa*, *ɖì ɖo e mè*, *ɖe xòmèku*, *gbèsɔ̀sɔɛ*, *hɔ̰nuvi*.
+- Luc 12, laissés de côté car « (?) » : *ɖèkpa*, *ɖì ɖo e mè*, *ɖe xòmèku*, *gbèsɔ̀sɔɛ*, *hɔ̰nuvi*. *ɖèkpa* (chuchoter) versé depuis : confirmé par 1 Samuel 24:5.
 - Luc 13, laissés de côté car « (?) » : *xa gòbà*, *klu*, *àɖìkunuwɔ̀tɔ*.
 - Luc 14, laissé de côté car « (?) » : *ɖe kpò ye*.
 - Luc 18, laissé de côté car « (?) » : *èdjì ɖè lè pò na*.
@@ -143,11 +143,12 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - 1 Samuel 3, laissés de côté car « (?) » : *kpàtà-kpàtà* au sens de « facilement, souvent » (*ku ènu na*, stupéfier, versé depuis : confirmé par *nùkunu*, 1 Samuel 12:16). 1 Samuel 4 : rien, aucune ligne « (?) ».
 - 1 Samuel 5, laissé de côté car « (?) » : *wunu* (trop ?). 1 Samuel 6 à 8 et 10 : rien, aucune ligne « (?) ». 1 Samuel 9, laissé de côté : *X si àlɔ̀mè lè* (avoir des moyens ?). 1 Samuel 11 : rien. 1 Samuel 12, laissés de côté : *àɖùflui tɔ̀* (sans salaire ?), *sɛ̃ èta mè ɖo … ŋuti* (être dur envers ?), *jro* au sens de « seulement ».
 - 1 Samuel 13, laissés de côté car « (?) » : *àvũlele vɔsa* (sacrifice de communion ?), *sɔfì* (pelle ?), *àtifɛ̃-gà* (aiguillon, pic ?).
-- 1 Samuel 14, laissés de côté car « (?) » : *yòvobòɖa-ti* (grenadier ?), *sò àmè bla* (saisir même ?), *ènugbã-hùakɔ̃* (troupe de choc ?), *ètɔ bu, ènɔ̀ bu* (sauve-qui-peut ?). Aussi *dàbla* (vêtement de prêtre) : la BFC ne le confirme pas.
+- 1 Samuel 14, laissés de côté car « (?) » : *yòvobòɖa-ti* (grenadier ?), *sò àmè bla* (saisir même ?), *ènugbã-hùakɔ̃* (troupe de choc ?), *ètɔ bu, ènɔ̀ bu* (sauve-qui-peut ?). Aussi *dàbla* (vêtement de prêtre) : la BFC ne le confirme pas. *dàbla* seul est versé depuis 1 Samuel 23 (vêtement du prêtre, qui sert à consulter Dieu).
 - 1 Samuel 15, laissé de côté car « (?) » : *àze* (sorcellerie ? ; la BFC dit « idolâtrie »). 1 Samuel 16 : rien, aucune ligne « (?) ».
 - 1 Samuel 17, laissés de côté car « (?) » : *èhũvi* (cylindre ou navette du tisserand ?), *le jɔ̀* (prendre position ?). 1 Samuel 18, laissé de côté : *ji vɔ* (et encore plus ?).
 - 1 Samuel 19 et 20 : rien, aucune ligne « (?) ».
 - 1 Samuel 21, laissé de côté car « (?) » : *gbe be* dans *èfìɔ be èdɔ kè gbe be dɔ̃ mù ɖoɖaa* (21:9). 1 Samuel 22 : rien, aucune ligne « (?) ».
+- 1 Samuel 23 et 24 : rien, aucune ligne « (?) ».
 - *djiɖùɖu* « victoire » (1 Samuel 14:45) est noté en variante de *èdjiɖùɖu*, pour ne pas créer de doublon avec *djiɖùɖu* « règne ».
 - À trancher par l'autrice : *kpà àbòbo* garde « s'inquiéter » (Actes 20:10) à côté de « pousser de grands cris » (1 Samuel 4:5) ; le premier sens est peut-être à retirer.
 

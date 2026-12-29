@@ -699,7 +699,25 @@
   "exemple": "Ekè wo trɔ ŋùkumè le kpɔ àfi bua",
   "trad": "comme ils avaient tourné le visage vers ailleurs",
   "ref": "Genèse 9:23",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ailleurs",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 9:23",
+     "Actes 24:12",
+     "1 Samuel 23:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè wo trɔ ŋùkumè le kpɔ àfi bua",
+      "trad": "comme ils avaient tourné le visage vers ailleurs",
+      "ref": "Genèse 9:23"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àfi ɖekpekpe",
@@ -2477,7 +2495,25 @@
   "exemple": "Nyè mu va be ma yɔ àmèdjɔ̀djɔɛwo ò",
   "trad": "je ne suis pas venu appeler les justes",
   "ref": "Marc 2:17",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "personne juste, droite",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:17",
+     "1 Samuel 24:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Nyè mu va be ma yɔ àmèdjɔ̀djɔɛwo ò",
+      "trad": "je ne suis pas venu appeler les justes",
+      "ref": "Marc 2:17"
+     }
+    ],
+    "var": "àmè djɔ̀djɔɛ"
+   }
+  ]
  },
  {
   "mot": "àmèdɔ̰dɔ̰",
@@ -8794,9 +8830,10 @@
    },
    {
     "sens": "abandonner",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 14:6"
+     "Tobit 14:6",
+     "1 Samuel 23:13"
     ],
     "exemples": [
      {
@@ -10737,11 +10774,39 @@
  {
   "mot": "ɖɔ̀ɖɔ̀ɖɔ̀",
   "cat": "adverbe",
-  "sens": "lentement",
+  "sens": "lentement, tout doucement, sans bruit",
   "exemple": "Ɖèvíá lè zɔ̰̀ ɖɔ̀ɖɔ̀ɖɔ̀.",
   "trad": "L'enfant marche lentement.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "lentement",
+    "statut": "grammaire",
+    "preuves": [],
+    "exemples": [
+     {
+      "mina": "Ɖèvíá lè zɔ̰̀ ɖɔ̀ɖɔ̀ɖɔ̀.",
+      "trad": "L'enfant marche lentement.",
+      "ref": ""
+     }
+    ]
+   },
+   {
+    "sens": "tout doucement, sans bruit",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye David sitè, wɔ̀ ɖɔ̀ɖɔ̀ɖɔ̀",
+      "trad": "Et David se leva tout doucement",
+      "ref": "1 Samuel 24:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖɔ̀lì",
@@ -11504,11 +11569,41 @@
  {
   "mot": "djè ègbe",
   "cat": "expression",
-  "sens": "partir en brousse",
+  "sens": "partir en brousse, partir en campagne",
   "exemple": "E djè ègbe, le da̰ lè Bɛr-Sevà be …",
   "trad": "elle partit dans la brousse, errant à Berchéba …",
   "ref": "Genèse 21:14",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "partir en brousse",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 21:14"
+    ],
+    "exemples": [
+     {
+      "mina": "E djè ègbe, le da̰ lè Bɛr-Sevà be …",
+      "trad": "elle partit dans la brousse, errant à Berchéba …",
+      "ref": "Genèse 21:14"
+     }
+    ]
+   },
+   {
+    "sens": "partir en campagne",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 23:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè David kpɔ be Saolò djè ègbe",
+      "trad": "Quand David vit que Saül était parti en campagne",
+      "ref": "1 Samuel 23:15"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè èxlɔ̰ ku",
@@ -20724,7 +20819,24 @@
   "exemple": "lè ègàkpaa be gòglòpe",
   "trad": "au fond de la prison",
   "ref": "Actes 16:24",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fond, endroit profond",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 16:24",
+     "1 Samuel 24:4"
+    ],
+    "exemples": [
+     {
+      "mina": "lè ègàkpaa be gòglòpe",
+      "trad": "au fond de la prison",
+      "ref": "Actes 16:24"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gogo",
@@ -24027,9 +24139,10 @@
      }
     ],
     "preuves": [
-     "Genèse 31:34"
+     "Genèse 31:34",
+     "1 Samuel 23:23"
     ],
-    "statut": "attesté"
+    "statut": "confirmé"
    },
    {
     "sens": "disperser, se disperser",
@@ -29116,7 +29229,24 @@
   "exemple": "lɔkèa be àlɔ̀",
   "trad": "la poignée du verrou",
   "ref": "Cantique des cantiques 5:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "loquet, serrure",
+    "statut": "confirmé",
+    "preuves": [
+     "Cantique des cantiques 5:5",
+     "1 Samuel 23:7"
+    ],
+    "exemples": [
+     {
+      "mina": "lɔkèa be àlɔ̀",
+      "trad": "la poignée du verrou",
+      "ref": "Cantique des cantiques 5:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lɔ̰lɔ̰",
@@ -41041,7 +41171,25 @@
   "exemple": "àmè kèwo tḭ yo nyè",
   "trad": "ceux qui me poursuivent",
   "ref": "Psaumes 142:7",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "poursuivre, persécuter",
+    "statut": "confirmé",
+    "preuves": [
+     "Psaumes 142:7",
+     "Actes 9:4",
+     "1 Samuel 24:12"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kèwo tḭ yo nyè",
+      "trad": "ceux qui me poursuivent",
+      "ref": "Psaumes 142:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "to",
@@ -42200,11 +42348,34 @@
  {
   "mot": "trɔ lè … yomè",
   "cat": "expression",
-  "sens": "se détourner de",
+  "sens": "se détourner de, cesser de poursuivre",
   "exemple": "Mawu trɔ lè woa yomè",
   "trad": "Dieu se détourna d'eux",
   "ref": "Actes 7:42",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se détourner de, cesser de poursuivre",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 7:42",
+     "1 Samuel 23:28",
+     "1 Samuel 24:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu trɔ lè woa yomè",
+      "trad": "Dieu se détourna d'eux",
+      "ref": "Actes 7:42"
+     },
+     {
+      "mina": "Saolò trɔ lè David yomè, zè ɖèka",
+      "trad": "Saül cessa aussitôt de poursuivre David",
+      "ref": "1 Samuel 23:28"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "trɔdjo",
@@ -44915,7 +45086,24 @@
   "exemple": "E to zè ɖèka eye e wo àvi",
   "trad": "il sortit aussitôt et pleura",
   "ref": "Marc 14:72",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pleurer",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:72",
+     "1 Samuel 24:17"
+    ],
+    "exemples": [
+     {
+      "mina": "E to zè ɖèka eye e wo àvi",
+      "trad": "il sortit aussitôt et pleura",
+      "ref": "Marc 14:72"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wò ya",
@@ -47177,7 +47365,26 @@
   "exemple": "Galilea be èdùmèmèga̰wo",
   "trad": "les notables de Galilée",
   "ref": "Marc 6:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "notable, grand personnage, ancien du peuple",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 6:21",
+     "1 Samuel 23:11",
+     "1 Samuel 23:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Galilea be èdùmèmèga̰wo",
+      "trad": "les notables de Galilée",
+      "ref": "Marc 6:21"
+     }
+    ],
+    "var": "èdù mè-mèga̰"
+   }
+  ]
  },
  {
   "mot": "pìpà̰",
@@ -51285,7 +51492,24 @@
   "exemple": "Faraɔ̀n be tsa̰mìwo ku yebe sumɔ̰viwo",
   "trad": "les dignitaires du Pharaon et ses serviteurs",
   "ref": "Genèse 50:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ministre, dignitaire",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 50:7",
+     "1 Samuel 23:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Faraɔ̀n be tsa̰mìwo ku yebe sumɔ̰viwo",
+      "trad": "les dignitaires du Pharaon et ses serviteurs",
+      "ref": "Genèse 50:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èfṵ lòvɔ",
@@ -58743,7 +58967,25 @@
   "exemple": "èla̰ djènà gàmɔ mè lè àvò mèa",
   "trad": "un animal tombe dans un piège à l'improviste",
   "ref": "Luc 21:35",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "par surprise, à l'improviste",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 21:35",
+     "1 Samuel 23:20",
+     "1 Samuel 24:20"
+    ],
+    "exemples": [
+     {
+      "mina": "èla̰ djènà gàmɔ mè lè àvò mèa",
+      "trad": "un animal tombe dans un piège à l'improviste",
+      "ref": "Luc 21:35"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ka̰",
@@ -72555,13 +72797,15 @@
   "exemple": "ne woa ɖè àhùa kpe na wo",
   "trad": "pour les attaquer",
   "ref": "1 Samuel 7:10",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "attaquer",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 7:10"
+     "1 Samuel 7:10",
+     "1 Samuel 23:1",
+     "1 Samuel 23:27"
     ],
     "exemples": [
      {
@@ -73832,17 +74076,18 @@
  {
   "mot": "àŋɛ̀do",
   "cat": "nom",
-  "sens": "annonce",
+  "sens": "annonce, message",
   "exemple": "ku àŋɛ̀do be",
   "trad": "avec cette annonce",
   "ref": "1 Samuel 11:7",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "annonce",
-    "statut": "attesté",
+    "sens": "annonce, message",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 11:7"
+     "1 Samuel 11:7",
+     "1 Samuel 23:27"
     ],
     "exemples": [
      {
@@ -74519,7 +74764,9 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 13:17",
-     "Actes 8:10"
+     "Actes 8:10",
+     "Genèse 18:20",
+     "1 Samuel 24:3"
     ],
     "exemples": [
      {
@@ -74527,7 +74774,8 @@
       "trad": "la puissante troupe des Philistins",
       "ref": "1 Samuel 13:17"
      }
-    ]
+    ],
+    "var": "trì àkɔ"
    }
   ]
  },
@@ -74702,7 +74950,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 13:1-23 (titre)",
-     "1 Samuel 15:23"
+     "1 Samuel 15:23",
+     "1 Samuel 24:12"
     ],
     "exemples": [
      {
@@ -78003,6 +78252,641 @@
       "mina": "Wò lè ga̰ga̰ be tèpe",
       "trad": "Tu es dans un lieu sûr",
       "ref": "1 Samuel 22:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ètomè",
+  "cat": "nom",
+  "sens": "bord, pan (d'un vêtement)",
+  "exemple": "sò Saolò be àwùga̰a be ètomè",
+  "trad": "coupa le bord du manteau de Saül",
+  "ref": "1 Samuel 24:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bord, pan (d'un vêtement)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 15:27",
+     "1 Samuel 24:5"
+    ],
+    "exemples": [
+     {
+      "mina": "sò Saolò be àwùga̰a be ètomè",
+      "trad": "coupa le bord du manteau de Saül",
+      "ref": "1 Samuel 24:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖèkpa",
+  "cat": "verbe",
+  "sens": "chuchoter",
+  "exemple": "David be àmèwo ɖèkpa na David be",
+  "trad": "Les hommes de David lui chuchotèrent",
+  "ref": "1 Samuel 24:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chuchoter",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:3",
+     "1 Samuel 24:5"
+    ],
+    "exemples": [
+     {
+      "mina": "David be àmèwo ɖèkpa na David be",
+      "trad": "Les hommes de David lui chuchotèrent",
+      "ref": "1 Samuel 24:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djìdo",
+  "cat": "nom",
+  "sens": "confiance",
+  "exemple": "Yonatàn sɔ Mawu be djìdo sɔ do ŋusɛ̰ David",
+  "trad": "Jonatan fortifia David par la confiance en Dieu",
+  "ref": "1 Samuel 23:16",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "confiance",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 10:8",
+     "1 Samuel 23:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Yonatàn sɔ Mawu be djìdo sɔ do ŋusɛ̰ David",
+      "trad": "Jonatan fortifia David par la confiance en Dieu",
+      "ref": "1 Samuel 23:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dàbla",
+  "cat": "nom",
+  "sens": "vêtement du prêtre, qui sert à consulter Dieu",
+  "exemple": "Sɔ dàbla kɔ̀kɔ̀ɛa va",
+  "trad": "Apporte le vêtement sacré",
+  "ref": "1 Samuel 23:9",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vêtement du prêtre, qui sert à consulter Dieu",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:3",
+     "1 Samuel 23:6",
+     "1 Samuel 23:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Sɔ dàbla kɔ̀kɔ̀ɛa va",
+      "trad": "Apporte le vêtement sacré",
+      "ref": "1 Samuel 23:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰kla̰",
+  "cat": "nom",
+  "sens": "séparation",
+  "exemple": "ka̰kla̰ be àkpa̰",
+  "trad": "le Rocher de la séparation",
+  "ref": "1 Samuel 23:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "séparation",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 23:28"
+    ],
+    "exemples": [
+     {
+      "mina": "ka̰kla̰ be àkpa̰",
+      "trad": "le Rocher de la séparation",
+      "ref": "1 Samuel 23:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do ye ɖokoe … mè",
+  "cat": "expression",
+  "sens": "se mettre soi-même dans",
+  "exemple": "ye ŋutɔ do ye ɖokoe ègàmɔ mè",
+  "trad": "il s'est mis lui-même dans un piège",
+  "ref": "1 Samuel 23:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se mettre soi-même dans",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 23:7"
+    ],
+    "exemples": [
+     {
+      "mina": "ye ŋutɔ do ye ɖokoe ègàmɔ mè",
+      "trad": "il s'est mis lui-même dans un piège",
+      "ref": "1 Samuel 23:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dji … pòxla",
+  "cat": "expression",
+  "sens": "chercher partout",
+  "exemple": "Saolò le dji ì pòxla",
+  "trad": "Saül le cherchait partout",
+  "ref": "1 Samuel 23:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chercher partout",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 2:48",
+     "1 Samuel 23:14",
+     "1 Samuel 23:25"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò le dji ì pòxla",
+      "trad": "Saül le cherchait partout",
+      "ref": "1 Samuel 23:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kù … mè kpɔ",
+  "cat": "expression",
+  "sens": "examiner, s'informer de (litt. creuser dedans voir)",
+  "exemple": "mì gbìgbɔ̀ yì kù e mè kpɔ kito-kito",
+  "trad": "retournez vous informer en détail",
+  "ref": "1 Samuel 23:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "examiner, s'informer de (litt. creuser dedans voir)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 23:22"
+    ],
+    "exemples": [
+     {
+      "mina": "mì gbìgbɔ̀ yì kù e mè kpɔ kito-kito",
+      "trad": "retournez vous informer en détail",
+      "ref": "1 Samuel 23:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègbe-nyigba̰",
+  "cat": "nom",
+  "sens": "terre de brousse",
+  "exemple": "lè ègbe-nyigba̰ gbàdjà kè wo mu dè òa be àpùgoa",
+  "trad": "au sud de la vaste brousse qu'on ne cultive pas",
+  "ref": "1 Samuel 23:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "terre de brousse",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 23:19"
+    ],
+    "exemples": [
+     {
+      "mina": "lè ègbe-nyigba̰ gbàdjà kè wo mu dè òa be àpùgoa",
+      "trad": "au sud de la vaste brousse qu'on ne cultive pas",
+      "ref": "1 Samuel 23:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "la … kloe",
+  "cat": "expression",
+  "sens": "faillir, être sur le point de",
+  "exemple": "la le wo kloe",
+  "trad": "ils ont failli les prendre",
+  "ref": "1 Samuel 23:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faillir, être sur le point de",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 23:26"
+    ],
+    "exemples": [
+     {
+      "mina": "la le wo kloe",
+      "trad": "ils ont failli les prendre",
+      "ref": "1 Samuel 23:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àyɔ̀gbɔ",
+  "cat": "nom",
+  "sens": "bouquetin, chèvre sauvage",
+  "exemple": "le dji wo lè àyɔ̀gbɔwo be àkpa̰a be ŋùkɔ̀",
+  "trad": "les cherchant en face du Rocher des chèvres sauvages",
+  "ref": "1 Samuel 24:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "bouquetin, chèvre sauvage",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:3"
+    ],
+    "exemples": [
+     {
+      "mina": "le dji wo lè àyɔ̀gbɔwo be àkpa̰a be ŋùkɔ̀",
+      "trad": "les cherchant en face du Rocher des chèvres sauvages",
+      "ref": "1 Samuel 24:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɛ̰kpa",
+  "cat": "nom",
+  "sens": "parc à moutons",
+  "exemple": "Kè Saolò ɖo àlɛ̰kpawo gbɔ",
+  "trad": "Quand Saül arriva près des parcs à moutons",
+  "ref": "1 Samuel 24:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "parc à moutons",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Kè Saolò ɖo àlɛ̰kpawo gbɔ",
+      "trad": "Quand Saül arriva près des parcs à moutons",
+      "ref": "1 Samuel 24:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "yì àfɔ̀ dji",
+  "cat": "expression",
+  "sens": "aller faire ses besoins (litt. aller sur le pied)",
+  "exemple": "E ɖo e mè, na bèa yì àfɔ̀ dji",
+  "trad": "Il y entra pour faire ses besoins",
+  "ref": "1 Samuel 24:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "aller faire ses besoins (litt. aller sur le pied)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:4"
+    ],
+    "exemples": [
+     {
+      "mina": "E ɖo e mè, na bèa yì àfɔ̀ dji",
+      "trad": "Il y entra pour faire ses besoins",
+      "ref": "1 Samuel 24:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdjì pò",
+  "cat": "expression",
+  "sens": "(èdjì le pò) le cœur bat",
+  "exemple": "David kpɔ be yèbe èdjì le pò sɛ̰sɛ̰ ɖe",
+  "trad": "David sentit que son cœur battait fort",
+  "ref": "1 Samuel 24:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(èdjì le pò) le cœur bat",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:6"
+    ],
+    "exemples": [
+     {
+      "mina": "David kpɔ be yèbe èdjì le pò sɛ̰sɛ̰ ɖe",
+      "trad": "David sentit que son cœur battait fort",
+      "ref": "1 Samuel 24:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè … be àgbè",
+  "cat": "expression",
+  "sens": "ôter la vie à",
+  "exemple": "ne ma ɖè àpetɔ nyè be àgbè",
+  "trad": "que j'ôte la vie à mon maître",
+  "ref": "1 Samuel 24:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ôter la vie à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:7"
+    ],
+    "exemples": [
+     {
+      "mina": "ne ma ɖè àpetɔ nyè be àgbè",
+      "trad": "que j'ôte la vie à mon maître",
+      "ref": "1 Samuel 24:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "biɔ … èhlɔ̰ na",
+  "cat": "expression",
+  "sens": "(biɔ X èhlɔ̰ na Y) venger Y de X",
+  "exemple": "Tɔhonɔ̀ ŋutɔ ye la biɔ wò èhlɔ̰ na mù",
+  "trad": "C'est le Seigneur lui-même qui me vengera de toi",
+  "ref": "1 Samuel 24:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(biɔ X èhlɔ̰ na Y) venger Y de X",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ ŋutɔ ye la biɔ wò èhlɔ̰ na mù",
+      "trad": "C'est le Seigneur lui-même qui me vengera de toi",
+      "ref": "1 Samuel 24:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sa̰ xoxotɔ",
+  "cat": "nom",
+  "sens": "quelqu'un d'autrefois, ancêtre",
+  "exemple": "Sa̰ xoxotɔwo ɖona èlo be",
+  "trad": "Les gens d'autrefois disaient ce proverbe",
+  "ref": "1 Samuel 24:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "quelqu'un d'autrefois, ancêtre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Sa̰ xoxotɔwo ɖona èlo be",
+      "trad": "Les gens d'autrefois disaient ce proverbe",
+      "ref": "1 Samuel 24:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vuɛ̰ɖì",
+  "cat": "adjectif",
+  "sens": "méchant",
+  "exemple": "Ènu vuɛ̰ kpò ye sona àmè vuɛ̰ɖìwo gbɔ",
+  "trad": "Seul le mal vient des méchants",
+  "ref": "1 Samuel 24:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "méchant",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènu vuɛ̰ kpò ye sona àmè vuɛ̰ɖìwo gbɔ",
+      "trad": "Seul le mal vient des méchants",
+      "ref": "1 Samuel 24:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tḭ",
+  "cat": "verbe",
+  "sens": "poursuivre",
+  "exemple": "Àmè kɛ yomè ye wò le tḭ ò?",
+  "trad": "Qui poursuis-tu ?",
+  "ref": "1 Samuel 24:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "poursuivre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè kɛ yomè ye wò le tḭ ò?",
+      "trad": "Qui poursuis-tu ?",
+      "ref": "1 Samuel 24:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àvṵ kuku",
+  "cat": "nom",
+  "sens": "chien mort",
+  "exemple": "Ènyè kè mu tovò na àvṵ kuku",
+  "trad": "moi qui ne vaux pas mieux qu'un chien mort",
+  "ref": "1 Samuel 24:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chien mort",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènyè kè mu tovò na àvṵ kuku",
+      "trad": "moi qui ne vaux pas mieux qu'un chien mort",
+      "ref": "1 Samuel 24:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èyɔ̀ɛvi",
+  "cat": "nom",
+  "sens": "puce",
+  "exemple": "nyè mu sù èyɔ̀ɛvi ŋutɔ tsa̰ òa",
+  "trad": "je n'égale même pas une puce",
+  "ref": "1 Samuel 24:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "puce",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:15"
+    ],
+    "exemples": [
+     {
+      "mina": "nyè mu sù èyɔ̀ɛvi ŋutɔ tsa̰ òa",
+      "trad": "je n'égale même pas une puce",
+      "ref": "1 Samuel 24:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè kunù na",
+  "cat": "expression",
+  "sens": "plaider pour, défendre",
+  "exemple": "ne ɖè kunù na mù",
+  "trad": "qu'il prenne ma défense",
+  "ref": "1 Samuel 24:16",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "plaider pour, défendre",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 3:14",
+     "1 Samuel 24:16"
+    ],
+    "exemples": [
+     {
+      "mina": "ne ɖè kunù na mù",
+      "trad": "qu'il prenne ma défense",
+      "ref": "1 Samuel 24:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wo ku àvi",
+  "cat": "expression",
+  "sens": "éclater en pleurs",
+  "exemple": "Saolò wo ku àvi, eye be fa̰ àvi sɛ̰sɛ̰ ɖe",
+  "trad": "Saül éclata en pleurs et pleura très fort",
+  "ref": "1 Samuel 24:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "éclater en pleurs",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò wo ku àvi, eye be fa̰ àvi sɛ̰sɛ̰ ɖe",
+      "trad": "Saül éclata en pleurs et pleura très fort",
+      "ref": "1 Samuel 24:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo … tèpe na",
+  "cat": "expression",
+  "sens": "rendre la pareille à, faire payer à",
+  "exemple": "Tɔhonɔ̀ ne ɖo ènu kè wò wɔ̀ na mù egbèa tèpe na wò",
+  "trad": "Que le Seigneur te rende ce que tu as fait pour moi aujourd'hui",
+  "ref": "1 Samuel 24:20",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rendre la pareille à, faire payer à",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 50:15",
+     "Actes 7:60",
+     "1 Samuel 24:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ ne ɖo ènu kè wò wɔ̀ na mù egbèa tèpe na wò",
+      "trad": "Que le Seigneur te rende ce que tu as fait pour moi aujourd'hui",
+      "ref": "1 Samuel 24:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gṵ … nyikɔ",
+  "cat": "expression",
+  "sens": "effacer le nom de",
+  "exemple": "eye wò mu la gṵ nyikɔ nyè",
+  "trad": "et tu n'effaceras pas mon nom",
+  "ref": "1 Samuel 24:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "effacer le nom de",
+    "statut": "attesté",
+    "preuves": [
+     "1 Samuel 24:22"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wò mu la gṵ nyikɔ nyè",
+      "trad": "et tu n'effaceras pas mon nom",
+      "ref": "1 Samuel 24:22"
      }
     ]
    }
