@@ -608,11 +608,44 @@
  {
   "mot": "àdjɔ̀",
   "cat": "nom",
-  "sens": "récompense, prix, salaire",
+  "sens": "récompense, prix, salaire, tribut",
   "exemple": "àpo àdjɔ̀a la djì ɖo dji kpe è",
   "trad": "ta récompense sera très grande",
   "ref": "Genèse 15:1",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "récompense, prix, salaire",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 15:1",
+     "Luc 6:23",
+     "Marc 9:41"
+    ],
+    "exemples": [
+     {
+      "mina": "àpo àdjɔ̀a la djì ɖo dji kpe è",
+      "trad": "ta récompense sera très grande",
+      "ref": "Genèse 15:1"
+     }
+    ]
+   },
+   {
+    "sens": "tribut",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 8:2",
+     "2 Samuel 8:6"
+    ],
+    "exemples": [
+     {
+      "mina": "eye Aràmtɔwo trɔ zṵ kluvi kèwo tuna àdjɔ̀awo na David",
+      "trad": "et les Syriens devinrent des sujets qui payaient des tributs à David",
+      "ref": "2 Samuel 8:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àdjɔ̀nu",
@@ -9946,11 +9979,43 @@
  {
   "mot": "ɖo àlɔ̀ … dji",
   "cat": "expression",
-  "sens": "poser la main sur, imposer les mains",
+  "sens": "poser la main sur, imposer les mains, mettre la main sur, s'emparer de",
   "exemple": "Yesù ɖo àlɔ̀ èdɔ̀nɔ̀a dji",
   "trad": "Jésus posa la main sur le malade",
   "ref": "Luc 14:4",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "poser la main sur, imposer les mains",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 14:4",
+     "Luc 4:40"
+    ],
+    "exemples": [
+     {
+      "mina": "Yesù ɖo àlɔ̀ èdɔ̀nɔ̀a dji",
+      "trad": "Jésus posa la main sur le malade",
+      "ref": "Luc 14:4"
+     }
+    ]
+   },
+   {
+    "sens": "mettre la main sur, s'emparer de",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 8:3",
+     "2 Samuel 8:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Àhùale kèwo dji David ɖo àlɔ̀",
+      "trad": "les prisonniers de guerre dont David s'empara",
+      "ref": "2 Samuel 8:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖoxɔ̀",
@@ -17110,11 +17175,42 @@
  {
   "mot": "ènuŋlɔ̀tɔ",
   "cat": "nom",
-  "sens": "scribe",
+  "sens": "scribe, secrétaire",
   "exemple": "Ènuŋlɔ̀tɔ ɖewo nɔ̀ ànyi lè funua",
   "trad": "quelques scribes étaient assis là",
   "ref": "Marc 2:6",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "scribe",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:6",
+     "Marc 1:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènuŋlɔ̀tɔ ɖewo nɔ̀ ànyi lè funua",
+      "trad": "quelques scribes étaient assis là",
+      "ref": "Marc 2:6"
+     }
+    ]
+   },
+   {
+    "sens": "secrétaire",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 8:17"
+    ],
+    "exemples": [
+     {
+      "mina": "eye Serayà nyi ènuŋlɔ̀tɔ",
+      "trad": "et Seraya était secrétaire",
+      "ref": "2 Samuel 8:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nyuɛ̰",
@@ -22345,11 +22441,44 @@
  {
   "mot": "gbogbo",
   "cat": "adjectif",
-  "sens": "nombreux, en foule",
+  "sens": "nombreux, en foule, énorme, abondant",
   "exemple": "na àmè gbogbo kèawo",
   "trad": "pour tous ces gens",
   "ref": "Marc 8:4",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "nombreux, en foule",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 8:4",
+     "Marc 15:4",
+     "1 Samuel 12:19"
+    ],
+    "exemples": [
+     {
+      "mina": "na àmè gbogbo kèawo",
+      "trad": "pour tous ces gens",
+      "ref": "Marc 8:4"
+     }
+    ]
+   },
+   {
+    "sens": "énorme, abondant",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 3:22",
+     "2 Samuel 8:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Èfìɔ David gbà xɔ̀ gàdjɛ̰ gbogbo ɖe",
+      "trad": "le roi David prit aussi une énorme quantité de bronze",
+      "ref": "2 Samuel 8:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gbɔ̰̀gbɔ̰̌",
@@ -23256,7 +23385,24 @@
   "exemple": "kè sɔ àmè hotu èwo gba̰nà …",
   "trad": "qui vient avec vingt mille hommes …",
   "ref": "Luc 14:31",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vingt mille (10 × 2 000)",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 14:31",
+     "2 Samuel 8:4"
+    ],
+    "exemples": [
+     {
+      "mina": "kè sɔ àmè hotu èwo gba̰nà …",
+      "trad": "qui vient avec vingt mille hommes …",
+      "ref": "Luc 14:31"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "hɔ̰",
@@ -43214,9 +43360,10 @@
    },
    {
     "sens": "payer",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Luc 10:35"
+     "Luc 10:35",
+     "2 Samuel 8:6"
     ],
     "exemples": [
      {
@@ -44191,7 +44338,24 @@
   "exemple": "eye e kplɔ̀ wo va àmèa gbɔ",
   "trad": "et il les amena à l'homme",
   "ref": "Genèse 2:19",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "venir auprès de",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 2:19",
+     "2 Samuel 9:6"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e kplɔ̀ wo va àmèa gbɔ",
+      "trad": "et il les amena à l'homme",
+      "ref": "Genèse 2:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ve",
@@ -45567,7 +45731,24 @@
   "exemple": "èpè èkà èwì tsi woeàtɔ̰ (815)",
   "trad": "huit cent quinze ans",
   "ref": "Genèse 5:10",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "15",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 5:10",
+     "2 Samuel 9:10"
+    ],
+    "exemples": [
+     {
+      "mina": "èpè èkà èwì tsi woeàtɔ̰ (815)",
+      "trad": "huit cent quinze ans",
+      "ref": "Genèse 5:10"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "woeɖèka",
@@ -55087,9 +55268,26 @@
   "exemple": "Wo mu dona ènu, àlo ŋɛ̰na ènu ò",
   "trad": "ils ne sèment pas et ne récoltent pas",
   "ref": "Luc 12:24",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "ŋɛ̰",
-  "nom": "ènu"
+  "nom": "ènu",
+  "acceptions": [
+   {
+    "sens": "récolter",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:24",
+     "2 Samuel 9:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo mu dona ènu, àlo ŋɛ̰na ènu ò",
+      "trad": "ils ne sèment pas et ne récoltent pas",
+      "ref": "Luc 12:24"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ŋɛ̰ ŋùkuvi pu … dji",
@@ -60278,8 +60476,25 @@
   "exemple": "e trɔ yì Filistìtɔwo be ànyigba̰ dji",
   "trad": "et retourna au pays des Philistins",
   "ref": "Genèse 21:32",
-  "statut": "attesté",
-  "partie": "biblique"
+  "statut": "confirmé",
+  "partie": "biblique",
+  "acceptions": [
+   {
+    "sens": "Philistin",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 21:32",
+     "2 Samuel 8:1"
+    ],
+    "exemples": [
+     {
+      "mina": "e trɔ yì Filistìtɔwo be ànyigba̰ dji",
+      "trad": "et retourna au pays des Philistins",
+      "ref": "Genèse 21:32"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àtikusɛ̰sɛ̰",
@@ -76434,13 +76649,14 @@
   "exemple": "Àfɔ̀zɔ̰tɔwo lè àmè hotu àlɔ̀ ɖèka",
   "trad": "les fantassins étaient deux cent mille",
   "ref": "1 Samuel 15:4",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "fantassin (litt. celui qui marche à pied)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 15:4"
+     "1 Samuel 15:4",
+     "2 Samuel 8:4"
     ],
     "exemples": [
      {
@@ -79682,13 +79898,14 @@
   "exemple": "Ènyè kè mu tovò na àvṵ kuku",
   "trad": "moi qui ne vaux pas mieux qu'un chien mort",
   "ref": "1 Samuel 24:15",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "chien mort",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 24:15"
+     "1 Samuel 24:15",
+     "2 Samuel 9:8"
     ],
     "exemples": [
      {
@@ -83811,13 +84028,14 @@
   "exemple": "le ɖè àma lè yebe gɔ̰mènɔ̀tɔwo be sumɔ̰vi-nyɔ̰nùwo be ŋùmè",
   "trad": "en se mettant à nu devant les servantes de ses serviteurs",
   "ref": "2 Samuel 6:20",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "serviteur, subordonné (litt. celui qui est en dessous)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 6:20"
+     "2 Samuel 6:20",
+     "2 Samuel 8:14"
     ],
     "exemples": [
      {
@@ -84081,6 +84299,369 @@
       "mina": "àpo nupo pòpowo nyi nyàwototo",
       "trad": "tes paroles sont vérité",
       "ref": "2 Samuel 7:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tu àdjɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "payer un tribut",
+  "exemple": "eye Aràmtɔwo trɔ zṵ kluvi kèwo tuna àdjɔ̀awo na David",
+  "trad": "et les Syriens devinrent des sujets qui payaient des tributs à David",
+  "ref": "2 Samuel 8:6",
+  "statut": "attesté",
+  "nom": "àdjɔ̀",
+  "verbe": "tu",
+  "acceptions": [
+   {
+    "sens": "payer un tribut",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 8:6"
+    ],
+    "exemples": [
+     {
+      "mina": "eye Aràmtɔwo trɔ zṵ kluvi kèwo tuna àdjɔ̀awo na David",
+      "trad": "et les Syriens devinrent des sujets qui payaient des tributs à David",
+      "ref": "2 Samuel 8:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "na àdjɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "payer un tribut à",
+  "exemple": "Mòabtɔ kpɔ̀tɛawo trɔ zṵ kluvi kèwo nana David àdjɔ̀a",
+  "trad": "les Moabites restants devinrent des sujets qui payaient un tribut à David",
+  "ref": "2 Samuel 8:2",
+  "statut": "attesté",
+  "nom": "àdjɔ̀",
+  "verbe": "na",
+  "acceptions": [
+   {
+    "sens": "payer un tribut à",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 8:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Mòabtɔ kpɔ̀tɛawo trɔ zṵ kluvi kèwo nana David àdjɔ̀a",
+      "trad": "les Moabites restants devinrent des sujets qui payaient un tribut à David",
+      "ref": "2 Samuel 8:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfɔ̀-ka̰",
+  "cat": "nom",
+  "sens": "jarret",
+  "exemple": "David na wo sò àfɔ̀-ka̰ na èsɔ kèwo",
+  "trad": "David fit couper les jarrets des chevaux",
+  "ref": "2 Samuel 8:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "jarret",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 8:4"
+    ],
+    "exemples": [
+     {
+      "mina": "David na wo sò àfɔ̀-ka̰ na èsɔ kèwo",
+      "trad": "David fit couper les jarrets des chevaux",
+      "ref": "2 Samuel 8:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sìka-kpoxɔ̀nu",
+  "cat": "nom",
+  "sens": "bouclier d'or",
+  "exemple": "David xɔ̀ sìka-kpoxɔ̀nu kèwo",
+  "trad": "David prit les boucliers d'or",
+  "ref": "2 Samuel 8:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "bouclier d'or",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 8:7"
+    ],
+    "exemples": [
+     {
+      "mina": "David xɔ̀ sìka-kpoxɔ̀nu kèwo",
+      "trad": "David prit les boucliers d'or",
+      "ref": "2 Samuel 8:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àkɔ̀bli",
+  "cat": "nom",
+  "sens": "cuivre, bronze",
+  "exemple": "Yòram hɛ̰ klòsalò-nu, àkɔ̀bli-nu ku sìka-nuwo va na èfìɔ David",
+  "trad": "Yoram apporta au roi David des objets d'argent, de bronze et d'or",
+  "ref": "2 Samuel 8:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "cuivre, bronze",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 8:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Yòram hɛ̰ klòsalò-nu, àkɔ̀bli-nu ku sìka-nuwo va na èfìɔ David",
+      "trad": "Yoram apporta au roi David des objets d'argent, de bronze et d'or",
+      "ref": "2 Samuel 8:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "klòsalò-nu",
+  "cat": "nom",
+  "sens": "objet en argent",
+  "exemple": "Yòram hɛ̰ klòsalò-nu, àkɔ̀bli-nu ku sìka-nuwo va na èfìɔ David",
+  "trad": "Yoram apporta au roi David des objets d'argent, de bronze et d'or",
+  "ref": "2 Samuel 8:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "objet en argent",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 8:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Yòram hɛ̰ klòsalò-nu, àkɔ̀bli-nu ku sìka-nuwo va na èfìɔ David",
+      "trad": "Yoram apporta au roi David des objets d'argent, de bronze et d'or",
+      "ref": "2 Samuel 8:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyikɔ yì ŋùkɔ̀",
+  "cat": "expression",
+  "sens": "la renommée grandit (litt. le nom avance)",
+  "exemple": "Ekèa keŋu na be David be nyikɔ gbà yì ŋùkɔ̀ kpe è",
+  "trad": "Tout cela fit grandir encore la renommée de David",
+  "ref": "2 Samuel 8:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "la renommée grandit (litt. le nom avance)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 8:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekèa keŋu na be David be nyikɔ gbà yì ŋùkɔ̀ kpe è",
+      "trad": "Tout cela fit grandir encore la renommée de David",
+      "ref": "2 Samuel 8:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmè ŋùku mè mà kpɔ",
+  "cat": "expression",
+  "sens": "avec impartialité (litt. sans regarder dans l'œil des gens)",
+  "exemple": "eye be sònà kòdjo, àmè ŋùku mè mà kpɔ",
+  "trad": "et il jugeait sans faire de différence entre les gens",
+  "ref": "2 Samuel 8:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avec impartialité (litt. sans regarder dans l'œil des gens)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 8:15"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be sònà kòdjo, àmè ŋùku mè mà kpɔ",
+      "trad": "et il jugeait sans faire de différence entre les gens",
+      "ref": "2 Samuel 8:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègbèɖotɔ",
+  "cat": "nom",
+  "sens": "porte-parole",
+  "exemple": "Yehosafat nyi èfìɔa be ègbèɖotɔ",
+  "trad": "Yochafath était le porte-parole du roi",
+  "ref": "2 Samuel 8:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "porte-parole",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 8:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Yehosafat nyi èfìɔa be ègbèɖotɔ",
+      "trad": "Yochafath était le porte-parole du roi",
+      "ref": "2 Samuel 8:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Aràmtɔ",
+  "cat": "nom",
+  "sens": "Syrien",
+  "exemple": "lè Aràmtɔwo be àhùakɔ̰a mè",
+  "trad": "dans l'armée des Syriens",
+  "ref": "2 Samuel 8:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "Syrien",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 8:5",
+     "2 Samuel 8:6",
+     "2 Samuel 8:13"
+    ],
+    "exemples": [
+     {
+      "mina": "lè Aràmtɔwo be àhùakɔ̰a mè",
+      "trad": "dans l'armée des Syriens",
+      "ref": "2 Samuel 8:5"
+     }
+    ]
+   }
+  ],
+  "partie": "biblique"
+ },
+ {
+  "mot": "trɔ sɔ … na",
+  "cat": "expression",
+  "sens": "rendre à",
+  "exemple": "Mù la trɔ sɔ ànyigba̰ kèwo ye nyi tɔgbe wò, Saolò tɔ̀ sa̰awo na wò",
+  "trad": "Je te rendrai les terres qui appartenaient autrefois à ton grand-père Saül",
+  "ref": "2 Samuel 9:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rendre à",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 42:28",
+     "2 Samuel 9:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù la trɔ sɔ ànyigba̰ kèwo ye nyi tɔgbe wò, Saolò tɔ̀ sa̰awo na wò",
+      "trad": "Je te rendrai les terres qui appartenaient autrefois à ton grand-père Saül",
+      "ref": "2 Samuel 9:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyi … tɔ̀",
+  "cat": "expression",
+  "sens": "appartenir à",
+  "exemple": "ànyigba̰ kèwo ye nyi tɔgbe wò, Saolò tɔ̀ sa̰awo",
+  "trad": "les terres qui appartenaient autrefois à ton grand-père Saül",
+  "ref": "2 Samuel 9:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "appartenir à",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 2:14",
+     "Genèse 46:26",
+     "2 Samuel 9:7",
+     "2 Samuel 9:9"
+    ],
+    "exemples": [
+     {
+      "mina": "ànyigba̰ kèwo ye nyi tɔgbe wò, Saolò tɔ̀ sa̰awo",
+      "trad": "les terres qui appartenaient autrefois à ton grand-père Saül",
+      "ref": "2 Samuel 9:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ kpɔ … gbɔ",
+  "cat": "expression",
+  "sens": "se tourner vers, s'intéresser à",
+  "exemple": "ne èfìɔ bùbùtɔ bèa trɔ kpɔ ènyè kè nyi àvṵ kukua gbɔ ò",
+  "trad": "pour que l'honorable roi se tourne vers moi, qui ne suis qu'un chien mort",
+  "ref": "2 Samuel 9:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se tourner vers, s'intéresser à",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 9:8"
+    ],
+    "exemples": [
+     {
+      "mina": "ne èfìɔ bùbùtɔ bèa trɔ kpɔ ènyè kè nyi àvṵ kukua gbɔ ò",
+      "trad": "pour que l'honorable roi se tourne vers moi, qui ne suis qu'un chien mort",
+      "ref": "2 Samuel 9:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "va tsi",
+  "cat": "syntagme verbal",
+  "sens": "venir s'installer",
+  "exemple": "e va tsi Yèruzàlɛm",
+  "trad": "il vint s'installer à Jérusalem",
+  "ref": "2 Samuel 9:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "venir s'installer",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 5:9",
+     "2 Samuel 7:1",
+     "2 Samuel 9:13"
+    ],
+    "exemples": [
+     {
+      "mina": "e va tsi Yèruzàlɛm",
+      "trad": "il vint s'installer à Jérusalem",
+      "ref": "2 Samuel 9:13"
      }
     ]
    }
