@@ -17670,7 +17670,26 @@
   "exemple": "èsɔ-àkɛtɛwo",
   "trad": "des ânes",
   "ref": "Genèse 12:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "âne",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 12:16",
+     "1 Samuel 8:16",
+     "2 Samuel 13:29"
+    ],
+    "exemples": [
+     {
+      "mina": "èsɔ-àkɛtɛwo",
+      "trad": "des ânes",
+      "ref": "Genèse 12:16"
+     }
+    ],
+    "var": "èsɔàkɛtɛ"
+   }
+  ]
  },
  {
   "mot": "èsɔ kpovè",
@@ -20112,7 +20131,8 @@
       "trad": "et ils tressèrent une couronne d'épines",
       "ref": "Marc 15:17"
      }
-    ]
+    ],
+    "var": "èfìɔ be kuku"
    }
   ]
  },
@@ -28991,7 +29011,24 @@
   "exemple": "wo pò mi lè àgṵ dòmè",
   "trad": "on nous a battus en public",
   "ref": "Actes 16:37",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "en public",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 16:37",
+     "2 Samuel 12:12"
+    ],
+    "exemples": [
+     {
+      "mina": "wo pò mi lè àgṵ dòmè",
+      "trad": "on nous a battus en public",
+      "ref": "Actes 16:37"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lè àgṵ tòpò",
@@ -52018,7 +52055,7 @@
   "acceptions": [
    {
     "sens": "lait",
-    "var": "ènyìnɔsi",
+    "var": "ènyìnɔsi, nyìnɔsi",
     "lome": "nyìnɔ́sí",
     "exemples": [
      {
@@ -58058,7 +58095,24 @@
   "exemple": "Àmèawo keŋu bɔ̀ ènu",
   "trad": "tout le monde se tut",
   "ref": "Actes 15:12",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se taire",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 15:12",
+     "2 Samuel 13:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmèawo keŋu bɔ̀ ènu",
+      "trad": "tout le monde se tut",
+      "ref": "Actes 15:12"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tɔ … dji",
@@ -59947,7 +60001,24 @@
   "exemple": "Àdɔ̀mè le ve wo",
   "trad": "ils étaient fâchés",
   "ref": "Actes 4:2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être fâché (« le ventre fait mal à »)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 4:2",
+     "2 Samuel 13:39"
+    ],
+    "exemples": [
+     {
+      "mina": "Àdɔ̀mè le ve wo",
+      "trad": "ils étaient fâchés",
+      "ref": "Actes 4:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èkɔ̰",
@@ -60733,7 +60804,24 @@
   "exemple": "kè ɖo gramà àdɛ̰ be kpɛ̰kpɛ̰mè",
   "trad": "pesant six grammes",
   "ref": "Genèse 24:22",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "poids",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 24:22",
+     "2 Samuel 12:30"
+    ],
+    "exemples": [
+     {
+      "mina": "kè ɖo gramà àdɛ̰ be kpɛ̰kpɛ̰mè",
+      "trad": "pesant six grammes",
+      "ref": "Genèse 24:22"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lɔ̀ga",
@@ -64711,7 +64799,8 @@
       "trad": "je mis dix talents d'argent dans des sacs",
       "ref": "Tobit 1:14"
      }
-    ]
+    ],
+    "var": "talɛ̰ŋutò"
    }
   ]
  },
@@ -70341,7 +70430,9 @@
     "statut": "confirmé",
     "preuves": [
      "Tobit 12:7",
-     "Tobit 12:11"
+     "Tobit 12:11",
+     "1 Samuel 18:22",
+     "2 Samuel 12:12"
     ],
     "exemples": [
      {
@@ -70349,7 +70440,8 @@
       "trad": "garder cachés les secrets d'un roi",
       "ref": "Tobit 12:7"
      }
-    ]
+    ],
+    "var": "lè bèbe mè"
    }
   ]
  },
@@ -71784,13 +71876,14 @@
   "exemple": "Nyɔ̰nù ŋuzḭzḭme ye mù nyi",
   "trad": "je suis une femme malheureuse",
   "ref": "1 Samuel 1:15",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "malheureux, personne triste",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 1:15"
+     "1 Samuel 1:15",
+     "2 Samuel 13:4"
     ],
     "exemples": [
      {
@@ -81576,13 +81669,14 @@
   "exemple": "David ku yebe ŋutimewo fa̰ àvi hèhèhè",
   "trad": "David et ses compagnons pleurèrent à grands sanglots",
   "ref": "1 Samuel 30:4",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "à grands sanglots",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 30:4"
+     "1 Samuel 30:4",
+     "2 Samuel 13:36"
     ],
     "exemples": [
      {
@@ -85427,6 +85521,634 @@
       "mina": "Ekè a mu wɔ̀ ènu ɖe ò",
       "trad": "Ce n'est rien",
       "ref": "2 Samuel 11:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "miɔ̰ ŋùkuvi ɖo … dji",
+  "cat": "expression",
+  "sens": "pardonner (litt. fermer les yeux sur)",
+  "exemple": "Tɔhonɔ̀ miɔ ŋùkuvi ɖo èvuɛ̰ wòa dji",
+  "trad": "le Seigneur a fermé les yeux sur ta faute",
+  "ref": "2 Samuel 12:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pardonner (litt. fermer les yeux sur)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 12:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ miɔ ŋùkuvi ɖo èvuɛ̰ wòa dji",
+      "trad": "le Seigneur a fermé les yeux sur ta faute",
+      "ref": "2 Samuel 12:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè èkpa",
+  "cat": "syntagme verbal",
+  "sens": "parler à voix basse, chuchoter",
+  "exemple": "Ekè David kpɔ yebe sumɔ̰viwo le ɖè èkpaa",
+  "trad": "Quand David vit que ses serviteurs chuchotaient",
+  "ref": "2 Samuel 12:19",
+  "statut": "confirmé",
+  "nom": "èkpa",
+  "verbe": "ɖè",
+  "acceptions": [
+   {
+    "sens": "parler à voix basse, chuchoter",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 3:27",
+     "2 Samuel 12:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè David kpɔ yebe sumɔ̰viwo le ɖè èkpaa",
+      "trad": "Quand David vit que ses serviteurs chuchotaient",
+      "ref": "2 Samuel 12:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tètè djo lè",
+  "cat": "expression",
+  "sens": "s'éloigner de",
+  "exemple": "èwui be èhlɔ̰ mu la tètè djo lè àxue wò mè gbeɖe ò",
+  "trad": "la vengeance de l'épée ne s'éloignera plus jamais de ta maison",
+  "ref": "2 Samuel 12:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'éloigner de",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 12:10"
+    ],
+    "exemples": [
+     {
+      "mina": "èwui be èhlɔ̰ mu la tètè djo lè àxue wò mè gbeɖe ò",
+      "trad": "la vengeance de l'épée ne s'éloignera plus jamais de ta maison",
+      "ref": "2 Samuel 12:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖɔ̀lì àwù",
+  "cat": "syntagme verbal",
+  "sens": "changer de vêtements",
+  "exemple": "eye be ɖɔ̀lì àwù",
+  "trad": "et il changea de vêtements",
+  "ref": "2 Samuel 12:20",
+  "statut": "attesté",
+  "nom": "àwù",
+  "verbe": "ɖɔ̀lì",
+  "acceptions": [
+   {
+    "sens": "changer de vêtements",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 12:20"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be ɖɔ̀lì àwù",
+      "trad": "et il changea de vêtements",
+      "ref": "2 Samuel 12:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ànyikɔ-kpe",
+  "cat": "nom",
+  "sens": "brique (litt. pierre de terre)",
+  "exemple": "ne woa yì wɔ̀ èdɔ sɛ̰sɛ̰wo sìgbè èkpe-sòso, èkpe-kpàkpa, ànyikɔ-kpe mème",
+  "trad": "pour aller faire des travaux durs comme scier et tailler la pierre, cuire des briques",
+  "ref": "2 Samuel 12:31",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "brique (litt. pierre de terre)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 12:31"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa yì wɔ̀ èdɔ sɛ̰sɛ̰wo sìgbè èkpe-sòso, èkpe-kpàkpa, ànyikɔ-kpe mème",
+      "trad": "pour aller faire des travaux durs comme scier et tailler la pierre, cuire des briques",
+      "ref": "2 Samuel 12:31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àti-sòso",
+  "cat": "nom",
+  "sens": "coupe du bois",
+  "exemple": "sìgbè èkpe-sòso, èkpe-kpàkpa, ànyikɔ-kpe mème; àti-sòso",
+  "trad": "comme scier et tailler la pierre, cuire des briques et couper du bois",
+  "ref": "2 Samuel 12:31",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "coupe du bois",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 12:31"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè èkpe-sòso, èkpe-kpàkpa, ànyikɔ-kpe mème; àti-sòso",
+      "trad": "comme scier et tailler la pierre, cuire des briques et couper du bois",
+      "ref": "2 Samuel 12:31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kplɔ̀ … àhùale",
+  "cat": "expression",
+  "sens": "emmener comme prisonnier",
+  "exemple": "David kplɔ̀ dùkɔ̰a àhùale",
+  "trad": "David emmena le peuple comme prisonnier",
+  "ref": "2 Samuel 12:31",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "emmener comme prisonnier",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 14:15",
+     "2 Samuel 12:31"
+    ],
+    "exemples": [
+     {
+      "mina": "David kplɔ̀ dùkɔ̰a àhùale",
+      "trad": "David emmena le peuple comme prisonnier",
+      "ref": "2 Samuel 12:31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdjì mu lè … si ò",
+  "cat": "expression",
+  "sens": "être sans cœur, sans pitié (litt. le cœur n'est pas dans sa main)",
+  "exemple": "Ekè e nyi be èdjì mu lè àdɔ̀kùnɔ̀ a si ò",
+  "trad": "Comme ce riche n'a pas eu de cœur",
+  "ref": "2 Samuel 12:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être sans cœur, sans pitié (litt. le cœur n'est pas dans sa main)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 12:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè e nyi be èdjì mu lè àdɔ̀kùnɔ̀ a si ò",
+      "trad": "Comme ce riche n'a pas eu de cœur",
+      "ref": "2 Samuel 12:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "… be ènu le èdjì na",
+  "cat": "expression",
+  "sens": "être amoureux de (litt. l'affaire de quelqu'un saisit le cœur)",
+  "exemple": "Nyɔ̰nùvia be ènu le èdjì na Amnɔ̀n",
+  "trad": "Amnon tomba amoureux de la jeune fille",
+  "ref": "2 Samuel 13:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être amoureux de (litt. l'affaire de quelqu'un saisit le cœur)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 13:1",
+     "2 Samuel 13:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Nyɔ̰nùvia be ènu le èdjì na Amnɔ̀n",
+      "trad": "Amnon tomba amoureux de la jeune fille",
+      "ref": "2 Samuel 13:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "na èta mè bùbu",
+  "cat": "expression",
+  "sens": "faire perdre la tête à",
+  "exemple": "Lɔ̰lɔ̰ kè Amnɔ̀n ɖo na ètɔa be nyɔ̰nùvi Tamàr na èta mè bùbu Amnɔ̀n",
+  "trad": "L'amour qu'Amnon avait pour Tamar lui fit perdre la tête",
+  "ref": "2 Samuel 13:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faire perdre la tête à",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 13:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Lɔ̰lɔ̰ kè Amnɔ̀n ɖo na ètɔa be nyɔ̰nùvi Tamàr na èta mè bùbu Amnɔ̀n",
+      "trad": "L'amour qu'Amnon avait pour Tamar lui fit perdre la tête",
+      "ref": "2 Samuel 13:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do àvṵ na",
+  "cat": "syntagme verbal",
+  "sens": "faire violence à",
+  "exemple": "Mù gbà do àvṵ na mù ò",
+  "trad": "Ne me fais pas violence",
+  "ref": "2 Samuel 13:12",
+  "statut": "confirmé",
+  "nom": "àvṵ",
+  "verbe": "do",
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "faire violence à",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 13:12",
+     "2 Samuel 13:14",
+     "2 Samuel 13:22",
+     "2 Samuel 13:32"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù gbà do àvṵ na mù ò",
+      "trad": "Ne me fais pas violence",
+      "ref": "2 Samuel 13:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè àlɔ̀ dji",
+  "cat": "expression",
+  "sens": "être prêt, être vierge",
+  "exemple": "Ɖo Tamàr gbà lè àlɔ̀ dji",
+  "trad": "Car Tamar était encore vierge",
+  "ref": "2 Samuel 13:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être prêt, être vierge",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 1:17",
+     "Actes 23:15",
+     "2 Samuel 13:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Ɖo Tamàr gbà lè àlɔ̀ dji",
+      "trad": "Car Tamar était encore vierge",
+      "ref": "2 Samuel 13:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tɔ̀ klàko",
+  "cat": "syntagme verbal",
+  "sens": "faire des gâteaux",
+  "exemple": "eye be tɔ̀ klàko lè Amnɔ̀n be ŋùmè",
+  "trad": "et elle fit des gâteaux sous les yeux d'Amnon",
+  "ref": "2 Samuel 13:8",
+  "statut": "confirmé",
+  "nom": "klàko",
+  "verbe": "tɔ̀",
+  "acceptions": [
+   {
+    "sens": "faire des gâteaux",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 13:5",
+     "2 Samuel 13:8"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be tɔ̀ klàko lè Amnɔ̀n be ŋùmè",
+      "trad": "et elle fit des gâteaux sous les yeux d'Amnon",
+      "ref": "2 Samuel 13:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mawɔɛ",
+  "cat": "nom",
+  "sens": "farine",
+  "exemple": "Tamàr sɔ mawɔɛ, nyà ɛ̀",
+  "trad": "Tamar prit de la farine et la pétrit",
+  "ref": "2 Samuel 13:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "farine",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 13:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Tamàr sɔ mawɔɛ, nyà ɛ̀",
+      "trad": "Tamar prit de la farine et la pétrit",
+      "ref": "2 Samuel 13:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyà",
+  "cat": "verbe",
+  "sens": "pétrir",
+  "exemple": "Tamàr sɔ mawɔɛ, nyà ɛ̀",
+  "trad": "Tamar prit de la farine et la pétrit",
+  "ref": "2 Samuel 13:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pétrir",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 13:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Tamàr sɔ mawɔɛ, nyà ɛ̀",
+      "trad": "Tamar prit de la farine et la pétrit",
+      "ref": "2 Samuel 13:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfi",
+  "cat": "nom",
+  "sens": "cendre",
+  "exemple": "Tamàr kɔ̀ àfi ɖo èta",
+  "trad": "Tamar versa de la cendre sur sa tête",
+  "ref": "2 Samuel 13:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cendre",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:27",
+     "2 Samuel 13:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Tamàr kɔ̀ àfi ɖo èta",
+      "trad": "Tamar versa de la cendre sur sa tête",
+      "ref": "2 Samuel 13:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpla àsi èta",
+  "cat": "expression",
+  "sens": "mettre les mains sur la tête (en signe de chagrin)",
+  "exemple": "kpla àsi èta, eye be djo ku àbòbo",
+  "trad": "elle mit les mains sur la tête et s'en alla en poussant des cris",
+  "ref": "2 Samuel 13:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mettre les mains sur la tête (en signe de chagrin)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 13:19"
+    ],
+    "exemples": [
+     {
+      "mina": "kpla àsi èta, eye be djo ku àbòbo",
+      "trad": "elle mit les mains sur la tête et s'en alla en poussant des cris",
+      "ref": "2 Samuel 13:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè ɖokoe ɖovò",
+  "cat": "syntagme verbal",
+  "sens": "se mettre à l'écart",
+  "exemple": "Tamàr ɖè ye ɖokoe ɖovò ku yebe àkpɔ̰a",
+  "trad": "Tamar se retira avec sa tristesse",
+  "ref": "2 Samuel 13:20",
+  "statut": "attesté",
+  "nom": "ɖokoe",
+  "verbe": "ɖè",
+  "suite": "ɖovò",
+  "acceptions": [
+   {
+    "sens": "se mettre à l'écart",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 13:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Tamàr ɖè ye ɖokoe ɖovò ku yebe àkpɔ̰a",
+      "trad": "Tamar se retira avec sa tristesse",
+      "ref": "2 Samuel 13:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "le èkɛ̰",
+  "cat": "syntagme verbal",
+  "sens": "garder rancune à",
+  "exemple": "Àbsàlɔm le èkɛ̰ fòfoa Amnɔ̀n",
+  "trad": "Absalom garda rancune à son grand frère Amnon",
+  "ref": "2 Samuel 13:22",
+  "statut": "attesté",
+  "nom": "èkɛ̰",
+  "verbe": "le",
+  "acceptions": [
+   {
+    "sens": "garder rancune à",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 13:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Àbsàlɔm le èkɛ̰ fòfoa Amnɔ̀n",
+      "trad": "Absalom garda rancune à son grand frère Amnon",
+      "ref": "2 Samuel 13:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdùdɔwɔ̀tɔ",
+  "cat": "nom",
+  "sens": "ministre (litt. celui qui fait le travail du pays)",
+  "exemple": "Èfìɔ bùbùtɔ ku yebe èdùdɔwɔ̀tɔwo ne lɔ̰ djro",
+  "trad": "Que l'honorable roi et ses ministres veuillent bien",
+  "ref": "2 Samuel 13:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ministre (litt. celui qui fait le travail du pays)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 13:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Èfìɔ bùbùtɔ ku yebe èdùdɔwɔ̀tɔwo ne lɔ̰ djro",
+      "trad": "Que l'honorable roi et ses ministres veuillent bien",
+      "ref": "2 Samuel 13:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyi àgba̰ na",
+  "cat": "expression",
+  "sens": "être une charge pour",
+  "exemple": "ne mia djo va nyi àgba̰ na wò ò",
+  "trad": "et que nous en venions à être une charge pour toi",
+  "ref": "2 Samuel 13:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être une charge pour",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 13:25"
+    ],
+    "exemples": [
+     {
+      "mina": "ne mia djo va nyi àgba̰ na wò ò",
+      "trad": "et que nous en venions à être une charge pour toi",
+      "ref": "2 Samuel 13:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖùpe",
+  "cat": "nom",
+  "sens": "lieu où l'on célèbre (une fête)",
+  "exemple": "ne yì àza̰a ɖùpea ku Àbsàlɔm",
+  "trad": "aller avec Absalom là où l'on célèbre la fête",
+  "ref": "2 Samuel 13:27",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lieu où l'on célèbre (une fête)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 20:18",
+     "2 Samuel 13:27"
+    ],
+    "exemples": [
+     {
+      "mina": "ne yì àza̰a ɖùpea ku Àbsàlɔm",
+      "trad": "aller avec Absalom là où l'on célèbre la fête",
+      "ref": "2 Samuel 13:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àkɔ fa na",
+  "cat": "expression",
+  "sens": "se consoler (litt. la poitrine est fraîche)",
+  "exemple": "ekè àkɔ le fa na ɛ̀a",
+  "trad": "car il se consolait",
+  "ref": "2 Samuel 13:39",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se consoler (litt. la poitrine est fraîche)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 13:39"
+    ],
+    "exemples": [
+     {
+      "mina": "ekè àkɔ le fa na ɛ̀a",
+      "trad": "car il se consolait",
+      "ref": "2 Samuel 13:39"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tu àgbo",
+  "cat": "syntagme verbal",
+  "sens": "fermer la porte",
+  "exemple": "ne mìa tu àgboa lè e yomè",
+  "trad": "et fermez la porte derrière elle",
+  "ref": "2 Samuel 13:17",
+  "statut": "confirmé",
+  "nom": "àgbo",
+  "verbe": "tu",
+  "acceptions": [
+   {
+    "sens": "fermer la porte",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 13:17",
+     "2 Samuel 13:18"
+    ],
+    "exemples": [
+     {
+      "mina": "ne mìa tu àgboa lè e yomè",
+      "trad": "et fermez la porte derrière elle",
+      "ref": "2 Samuel 13:17"
      }
     ]
    }
