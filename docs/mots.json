@@ -7604,7 +7604,24 @@
   "exemple": "wo do djìpò na wo eye wo djo",
   "trad": "ils les encouragèrent et partirent",
   "ref": "Actes 16:40",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "encourager, réconforter",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 16:40",
+     "2 Samuel 11:25"
+    ],
+    "exemples": [
+     {
+      "mina": "wo do djìpò na wo eye wo djo",
+      "trad": "ils les encouragèrent et partirent",
+      "ref": "Actes 16:40"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do èdjì",
@@ -8150,7 +8167,25 @@
   "exemple": "ne mia dɔ̰ woa gbɔ",
   "trad": "pour que nous couchions avec eux",
   "ref": "Genèse 19:5",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "coucher auprès de",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 19:5",
+     "2 Samuel 11:4",
+     "2 Samuel 11:11"
+    ],
+    "exemples": [
+     {
+      "mina": "ne mia dɔ̰ woa gbɔ",
+      "trad": "pour que nous couchions avec eux",
+      "ref": "Genèse 19:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "drɛ̰",
@@ -23625,7 +23660,24 @@
   "exemple": "Wo xɔ̀nà e dji sè hùenu vi ɖe kpò",
   "trad": "ils ne croient qu'un peu de temps",
   "ref": "Luc 8:13",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "un peu de temps",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 8:13",
+     "2 Samuel 10:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo xɔ̀nà e dji sè hùenu vi ɖe kpò",
+      "trad": "ils ne croient qu'un peu de temps",
+      "ref": "Luc 8:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "hùe do",
@@ -46985,7 +47037,7 @@
   "acceptions": [
    {
     "sens": "le lendemain",
-    "var": "yebe ŋùkè gbè",
+    "var": "yebe ŋùkè gbè, yebe ŋùkè gbè",
     "exemples": [
      {
       "mina": "Yebe èŋù kè gbèa, e djè èmɔ ku wo",
@@ -52148,7 +52200,24 @@
   "exemple": "àŋùtidàtɔwo wɔ̀ àhùa ku do è",
   "trad": "les archers lui ont fait la guerre",
   "ref": "Genèse 49:23",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "archer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 49:23",
+     "2 Samuel 11:24"
+    ],
+    "exemples": [
+     {
+      "mina": "àŋùtidàtɔwo wɔ̀ àhùa ku do è",
+      "trad": "les archers lui ont fait la guerre",
+      "ref": "Genèse 49:23"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gbète",
@@ -52222,7 +52291,9 @@
      "Tobit 11:1",
      "1 Samuel 17:8",
      "1 Samuel 4:2",
-     "Actes 9:40"
+     "Actes 9:40",
+     "1 Samuel 17:2",
+     "2 Samuel 10:9"
     ],
     "statut": "confirmé",
     "var": "kpa̰ ŋùkɔ̀"
@@ -59345,7 +59416,7 @@
  {
   "mot": "biɔ … ta",
   "cat": "expression",
-  "sens": "demander après, demander en mariage",
+  "sens": "demander après, demander en mariage, demander des nouvelles de",
   "exemple": "lè biɔ Simɔ̀n be àxomè ta",
   "trad": "demandaient après la maison de Simon",
   "ref": "Actes 10:17",
@@ -59377,6 +59448,20 @@
       "mina": "wo yì biɔ Àbìgaɛl ta",
       "trad": "on alla demander Abigaïl en mariage",
       "ref": "1 Samuel 25:39"
+     }
+    ]
+   },
+   {
+    "sens": "demander des nouvelles de",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 11:7"
+    ],
+    "exemples": [
+     {
+      "mina": "èfìɔa biɔ àhùaga Yoab ku àhùakɔ̰a ta",
+      "trad": "le roi demanda des nouvelles du chef d'armée Joab et de l'armée",
+      "ref": "2 Samuel 11:7"
      }
     ]
    }
@@ -62008,10 +62093,28 @@
   "exemple": "Àmè kèa la fa àkɔ na mi",
   "trad": "celui-ci nous consolera",
   "ref": "Genèse 5:29",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "fa",
   "nom": "àkɔ",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "consoler",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 5:29",
+     "2 Samuel 10:2",
+     "2 Samuel 10:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè kèa la fa àkɔ na mi",
+      "trad": "celui-ci nous consolera",
+      "ref": "Genèse 5:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tu èmɔ̰ na",
@@ -82165,13 +82268,14 @@
   "exemple": "Yonatàn be àŋùdàti mu tètènà yì ŋùgbe ò",
   "trad": "l'arc de Jonatan ne reculait pas",
   "ref": "2 Samuel 1:22",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "reculer, aller en arrière",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 1:22"
+     "2 Samuel 1:22",
+     "2 Samuel 11:15"
     ],
     "exemples": [
      {
@@ -84054,15 +84158,16 @@
   "exemple": "Mù la gbà bɔ̀bɔ̀ ɖokoe nyè wu nènea",
   "trad": "Je m'abaisserai encore plus que cela",
   "ref": "2 Samuel 6:22",
-  "statut": "attesté",
+  "statut": "confirmé",
   "nom": "ɖokoe",
   "verbe": "bɔ̀bɔ̀",
   "acceptions": [
    {
     "sens": "s'abaisser, s'humilier",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 6:22"
+     "2 Samuel 6:22",
+     "2 Samuel 10:19"
     ],
     "exemples": [
      {
@@ -84662,6 +84767,666 @@
       "mina": "e va tsi Yèruzàlɛm",
       "trad": "il vint s'installer à Jérusalem",
       "ref": "2 Samuel 9:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdùdɔnunɔ̀tɔ",
+  "cat": "nom",
+  "sens": "ministre",
+  "exemple": "David dɔ̰ yebe èdùdɔnunɔ̀tɔ ɖewo ɖoɖa",
+  "trad": "David envoya quelques-uns de ses ministres",
+  "ref": "2 Samuel 10:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ministre",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 10:2",
+     "2 Samuel 10:3",
+     "2 Samuel 10:4"
+    ],
+    "exemples": [
+     {
+      "mina": "David dɔ̰ yebe èdùdɔnunɔ̀tɔ ɖewo ɖoɖa",
+      "trad": "David envoya quelques-uns de ses ministres",
+      "ref": "2 Samuel 10:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bè kpɔ",
+  "cat": "expression",
+  "sens": "espionner (litt. regarder en se cachant)",
+  "exemple": "la bè kpɔ èdùa mè",
+  "trad": "pour espionner la ville",
+  "ref": "2 Samuel 10:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "espionner (litt. regarder en se cachant)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 10:3"
+    ],
+    "exemples": [
+     {
+      "mina": "la bè kpɔ èdùa mè",
+      "trad": "pour espionner la ville",
+      "ref": "2 Samuel 10:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègbḭ",
+  "cat": "nom",
+  "sens": "fesses",
+  "exemple": "wo sò woabe àwùwo lè dòdò mè kaka va ègbḭ nu",
+  "trad": "on coupa leurs vêtements au milieu, jusqu'au niveau des fesses",
+  "ref": "2 Samuel 10:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fesses",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 10:4"
+    ],
+    "exemples": [
+     {
+      "mina": "wo sò woabe àwùwo lè dòdò mè kaka va ègbḭ nu",
+      "trad": "on coupa leurs vêtements au milieu, jusqu'au niveau des fesses",
+      "ref": "2 Samuel 10:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lṵ",
+  "cat": "verbe",
+  "sens": "raser",
+  "exemple": "wo lṵ woabe ègɛ̰ be mama̰ mè",
+  "trad": "on leur rasa la moitié de la barbe",
+  "ref": "2 Samuel 10:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "raser",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 1:11",
+     "Actes 18:18",
+     "2 Samuel 10:4"
+    ],
+    "exemples": [
+     {
+      "mina": "wo lṵ woabe ègɛ̰ be mama̰ mè",
+      "trad": "on leur rasa la moitié de la barbe",
+      "ref": "2 Samuel 10:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo … ɖo èkà ɖèka nu",
+  "cat": "expression",
+  "sens": "aligner (litt. placer sur une même corde)",
+  "exemple": "eye be ɖo gba̰da̰gba̰wo ɖo èkà ɖèka nu",
+  "trad": "et il aligna les soldats",
+  "ref": "2 Samuel 10:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "aligner (litt. placer sur une même corde)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 10:10"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be ɖo gba̰da̰gba̰wo ɖo èkà ɖèka nu",
+      "trad": "et il aligna les soldats",
+      "ref": "2 Samuel 10:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ so",
+  "cat": "expression",
+  "sens": "revenir de",
+  "exemple": "Ekè Yoab trɔ so àhùa ku Amɔ̀n be djìdjimèviwo be ègbea djia",
+  "trad": "Quand Joab revint du combat contre les Ammonites",
+  "ref": "2 Samuel 10:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "revenir de",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 24:9",
+     "Genèse 48:7",
+     "2 Samuel 10:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè Yoab trɔ so àhùa ku Amɔ̀n be djìdjimèviwo be ègbea djia",
+      "trad": "Quand Joab revint du combat contre les Ammonites",
+      "ref": "2 Samuel 10:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpe àhùa ku",
+  "cat": "syntagme verbal",
+  "sens": "affronter à la guerre",
+  "exemple": "eye wo kpe àhùa ku David",
+  "trad": "et ils combattirent contre David",
+  "ref": "2 Samuel 10:17",
+  "statut": "confirmé",
+  "nom": "àhùa",
+  "verbe": "kpe",
+  "suite": "ku",
+  "acceptions": [
+   {
+    "sens": "affronter à la guerre",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 4:1",
+     "1 Samuel 7:7",
+     "2 Samuel 10:17"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo kpe àhùa ku David",
+      "trad": "et ils combattirent contre David",
+      "ref": "2 Samuel 10:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè àfɔ̀ku",
+  "cat": "syntagme verbal",
+  "sens": "tomber dans le malheur, avoir un accident",
+  "exemple": "Àhùaga Sobak djè àfɔ̀ku",
+  "trad": "Le chef d'armée Chobak fut frappé par le malheur",
+  "ref": "2 Samuel 10:18",
+  "statut": "confirmé",
+  "nom": "àfɔ̀ku",
+  "verbe": "djè",
+  "acceptions": [
+   {
+    "sens": "tomber dans le malheur, avoir un accident",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 27:10",
+     "2 Samuel 10:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Àhùaga Sobak djè àfɔ̀ku",
+      "trad": "Le chef d'armée Chobak fut frappé par le malheur",
+      "ref": "2 Samuel 10:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè … gɔ̰mè",
+  "cat": "expression",
+  "sens": "être sous l'autorité de, dépendre de",
+  "exemple": "èfìɔ kèwo keŋu lè Hadadɛzɛr gɔ̰mèawo",
+  "trad": "tous les rois qui dépendaient de Hadadézer",
+  "ref": "2 Samuel 10:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être sous l'autorité de, dépendre de",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 10:19"
+    ],
+    "exemples": [
+     {
+      "mina": "èfìɔ kèwo keŋu lè Hadadɛzɛr gɔ̰mèawo",
+      "trad": "tous les rois qui dépendaient de Hadadézer",
+      "ref": "2 Samuel 10:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wɔ̀ ŋuti fàfa djèsi ku",
+  "cat": "expression",
+  "sens": "faire la paix avec (litt. faire signe de paix)",
+  "exemple": "wo wɔ̀ ŋuti fàfa djèsi ku Izràɛlviwo",
+  "trad": "ils firent la paix avec les Israélites",
+  "ref": "2 Samuel 10:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faire la paix avec (litt. faire signe de paix)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 10:19"
+    ],
+    "exemples": [
+     {
+      "mina": "wo wɔ̀ ŋuti fàfa djèsi ku Izràɛlviwo",
+      "trad": "ils firent la paix avec les Israélites",
+      "ref": "2 Samuel 10:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhùakplɔ̀tɔ",
+  "cat": "nom",
+  "sens": "officier (litt. celui qui conduit la guerre)",
+  "exemple": "èfìɔ David dɔ̰ àhùaga Yoab ku yebe àhùakplɔ̀tɔwo keŋu",
+  "trad": "le roi David envoya le chef d'armée Joab et tous ses officiers",
+  "ref": "2 Samuel 11:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "officier (litt. celui qui conduit la guerre)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 11:1",
+     "2 Samuel 11:11"
+    ],
+    "exemples": [
+     {
+      "mina": "èfìɔ David dɔ̰ àhùaga Yoab ku yebe àhùakplɔ̀tɔwo keŋu",
+      "trad": "le roi David envoya le chef d'armée Joab et tous ses officiers",
+      "ref": "2 Samuel 11:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xɔ̀ ànyi nɔ̀ ɖo … nu",
+  "cat": "expression",
+  "sens": "assiéger (litt. s'installer devant)",
+  "exemple": "eye wo xɔ̀ ànyi nɔ̀ ɖo Rabà be èdùa be àgbo nu",
+  "trad": "et ils assiégèrent la ville de Rabba",
+  "ref": "2 Samuel 11:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "assiéger (litt. s'installer devant)",
+    "var": "xɔ̀ ànyi nɔ̀ ɖo … dji",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 11:1",
+     "2 Samuel 11:16"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo xɔ̀ ànyi nɔ̀ ɖo Rabà be èdùa be àgbo nu",
+      "trad": "et ils assiégèrent la ville de Rabba",
+      "ref": "2 Samuel 11:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gà woèvè be àlɔ̰",
+  "cat": "nom",
+  "sens": "sieste (litt. sommeil de midi)",
+  "exemple": "David fɔ̰ so gà woèvè be àlɔ̰ mè",
+  "trad": "David se leva de sa sieste",
+  "ref": "2 Samuel 11:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sieste (litt. sommeil de midi)",
+    "var": "gà woèvè mè be àlɔ̰",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 4:5",
+     "2 Samuel 11:2"
+    ],
+    "exemples": [
+     {
+      "mina": "David fɔ̰ so gà woèvè be àlɔ̰ mè",
+      "trad": "David se leva de sa sieste",
+      "ref": "2 Samuel 11:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè tùgbɛ̀djɛ",
+  "cat": "syntagme verbal",
+  "sens": "être belle",
+  "exemple": "Nyɔ̰nùa djè tùgbɛ̀djɛ ŋutɔ",
+  "trad": "La femme était très belle",
+  "ref": "2 Samuel 11:2",
+  "statut": "confirmé",
+  "nom": "tùgbɛ̀djɛ",
+  "verbe": "djè",
+  "acceptions": [
+   {
+    "sens": "être belle",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 25:3",
+     "2 Samuel 11:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Nyɔ̰nùa djè tùgbɛ̀djɛ ŋutɔ",
+      "trad": "La femme était très belle",
+      "ref": "2 Samuel 11:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "biɔ ènyà so … ŋuti",
+  "cat": "expression",
+  "sens": "se renseigner sur",
+  "exemple": "wo yì biɔ ènyà so nyɔ̰nùa ŋuti",
+  "trad": "on alla se renseigner sur la femme",
+  "ref": "2 Samuel 11:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se renseigner sur",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 11:3"
+    ],
+    "exemples": [
+     {
+      "mina": "wo yì biɔ ènyà so nyɔ̰nùa ŋuti",
+      "trad": "on alla se renseigner sur la femme",
+      "ref": "2 Samuel 11:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè ɖokoe ɖì",
+  "cat": "syntagme verbal",
+  "sens": "se purifier",
+  "exemple": "nyɔ̰nùa lè ye ɖokoe ɖì vɔ̀",
+  "trad": "la femme venait de se purifier",
+  "ref": "2 Samuel 11:4",
+  "statut": "confirmé",
+  "nom": "ɖokoe",
+  "verbe": "lè",
+  "suite": "ɖì",
+  "acceptions": [
+   {
+    "sens": "se purifier",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 16:5",
+     "Actes 21:24",
+     "2 Samuel 11:4"
+    ],
+    "exemples": [
+     {
+      "mina": "nyɔ̰nùa lè ye ɖokoe ɖì vɔ̀",
+      "trad": "la femme venait de se purifier",
+      "ref": "2 Samuel 11:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo àsi ànyi",
+  "cat": "expression",
+  "sens": "avoir ses règles (litt. poser la main à terre)",
+  "exemple": "kè be ɖo àsi ànyi va yìa",
+  "trad": "après ses règles",
+  "ref": "2 Samuel 11:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avoir ses règles (litt. poser la main à terre)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 11:4"
+    ],
+    "exemples": [
+     {
+      "mina": "kè be ɖo àsi ànyi va yìa",
+      "trad": "après ses règles",
+      "ref": "2 Samuel 11:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "na … mu àhà",
+  "cat": "expression",
+  "sens": "enivrer",
+  "exemple": "Eye David na Urìa mu àhà",
+  "trad": "Et David fit enivrer Urie",
+  "ref": "2 Samuel 11:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "enivrer",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 11:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye David na Urìa mu àhà",
+      "trad": "Et David fit enivrer Urie",
+      "ref": "2 Samuel 11:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ye ɖèka",
+  "cat": "expression",
+  "sens": "lui seul, elle seule",
+  "exemple": "la gble ye ɖèka ɖɛ",
+  "trad": "laissez-le seul",
+  "ref": "2 Samuel 11:15",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lui seul, elle seule",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 44:20",
+     "2 Samuel 11:15"
+    ],
+    "exemples": [
+     {
+      "mina": "la gble ye ɖèka ɖɛ",
+      "trad": "laissez-le seul",
+      "ref": "2 Samuel 11:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kplɔ̀ àhùa",
+  "cat": "syntagme verbal",
+  "sens": "conduire la guerre",
+  "exemple": "Yoab kè le kplɔ̀ àhùaa",
+  "trad": "Joab, qui conduisait la guerre",
+  "ref": "2 Samuel 11:16",
+  "statut": "attesté",
+  "nom": "àhùa",
+  "verbe": "kplɔ̀",
+  "acceptions": [
+   {
+    "sens": "conduire la guerre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 11:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Yoab kè le kplɔ̀ àhùaa",
+      "trad": "Joab, qui conduisait la guerre",
+      "ref": "2 Samuel 11:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hlùɛ̰ … ta",
+  "cat": "expression",
+  "sens": "défendre",
+  "exemple": "gba̰da̰gba̰ kèwo le hlùɛ̰ èdùa taawo",
+  "trad": "les soldats qui défendaient la ville",
+  "ref": "2 Samuel 11:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "défendre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 11:17"
+    ],
+    "exemples": [
+     {
+      "mina": "gba̰da̰gba̰ kèwo le hlùɛ̰ èdùa taawo",
+      "trad": "les soldats qui défendaient la ville",
+      "ref": "2 Samuel 11:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpe àvṵ ku",
+  "cat": "syntagme verbal",
+  "sens": "affronter, lutter contre",
+  "exemple": "to va kpe àvṵ ku Yoab be gba̰da̰gba̰woa",
+  "trad": "sortirent affronter les soldats de Joab",
+  "ref": "2 Samuel 11:17",
+  "statut": "attesté",
+  "nom": "àvṵ",
+  "verbe": "kpe",
+  "suite": "ku",
+  "acceptions": [
+   {
+    "sens": "affronter, lutter contre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 11:17"
+    ],
+    "exemples": [
+     {
+      "mina": "to va kpe àvṵ ku Yoab be gba̰da̰gba̰woa",
+      "trad": "sortirent affronter les soldats de Joab",
+      "ref": "2 Samuel 11:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "va yì ɖo",
+  "cat": "expression",
+  "sens": "se passer, se dérouler",
+  "exemple": "Yoab na David nya lekè àvṵ ŋua va yì ɖoa keŋu",
+  "trad": "Joab fit savoir à David tout ce qui s'était passé dans ce combat",
+  "ref": "2 Samuel 11:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se passer, se dérouler",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 11:18",
+     "2 Samuel 11:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Yoab na David nya lekè àvṵ ŋua va yì ɖoa keŋu",
+      "trad": "Joab fit savoir à David tout ce qui s'était passé dans ce combat",
+      "ref": "2 Samuel 11:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdùgbo nu",
+  "cat": "nom",
+  "sens": "devant la porte de la ville",
+  "exemple": "kaka yì ɖo èdùgbo a nu",
+  "trad": "jusqu'à la porte de la ville",
+  "ref": "2 Samuel 11:23",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "devant la porte de la ville",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 13:26",
+     "2 Samuel 11:23"
+    ],
+    "exemples": [
+     {
+      "mina": "kaka yì ɖo èdùgbo a nu",
+      "trad": "jusqu'à la porte de la ville",
+      "ref": "2 Samuel 11:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Ekèa mu wɔ̀ ènu ɖe ò",
+  "cat": "expression",
+  "sens": "ce n'est rien (litt. cela n'a rien fait)",
+  "exemple": "Ekè a mu wɔ̀ ènu ɖe ò",
+  "trad": "Ce n'est rien",
+  "ref": "2 Samuel 11:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ce n'est rien (litt. cela n'a rien fait)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 11:25"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè a mu wɔ̀ ènu ɖe ò",
+      "trad": "Ce n'est rien",
+      "ref": "2 Samuel 11:25"
      }
     ]
    }
