@@ -8,9 +8,9 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (31 décembre 2026)
-- **4628 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **4658 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
 - **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14 et 1 Samuel 1-20 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel terminé** (chapitres 1 à 31, versés le 29 décembre 2026). **2 Samuel en cours** : chapitres 1 à 15 versés. Prochain : 2 Samuel 16 (textes déjà dans `Projetmina`, dans les deux zips « 2 samuel »).
+- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel terminé** (chapitres 1 à 31, versés le 29 décembre 2026). **2 Samuel en cours** : chapitres 1 à 17 versés. Prochain : 2 Samuel 18 (textes déjà dans `Projetmina`, dans les deux zips « 2 samuel »).
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
 ## La note « À lire avant d'utiliser ce dictionnaire » (29 décembre 2026)
@@ -128,7 +128,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Actes 13:8 : rôle de *ɖo* après *Elimàs kè wo yɔna be ŋùdãdɔwɔ̀tɔa* (« (?) »).
 - *ɖo*, Genèse 1:1 : traduction de l'exemple.
 - Luc 11, laissés de côté car « (?) » : *ɖo ènutè*, *va tù*, *djɔ̀ vuɛ̰*, *nɔ̀ èxa mè na*.
-- Luc 12, laissés de côté car « (?) » : *ɖèkpa*, *ɖì ɖo e mè*, *ɖe xòmèku*, *gbèsɔ̀sɔɛ*, *hɔ̰nuvi*. *ɖèkpa* (chuchoter) versé depuis : confirmé par 1 Samuel 24:5.
+- Luc 12, laissés de côté car « (?) » : *ɖèkpa*, *ɖì ɖo e mè*, *ɖe xòmèku*, *gbèsɔ̀sɔɛ*, *hɔ̰nuvi*. *ɖèkpa* (chuchoter) versé depuis : confirmé par 1 Samuel 24:5. *ɖì ɖo e mè* (se reposer) aussi : confirmé par 2 Samuel 16:14.
 - Luc 13, laissés de côté car « (?) » : *xa gòbà*, *klu*, *àɖìkunuwɔ̀tɔ*.
 - Luc 14, laissé de côté car « (?) » : *ɖe kpò ye*.
 - Luc 18, laissé de côté car « (?) » : *èdjì ɖè lè pò na*.
@@ -164,7 +164,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - 1 Samuel 23 et 24 : rien, aucune ligne « (?) ».
 - 1 Samuel 25, laissé de côté car « (?) » : *butu … ɖo … dòmè* (couvrir, mettre à l'abri ?, 25:29). 1 Samuel 26 : rien, aucune ligne « (?) ».
 - 1 Samuel 27 à 31 et 2 Samuel 1 à 6 : rien, aucune ligne « (?) ».
-- 2 Samuel 7, laissé de côté car « (?) » : *èba* (7:14, bâton ou fouet ?). 2 Samuel 8 à 14 : rien, aucune ligne « (?) ». 2 Samuel 15, laissé de côté car « (?) » : *ɖo ɖe* (15:10, quelque part ?). *gàjà* (15:28) n'a pas de fiche : sans doute une coquille pour *gbàjà*.
+- 2 Samuel 7, laissé de côté car « (?) » : *èba* (7:14, bâton ou fouet ?). 2 Samuel 8 à 14 : rien, aucune ligne « (?) ». 2 Samuel 15, laissé de côté car « (?) » : *ɖo ɖe* (15:10, quelque part ?). *gàjà* (15:28) n'a pas de fiche : une coquille pour *gbàjà* (2 Samuel 17:16 écrit *gbàjà*). 2 Samuel 16 : rien, aucune ligne « (?) ». 2 Samuel 17, laissé de côté car « (?) » : *èkpɔ̃* (17:10, panthère ?).
 - 2 Samuel : un fichier par chapitre (`2-samuel-01.md`) ; les passages isolés 6:20 et 22:16 restent dans `2-samuel.md`, et les contrôles cherchent d'abord le chapitre, puis ce fichier.
 - *djiɖùɖu* « victoire » (1 Samuel 14:45) est noté en variante de *èdjiɖùɖu*, pour ne pas créer de doublon avec *djiɖùɖu* « règne ».
 - À trancher par l'autrice : *kpà àbòbo* garde « s'inquiéter » (Actes 20:10) à côté de « pousser de grands cris » (1 Samuel 4:5) ; le premier sens est peut-être à retirer.

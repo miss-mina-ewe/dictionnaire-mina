@@ -4760,7 +4760,29 @@
   "exemple": "Mǎɖú àyǐ.",
   "trad": "Je mangerai des haricots.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "haricot",
+    "statut": "confirmé",
+    "preuves": [
+     "Grammaire Ako & de Barros (1969)",
+     "2 Samuel 17:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Mǎɖú àyǐ.",
+      "trad": "Je mangerai des haricots.",
+      "ref": ""
+     },
+     {
+      "mina": "àtidji be àyi, èklùi, ku nuku mèmewo",
+      "trad": "des fèves, des lentilles et des grains cuits",
+      "ref": "2 Samuel 17:28"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àyu",
@@ -12375,11 +12397,45 @@
  {
   "mot": "djìdji",
   "cat": "nom",
-  "sens": "naissance",
+  "sens": "naissance, de naissance, propre (après un nom)",
   "exemple": "ɖo yebe djìdji ŋuti",
   "trad": "à cause de sa naissance",
   "ref": "Luc 1:14",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "naissance",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 1:14"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo yebe djìdji ŋuti",
+      "trad": "à cause de sa naissance",
+      "ref": "Luc 1:14"
+     }
+    ],
+    "repris": true
+   },
+   {
+    "sens": "de naissance, propre (après un nom)",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 7:26",
+     "Luc 7:9",
+     "Actes 22:28",
+     "2 Samuel 16:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne nyè ŋutɔ, èvi nyè djìdji le dji la wù mù a",
+      "trad": "si mon propre fils, né de moi, cherche à me tuer",
+      "ref": "2 Samuel 16:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djidji",
@@ -13283,7 +13339,25 @@
   "exemple": "Tsutsugba̰a, èblitia tona",
   "trad": "d'abord la tige sort",
   "ref": "Marc 4:28",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "maïs, céréale",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 4:28",
+     "1 Samuel 25:18",
+     "2 Samuel 17:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Tsutsugba̰a, èblitia tona",
+      "trad": "d'abord la tige sort",
+      "ref": "Marc 4:28"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èbliti",
@@ -16290,7 +16364,26 @@
   "exemple": "èla̰gbàzegò yeye mè",
   "trad": "dans des outres neuves",
   "ref": "Marc 2:22",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "outre",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:22",
+     "1 Samuel 1:24",
+     "2 Samuel 16:1"
+    ],
+    "exemples": [
+     {
+      "mina": "èla̰gbàzegò yeye mè",
+      "trad": "dans des outres neuves",
+      "ref": "Marc 2:22"
+     }
+    ],
+    "var": "èla̰gbàze-gò"
+   }
+  ]
  },
  {
   "mot": "èla̰kpa",
@@ -17629,7 +17722,30 @@
   "exemple": "Èsì kɔ̀ lè tìm.",
   "trad": "J'ai soif.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "avoir soif",
+    "statut": "confirmé",
+    "preuves": [
+     "Grammaire Ako & de Barros (1969)",
+     "2 Samuel 17:29"
+    ],
+    "exemples": [
+     {
+      "mina": "Èsì kɔ̀ lè tìm.",
+      "trad": "J'ai soif.",
+      "ref": ""
+     },
+     {
+      "mina": "eye sìkɔ tsa̰ tì wo, lè zògbè a dji",
+      "trad": "et ils ont soif aussi, dans le désert",
+      "ref": "2 Samuel 17:29"
+     }
+    ],
+    "var": "sìkɔ tì"
+   }
+  ]
  },
  {
   "mot": "èsɔ́",
@@ -19460,7 +19576,24 @@
   "exemple": "e ye ku èviawo",
   "trad": "lui et ses fils",
   "ref": "Genèse 7:7",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lui",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 7:7",
+     "2 Samuel 16:18"
+    ],
+    "exemples": [
+     {
+      "mina": "e ye ku èviawo",
+      "trad": "lui et ses fils",
+      "ref": "Genèse 7:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "e yomè",
@@ -24439,7 +24572,24 @@
   "exemple": "… wò la xɔ̀ èvi wò nyɔ̰nùawo lè àsi …",
   "trad": "… que tu m'enlèverais tes filles …",
   "ref": "Genèse 31:31",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "enlever des mains",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:31",
+     "2 Samuel 16:8"
+    ],
+    "exemples": [
+     {
+      "mina": "… wò la xɔ̀ èvi wò nyɔ̰nùawo lè àsi …",
+      "trad": "… que tu m'enlèverais tes filles …",
+      "ref": "Genèse 31:31"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "xɔ̀ … lè X si",
@@ -30800,7 +30950,24 @@
   "exemple": "èdùawo mètɔwo kpata",
   "trad": "tous les habitants des villes",
   "ref": "Genèse 19:25",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "habitant, « celui de dedans »",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 19:25",
+     "2 Samuel 17:13"
+    ],
+    "exemples": [
+     {
+      "mina": "èdùawo mètɔwo kpata",
+      "trad": "tous les habitants des villes",
+      "ref": "Genèse 19:25"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "mgbédòmè",
@@ -32123,7 +32290,24 @@
   "exemple": "nènea ke ye djiŋùkusi tsa̰ nu tu yeŋu",
   "trad": "de même, la bouche du ciel aussi se ferma",
   "ref": "Genèse 8:2",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "de même",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 8:2",
+     "2 Samuel 16:19"
+    ],
+    "exemples": [
+     {
+      "mina": "nènea ke ye djiŋùkusi tsa̰ nu tu yeŋu",
+      "trad": "de même, la bouche du ciel aussi se ferma",
+      "ref": "Genèse 8:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nèneme",
@@ -36774,13 +36958,14 @@
   "exemple": "Paolò ɖo àɖàŋù na èhṵkùtɔawo",
   "trad": "Paul donna un conseil à ceux qui conduisaient le bateau",
   "ref": "Actes 27:9",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "donner un conseil à, avertir",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 27:9"
+     "Actes 27:9",
+     "2 Samuel 17:15"
     ],
     "exemples": [
      {
@@ -42170,7 +42355,8 @@
     "preuves": [
      "Marc 16:11",
      "1 Samuel 2:13",
-     "1 Samuel 1:5"
+     "1 Samuel 1:5",
+     "2 Samuel 16:6"
     ],
     "statut": "confirmé",
     "var": "to e gbɔ be"
@@ -44952,7 +45138,24 @@
   "exemple": "Ekè e vlṵ ìa",
   "trad": "quand il le déroula",
   "ref": "Luc 4:17",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dérouler",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 4:17",
+     "2 Samuel 17:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè e vlṵ ìa",
+      "trad": "quand il le déroula",
+      "ref": "Luc 4:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "vòdu",
@@ -50669,9 +50872,10 @@
   "acceptions": [
    {
     "sens": "conseil, sagesse",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Genèse 41:37"
+     "Genèse 41:37",
+     "2 Samuel 17:11"
     ],
     "exemples": [
      {
@@ -51355,7 +51559,7 @@
   "acceptions": [
    {
     "sens": "miel",
-    "var": "nyisì",
+    "var": "nyisì, ànyi-si",
     "exemples": [
      {
       "mina": "ànyisì",
@@ -54284,14 +54488,20 @@
       "mina": "Mɛmlɛ̰ nua, nyɔ̰nùa …",
       "trad": "à la fin, la femme …",
       "ref": "Luc 20:32"
+     },
+     {
+      "mina": "Lè memlɛ̰ nua, èfìɔa ku yebe ŋutimeawo keŋu va ɖo …",
+      "trad": "à la fin, le roi et tous ses compagnons arrivèrent …",
+      "ref": "2 Samuel 16:14"
      }
     ],
     "preuves": [
      "Luc 20:32",
-     "1 Samuel 6:2"
+     "1 Samuel 6:2",
+     "2 Samuel 16:14"
     ],
     "statut": "confirmé",
-    "var": "mɛmlɛ̰nua"
+    "var": "mɛmlɛ̰nua, memlɛ̰ nua"
    }
   ]
  },
@@ -60814,10 +61024,12 @@
       "ref": "Tobit 1:7"
      }
     ],
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 1:7"
-    ]
+     "Tobit 1:7",
+     "2 Samuel 16:2"
+    ],
+    "var": "àtiku sɛ̰sɛ̰"
    }
   ]
  },
@@ -63038,11 +63250,11 @@
   "exemple": "Àmà lè nyà àwùwó.",
   "trad": "Ama lave les vêtements.",
   "ref": "",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "laver (un vêtement)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "exemples": [
      {
       "mina": "Àmà lè nyà àwùwó.",
@@ -63054,6 +63266,10 @@
       "trad": "il lave son vêtement dans le vin",
       "ref": "Genèse 49:11"
      }
+    ],
+    "preuves": [
+     "Genèse 49:11",
+     "2 Samuel 17:17"
     ]
    }
   ]
@@ -63609,7 +63825,7 @@
  {
   "mot": "kpe … dji",
   "cat": "expression",
-  "sens": "être capable de, avoir les moyens de",
+  "sens": "être capable de, avoir les moyens de, l'emporter sur, maîtriser",
   "exemple": "ne na ènu kè dji be kpea",
   "trad": "qu'il donne ce qu'il peut",
   "ref": "Actes 11:29",
@@ -63626,6 +63842,21 @@
       "mina": "ne na ènu kè dji be kpea",
       "trad": "qu'il donne ce qu'il peut",
       "ref": "Actes 11:29"
+     }
+    ]
+   },
+   {
+    "sens": "l'emporter sur, maîtriser",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 5:4",
+     "2 Samuel 16:21"
+    ],
+    "exemples": [
+     {
+      "mina": "ètɔ wò mu teŋu kpe dji wò ò",
+      "trad": "ton père n'a pas pu l'emporter sur toi",
+      "ref": "2 Samuel 16:21"
      }
     ]
    }
@@ -66895,13 +67126,15 @@
   "exemple": "mia tɔwo so gɔ̰mèdjèdje",
   "trad": "nos pères depuis le commencement",
   "ref": "Tobit 4:12",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "depuis le commencement",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 4:12"
+     "Tobit 4:12",
+     "1 Samuel 3:12",
+     "2 Samuel 17:9"
     ],
     "exemples": [
      {
@@ -66909,7 +67142,8 @@
       "trad": "nos pères depuis le commencement",
       "ref": "Tobit 4:12"
      }
-    ]
+    ],
+    "var": "so gɔ̰mè djèdje"
    }
   ]
  },
@@ -72892,14 +73126,15 @@
   "exemple": "djɔ̀gbènyuɛ̰ kè Mawu la nɔ na dùkɔ̰ nyèa",
   "trad": "la chance que Dieu donnera à mon peuple",
   "ref": "1 Samuel 2:32",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "chance, bonheur",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
      "1 Samuel 2:32",
-     "1 Samuel 25:6"
+     "1 Samuel 25:6",
+     "2 Samuel 16:12"
     ],
     "exemples": [
      {
@@ -82434,13 +82669,14 @@
   "exemple": "Àpo gogo be àhùawɔ̀tɔwo tsi ètokɔ̰ɛwo tamè",
   "trad": "Tes glorieux combattants sont restés au sommet des collines",
   "ref": "2 Samuel 1:19",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "combattant (litt. celui qui fait la guerre)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 1:19"
+     "2 Samuel 1:19",
+     "2 Samuel 17:8"
     ],
     "exemples": [
      {
@@ -83501,20 +83737,26 @@
   "exemple": "kèwo nyi Rimɔ̀n, Bɛnyamìn be kɔtamètɔ ɖe",
   "trad": "qui étaient les fils de Rimmon, un membre de la tribu de Benjamin",
   "ref": "2 Samuel 4:2",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "membre de la tribu",
-    "var": "kɔtamètɔ",
-    "statut": "attesté",
+    "var": "kɔtamètɔ, kɔ̀ta mètɔ",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 4:2"
+     "2 Samuel 4:2",
+     "2 Samuel 16:5"
     ],
     "exemples": [
      {
       "mina": "kèwo nyi Rimɔ̀n, Bɛnyamìn be kɔtamètɔ ɖe",
       "trad": "qui étaient les fils de Rimmon, un membre de la tribu de Benjamin",
       "ref": "2 Samuel 4:2"
+     },
+     {
+      "mina": "eye be nyi Gerà, Saolò be kɔ̀ta mètɔ ɖe be èvia",
+      "trad": "et il était le fils de Guéra, un membre de la tribu de Saül",
+      "ref": "2 Samuel 16:5"
      }
     ]
    }
@@ -86305,7 +86547,7 @@
  {
   "mot": "ɖo àɖàŋù",
   "cat": "syntagme verbal",
-  "sens": "être habile, avisé",
+  "sens": "être habile, avisé, donner un conseil",
   "exemple": "àpetɔ nyè, èfìɔ bùbùtɔ ɖo àɖàŋù sìgbè Mawu be àtikplɔtɔ nène",
   "trad": "mon maître, l'honorable roi, est avisé comme un ange de Dieu",
   "ref": "2 Samuel 14:20",
@@ -86327,6 +86569,21 @@
       "ref": "2 Samuel 14:20"
      }
     ]
+   },
+   {
+    "sens": "donner un conseil",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 16:23",
+     "2 Samuel 17:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Àɖàŋù kè Ahitofɛl ɖo fifìa mu nyi ekè sɔ̀gbèa ò",
+      "trad": "le conseil qu'Ahitofel a donné maintenant n'est pas celui qui convient",
+      "ref": "2 Samuel 17:7"
+     }
+    ]
    }
   ]
  },
@@ -86337,13 +86594,14 @@
   "exemple": "Ɖè èvi wò àmèwùtɔa do àsi na mi",
   "trad": "Livre-nous ton fils, le meurtrier",
   "ref": "2 Samuel 14:7",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "meurtrier (litt. celui qui tue une personne)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 14:7"
+     "2 Samuel 14:7",
+     "2 Samuel 16:7"
     ],
     "exemples": [
      {
@@ -86726,13 +86984,14 @@
   "exemple": "Ne sɔ̀!",
   "trad": "Vite !",
   "ref": "2 Samuel 15:14",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "vite ! (litt. que ce soit rapide)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 15:14"
+     "2 Samuel 15:14",
+     "2 Samuel 17:21"
     ],
     "exemples": [
      {
@@ -86938,19 +87197,796 @@
   "exemple": "gble Ahitofɛl be àɖàŋùɖèɖewo mè na mù",
   "trad": "déjouer pour moi les conseils d'Ahitofel",
   "ref": "2 Samuel 15:34",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "faire échouer, déjouer",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 15:34"
+     "2 Samuel 15:34",
+     "2 Samuel 17:14"
     ],
     "exemples": [
      {
       "mina": "gble Ahitofɛl be àɖàŋùɖèɖewo mè na mù",
       "trad": "déjouer pour moi les conseils d'Ahitofel",
       "ref": "2 Samuel 15:34"
+     }
+    ],
+    "var": "gble … mè"
+   }
+  ]
+ },
+ {
+  "mot": "vɛ̰-ku sia sia",
+  "cat": "nom",
+  "sens": "raisins secs",
+  "exemple": "vɛ̰-ku sia sia djidjenu èkà-vè takpo",
+  "trad": "cent mesures de raisins secs",
+  "ref": "2 Samuel 16:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "raisins secs",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 25:18",
+     "2 Samuel 6:19",
+     "2 Samuel 16:1"
+    ],
+    "exemples": [
+     {
+      "mina": "vɛ̰-ku sia sia djidjenu èkà-vè takpo",
+      "trad": "cent mesures de raisins secs",
+      "ref": "2 Samuel 16:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èvò-ku",
+  "cat": "nom",
+  "sens": "figue (le fruit)",
+  "exemple": "èvò-ku èkà-vè takpo ku vɛ̰ èla̰gbàze-gò ɖèka",
+  "trad": "cent figues et une outre de vin",
+  "ref": "2 Samuel 16:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "figue (le fruit)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 16:1"
+    ],
+    "exemples": [
+     {
+      "mina": "èvò-ku èkà-vè takpo ku vɛ̰ èla̰gbàze-gò ɖèka",
+      "trad": "cent figues et une outre de vin",
+      "ref": "2 Samuel 16:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vɔ̀a ɖe",
+  "cat": "expression",
+  "sens": "mais alors",
+  "exemple": "Vɔ̀a ɖe, fikɛ àpetɔ wò be èvi, Mefibosɛt",
+  "trad": "mais alors, où est Mefibaal, le fils de ton maître",
+  "ref": "2 Samuel 16:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mais alors",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 16:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Vɔ̀a ɖe, fikɛ àpetɔ wò be èvi, Mefibosɛt",
+      "trad": "mais alors, où est Mefibaal, le fils de ton maître",
+      "ref": "2 Samuel 16:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kɔ̀ èhṵ ɖɛ",
+  "cat": "expression",
+  "sens": "verser le sang, tuer",
+  "exemple": "ɖo èhṵ kèwo wò kɔ̀ ɖɛ",
+  "trad": "à cause du sang que tu as versé",
+  "ref": "2 Samuel 16:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "verser le sang, tuer",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 25:31",
+     "2 Samuel 16:8"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo èhṵ kèwo wò kɔ̀ ɖɛ",
+      "trad": "à cause du sang que tu as versé",
+      "ref": "2 Samuel 16:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mu wɔ̀ ŋùda̰ be … ò",
+  "cat": "expression",
+  "sens": "il n'est pas étonnant que",
+  "exemple": "mu wɔ̀ ŋùda̰ be Bɛnyamìn be djìdjimèvi kèa ne wɔ̀ … ò",
+  "trad": "il n'est pas étonnant que ce descendant de Benjamin fasse …",
+  "ref": "2 Samuel 16:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "il n'est pas étonnant que",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 16:11"
+    ],
+    "exemples": [
+     {
+      "mina": "mu wɔ̀ ŋùda̰ be Bɛnyamìn be djìdjimèvi kèa ne wɔ̀ … ò",
+      "trad": "il n'est pas étonnant que ce descendant de Benjamin fasse …",
+      "ref": "2 Samuel 16:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mu tɔtè … ò",
+  "cat": "expression",
+  "sens": "ne pas cesser de (le verbe qui suit est redoublé)",
+  "exemple": "Simei mu tɔtè David zṵzṵ ò",
+  "trad": "Chiméi ne cessait pas d'insulter David",
+  "ref": "2 Samuel 16:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ne pas cesser de (le verbe qui suit est redoublé)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 16:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Simei mu tɔtè David zṵzṵ ò",
+      "trad": "Chiméi ne cessait pas d'insulter David",
+      "ref": "2 Samuel 16:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kù èkɔ",
+  "cat": "syntagme verbal",
+  "sens": "ramasser de la terre",
+  "exemple": "E le kù èkɔ tsa̰ kɔ̀ ɖoɖa David",
+  "trad": "il ramassait aussi de la terre et la jetait vers David",
+  "ref": "2 Samuel 16:13",
+  "statut": "attesté",
+  "nom": "èkɔ",
+  "verbe": "kù",
+  "acceptions": [
+   {
+    "sens": "ramasser de la terre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 16:13"
+    ],
+    "exemples": [
+     {
+      "mina": "E le kù èkɔ tsa̰ kɔ̀ ɖoɖa David",
+      "trad": "il ramassait aussi de la terre et la jetait vers David",
+      "ref": "2 Samuel 16:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖì ɖo e mè",
+  "cat": "expression",
+  "sens": "se reposer, se détendre",
+  "exemple": "wo ɖì ɖo e mè, lè funua",
+  "trad": "ils se reposèrent là",
+  "ref": "2 Samuel 16:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se reposer, se détendre",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:19",
+     "2 Samuel 16:14"
+    ],
+    "exemples": [
+     {
+      "mina": "wo ɖì ɖo e mè, lè funua",
+      "trad": "ils se reposèrent là",
+      "ref": "2 Samuel 16:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ànùkua",
+  "cat": "nom",
+  "sens": "fidélité",
+  "exemple": "Ànùkua kè wò ɖo na èxlɔ̰ wò David ye nyi ekèa?",
+  "trad": "c'est ça, la fidélité que tu as envers ton ami David ?",
+  "ref": "2 Samuel 16:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fidélité",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 18:17",
+     "1 Samuel 20:8",
+     "2 Samuel 15:20",
+     "2 Samuel 16:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Ànùkua kè wò ɖo na èxlɔ̰ wò David ye nyi ekèa?",
+      "trad": "c'est ça, la fidélité que tu as envers ton ami David ?",
+      "ref": "2 Samuel 16:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tù gòxɔ",
+  "cat": "syntagme verbal",
+  "sens": "dresser une tente",
+  "exemple": "Eye wo tù gòxɔ ɖe ɖo èxɔ̀ta gbàdjàa na Àbsàlɔm",
+  "trad": "et on dressa une tente pour Absalom sur le toit plat",
+  "ref": "2 Samuel 16:22",
+  "statut": "confirmé",
+  "nom": "gòxɔ",
+  "verbe": "tù",
+  "acceptions": [
+   {
+    "sens": "dresser une tente",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 9:5",
+     "2 Samuel 16:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye wo tù gòxɔ ɖe ɖo èxɔ̀ta gbàdjàa na Àbsàlɔm",
+      "trad": "et on dressa une tente pour Absalom sur le toit plat",
+      "ref": "2 Samuel 16:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èxɔ̀ta gbàdjà",
+  "cat": "nom",
+  "sens": "toit plat, terrasse",
+  "exemple": "Eye wo tù gòxɔ ɖe ɖo èxɔ̀ta gbàdjàa na Àbsàlɔm",
+  "trad": "et on dressa une tente pour Absalom sur le toit plat",
+  "ref": "2 Samuel 16:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "toit plat, terrasse",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 16:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye wo tù gòxɔ ɖe ɖo èxɔ̀ta gbàdjàa na Àbsàlɔm",
+      "trad": "et on dressa une tente pour Absalom sur le toit plat",
+      "ref": "2 Samuel 16:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sisiblìsi",
+  "cat": "nom",
+  "sens": "ours",
+  "exemple": "sìgbè sisiblìsi kè ŋuti wo sɔ èvi djo lè",
+  "trad": "comme un ours à qui on a pris son petit",
+  "ref": "2 Samuel 17:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ours",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:8"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè sisiblìsi kè ŋuti wo sɔ èvi djo lè",
+      "trad": "comme un ours à qui on a pris son petit",
+      "ref": "2 Samuel 17:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àda̰ lè ŋùmè na",
+  "cat": "expression",
+  "sens": "être furieux (litt. la fureur est sur le visage de)",
+  "exemple": "Àda̰ lè ŋùmè na wo",
+  "trad": "ils sont furieux",
+  "ref": "2 Samuel 17:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être furieux (litt. la fureur est sur le visage de)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Àda̰ lè ŋùmè na wo",
+      "trad": "ils sont furieux",
+      "ref": "2 Samuel 17:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhṵ",
+  "cat": "nom",
+  "sens": "rosée",
+  "exemple": "sìgbè leke àhṵ djènà ànyigba̰ djia nène",
+  "trad": "comme la rosée tombe sur la terre",
+  "ref": "2 Samuel 17:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rosée",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 27:28",
+     "Genèse 27:39",
+     "2 Samuel 17:12"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè leke àhṵ djènà ànyigba̰ djia nène",
+      "trad": "comme la rosée tombe sur la terre",
+      "ref": "2 Samuel 17:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do èkà",
+  "cat": "syntagme verbal",
+  "sens": "attacher avec une corde",
+  "exemple": "mi la do èkà èdùa mètɔwo",
+  "trad": "nous attacherons les habitants de la ville avec des cordes",
+  "ref": "2 Samuel 17:13",
+  "statut": "confirmé",
+  "nom": "èkà",
+  "verbe": "do",
+  "acceptions": [
+   {
+    "sens": "attacher avec une corde",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 49:11",
+     "2 Samuel 17:13"
+    ],
+    "exemples": [
+     {
+      "mina": "mi la do èkà èdùa mètɔwo",
+      "trad": "nous attacherons les habitants de la ville avec des cordes",
+      "ref": "2 Samuel 17:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ètɔ̀ wɔ̀-àda̰",
+  "cat": "nom",
+  "sens": "torrent furieux",
+  "exemple": "la dɔ̰ wo yì kɔ̀ ɖo ètɔ̀ wɔ̀-àda̰a mè",
+  "trad": "nous les traînerons pour les jeter dans le torrent furieux",
+  "ref": "2 Samuel 17:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "torrent furieux",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:13"
+    ],
+    "exemples": [
+     {
+      "mina": "la dɔ̰ wo yì kɔ̀ ɖo ètɔ̀ wɔ̀-àda̰a mè",
+      "trad": "nous les traînerons pour les jeter dans le torrent furieux",
+      "ref": "2 Samuel 17:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkpekui",
+  "cat": "nom",
+  "sens": "caillou (litt. grain de pierre)",
+  "exemple": "àleke be èkpekui ɖèka pɛ mu la gbà ze",
+  "trad": "de sorte qu'on ne verra plus un seul caillou",
+  "ref": "2 Samuel 17:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "caillou (litt. grain de pierre)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:13"
+    ],
+    "exemples": [
+     {
+      "mina": "àleke be èkpekui ɖèka pɛ mu la gbà ze",
+      "trad": "de sorte qu'on ne verra plus un seul caillou",
+      "ref": "2 Samuel 17:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sòpe",
+  "cat": "nom",
+  "sens": "gué (litt. lieu où l'on traverse)",
+  "exemple": "Mù gbà tsi Yɔrdàn be ètɔ̀a sòpe dɔ̰",
+  "trad": "ne reste pas dormir au gué du Jourdain",
+  "ref": "2 Samuel 17:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "gué (litt. lieu où l'on traverse)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù gbà tsi Yɔrdàn be ètɔ̀a sòpe dɔ̰",
+      "trad": "ne reste pas dormir au gué du Jourdain",
+      "ref": "2 Samuel 17:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sò ètɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "traverser un cours d'eau",
+  "exemple": "Mi sò ètɔ̀a kaba!",
+  "trad": "traversez vite le fleuve !",
+  "ref": "2 Samuel 17:21",
+  "statut": "confirmé",
+  "nom": "ètɔ̀",
+  "verbe": "sò",
+  "acceptions": [
+   {
+    "sens": "traverser un cours d'eau",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:21",
+     "1 Samuel 13:7",
+     "2 Samuel 15:23",
+     "2 Samuel 17:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Mi sò ètɔ̀a kaba!",
+      "trad": "traversez vite le fleuve !",
+      "ref": "2 Samuel 17:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènunyatɔ",
+  "cat": "nom",
+  "sens": "blanchisseur (litt. celui qui lave les choses)",
+  "exemple": "lè ènunyatɔwo be ètɔ̀a nu, lè Ein-Rogɛl",
+  "trad": "à la source des blanchisseurs, à En-Roguel",
+  "ref": "2 Samuel 17:17",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "blanchisseur (litt. celui qui lave les choses)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:17"
+    ],
+    "exemples": [
+     {
+      "mina": "lè ènunyatɔwo be ètɔ̀a nu, lè Ein-Rogɛl",
+      "trad": "à la source des blanchisseurs, à En-Roguel",
+      "ref": "2 Samuel 17:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àxuenɔ̀",
+  "cat": "nom",
+  "sens": "maîtresse de maison",
+  "exemple": "Àxuenɔ̀a vlṵ àvɔ ɖo vudoa nu",
+  "trad": "la maîtresse de maison étendit un tissu sur l'ouverture du puits",
+  "ref": "2 Samuel 17:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "maîtresse de maison",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Àxuenɔ̀a vlṵ àvɔ ɖo vudoa nu",
+      "trad": "la maîtresse de maison étendit un tissu sur l'ouverture du puits",
+      "ref": "2 Samuel 17:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sia",
+  "cat": "verbe",
+  "sens": "sécher, faire sécher",
+  "exemple": "eye be sia èbli ɖo àvɔa dji",
+  "trad": "et elle mit du grain à sécher sur le tissu",
+  "ref": "2 Samuel 17:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sécher, faire sécher",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 25:18",
+     "2 Samuel 17:19"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be sia èbli ɖo àvɔa dji",
+      "trad": "et elle mit du grain à sécher sur le tissu",
+      "ref": "2 Samuel 17:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do èkà ève",
+  "cat": "syntagme verbal",
+  "sens": "se pendre",
+  "exemple": "eye be do èkà ève",
+  "trad": "et il se pendit",
+  "ref": "2 Samuel 17:23",
+  "statut": "attesté",
+  "nom": "èkà ève",
+  "verbe": "do",
+  "acceptions": [
+   {
+    "sens": "se pendre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:23"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be do èkà ève",
+      "trad": "et il se pendit",
+      "ref": "2 Samuel 17:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àbadjivɔ",
+  "cat": "nom",
+  "sens": "couverture (litt. tissu de sur la natte)",
+  "exemple": "Wo hɛ̰ àbawo, àbadjivɔwo, àgba̰wo",
+  "trad": "ils apportèrent des nattes, des couvertures, des plats",
+  "ref": "2 Samuel 17:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "couverture (litt. tissu de sur la natte)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo hɛ̰ àbawo, àbadjivɔwo, àgba̰wo",
+      "trad": "ils apportèrent des nattes, des couvertures, des plats",
+      "ref": "2 Samuel 17:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èpò",
+  "cat": "nom",
+  "sens": "orge",
+  "exemple": "ku èlù, èpò, èwɔ, èblitɔ̀tɔ",
+  "trad": "ainsi que du blé, de l'orge, de la farine et des grains grillés",
+  "ref": "2 Samuel 17:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "orge",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:28"
+    ],
+    "exemples": [
+     {
+      "mina": "ku èlù, èpò, èwɔ, èblitɔ̀tɔ",
+      "trad": "ainsi que du blé, de l'orge, de la farine et des grains grillés",
+      "ref": "2 Samuel 17:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èblitɔ̀tɔ",
+  "cat": "nom",
+  "sens": "grain grillé",
+  "exemple": "ku èlù, èpò, èwɔ, èblitɔ̀tɔ",
+  "trad": "ainsi que du blé, de l'orge, de la farine et des grains grillés",
+  "ref": "2 Samuel 17:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "grain grillé",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:28"
+    ],
+    "exemples": [
+     {
+      "mina": "ku èlù, èpò, èwɔ, èblitɔ̀tɔ",
+      "trad": "ainsi que du blé, de l'orge, de la farine et des grains grillés",
+      "ref": "2 Samuel 17:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àtidji be àyi",
+  "cat": "nom",
+  "sens": "fève",
+  "exemple": "àtidji be àyi, èklùi, ku nuku mèmewo",
+  "trad": "des fèves, des lentilles et des grains cuits",
+  "ref": "2 Samuel 17:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fève",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:28"
+    ],
+    "exemples": [
+     {
+      "mina": "àtidji be àyi, èklùi, ku nuku mèmewo",
+      "trad": "des fèves, des lentilles et des grains cuits",
+      "ref": "2 Samuel 17:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èklùi",
+  "cat": "nom",
+  "sens": "lentille",
+  "exemple": "àtidji be àyi, èklùi, ku nuku mèmewo",
+  "trad": "des fèves, des lentilles et des grains cuits",
+  "ref": "2 Samuel 17:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "lentille",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:28"
+    ],
+    "exemples": [
+     {
+      "mina": "àtidji be àyi, èklùi, ku nuku mèmewo",
+      "trad": "des fèves, des lentilles et des grains cuits",
+      "ref": "2 Samuel 17:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bɔtà",
+  "cat": "nom",
+  "sens": "beurre",
+  "exemple": "ànyi-si, bɔtà, àlɛ̰wo kudo ènyì-la̰",
+  "trad": "du miel, du beurre, des moutons et de la viande de bœuf",
+  "ref": "2 Samuel 17:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "beurre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:29"
+    ],
+    "exemples": [
+     {
+      "mina": "ànyi-si, bɔtà, àlɛ̰wo kudo ènyì-la̰",
+      "trad": "du miel, du beurre, des moutons et de la viande de bœuf",
+      "ref": "2 Samuel 17:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènyì-la̰",
+  "cat": "nom",
+  "sens": "viande de bœuf",
+  "exemple": "ànyi-si, bɔtà, àlɛ̰wo kudo ènyì-la̰",
+  "trad": "du miel, du beurre, des moutons et de la viande de bœuf",
+  "ref": "2 Samuel 17:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "viande de bœuf",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 17:29"
+    ],
+    "exemples": [
+     {
+      "mina": "ànyi-si, bɔtà, àlɛ̰wo kudo ènyì-la̰",
+      "trad": "du miel, du beurre, des moutons et de la viande de bœuf",
+      "ref": "2 Samuel 17:29"
      }
     ]
    }
