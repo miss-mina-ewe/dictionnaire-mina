@@ -6293,7 +6293,30 @@
   "ref": "Luc 1:66",
   "statut": "confirmé",
   "verbe": "bù",
-  "nom": "ètamè"
+  "nom": "ètamè",
+  "acceptions": [
+   {
+    "sens": "réfléchir, se concerter",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 1:66",
+     "2 Samuel 24:13"
+    ],
+    "exemples": [
+     {
+      "mina": "bùnà ètamè so e ŋuti",
+      "trad": "y réfléchissaient",
+      "ref": "Luc 1:66"
+     },
+     {
+      "mina": "Bù èta mè, ne wòa na mù ɖoŋuti",
+      "trad": "réfléchis, pour me donner la réponse",
+      "ref": "2 Samuel 24:13"
+     }
+    ],
+    "var": "bù èta mè"
+   }
+  ]
  },
  {
   "mot": "dà",
@@ -8431,7 +8454,31 @@
   "exemple": "Lè dùkɔ̰ mèviwo kpata be ŋùkumèa, mù sɔ …",
   "trad": "devant tous les gens de mon peuple, je …",
   "ref": "Genèse 23:11",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "membre du peuple, compatriote",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 23:11",
+     "2 Samuel 24:2",
+     "2 Samuel 24:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè dùkɔ̰ mèviwo kpata be ŋùkumèa, mù sɔ …",
+      "trad": "devant tous les gens de mon peuple, je …",
+      "ref": "Genèse 23:11"
+     },
+     {
+      "mina": "Ekè David hlɛ̰ dùkɔ̰mèviwo vɔ̀a",
+      "trad": "quand David eut compté les gens du peuple",
+      "ref": "2 Samuel 24:10"
+     }
+    ],
+    "var": "dùkɔ̰mèvi"
+   }
+  ]
  },
  {
   "mot": "dúkù",
@@ -45524,7 +45571,7 @@
  {
   "mot": "vlṵ",
   "cat": "verbe",
-  "sens": "dérouler",
+  "sens": "dérouler, étendre (la main)",
   "exemple": "Ekè e vlṵ ìa",
   "trad": "quand il le déroula",
   "ref": "Luc 4:17",
@@ -45542,6 +45589,20 @@
       "mina": "Ekè e vlṵ ìa",
       "trad": "quand il le déroula",
       "ref": "Luc 4:17"
+     }
+    ]
+   },
+   {
+    "sens": "étendre (la main)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 24:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ be àtikplɔtɔa vlṵ àlɔ̀ ɖoɖa Yèruzàlɛm",
+      "trad": "l'ange du Seigneur étendit la main vers Jérusalem",
+      "ref": "2 Samuel 24:16"
      }
     ]
    }
@@ -50775,8 +50836,25 @@
   "exemple": "Kanàntɔ kè wo yɔna be Tsuà",
   "trad": "un Cananéen qu'on appelait Choua",
   "ref": "Genèse 38:2",
-  "statut": "attesté",
-  "partie": "biblique"
+  "statut": "confirmé",
+  "partie": "biblique",
+  "acceptions": [
+   {
+    "sens": "Cananéen",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 38:2",
+     "2 Samuel 24:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Kanàntɔ kè wo yɔna be Tsuà",
+      "trad": "un Cananéen qu'on appelait Choua",
+      "ref": "Genèse 38:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lè funu",
@@ -51728,7 +51806,8 @@
       "trad": "nous recevons le châtiment de notre frère",
       "ref": "Genèse 42:21"
      }
-    ]
+    ],
+    "var": "èto-dɔ̰"
    },
    {
     "sens": "punition",
@@ -56196,7 +56275,8 @@
     ],
     "preuves": [
      "Actes 17:30",
-     "1 Samuel 12:3"
+     "1 Samuel 12:3",
+     "2 Samuel 24:10"
     ],
     "statut": "confirmé"
    }
@@ -57182,7 +57262,9 @@
     "statut": "confirmé",
     "preuves": [
      "Luc 21:11",
-     "Actes 24:5"
+     "Actes 24:5",
+     "2 Samuel 24:13",
+     "2 Samuel 24:21"
     ],
     "exemples": [
      {
@@ -63387,7 +63469,24 @@
   "exemple": "àdɔ̀ la to èpè adrɛ̰",
   "trad": "la faim durera sept ans",
   "ref": "Genèse 41:30",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "la famine sévit",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:30",
+     "2 Samuel 24:13"
+    ],
+    "exemples": [
+     {
+      "mina": "àdɔ̀ la to èpè adrɛ̰",
+      "trad": "la faim durera sept ans",
+      "ref": "Genèse 41:30"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖèka ŋùkumè",
@@ -82937,13 +83036,14 @@
   "exemple": "ènu mà-nya̰tɔ ku àmè bàɖà",
   "trad": "les ignorants et les mauvaises gens",
   "ref": "1 Samuel 30:22",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "ignorant, vaurien (litt. celui qui ne sait rien)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 30:22"
+     "1 Samuel 30:22",
+     "2 Samuel 24:10"
     ],
     "exemples": [
      {
@@ -90712,6 +90812,379 @@
       "mina": "Sɛlɛk, Amɔ̀nvia",
       "trad": "Sélec, l'Ammonite",
       "ref": "2 Samuel 23:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wɔ̀ ɖo e dji",
+  "cat": "expression",
+  "sens": "exécuter, agir selon cela",
+  "exemple": "ne woa yì wɔ̀ ɖo e dji",
+  "trad": "pour aller l'exécuter",
+  "ref": "2 Samuel 24:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "exécuter, agir selon cela",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 13:33",
+     "1 Samuel 28:18",
+     "2 Samuel 24:4"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa yì wɔ̀ ɖo e dji",
+      "trad": "pour aller l'exécuter",
+      "ref": "2 Samuel 24:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ ègbè",
+  "cat": "syntagme verbal",
+  "sens": "changer un ordre",
+  "exemple": "àmè ɖe mu la teŋu trɔ èfìɔ be ègbè",
+  "trad": "personne ne pouvait changer l'ordre du roi",
+  "ref": "2 Samuel 24:4",
+  "statut": "attesté",
+  "nom": "ègbè",
+  "verbe": "trɔ",
+  "acceptions": [
+   {
+    "sens": "changer un ordre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 24:4"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè ɖe mu la teŋu trɔ èfìɔ be ègbè",
+      "trad": "personne ne pouvait changer l'ordre du roi",
+      "ref": "2 Samuel 24:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ̀gbè la",
+  "cat": "expression",
+  "sens": "être en état de, être apte à",
+  "exemple": "Àmè kèawo sɔ̀gbè la sɔ èwui wɔ̀ àhùa",
+  "trad": "ces gens étaient aptes à faire la guerre avec l'épée",
+  "ref": "2 Samuel 24:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être en état de, être apte à",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 24:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè kèawo sɔ̀gbè la sɔ èwui wɔ̀ àhùa",
+      "trad": "ces gens étaient aptes à faire la guerre avec l'épée",
+      "ref": "2 Samuel 24:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ … ɖo ŋùmè na",
+  "cat": "expression",
+  "sens": "mettre devant les yeux de, proposer à",
+  "exemple": "Mù la sɔ èto-dɔ̰ ètɔ̰ ɖo ŋùmè na wò",
+  "trad": "je vais mettre trois châtiments devant tes yeux",
+  "ref": "2 Samuel 24:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mettre devant les yeux de, proposer à",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 24:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù la sɔ èto-dɔ̰ ètɔ̰ ɖo ŋùmè na wò",
+      "trad": "je vais mettre trois châtiments devant tes yeux",
+      "ref": "2 Samuel 24:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè … be àlɔ̀ mè",
+  "cat": "expression",
+  "sens": "tomber entre les mains de",
+  "exemple": "e nyɔ na mù be ma djè Tɔhonɔ̀ be àlɔ̀ mè",
+  "trad": "il vaut mieux pour moi tomber dans la main du Seigneur",
+  "ref": "2 Samuel 24:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tomber entre les mains de",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 24:14"
+    ],
+    "exemples": [
+     {
+      "mina": "e nyɔ na mù be ma djè Tɔhonɔ̀ be àlɔ̀ mè",
+      "trad": "il vaut mieux pour moi tomber dans la main du Seigneur",
+      "ref": "2 Samuel 24:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "pò èlù",
+  "cat": "syntagme verbal",
+  "sens": "battre le blé",
+  "exemple": "àfi kè Yebusì ŋusùa pònà èlù lèa",
+  "trad": "l'endroit où le Jébusite battait le blé",
+  "ref": "2 Samuel 24:16",
+  "statut": "attesté",
+  "nom": "èlù",
+  "verbe": "pò",
+  "acceptions": [
+   {
+    "sens": "battre le blé",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 24:16"
+    ],
+    "exemples": [
+     {
+      "mina": "àfi kè Yebusì ŋusùa pònà èlù lèa",
+      "trad": "l'endroit où le Jébusite battait le blé",
+      "ref": "2 Samuel 24:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èlù pòpe",
+  "cat": "nom",
+  "sens": "aire (litt. lieu où l'on bat le blé)",
+  "exemple": "Mù djro la plè èlù pòpea lè àsi wò",
+  "trad": "je veux t'acheter l'aire",
+  "ref": "2 Samuel 24:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "aire (litt. lieu où l'on bat le blé)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 24:18",
+     "2 Samuel 24:21",
+     "2 Samuel 24:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù djro la plè èlù pòpea lè àsi wò",
+      "trad": "je veux t'acheter l'aire",
+      "ref": "2 Samuel 24:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "li vɔsakpe",
+  "cat": "syntagme verbal",
+  "sens": "dresser un autel",
+  "exemple": "David li vɔsakpe ɖo funua na Tɔhonɔ̀",
+  "trad": "David dressa là un autel pour le Seigneur",
+  "ref": "2 Samuel 24:25",
+  "statut": "confirmé",
+  "nom": "vɔsakpe",
+  "verbe": "li",
+  "acceptions": [
+   {
+    "sens": "dresser un autel",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 24:18",
+     "2 Samuel 24:25"
+    ],
+    "exemples": [
+     {
+      "mina": "David li vɔsakpe ɖo funua na Tɔhonɔ̀",
+      "trad": "David dressa là un autel pour le Seigneur",
+      "ref": "2 Samuel 24:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tù vɔsakpe",
+  "cat": "syntagme verbal",
+  "sens": "construire un autel",
+  "exemple": "ne ma tù vɔsakpe ɖo e dji na Tɔhonɔ̀",
+  "trad": "pour y construire un autel au Seigneur",
+  "ref": "2 Samuel 24:21",
+  "statut": "confirmé",
+  "nom": "vɔsakpe",
+  "verbe": "tù",
+  "acceptions": [
+   {
+    "sens": "construire un autel",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:35",
+     "2 Samuel 24:21"
+    ],
+    "exemples": [
+     {
+      "mina": "ne ma tù vɔsakpe ɖo e dji na Tɔhonɔ̀",
+      "trad": "pour y construire un autel au Seigneur",
+      "ref": "2 Samuel 24:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nu sò",
+  "cat": "expression",
+  "sens": "(X nu sò) X prend fin, s'arrête (litt. le bout de X est coupé)",
+  "exemple": "eye èdɔ̀ vuɛ̰ a nu sò",
+  "trad": "et l'épidémie s'arrêta",
+  "ref": "2 Samuel 24:25",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "(X nu sò) X prend fin, s'arrête (litt. le bout de X est coupé)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 8:2",
+     "2 Samuel 24:21",
+     "2 Samuel 24:25"
+    ],
+    "exemples": [
+     {
+      "mina": "eye èdɔ̀ vuɛ̰ a nu sò",
+      "trad": "et l'épidémie s'arrêta",
+      "ref": "2 Samuel 24:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àkpedodo",
+  "cat": "nom",
+  "sens": "remerciement (litt. le fait de dire merci)",
+  "exemple": "ku àkpedodo be vɔsa",
+  "trad": "et un sacrifice de remerciement",
+  "ref": "2 Samuel 24:25",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "remerciement (litt. le fait de dire merci)",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:26",
+     "2 Samuel 24:25"
+    ],
+    "exemples": [
+     {
+      "mina": "ku àkpedodo be vɔsa",
+      "trad": "et un sacrifice de remerciement",
+      "ref": "2 Samuel 24:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xɔ̀ vɔsa",
+  "cat": "syntagme verbal",
+  "sens": "accepter un sacrifice",
+  "exemple": "Tɔhonɔ̀, àpo Mawu ne xɔ̀ àpo vɔsa",
+  "trad": "que le Seigneur, ton Dieu, accepte ton sacrifice",
+  "ref": "2 Samuel 24:23",
+  "statut": "confirmé",
+  "nom": "vɔsa",
+  "verbe": "xɔ̀",
+  "acceptions": [
+   {
+    "sens": "accepter un sacrifice",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 26:19",
+     "2 Samuel 24:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀, àpo Mawu ne xɔ̀ àpo vɔsa",
+      "trad": "que le Seigneur, ton Dieu, accepte ton sacrifice",
+      "ref": "2 Samuel 24:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Hivìtɔ",
+  "cat": "nom",
+  "sens": "Hivite",
+  "exemple": "Hivìtɔwo kudo Kanàntɔwo be èdùwo keŋu mè",
+  "trad": "dans toutes les villes des Hivites et des Cananéens",
+  "ref": "2 Samuel 24:7",
+  "statut": "attesté",
+  "partie": "biblique",
+  "acceptions": [
+   {
+    "sens": "Hivite",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 24:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Hivìtɔwo kudo Kanàntɔwo be èdùwo keŋu mè",
+      "trad": "dans toutes les villes des Hivites et des Cananéens",
+      "ref": "2 Samuel 24:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Yebusì ŋusù",
+  "cat": "nom",
+  "sens": "Jébusite",
+  "exemple": "ɖo Àravnà, Yebusì ŋusùa be èlù pòpea",
+  "trad": "sur l'aire d'Aravna, le Jébusite",
+  "ref": "2 Samuel 24:18",
+  "statut": "confirmé",
+  "partie": "biblique",
+  "acceptions": [
+   {
+    "sens": "Jébusite",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 24:16",
+     "2 Samuel 24:18"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo Àravnà, Yebusì ŋusùa be èlù pòpea",
+      "trad": "sur l'aire d'Aravna, le Jébusite",
+      "ref": "2 Samuel 24:18"
      }
     ]
    }

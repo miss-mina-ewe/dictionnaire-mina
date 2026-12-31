@@ -56,6 +56,6 @@ Champ `lome` (facultatif, dans une acception) : forme entendue à Lomé, affich�
 
 La Bible Gɛ̃gbe ne met aucun accent sur les voyelles nasales : une nasale sans accent n'y dit rien du ton (bas compris).
 
-Alignements versés : Marc 1-16, Genèse 1-50, Luc 1-24, Actes 1-28, Tobit 1-14, 1 Samuel 1-31, 2 Samuel 1-23 et passages isolés. Prochaine mise à jour : 2 Samuel 24.
+Alignements versés : Marc 1-16, Genèse 1-50, Luc 1-24, Actes 1-28, Tobit 1-14, 1 Samuel 1-31, 2 Samuel 1-24 et passages isolés. Prochaine mise à jour : le livre suivant, dont les textes sont à fournir.
 
-Chapitres vérifiés ligne par ligne : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14, 1 Samuel 1-20. Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés : relevé automatique de toutes les gloses, puis tri à la main (voir `SUIVI.md`). Actes, Tobit et 1 Samuel sont terminés ; 2 Samuel est en cours (prochain : 2 Samuel 24).
+Chapitres vérifiés ligne par ligne : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14, 1 Samuel 1-20. Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés : relevé automatique de toutes les gloses, puis tri à la main (voir `SUIVI.md`). Actes, Tobit, 1 Samuel et 2 Samuel sont terminés.
