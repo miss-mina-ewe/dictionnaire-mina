@@ -8,9 +8,9 @@
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
 ## Où on en est (31 décembre 2026)
-- **4658 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
+- **4683 fiches**, dont 540 fiches rédigées en articles (les 300 mots les plus fréquents et d'autres).
 - **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14 et 1 Samuel 1-20 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel terminé** (chapitres 1 à 31, versés le 29 décembre 2026). **2 Samuel en cours** : chapitres 1 à 17 versés. Prochain : 2 Samuel 18 (textes déjà dans `Projetmina`, dans les deux zips « 2 samuel »).
+- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel terminé** (chapitres 1 à 31, versés le 29 décembre 2026). **2 Samuel en cours** : chapitres 1 à 19 versés. Prochain : 2 Samuel 20 (textes déjà dans `Projetmina`, dans les deux zips « 2 samuel »).
 - **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`.
 
 ## La note « À lire avant d'utiliser ce dictionnaire » (29 décembre 2026)
@@ -130,7 +130,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Luc 11, laissés de côté car « (?) » : *ɖo ènutè*, *va tù*, *djɔ̀ vuɛ̰*, *nɔ̀ èxa mè na*.
 - Luc 12, laissés de côté car « (?) » : *ɖèkpa*, *ɖì ɖo e mè*, *ɖe xòmèku*, *gbèsɔ̀sɔɛ*, *hɔ̰nuvi*. *ɖèkpa* (chuchoter) versé depuis : confirmé par 1 Samuel 24:5. *ɖì ɖo e mè* (se reposer) aussi : confirmé par 2 Samuel 16:14.
 - Luc 13, laissés de côté car « (?) » : *xa gòbà*, *klu*, *àɖìkunuwɔ̀tɔ*.
-- Luc 14, laissé de côté car « (?) » : *ɖe kpò ye*.
+- Luc 14, laissé de côté car « (?) » : *ɖe kpò ye*. Versé depuis (*ɖe kpò*, seulement) : confirmé par 2 Samuel 19:37.
 - Luc 18, laissé de côté car « (?) » : *èdjì ɖè lè pò na*.
 - Actes 21, laissés de côté car « (?) » : *ku edji vɔ*, *kpò ye* (« à coup sûr »), *wu e ŋu* ; et *lèlèɖì* « purification », vu seulement dans une ligne « (?) ».
 - Actes 22, laissés de côté car « (?) » : *bu ŋùmè na*.
@@ -154,7 +154,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Tobit 14, laissés de côté car « (?) » : *ci toto* (rester vide ?), *ètù* (entrailles ?), *èvuɛ̃ jɔ̀jɔ* (méchanceté ?). *ètù mè* (profondeurs) versé depuis : confirmé par 1 Samuel 28:13.
 - 1 Samuel 1 : rien, aucune ligne « (?) ». 1 Samuel 2, laissés de côté car « (?) » : *gli* (bondir de joie ?), *àlɛ̃ŋudà be àkɔta-dàbla* (pagne de prêtre, en laine ou en lin ?). *gli* (bondir, exulter) versé depuis : confirmé par 2 Samuel 1:20. *àlɛ̃ŋudà* (lin) aussi : confirmé par 2 Samuel 6:14.
 - 1 Samuel 3, laissés de côté car « (?) » : *kpàtà-kpàtà* au sens de « facilement, souvent » (*ku ènu na*, stupéfier, versé depuis : confirmé par *nùkunu*, 1 Samuel 12:16). 1 Samuel 4 : rien, aucune ligne « (?) ».
-- 1 Samuel 5, *wunu* (trop) versé depuis : confirmé par 1 Samuel 30:10. 1 Samuel 6 à 8 et 10 : rien, aucune ligne « (?) ». 1 Samuel 9, laissé de côté : *X si àlɔ̀mè lè* (avoir des moyens ?). 1 Samuel 11 : rien. 1 Samuel 12, laissés de côté : *àɖùflui tɔ̀* (sans salaire ?), *sɛ̃ èta mè ɖo … ŋuti* (être dur envers ?), *jro* au sens de « seulement ». *sɛ̃ èta mè* (être dur) versé depuis : confirmé par 1 Samuel 25:3.
+- 1 Samuel 5, *wunu* (trop) versé depuis : confirmé par 1 Samuel 30:10. 1 Samuel 6 à 8 et 10 : rien, aucune ligne « (?) ». 1 Samuel 9, laissé de côté : *X si àlɔ̀mè lè* (avoir des moyens), versé depuis : confirmé par 2 Samuel 19:33. 1 Samuel 11 : rien. 1 Samuel 12, laissés de côté : *àɖùflui tɔ̀* (sans salaire ?), *sɛ̃ èta mè ɖo … ŋuti* (être dur envers ?), *jro* au sens de « seulement ». *sɛ̃ èta mè* (être dur) versé depuis : confirmé par 1 Samuel 25:3.
 - 1 Samuel 13, laissés de côté car « (?) » : *àvũlele vɔsa* (sacrifice de communion ?), *sɔfì* (pelle ?), *àtifɛ̃-gà* (aiguillon, pic ?).
 - 1 Samuel 14, laissés de côté car « (?) » : *yòvobòɖa-ti* (grenadier ?), *sò àmè bla* (saisir même ?), *ènugbã-hùakɔ̃* (troupe de choc ?), *ètɔ bu, ènɔ̀ bu* (sauve-qui-peut ?). Aussi *dàbla* (vêtement de prêtre) : la BFC ne le confirme pas. *dàbla* seul est versé depuis 1 Samuel 23 (vêtement du prêtre, qui sert à consulter Dieu).
 - 1 Samuel 15, laissé de côté car « (?) » : *àze* (sorcellerie ? ; la BFC dit « idolâtrie »). 1 Samuel 16 : rien, aucune ligne « (?) ».
@@ -164,7 +164,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - 1 Samuel 23 et 24 : rien, aucune ligne « (?) ».
 - 1 Samuel 25, laissé de côté car « (?) » : *butu … ɖo … dòmè* (couvrir, mettre à l'abri ?, 25:29). 1 Samuel 26 : rien, aucune ligne « (?) ».
 - 1 Samuel 27 à 31 et 2 Samuel 1 à 6 : rien, aucune ligne « (?) ».
-- 2 Samuel 7, laissé de côté car « (?) » : *èba* (7:14, bâton ou fouet ?). 2 Samuel 8 à 14 : rien, aucune ligne « (?) ». 2 Samuel 15, laissé de côté car « (?) » : *ɖo ɖe* (15:10, quelque part ?). *gàjà* (15:28) n'a pas de fiche : une coquille pour *gbàjà* (2 Samuel 17:16 écrit *gbàjà*). 2 Samuel 16 : rien, aucune ligne « (?) ». 2 Samuel 17, laissé de côté car « (?) » : *èkpɔ̃* (17:10, panthère ?).
+- 2 Samuel 7, laissé de côté car « (?) » : *èba* (7:14, bâton ou fouet ?). 2 Samuel 8 à 14 : rien, aucune ligne « (?) ». 2 Samuel 15, laissé de côté car « (?) » : *ɖo ɖe* (15:10, quelque part ?). *gàjà* (15:28) n'a pas de fiche : une coquille pour *gbàjà* (2 Samuel 17:16 écrit *gbàjà*). 2 Samuel 16 : rien, aucune ligne « (?) ». 2 Samuel 17, laissé de côté car « (?) » : *èkpɔ̃* (17:10, panthère ?). 2 Samuel 18, laissés de côté car « (?) » : *fɛ̃ àti* (18:6, éclater, dit de la guerre ?), *vũ … ɖo ànyi* (18:9, laisser pendre ?). 2 Samuel 19, laissé de côté car « (?) » : *pò kpàkpàkpà* (19:1, trembler ?). *woètɔ̃* « treize » (19:18) est sans doute une coquille pour *woeàtɔ̃* « quinze » (2 Samuel 9:10).
 - 2 Samuel : un fichier par chapitre (`2-samuel-01.md`) ; les passages isolés 6:20 et 22:16 restent dans `2-samuel.md`, et les contrôles cherchent d'abord le chapitre, puis ce fichier.
 - *djiɖùɖu* « victoire » (1 Samuel 14:45) est noté en variante de *èdjiɖùɖu*, pour ne pas créer de doublon avec *djiɖùɖu* « règne ».
 - À trancher par l'autrice : *kpà àbòbo* garde « s'inquiéter » (Actes 20:10) à côté de « pousser de grands cris » (1 Samuel 4:5) ; le premier sens est peut-être à retirer.

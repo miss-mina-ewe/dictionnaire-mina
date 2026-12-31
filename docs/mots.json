@@ -3275,7 +3275,24 @@
   "exemple": "va ànyigba̰ gbàdjà dji",
   "trad": "vint sur un terrain plat",
   "ref": "Luc 6:17",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "plaine, terrain plat",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 6:17",
+     "2 Samuel 18:23"
+    ],
+    "exemples": [
+     {
+      "mina": "va ànyigba̰ gbàdjà dji",
+      "trad": "vint sur un terrain plat",
+      "ref": "Luc 6:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ànyikɔ",
@@ -3361,7 +3378,7 @@
  {
   "mot": "ào",
   "cat": "interjection",
-  "sens": "non",
+  "sens": "non, oh ! (plainte)",
   "exemple": "Ào ɖe! Èsrɔ̰ wò Sarà la djì ŋusùvi",
   "trad": "non ! Ta femme Sara t'enfantera un fils",
   "ref": "Genèse 17:19",
@@ -3376,7 +3393,27 @@
       "ref": "Genèse 17:19"
      }
     ],
-    "lome": "àwò"
+    "lome": "àwò",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 17:19",
+     "2 Samuel 16:18"
+    ]
+   },
+   {
+    "sens": "oh ! (plainte)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 19:1",
+     "2 Samuel 19:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Aò, èvi nyè Àbsàlɔm!",
+      "trad": "oh, mon fils Absalom !",
+      "ref": "2 Samuel 19:1"
+     }
+    ]
    }
   ]
  },
@@ -15456,7 +15493,7 @@
  {
   "mot": "èkà",
   "cat": "nom",
-  "sens": "corde, fil, lien",
+  "sens": "corde, fil, lien, ceinture",
   "exemple": "ɖo èkà mè",
   "trad": "avec une corde",
   "ref": "Marc 3:27",
@@ -15476,6 +15513,20 @@
       "mina": "ɖo èkà mè",
       "trad": "avec une corde",
       "ref": "Marc 3:27"
+     }
+    ]
+   },
+   {
+    "sens": "ceinture",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 18:11"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wò la gbà xɔ̀ èkà",
+      "trad": "et tu aurais encore reçu une ceinture",
+      "ref": "2 Samuel 18:11"
      }
     ]
    }
@@ -19443,11 +19494,44 @@
  {
   "mot": "èzḭ tɔ̀tɔ",
   "cat": "expression",
-  "sens": "révolte",
+  "sens": "révolte, tumulte, agitation",
   "exemple": "lè èzḭ tɔ̀tɔ ɖe be hùenu",
   "trad": "au moment d'une révolte",
   "ref": "Marc 15:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "révolte",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 15:7"
+    ],
+    "exemples": [
+     {
+      "mina": "lè èzḭ tɔ̀tɔ ɖe be hùenu",
+      "trad": "au moment d'une révolte",
+      "ref": "Marc 15:7"
+     }
+    ],
+    "repris": true
+   },
+   {
+    "sens": "tumulte, agitation",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 24:18",
+     "2 Samuel 18:29"
+    ],
+    "exemples": [
+     {
+      "mina": "mù kpɔ be èzḭtɔ̀tɔ ga̰ ɖe lè",
+      "trad": "j'ai vu qu'il y avait un grand tumulte",
+      "ref": "2 Samuel 18:29"
+     }
+    ],
+    "var": "èzḭtɔ̀tɔ"
+   }
+  ]
  },
  {
   "mot": "èzò",
@@ -28911,7 +28995,24 @@
   "exemple": "àmè kèwo lè sɛ̰sɛ̰ ɖe",
   "trad": "ceux qui sont en bonne santé",
   "ref": "Marc 2:17",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être en bonne santé, être fort",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:17",
+     "2 Samuel 18:29"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kèwo lè sɛ̰sɛ̰ ɖe",
+      "trad": "ceux qui sont en bonne santé",
+      "ref": "Marc 2:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lè",
@@ -33224,8 +33325,14 @@
       "mina": "kè be le pò nupoa",
       "trad": "où il parlait",
       "ref": "Cantique des cantiques 5:6"
+     },
+     {
+      "mina": "Ènupo fuu mu gbà hia̰ ò",
+      "trad": "il ne faut plus beaucoup de paroles",
+      "ref": "2 Samuel 19:30"
      }
-    ]
+    ],
+    "var": "ènupo"
    }
   ],
   "article": "2026-12-26"
@@ -37906,13 +38013,14 @@
   "exemple": "èhùɛ kè àmèwo lè do do mùa",
   "trad": "l'accusation que les gens portent contre moi",
   "ref": "Actes 25:11",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "porter une accusation contre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 25:11"
+     "Actes 25:11",
+     "2 Samuel 19:23"
     ],
     "exemples": [
      {
@@ -40360,11 +40468,44 @@
  {
   "mot": "sò djɔ̀djɔɛ",
   "cat": "expression",
-  "sens": "juger avec droiture",
+  "sens": "juger avec droiture, rendre justice (à : na)",
   "exemple": "ne sò djɔ̀djɔɛ lè mia dòmè",
   "trad": "qu'il juge avec droiture entre nous",
   "ref": "Genèse 31:53",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "juger avec droiture",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:53",
+     "Genèse 18:25",
+     "Luc 18:3"
+    ],
+    "exemples": [
+     {
+      "mina": "ne sò djɔ̀djɔɛ lè mia dòmè",
+      "trad": "qu'il juge avec droiture entre nous",
+      "ref": "Genèse 31:53"
+     }
+    ]
+   },
+   {
+    "sens": "rendre justice (à : na)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 18:19",
+     "2 Samuel 18:31"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ sò djɔ̀djɔɛ na wò",
+      "trad": "le Seigneur t'a rendu justice",
+      "ref": "2 Samuel 18:31"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "màsò djɔ̀djɔɛ",
@@ -61137,7 +61278,24 @@
   "exemple": "sɔ wɔ̀ àmèkuku ɖìpea mè",
   "trad": "pour en faire un cimetière",
   "ref": "Genèse 50:13",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lieu d'enterrement",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 50:13",
+     "2 Samuel 19:38"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ wɔ̀ àmèkuku ɖìpea mè",
+      "trad": "pour en faire un cimetière",
+      "ref": "Genèse 50:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpɛ̰kpɛ̰mè",
@@ -63865,7 +64023,7 @@
  {
   "mot": "kpèli",
   "cat": "nom",
-  "sens": "idole",
+  "sens": "idole, monument, pierre dressée",
   "exemple": "kpèliwo bɔ lè èdùa mè fuua",
   "trad": "les idoles étaient très nombreuses dans la ville",
   "ref": "Actes 17:16",
@@ -63883,6 +64041,20 @@
       "mina": "kpèliwo bɔ lè èdùa mè fuua",
       "trad": "les idoles étaient très nombreuses dans la ville",
       "ref": "Actes 17:16"
+     }
+    ]
+   },
+   {
+    "sens": "monument, pierre dressée",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 18:18"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo gbà yɔna ɛ̀ egbè be 'Àbsàlɔm be Kpèli'",
+      "trad": "et on l'appelle encore aujourd'hui « le monument d'Absalom »",
+      "ref": "2 Samuel 18:18"
      }
     ]
    }
@@ -69000,21 +69172,28 @@
   "exemple": "èmɔnu mu lè na àmè ɖeti bèa ɖè èvi nyè Sarà ò",
   "trad": "personne n'a le droit d'épouser ma fille Sara",
   "ref": "Tobit 7:10",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "avoir le droit de (litt. le passage est à)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 7:10"
+     "Tobit 7:10",
+     "2 Samuel 19:29"
     ],
     "exemples": [
      {
       "mina": "èmɔnu mu lè na àmè ɖeti bèa ɖè èvi nyè Sarà ò",
       "trad": "personne n'a le droit d'épouser ma fille Sara",
       "ref": "Tobit 7:10"
+     },
+     {
+      "mina": "Èmɔnu ɖekpe mu gbà lè àsi nyè",
+      "trad": "je n'ai plus aucun droit",
+      "ref": "2 Samuel 19:29"
      }
-    ]
+    ],
+    "var": "èmɔnu lè … si"
    }
   ]
  },
@@ -73311,13 +73490,14 @@
   "exemple": "mù le ka̰ àta̰ŋu na Èlìa be xòmèa be",
   "trad": "je jure à la famille d'Héli que",
   "ref": "1 Samuel 3:14",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "jurer à, faire serment à",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 3:14"
+     "1 Samuel 3:14",
+     "2 Samuel 19:24"
     ],
     "exemples": [
      {
@@ -82462,13 +82642,14 @@
   "exemple": "la ɖè ènuza̰za̰wo lè àmè kèwo kuawo ŋutia",
   "trad": "pour enlever leurs affaires aux morts",
   "ref": "1 Samuel 31:8",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "affaires (litt. choses dont on se sert)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 31:8"
+     "1 Samuel 31:8",
+     "2 Samuel 19:33"
     ],
     "exemples": [
      {
@@ -82476,7 +82657,8 @@
       "trad": "pour enlever leurs affaires aux morts",
       "ref": "1 Samuel 31:8"
      }
-    ]
+    ],
+    "var": "ènu za̰za̰"
    }
   ]
  },
@@ -83309,13 +83491,14 @@
   "exemple": "Yoab yɔ ɛ̀ yì àzɔ̀ge, lè èdù-kpaa be àgbo nu",
   "trad": "Joab l'appela à l'écart, à la porte de la ville",
   "ref": "2 Samuel 3:27",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "enceinte de la ville",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 3:27"
+     "2 Samuel 3:27",
+     "2 Samuel 18:24"
     ],
     "exemples": [
      {
@@ -83923,13 +84106,14 @@
   "exemple": "àpo xòmètɔ kèwo nyi wò ŋutɔ àpo èpu ku ŋutila̰a",
   "trad": "les gens de ta famille, qui sont tes propres os et ta propre chair",
   "ref": "2 Samuel 5:1",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "os et chair : du même sang, de la même famille",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 5:1"
+     "2 Samuel 5:1",
+     "2 Samuel 19:13"
     ],
     "exemples": [
      {
@@ -87276,13 +87460,14 @@
   "exemple": "Vɔ̀a ɖe, fikɛ àpetɔ wò be èvi, Mefibosɛt",
   "trad": "mais alors, où est Mefibaal, le fils de ton maître",
   "ref": "2 Samuel 16:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "mais alors",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 16:3"
+     "2 Samuel 16:3",
+     "2 Samuel 19:44"
     ],
     "exemples": [
      {
@@ -87987,6 +88172,650 @@
       "mina": "ànyi-si, bɔtà, àlɛ̰wo kudo ènyì-la̰",
       "trad": "du miel, du beurre, des moutons et de la viande de bœuf",
       "ref": "2 Samuel 17:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mama̰ ètɔ̰gɔ̰",
+  "cat": "nom",
+  "sens": "tiers (litt. troisième part)",
+  "exemple": "David sɔ àhùakɔ̰a be mama̰ ètɔ̰gɔ̰a ɖèka do àsi na Yoab",
+  "trad": "David confia un tiers de l'armée à Joab",
+  "ref": "2 Samuel 18:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tiers (litt. troisième part)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 18:2"
+    ],
+    "exemples": [
+     {
+      "mina": "David sɔ àhùakɔ̰a be mama̰ ètɔ̰gɔ̰a ɖèka do àsi na Yoab",
+      "trad": "David confia un tiers de l'armée à Joab",
+      "ref": "2 Samuel 18:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wɔ̀ blɛ̀wù ku",
+  "cat": "expression",
+  "sens": "agir doucement avec, ménager",
+  "exemple": "Mì wɔ̀ blɛ̀wù ku Àbsàlɔm",
+  "trad": "allez-y doucement avec Absalom",
+  "ref": "2 Samuel 18:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "agir doucement avec, ménager",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 18:5",
+     "2 Samuel 18:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì wɔ̀ blɛ̀wù ku Àbsàlɔm",
+      "trad": "allez-y doucement avec Absalom",
+      "ref": "2 Samuel 18:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èsɔàkɛtɛ-su",
+  "cat": "nom",
+  "sens": "âne mâle",
+  "exemple": "Àbsàlɔm le do èsɔàkɛtɛ-su ɖe",
+  "trad": "Absalom montait un âne",
+  "ref": "2 Samuel 18:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "âne mâle",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 18:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Àbsàlɔm le do èsɔàkɛtɛ-su ɖe",
+      "trad": "Absalom montait un âne",
+      "ref": "2 Samuel 18:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè àya mè",
+  "cat": "expression",
+  "sens": "en l'air",
+  "exemple": "Àbsàlɔm tsi èdji ku ànyigba̰ a dòmè, lè àya mè",
+  "trad": "Absalom resta entre le ciel et la terre, en l'air",
+  "ref": "2 Samuel 18:9",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "en l'air",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 1:20",
+     "2 Samuel 18:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Àbsàlɔm tsi èdji ku ànyigba̰ a dòmè, lè àya mè",
+      "trad": "Absalom resta entre le ciel et la terre, en l'air",
+      "ref": "2 Samuel 18:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dà ènu … pu ànyi",
+  "cat": "expression",
+  "sens": "abattre",
+  "exemple": "nukɛ ŋuti, wò mu dà ènu ì pu ànyi",
+  "trad": "pourquoi ne l'as-tu pas abattu",
+  "ref": "2 Samuel 18:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "abattre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 18:11"
+    ],
+    "exemples": [
+     {
+      "mina": "nukɛ ŋuti, wò mu dà ènu ì pu ànyi",
+      "trad": "pourquoi ne l'as-tu pas abattu",
+      "ref": "2 Samuel 18:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xɔ̀ ènyà ɖo … nu",
+  "cat": "expression",
+  "sens": "prendre la défense de",
+  "exemple": "wò mu la xɔ̀ ènyà ɖo ènu nyè ò",
+  "trad": "tu ne prendras pas ma défense",
+  "ref": "2 Samuel 18:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "prendre la défense de",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 18:13"
+    ],
+    "exemples": [
+     {
+      "mina": "wò mu la xɔ̀ ènyà ɖo ènu nyè ò",
+      "trad": "tu ne prendras pas ma défense",
+      "ref": "2 Samuel 18:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "le … ɖotè",
+  "cat": "expression",
+  "sens": "maintenir, garder (debout, en vie)",
+  "exemple": "kè la le nyìkɔ nyè ɖotè",
+  "trad": "pour garder mon nom vivant",
+  "ref": "2 Samuel 18:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "maintenir, garder (debout, en vie)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 19:19",
+     "2 Samuel 18:18"
+    ],
+    "exemples": [
+     {
+      "mina": "kè la le nyìkɔ nyè ɖotè",
+      "trad": "pour garder mon nom vivant",
+      "ref": "2 Samuel 18:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènyà nyuɛ̰",
+  "cat": "nom",
+  "sens": "bonne nouvelle (litt. bonne parole)",
+  "exemple": "E ye tsa̰ hɛ̰ ènyà nyuɛ̰ ɖe gba̰nà",
+  "trad": "lui aussi apporte une bonne nouvelle",
+  "ref": "2 Samuel 18:26",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bonne nouvelle (litt. bonne parole)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 18:19",
+     "2 Samuel 18:26"
+    ],
+    "exemples": [
+     {
+      "mina": "E ye tsa̰ hɛ̰ ènyà nyuɛ̰ ɖe gba̰nà",
+      "trad": "lui aussi apporte une bonne nouvelle",
+      "ref": "2 Samuel 18:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègbè nyuɛ̰",
+  "cat": "nom",
+  "sens": "bonne nouvelle (litt. bonne parole)",
+  "exemple": "Mù hɛ̰ ègbè nyuɛ̰ ɖe va na èfìɔ bùbùtɔ",
+  "trad": "j'apporte une bonne nouvelle à l'honorable roi",
+  "ref": "2 Samuel 18:31",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bonne nouvelle (litt. bonne parole)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 18:25",
+     "2 Samuel 18:31"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù hɛ̰ ègbè nyuɛ̰ ɖe va na èfìɔ bùbùtɔ",
+      "trad": "j'apporte une bonne nouvelle à l'honorable roi",
+      "ref": "2 Samuel 18:31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu kè la djɔ̀ a, ne djɔ̀",
+  "cat": "expression",
+  "sens": "advienne que pourra (litt. ce qui arrivera, que cela arrive)",
+  "exemple": "Mù la pudù yì! Ènu kè la djɔ̀ a, ne djɔ̀!",
+  "trad": "j'y courrai ! Advienne que pourra !",
+  "ref": "2 Samuel 18:23",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "advienne que pourra (litt. ce qui arrivera, que cela arrive)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 18:22",
+     "2 Samuel 18:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù la pudù yì! Ènu kè la djɔ̀ a, ne djɔ̀!",
+      "trad": "j'y courrai ! Advienne que pourra !",
+      "ref": "2 Samuel 18:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Kusì ŋusù",
+  "cat": "nom",
+  "sens": "homme de Kouch, Éthiopien",
+  "exemple": "Kusì ŋusùa do èta gṵ na Yoab",
+  "trad": "l'homme de Kouch s'inclina devant Joab",
+  "ref": "2 Samuel 18:21",
+  "statut": "confirmé",
+  "partie": "biblique",
+  "acceptions": [
+   {
+    "sens": "homme de Kouch, Éthiopien",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 18:21",
+     "2 Samuel 18:31"
+    ],
+    "exemples": [
+     {
+      "mina": "Kusì ŋusùa do èta gṵ na Yoab",
+      "trad": "l'homme de Kouch s'inclina devant Joab",
+      "ref": "2 Samuel 18:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè èdù dji",
+  "cat": "expression",
+  "sens": "être en train de courir",
+  "exemple": "e kpɔ ŋusù ɖe, ye ɖèka lè èdù dji gba̰nà",
+  "trad": "il vit un homme qui venait seul, en courant",
+  "ref": "2 Samuel 18:24",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être en train de courir",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:16",
+     "2 Samuel 18:24"
+    ],
+    "exemples": [
+     {
+      "mina": "e kpɔ ŋusù ɖe, ye ɖèka lè èdù dji gba̰nà",
+      "trad": "il vit un homme qui venait seul, en courant",
+      "ref": "2 Samuel 18:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgbonu-ɖiatɔ",
+  "cat": "nom",
+  "sens": "gardien de la porte",
+  "exemple": "Èmɔdjikpɔtɔa do àpa gblɔ̰ ɛ̀ ɖoɖa àgbonu-ɖiatɔa",
+  "trad": "le guetteur cria au gardien de la porte",
+  "ref": "2 Samuel 18:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "gardien de la porte",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 18:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Èmɔdjikpɔtɔa do àpa gblɔ̰ ɛ̀ ɖoɖa àgbonu-ɖiatɔa",
+      "trad": "le guetteur cria au gardien de la porte",
+      "ref": "2 Samuel 18:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdùpupu",
+  "cat": "nom",
+  "sens": "course, façon de courir",
+  "exemple": "Mù le djèsi ŋusù tsutsugba̰ tɔ̀a be èdùpupu",
+  "trad": "je reconnais la façon de courir du premier homme",
+  "ref": "2 Samuel 18:27",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "course, façon de courir",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 18:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù le djèsi ŋusù tsutsugba̰ tɔ̀a be èdùpupu",
+      "trad": "je reconnais la façon de courir du premier homme",
+      "ref": "2 Samuel 18:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xànu",
+  "cat": "verbe",
+  "sens": "être triste",
+  "exemple": "Èfìɔa le xànu ɖo èvia ŋuti ŋutɔ",
+  "trad": "le roi est très triste à cause de son fils",
+  "ref": "2 Samuel 19:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être triste",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 1:8",
+     "Tobit 13:16",
+     "2 Samuel 19:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Èfìɔa le xànu ɖo èvia ŋuti ŋutɔ",
+      "trad": "le roi est très triste à cause de son fils",
+      "ref": "2 Samuel 19:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ … be èdjì",
+  "cat": "expression",
+  "sens": "tourner le cœur de, convaincre",
+  "exemple": "David be ènyà gbɔ̰gblɔ̰ trɔ Yudà-nyigba̰ djitɔwo keŋu be èdjì",
+  "trad": "les paroles de David tournèrent le cœur de tous les habitants de Juda",
+  "ref": "2 Samuel 19:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tourner le cœur de, convaincre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 19:15"
+    ],
+    "exemples": [
+     {
+      "mina": "David be ènyà gbɔ̰gblɔ̰ trɔ Yudà-nyigba̰ djitɔwo keŋu be èdjì",
+      "trad": "les paroles de David tournèrent le cœur de tous les habitants de Juda",
+      "ref": "2 Samuel 19:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsi èdjì mè na",
+  "cat": "expression",
+  "sens": "rester dans le cœur de (en parlant d'une rancune)",
+  "exemple": "Ènu kèa mu gbà tsi èdjì mè na èfìɔ bùbùtɔ ò!",
+  "trad": "que cette chose ne reste pas dans le cœur de l'honorable roi !",
+  "ref": "2 Samuel 19:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "rester dans le cœur de (en parlant d'une rancune)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 19:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènu kèa mu gbà tsi èdjì mè na èfìɔ bùbùtɔ ò!",
+      "trad": "que cette chose ne reste pas dans le cœur de l'honorable roi !",
+      "ref": "2 Samuel 19:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpà ègɛ̰",
+  "cat": "syntagme verbal",
+  "sens": "se raser la barbe",
+  "exemple": "Mefibosɛt mu kpà yebe ègɛ̰ ò",
+  "trad": "Mefibaal ne s'était pas rasé la barbe",
+  "ref": "2 Samuel 19:25",
+  "statut": "attesté",
+  "nom": "ègɛ̰",
+  "verbe": "kpà",
+  "acceptions": [
+   {
+    "sens": "se raser la barbe",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 19:25"
+    ],
+    "exemples": [
+     {
+      "mina": "Mefibosɛt mu kpà yebe ègɛ̰ ò",
+      "trad": "Mefibaal ne s'était pas rasé la barbe",
+      "ref": "2 Samuel 19:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kaka la va … ò",
+  "cat": "expression",
+  "sens": "ni même, et encore moins",
+  "exemple": "kaka la va nyà yebe àwùwo ò",
+  "trad": "ni même lavé ses vêtements",
+  "ref": "2 Samuel 19:25",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ni même, et encore moins",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 45:6",
+     "2 Samuel 19:25"
+    ],
+    "exemples": [
+     {
+      "mina": "kaka la va nyà yebe àwùwo ò",
+      "trad": "ni même lavé ses vêtements",
+      "ref": "2 Samuel 19:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kla̰ èmɔ",
+  "cat": "syntagme verbal",
+  "sens": "se séparer (litt. séparer le chemin)",
+  "exemple": "eye wo kla̰ èmɔ le ètɔ̀a to",
+  "trad": "et ils se séparèrent au bord du fleuve",
+  "ref": "2 Samuel 19:32",
+  "statut": "attesté",
+  "nom": "èmɔ",
+  "verbe": "kla̰",
+  "acceptions": [
+   {
+    "sens": "se séparer (litt. séparer le chemin)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 19:32"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo kla̰ èmɔ le ètɔ̀a to",
+      "trad": "et ils se séparèrent au bord du fleuve",
+      "ref": "2 Samuel 19:32"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɔ̀mè lè … si",
+  "cat": "expression",
+  "sens": "(àlɔ̀mè lè X si) X a des moyens, X est riche",
+  "exemple": "Àmè ɖìnyi be nyi, eye àlɔ̀mè lè e si",
+  "trad": "c'était un homme respecté, et il avait des moyens",
+  "ref": "2 Samuel 19:33",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "(àlɔ̀mè lè X si) X a des moyens, X est riche",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 9:1",
+     "2 Samuel 19:33"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè ɖìnyi be nyi, eye àlɔ̀mè lè e si",
+      "trad": "c'était un homme respecté, et il avait des moyens",
+      "ref": "2 Samuel 19:33"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mà-nyɔ̰",
+  "cat": "adjectif",
+  "sens": "mauvais (litt. non bon)",
+  "exemple": "do vòvòtoto ènu nyuɛ̰ ku ènu mà-nyɔ̰ dòmèa",
+  "trad": "faire la différence entre une bonne et une mauvaise chose",
+  "ref": "2 Samuel 19:36",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mauvais (litt. non bon)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 19:36"
+    ],
+    "exemples": [
+     {
+      "mina": "do vòvòtoto ènu nyuɛ̰ ku ènu mà-nyɔ̰ dòmèa",
+      "trad": "faire la différence entre une bonne et une mauvaise chose",
+      "ref": "2 Samuel 19:36"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vivisèse",
+  "cat": "nom",
+  "sens": "goût (litt. le fait de sentir ce qui est bon)",
+  "exemple": "gbà nya vivisèse lè ènu kè be ɖùnà",
+  "trad": "sait-il encore sentir le goût de ce qu'il mange",
+  "ref": "2 Samuel 19:36",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "goût (litt. le fait de sentir ce qui est bon)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 19:36"
+    ],
+    "exemples": [
+     {
+      "mina": "gbà nya vivisèse lè ènu kè be ɖùnà",
+      "trad": "sait-il encore sentir le goût de ce qu'il mange",
+      "ref": "2 Samuel 19:36"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhàdjìtɔ",
+  "cat": "nom",
+  "sens": "chanteur, chanteuse",
+  "exemple": "èhàdjìtɔ-ŋusùwo ku èhàdjìtɔ-nyɔ̰nùwo be ègbèa",
+  "trad": "la voix des chanteurs et des chanteuses",
+  "ref": "2 Samuel 19:36",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chanteur, chanteuse",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 19:36"
+    ],
+    "exemples": [
+     {
+      "mina": "èhàdjìtɔ-ŋusùwo ku èhàdjìtɔ-nyɔ̰nùwo be ègbèa",
+      "trad": "la voix des chanteurs et des chanteuses",
+      "ref": "2 Samuel 19:36"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖe kpò",
+  "cat": "expression",
+  "sens": "seulement, tout juste",
+  "exemple": "Ɖe kpò sumɔ̰vi wò teŋu kplɔ̀ èfìɔ bùbùtɔ",
+  "trad": "ton serviteur peut seulement accompagner l'honorable roi",
+  "ref": "2 Samuel 19:37",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "seulement, tout juste",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 26:29",
+     "2 Samuel 11:4",
+     "2 Samuel 19:37"
+    ],
+    "exemples": [
+     {
+      "mina": "Ɖe kpò sumɔ̰vi wò teŋu kplɔ̀ èfìɔ bùbùtɔ",
+      "trad": "ton serviteur peut seulement accompagner l'honorable roi",
+      "ref": "2 Samuel 19:37"
      }
     ]
    }

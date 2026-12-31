@@ -9,313 +9,313 @@ Fichier écrit par `python3 outils/verif/frequence.py` : ne pas le modifier à l
 
 | Fait | Mot | Sens actuels | Passages |
 |---|---|---|---|
-| ✅ | na | donner, faire, faire que, permettre, laisser ; à, pour (devant la personne concernée) | 5027 |
-| ✅ | lè | être, se trouver ; laver, se laver ; à, dans, en (devant un lieu) | 4210 |
-| ✅ | ɖo | poser, établir, avoir, arriver, atteindre, envoyer, renvoyer | 4099 |
-| ✅ | kè | poindre, s'ouvrir (en parlant du jour) ; qui, que ; marque de l'irréel (si … avait) | 4077 |
-| ✅ | mè | cuire, griller, façonner (comme un potier) ; dans | 2344 |
-| ✅ | ku | mourir ; avec, et | 2326 |
-| ✅ | gblɔ̰ | dire | 1842 |
-| ✅ | le | saisir, attraper, prendre, arrêter (quelqu'un), prendre (feu ; en train de (action en cours) | 1811 |
-| ✅ | mu | s'enivrer, être ivre | 1809 |
-| ✅ | nyi | être | 1583 |
-| ✅ | va | venir, arriver, finir par | 1573 |
-| ✅ | yì | aller | 1525 |
-| ✅ | sɔ | prendre, au moyen de, utiliser | 1323 |
-| ✅ | kpɔ | voir, regarder, trouver, obtenir, recevoir ; après un verbe : déjà, une fois, avec mu … ò : jamais, avec  | 1229 |
-| ✅ | do | mettre, poser, porter, mettre sur soi (vêtement, chaussures) ; après un verbe : derrière, avec (suivre, accompagner), après | 1145 |
-| ✅ | wɔ̀ | faire, passer du temps | 833 |
-| ✅ | to | sortir, pousser, survenir, passer, passer par, dire ; bord | 782 |
-| ✅ | só | depuis, venir de, se lever, se mettre en route, partir | 702 |
-| ✅ | ɖè | enlever, retirer, extraire, épouser, choisir, désigner, atte | 666 |
-| ✅ | tsa̰ | ramasser, choisir ; aussi, même | 608 |
-| ✅ | djè | convenir, être digne, tomber | 607 |
-| ✅ | nɔ̀ | rester, habiter, être, se trouver | 542 |
-| ✅ | sè | entendre, écouter, apprendre (une nouvelle), obéir, sentir,  | 496 |
-| ✅ | trɔ̌ | tourner, se retourner, revenir, devenir, changer, de nouveau | 452 |
-| ✅ | kplɔ̀ | conduire, emmener, tirer ; balayer | 448 |
-| ✅ | yɔ | appeler, nommer, inviter | 423 |
-| ✅ | djo | partir, en venir à, se mettre à (suivi d'un verbe), libérer, | 405 |
-| ✅ | biɔ | demander, exiger | 397 |
-| ✅ | xɔ̀ | recevoir, accueillir, prendre, saisir, envahir, durer, valoi | 376 |
-| ✅ | dɔ̰ | dormir, coucher, envoyer, tirer, entraîner, attirer | 325 |
-| ✅ | ɖù | manger, mordre, fêter, célébrer | 320 |
-| ✅ | teŋu | pouvoir | 313 |
-| ✅ | nya | savoir, connaître | 297 |
-| ✅ | tɔ | commencer, se mettre à (le verbe qui suit est redoublé) ; toucher | 290 |
-| ✅ | ma | partager, diviser, répartir | 289 |
-| ✅ | wù | tuer | 259 |
-| ✅ | si | fuir, s'enfuir ; main, pouvoir | 248 |
+| ✅ | na | donner, faire, faire que, permettre, laisser ; à, pour (devant la personne concernée) | 5111 |
+| ✅ | lè | être, se trouver ; laver, se laver ; à, dans, en (devant un lieu) | 4273 |
+| ✅ | ɖo | poser, établir, avoir, arriver, atteindre, envoyer, renvoyer | 4165 |
+| ✅ | kè | poindre, s'ouvrir (en parlant du jour) ; qui, que ; marque de l'irréel (si … avait) | 4143 |
+| ✅ | mè | cuire, griller, façonner (comme un potier) ; dans | 2380 |
+| ✅ | ku | mourir ; avec, et | 2363 |
+| ✅ | gblɔ̰ | dire | 1880 |
+| ✅ | mu | s'enivrer, être ivre | 1839 |
+| ✅ | le | saisir, attraper, prendre, arrêter (quelqu'un), prendre (feu ; en train de (action en cours) | 1837 |
+| ✅ | va | venir, arriver, finir par | 1610 |
+| ✅ | nyi | être | 1602 |
+| ✅ | yì | aller | 1559 |
+| ✅ | sɔ | prendre, au moyen de, utiliser | 1346 |
+| ✅ | kpɔ | voir, regarder, trouver, obtenir, recevoir ; après un verbe : déjà, une fois, avec mu … ò : jamais, avec  | 1244 |
+| ✅ | do | mettre, poser, porter, mettre sur soi (vêtement, chaussures) ; après un verbe : derrière, avec (suivre, accompagner), après | 1168 |
+| ✅ | wɔ̀ | faire, passer du temps | 843 |
+| ✅ | to | sortir, pousser, survenir, passer, passer par, dire ; bord | 787 |
+| ✅ | só | depuis, venir de, se lever, se mettre en route, partir | 714 |
+| ✅ | ɖè | enlever, retirer, extraire, épouser, choisir, désigner, atte | 676 |
+| ✅ | tsa̰ | ramasser, choisir ; aussi, même | 620 |
+| ✅ | djè | convenir, être digne, tomber | 618 |
+| ✅ | nɔ̀ | rester, habiter, être, se trouver | 552 |
+| ✅ | sè | entendre, écouter, apprendre (une nouvelle), obéir, sentir,  | 503 |
+| ✅ | kplɔ̀ | conduire, emmener, tirer ; balayer | 463 |
+| ✅ | trɔ̌ | tourner, se retourner, revenir, devenir, changer, de nouveau | 461 |
+| ✅ | yɔ | appeler, nommer, inviter | 425 |
+| ✅ | djo | partir, en venir à, se mettre à (suivi d'un verbe), libérer, | 414 |
+| ✅ | biɔ | demander, exiger | 403 |
+| ✅ | xɔ̀ | recevoir, accueillir, prendre, saisir, envahir, durer, valoi | 382 |
+| ✅ | dɔ̰ | dormir, coucher, envoyer, tirer, entraîner, attirer | 328 |
+| ✅ | ɖù | manger, mordre, fêter, célébrer | 322 |
+| ✅ | teŋu | pouvoir | 319 |
+| ✅ | nya | savoir, connaître | 302 |
+| ✅ | ma | partager, diviser, répartir | 296 |
+| ✅ | tɔ | commencer, se mettre à (le verbe qui suit est redoublé) ; toucher | 292 |
+| ✅ | wù | tuer | 265 |
+| ✅ | si | fuir, s'enfuir ; main, pouvoir | 260 |
 | ✅ | djì | engendrer, enfanter, mettre bas, produire, rapporter (de l'a | 236 |
-| ✅ | pò | frapper, battre, jouer (d'un instrument), souffler, sonner ( | 233 |
-| ✅ | kpò | cesser ; seulement | 222 |
-| ✅ | tsi / tsí | rester, demeurer, devenir, se retrouver, s'éteindre ; plus, et (dans les nombres) ; thé | 214 |
-| ✅ | djɔ̀ | arriver, se produire, se passer, naître, se lever, se tenir  | 201 |
-| ✅ | tɔ̀ | s'appeler | 199 |
-| ✅ | wu | dépasser, plus que, plus, sauf ; semer | 193 |
-| ✅ | fiɔ | montrer, enseigner | 175 |
-| ✅ | ɖì | ressembler ; descendre ; enterrer | 175 |
-| ✅ | djro | vouloir, désirer, faire envie à | 173 |
-| ✅ | sitè | se lever, se dresser | 171 |
-| ✅ | gbe | refuser, rejeter, nier, renier ; mission, but d'un déplacement | 169 |
-| ✅ | bɔ̀ | se rassembler, rassembler | 166 |
-| ✅ | sò | couper, rompre, traverser, bâtir, fonder, aménager, suspendr | 154 |
+| ✅ | pò | frapper, battre, jouer (d'un instrument), souffler, sonner ( | 235 |
+| ✅ | kpò | cesser ; seulement | 228 |
+| ✅ | tsi / tsí | rester, demeurer, devenir, se retrouver, s'éteindre ; plus, et (dans les nombres) ; thé | 223 |
+| ✅ | djɔ̀ | arriver, se produire, se passer, naître, se lever, se tenir  | 211 |
+| ✅ | tɔ̀ | s'appeler | 202 |
+| ✅ | wu | dépasser, plus que, plus, sauf ; semer | 198 |
+| ✅ | djro | vouloir, désirer, faire envie à | 181 |
+| ✅ | ɖì | ressembler ; descendre ; enterrer | 177 |
+| ✅ | fiɔ | montrer, enseigner | 176 |
+| ✅ | sitè | se lever, se dresser | 173 |
+| ✅ | gbe | refuser, rejeter, nier, renier ; mission, but d'un déplacement | 173 |
+| ✅ | bɔ̀ | se rassembler, rassembler | 168 |
+| ✅ | sò | couper, rompre, traverser, bâtir, fonder, aménager, suspendr | 165 |
 | ✅ | tu | fermer, boucher, délier, défaire, cracher, rejeter, payer | 145 |
-| ✅ | dà | jeter, lancer, soigner, planter, cultiver, peser | 144 |
-| ✅ | kpe | ajouter, en plus, inviter, rencontrer | 139 |
+| ✅ | dà | jeter, lancer, soigner, planter, cultiver, peser | 145 |
+| ✅ | kpe | ajouter, en plus, inviter, rencontrer | 141 |
+| ✅ | nyɔ | être bon, être beau | 118 |
 | ✅ | gogo | approcher, être proche ; gloire | 113 |
-| ✅ | nyɔ | être bon, être beau | 112 |
+| ✅ | gbɔ̀ | revenir | 113 |
 | ✅ | kɔ̀ | verser ; être haut ; être clair, être pur, briller | 108 |
 | ✅ | gble | laisser, abandonner, jouer, plaisanter, se gâter, gâter, cor | 108 |
-| ✅ | gbɔ̀ | revenir | 106 |
 | ✅ | fɔ̰̌ | se lever, se réveiller, s'éveiller, réveiller, relever | 98 |
-| ✅ | ka̰ | rompre, casser, se briser, se disperser ; concerner, revenir à | 95 |
+| ✅ | ka̰ | rompre, casser, se briser, se disperser ; concerner, revenir à | 98 |
+| ✅ | zṵ | injurier, insulter ; devenir | 92 |
+| ✅ | kpɔ̀tɔ̀ | rester, demeurer, encore, continuer à | 92 |
 | ✅ | vɔ̰ | avoir peur, craindre | 91 |
-| ✅ | zṵ | injurier, insulter ; devenir | 91 |
-| ✅ | kpɔ̀tɔ̀ | rester, demeurer, encore, continuer à | 88 |
-| ✅ | kɔ | porter, soulever | 85 |
-| ✅ | sì | annoncer, prévenir ; craindre, respecter | 83 |
-| ✅ | hlùɛ̰ | sauver, épargner | 82 |
+| ✅ | kɔ | porter, soulever | 87 |
+| ✅ | hlùɛ̰ | sauver, épargner | 86 |
+| ✅ | sì | annoncer, prévenir ; craindre, respecter | 84 |
+| ✅ | hɛ̰ | porter, tenir, apporter, emporter, faire vivre, entretenir,  | 83 |
 | ✅ | lɔ̰ | tresser | 81 |
 | ✅ | nù | boire | 77 |
-| ✅ | hɛ̰ | porter, tenir, apporter, emporter, faire vivre, entretenir,  | 77 |
-| ✅ | sù | arriver, atteindre, suffire, être digne de (sù la, « suffire | 76 |
-| ✅ | nɔ̀tè | se tenir debout, s'arrêter, attendre | 75 |
+| ✅ | sù | arriver, atteindre, suffire, être digne de (sù la, « suffire | 77 |
+| ✅ | nɔ̀tè | se tenir debout, s'arrêter, attendre | 76 |
+| ✅ | gba̰nà | venir, être en chemin, à venir, prochain | 76 |
 | ✅ | ɖɔ | remplir, être plein ; goûter | 74 |
-| ✅ | fa̰ | embrasser, pleurer | 72 |
-| ✅ | bla | attacher, lier, envelopper, emballer | 71 |
-| ✅ | djèsi | connaître, reconnaître | 69 |
+| ✅ | fa̰ | embrasser, pleurer | 74 |
+| ✅ | bla | attacher, lier, envelopper, emballer | 72 |
+| ✅ | djèsi | connaître, reconnaître | 70 |
 | ✅ | kù | puiser, creuser, conduire (une barque) | 68 |
-| ✅ | gba̰nà | venir, être en chemin, à venir, prochain | 67 |
-|  | nana | donne (habituel) | 65 |
+| ✅ | pu | sécher, grouiller | 66 |
+|  | nana | donne (habituel) | 66 |
 | ✅ | tsrɔ̰ | périr, détruire, nuire à | 65 |
+| ✅ | hṵ | ouvrir, s'ouvrir, lever (en parlant de la pâte) | 64 |
 | ✅ | ŋlɔ̀ | écrire (se dit aussi ŋlɔ̰̀) ; plier | 64 |
 | ✅ | fa̰kue | prier | 64 |
-| ✅ | hṵ | ouvrir, s'ouvrir, lever (en parlant de la pâte) | 63 |
-| ✅ | pu | sécher, grouiller | 61 |
-| ✅ | nyà | chasser, poursuivre ; laver (un vêtement) ; pétrir | 60 |
-| ✅ | tsɔ̰ | couvrir, poser sur | 59 |
+|  | dogò | rencontrer | 63 |
+| ✅ | tsɔ̰ | couvrir, poser sur | 62 |
+| ✅ | nyà | chasser, poursuivre ; laver (un vêtement) ; pétrir | 61 |
 | ✅ | tù | construire, bâtir, dresser, moudre, piler, tomber sur, renco | 59 |
-|  | dogò | rencontrer | 55 |
-|  | sumɔ | servir, adorer | 54 |
+|  | sumɔ | servir, adorer | 55 |
 
-## Noms (109)
+## Noms (110)
 
 | Fait | Mot | Sens actuels | Passages |
 |---|---|---|---|
-| ✅ | àmè | personne, être humain | 2167 |
-| ✅ | ènu | bouche ; chose | 1457 |
-| ✅ | Mawu | Dieu | 996 |
-| ✅ | Tɔhonɔ̀ | Seigneur | 875 |
-| ✅ | èvǐ | enfant | 872 |
-| ✅ | ènyà | parole, affaire | 617 |
-| ✅ | ŋúsù | homme, mâle | 578 |
-| ✅ | èdù | ville, pays | 481 |
-| ✅ | èfìɔ | roi | 479 |
-| ✅ | ànyigba̰ | terre, pays | 385 |
-| ✅ | nyɔ̰́nù | femme | 383 |
-| ✅ | gbè | jour | 349 |
-| ✅ | àsi | main | 345 |
-| ✅ | ètɔ́ | père, ancêtre | 319 |
-| ✅ | dùkɔ̰ | peuple, nation | 297 |
-| ✅ | nɔ̀ví | frère, sœur, proche parent, semblable | 286 |
-| ✅ | sumɔ̰vi | serviteur, enfant | 274 |
-| ✅ | èmɔ́ | chemin, rue, place, possibilité | 273 |
-| ✅ | àgbè | vie | 255 |
-| ✅ | èto / ètó | montagne, colline ; oreille ; beau-père | 238 |
-| ✅ | nu | chose, objet, bouche, entrée, bord, bout | 225 |
-| ✅ | ègbè | voix, langue, parole, ordre | 222 |
-| ✅ | ànyi | sol, à terre, en bas | 219 |
+| ✅ | àmè | personne, être humain | 2190 |
+| ✅ | ènu | bouche ; chose | 1486 |
+| ✅ | Mawu | Dieu | 999 |
+| ✅ | èvǐ | enfant | 887 |
+| ✅ | Tɔhonɔ̀ | Seigneur | 881 |
+| ✅ | ènyà | parole, affaire | 631 |
+| ✅ | ŋúsù | homme, mâle | 605 |
+| ✅ | èfìɔ | roi | 579 |
+| ✅ | èdù | ville, pays | 494 |
+| ✅ | ànyigba̰ | terre, pays | 387 |
+| ✅ | nyɔ̰́nù | femme | 384 |
+| ✅ | gbè | jour | 357 |
+| ✅ | àsi | main | 354 |
+| ✅ | ètɔ́ | père, ancêtre | 320 |
+| ✅ | dùkɔ̰ | peuple, nation | 300 |
+| ✅ | sumɔ̰vi | serviteur, enfant | 291 |
+| ✅ | nɔ̀ví | frère, sœur, proche parent, semblable | 289 |
+| ✅ | èmɔ́ | chemin, rue, place, possibilité | 277 |
+| ✅ | àgbè | vie | 260 |
+| ✅ | èto / ètó | montagne, colline ; oreille ; beau-père | 240 |
+| ✅ | nu | chose, objet, bouche, entrée, bord, bout | 236 |
+| ✅ | ègbè | voix, langue, parole, ordre | 230 |
+| ✅ | ànyi | sol, à terre, en bas | 226 |
 | ✅ | nyikɔ | nom | 210 |
-| ✅ | ŋùmè | visage, face | 190 |
-| ✅ | èpè | année | 185 |
-| ✅ | ètǎ | tête, sommet, dessus, haut, chapitre (des Psaumes) | 178 |
-| ✅ | àxue | maison | 178 |
-| ✅ | àlɔ̀ | main, bras | 173 |
-| ✅ | ŋùkèkè | jour, journée | 172 |
-| ✅ | núpó | parole, discours, affaire | 166 |
-| ✅ | àfi | lieu, endroit ; cendre | 166 |
-| ✅ | àxomè | maisonnée, maison, chez soi | 164 |
-|  | Filistìtɔ | Philistin | 163 |
+| ✅ | ŋùmè | visage, face | 195 |
+| ✅ | èpè | année | 188 |
+| ✅ | àxue | maison | 181 |
+| ✅ | ètǎ | tête, sommet, dessus, haut, chapitre (des Psaumes) | 180 |
+| ✅ | àlɔ̀ | main, bras | 174 |
+| ✅ | ŋùkèkè | jour, journée | 174 |
+| ✅ | núpó | parole, discours, affaire | 167 |
+| ✅ | àxomè | maisonnée, maison, chez soi | 167 |
+| ✅ | àfi | lieu, endroit ; cendre | 167 |
+|  | Filistìtɔ | Philistin | 164 |
+| ✅ | tèpé | lieu, place, endroit, niveau, fois | 159 |
+| ✅ | àgbètɔ | être humain, être vivant | 157 |
 | ✅ | nukplavi | disciple | 157 |
-| ✅ | àgbètɔ | être humain, être vivant | 156 |
-| ✅ | tèpé | lieu, place, endroit, niveau, fois | 155 |
-| ✅ | gà | heure, temps, moment | 149 |
+| ✅ | gà | heure, temps, moment | 151 |
+| ✅ | àpetɔ | maître, seigneur, mari | 149 |
 | ✅ | Yudàvi | Juif, « enfant de Juda » | 149 |
-| ✅ | àpetɔ | maître, seigneur, mari | 142 |
-| ✅ | nɔ | femelle, sein ; continuer à, ne cesser de (devant un verbe) | 129 |
-| ✅ | dòmètɔ | l'un d'entre, parmi | 125 |
+| ✅ | nɔ | femelle, sein ; continuer à, ne cesser de (devant un verbe) | 131 |
+| ✅ | dòmètɔ | l'un d'entre, parmi | 129 |
+|  | gba̰da̰gba̰ | garde, soldat | 122 |
 | ✅ | èsì | eau | 121 |
-| ✅ | ŋusɛ̰ | force, pouvoir | 120 |
+| ✅ | ŋusɛ̰ | force, pouvoir | 121 |
 | ✅ | nyàwo | vérité, vrai, vraiment | 119 |
-| ✅ | ɖèví | enfant | 116 |
+|  | àhùakɔ̰ | armée | 119 |
+| ✅ | ɖèví | enfant | 117 |
 | ✅ | àzǎ̰ | fête, jour, délai | 116 |
 | ✅ | djiŋùkusi | ciel, hauteurs | 116 |
-| ✅ | zè | fois | 114 |
+| ✅ | zè | fois | 115 |
+| ✅ | ŋúsùví | garçon, fils | 114 |
+|  | àhùa | armée, guerre | 114 |
 | ✅ | èkú | fruit, grain, graine ; mort | 112 |
-| ✅ | ŋúsùví | garçon, fils | 111 |
-|  | gba̰da̰gba̰ | garde, soldat | 110 |
-| ✅ | èdjì | cœur | 106 |
-|  | àhùa | armée, guerre | 106 |
-| ✅ | àpa | cri | 105 |
-|  | àhùakɔ̰ | armée | 104 |
-| ✅ | àwù | vêtement | 103 |
+| ✅ | èdjì | cœur | 109 |
+| ✅ | àpa | cri | 109 |
+| ✅ | àwù | vêtement | 104 |
 | ✅ | vi | petit, jeune, enfant | 102 |
 | ✅ | èse | loi, ordre, règle ; fleur | 100 |
 | ✅ | àmèha | groupe de personnes, foule | 98 |
 | ✅ | èzǎ̰ | nuit | 98 |
-| ✅ | àtikplɔtɔ | ange | 95 |
+| ✅ | àtikplɔtɔ | ange | 96 |
+| ✅ | ètɔ̀ | eau, fleuve, rivière, lac | 95 |
 | ✅ | gblɔ̰ɖɛtɔ | prophète | 94 |
+| ✅ | èkpé | pierre, brique | 93 |
 | ✅ | ègà | argent, fer, métal | 91 |
 | ✅ | èdɔ̌ | travail, œuvre | 91 |
-| ✅ | èkpé | pierre, brique | 90 |
-| ✅ | ètɔ̀ | eau, fleuve, rivière, lac | 84 |
+| ✅ | àfɔ̀ | pied | 84 |
+| ✅ | èvuɛ̰ | le mal, mal, péché | 84 |
 | ✅ | ŋùkuvi | yeux, œil | 83 |
-| ✅ | èvuɛ̰ | le mal, mal, péché | 83 |
-| ✅ | àfɔ̀ | pied | 82 |
 | ✅ | èhṵ / èhṵ́ | sang ; barque, embarcation ; tambour | 82 |
+| ✅ | àgo | côté, rive, région, contrée | 80 |
 | ✅ | èdɔ̀ | maladie | 79 |
-| ✅ | àgo | côté, rive, région, contrée | 79 |
 |  | zòɖùɖu | alliance, pacte | 79 |
+| ✅ | èŋù | jour | 77 |
 | ✅ | mawunɔ | prêtre | 76 |
 | ✅ | èga | chef, maître | 76 |
-| ✅ | èŋù | jour | 76 |
+| ✅ | veve | douleur, force, goût (salé), bile, fiel | 75 |
+| ✅ | djìdjimèvi | descendant | 75 |
 | ✅ | djìdjɔɛ | joie | 73 |
-| ✅ | djìdjimèvi | descendant | 73 |
-| ✅ | àgblè | champ | 71 |
-| ✅ | veve | douleur, force, goût (salé), bile, fiel | 71 |
+| ✅ | àgblè | champ | 72 |
+| ✅ | èsɔ́ | cheval | 71 |
+| ✅ | tɔ́gbé | ancêtre, grand-père, vieil homme | 71 |
 | ✅ | ta | sommet, dessus, bord ; ramper | 71 |
-| ✅ | èsɔ́ | cheval | 70 |
 | ✅ | hùenu | temps, époque, moment, saison | 70 |
-| ✅ | tɔ́gbé | ancêtre, grand-père, vieil homme | 70 |
+|  | àŋɛ̀ | nouvelle, message | 70 |
 | ✅ | susu | pensée, idée, esprit, penser | 70 |
-| ✅ | ɖùɖǔ | le fait de manger, nourriture, repas, « manger » = régner | 69 |
-| ✅ | èxɔ̀ | chambre, pièce, maison | 67 |
-| ✅ | xòmè | famille, clan | 67 |
-|  | àŋɛ̀ | nouvelle, message | 66 |
-| ✅ | àtí | arbre, bois | 64 |
+| ✅ | ɖùɖǔ | le fait de manger, nourriture, repas, « manger » = régner | 70 |
+| ✅ | xòmè | famille, clan | 70 |
+| ✅ | èxɔ̀ | chambre, pièce, maison | 69 |
+| ✅ | àtí | arbre, bois | 68 |
+| ✅ | èdji | pluie, haut, ciel | 64 |
+|  | àvi | pleurs, larmes | 64 |
 | ✅ | mawuxɔ | maison de Dieu, temple | 62 |
-|  | àvi | pleurs, larmes | 62 |
-| ✅ | èdji | pluie, haut, ciel | 61 |
+|  | àmì | huile, graisse | 61 |
+| ✅ | nyɔ̰́nùví | fille | 61 |
+| ✅ | ŋùku | œil | 61 |
 | ✅ | kpɔ̰nɔ | pain | 61 |
-|  | àmì | huile, graisse | 60 |
-| ✅ | nyɔ̰́nùví | fille | 60 |
-| ✅ | ŋùku | œil | 60 |
 |  | àhùaga | chef d'armée, officier | 59 |
 | ✅ | èzò | feu | 59 |
+|  | àgɔ̀ | faute | 58 |
 | ✅ | xɔ̀sè | foi, croire | 58 |
 |  | ɖèkadjɛ | jeune homme | 56 |
-|  | àgɔ̀ | faute | 55 |
-|  | hṵbonɔ | prêtre, devin | 55 |
+|  | hṵbonɔ | prêtre, devin | 56 |
+|  | àgbó | porte, entrée, portail | 56 |
 |  | vɔ̰vɔ̰ | peur, crainte | 55 |
-|  | àgbó | porte, entrée, portail | 55 |
 | ✅ | vɛ̰ | vin, raisin, vigne | 53 |
 |  | xómá | livre, papier | 53 |
 | ✅ | bɔ̀bɔ̀pe | lieu de rassemblement, synagogue | 53 |
+| ✅ | djìdjimè | génération, descendance | 52 |
 
-## Autres mots (102)
+## Autres mots (101)
 
 | Fait | Mot | Sens actuels | Passages |
 |---|---|---|---|
-| ✅ | be | il, elle (renvoie au sujet déjà nommé) ; que (après dire, penser) ; de (possesseur + be + chose possédée) | 9272 |
-| ✅ | wo | ils, elles, on, tu ; éclater, crever, faire éclater | 4772 |
-| ✅ | e | il | 3886 |
-| ✅ | la | marque du futur, pour, dans l'intention de | 2971 |
-| ✅ | wò | tu, toi, ton, ta, tes | 2412 |
-| ✅ | mù | je, moi ; renverser, faire tomber, démolir, s'écrouler | 2342 |
-| ✅ | ye | c'est … qui, c'est … que (mise en relief) | 2267 |
-| ✅ | dji | sur, dessus, haut ; chercher, vouloir, acquérir, se procurer | 2036 |
-| ✅ | ne | si, quand, que, pour que | 1862 |
-| ✅ | ŋuti | sur, contre, à cause de, corps, peau | 1595 |
-| ✅ | mì | vous ; avaler | 1360 |
-| ✅ | ɖe | un, une (indéfini) ; où est … ? | 1210 |
-| ✅ | nyè | mon | 1113 |
-| ✅ | gbà | encore, de nouveau, aussi, et | 1038 |
-| ✅ | vɔ̀a | mais, cependant | 767 |
-| ✅ | kèa | ce…-ci | 689 |
-| ✅ | mi | nous (complément) | 675 |
-| ✅ | gbɔ | auprès, vers, auprès de, chez | 605 |
-| ✅ | keŋu | tout, entier, tous, du tout, absolument | 538 |
-| ✅ | ɖèka | un, seul | 530 |
-| ✅ | kpátá | toutes | 463 |
-| ✅ | yómè | après, derrière | 448 |
-| ✅ | mìa | votre | 443 |
-| ✅ | ŋutɔ | très, vraiment, -même, soi-même | 443 |
-| ✅ | mia | nous, notre | 425 |
-| ✅ | è | le, la | 407 |
-| ✅ | nène | ainsi, comme | 403 |
-| ✅ | wàlɛbɛ | pendant que, quand | 375 |
-| ✅ | ga̰ | grand, gros, chef ; être sauvé, guérir | 372 |
-| ✅ | ekèa | cela, ceci | 344 |
-| ✅ | kudo | et, avec | 337 |
-| ✅ | dòmè | entre, parmi, milieu | 331 |
-| ✅ | woabe | leur | 323 |
-| ✅ | sìgbè | comme | 309 |
-| ✅ | ŋua | ce…-là, ce… -là, -là, celui-là | 304 |
-| ✅ | àpo | ton, ta | 290 |
-| ✅ | bèa | qu'il, qu'elle (souhait, ordre) | 282 |
-| ✅ | kaka | jusqu'à, jusqu'à ce que, au point que | 272 |
-| ✅ | ŋùkɔ̀ | devant | 266 |
-| ✅ | ɖoɖa | au loin, là-bas | 261 |
-| ✅ | vɔ̀ | déjà (action accomplie), finir | 259 |
-| ✅ | sia | chaque ; sécher, faire sécher | 247 |
-| ✅ | ì | le | 243 |
-| ✅ | kèawo | ces…-ci | 234 |
-| ✅ | èkà | quarante ; corde, fil, lien | 229 |
-| ✅ | funua | là, là-bas | 226 |
-| ✅ | èvè | deux | 222 |
-| ✅ | núkɛ́ | quoi | 220 |
-| ✅ | bu | autre ; disparaître, se perdre, perdre | 209 |
-| ✅ | sùgbɔ̌ | beaucoup, être nombreux | 207 |
-| ✅ | ɖekpe | aucun | 206 |
-| ✅ | àló | ou | 197 |
-| ✅ | yè | lui, elle (celui ou celle qui parle ou pense) | 193 |
+| ✅ | be | il, elle (renvoie au sujet déjà nommé) ; que (après dire, penser) ; de (possesseur + be + chose possédée) | 9457 |
+| ✅ | wo | ils, elles, on, tu ; éclater, crever, faire éclater | 4799 |
+| ✅ | e | il | 3938 |
+| ✅ | la | marque du futur, pour, dans l'intention de | 3024 |
+| ✅ | wò | tu, toi, ton, ta, tes | 2474 |
+| ✅ | mù | je, moi ; renverser, faire tomber, démolir, s'écrouler | 2382 |
+| ✅ | ye | c'est … qui, c'est … que (mise en relief) | 2315 |
+| ✅ | dji | sur, dessus, haut ; chercher, vouloir, acquérir, se procurer | 2058 |
+| ✅ | ne | si, quand, que, pour que | 1892 |
+| ✅ | ŋuti | sur, contre, à cause de, corps, peau | 1637 |
+| ✅ | mì | vous ; avaler | 1375 |
+| ✅ | ɖe | un, une (indéfini) ; où est … ? | 1241 |
+| ✅ | nyè | mon | 1157 |
+| ✅ | gbà | encore, de nouveau, aussi, et | 1061 |
+| ✅ | vɔ̀a | mais, cependant | 778 |
+| ✅ | kèa | ce…-ci | 697 |
+| ✅ | mi | nous (complément) | 688 |
+| ✅ | gbɔ | auprès, vers, auprès de, chez | 610 |
+| ✅ | keŋu | tout, entier, tous, du tout, absolument | 555 |
+| ✅ | ɖèka | un, seul | 545 |
+| ✅ | kpátá | toutes | 464 |
+| ✅ | yómè | après, derrière | 458 |
+| ✅ | ŋutɔ | très, vraiment, -même, soi-même | 449 |
+| ✅ | mìa | votre | 446 |
+| ✅ | mia | nous, notre | 430 |
+| ✅ | è | le, la | 412 |
+| ✅ | nène | ainsi, comme | 408 |
+| ✅ | wàlɛbɛ | pendant que, quand | 386 |
+| ✅ | ga̰ | grand, gros, chef ; être sauvé, guérir | 379 |
+| ✅ | ekèa | cela, ceci | 353 |
+| ✅ | kudo | et, avec | 339 |
+| ✅ | dòmè | entre, parmi, milieu | 336 |
+| ✅ | woabe | leur | 324 |
+| ✅ | sìgbè | comme | 313 |
+| ✅ | ŋua | ce…-là, ce… -là, -là, celui-là | 307 |
+| ✅ | àpo | ton, ta | 294 |
+| ✅ | bèa | qu'il, qu'elle (souhait, ordre) | 284 |
+| ✅ | kaka | jusqu'à, jusqu'à ce que, au point que | 277 |
+| ✅ | ŋùkɔ̀ | devant | 271 |
+| ✅ | ɖoɖa | au loin, là-bas | 266 |
+| ✅ | vɔ̀ | déjà (action accomplie), finir | 260 |
+| ✅ | sia | chaque ; sécher, faire sécher | 250 |
+| ✅ | ì | le | 247 |
+| ✅ | èkà | quarante ; corde, fil, lien, ceinture | 238 |
+| ✅ | kèawo | ces…-ci | 236 |
+| ✅ | núkɛ́ | quoi | 233 |
+| ✅ | funua | là, là-bas | 228 |
+| ✅ | èvè | deux | 226 |
+| ✅ | bu | autre ; disparaître, se perdre, perdre | 213 |
+| ✅ | ɖekpe | aucun | 210 |
+| ✅ | sùgbɔ̌ | beaucoup, être nombreux | 208 |
+| ✅ | àló | ou | 199 |
+| ✅ | yè | lui, elle (celui ou celle qui parle ou pense) | 194 |
 | ✅ | ke | même, aussi, encore, de nouveau, du tout | 192 |
-| ✅ | nyuɛ̰ | bon, beau | 180 |
-| ✅ | kɛ | quel | 179 |
+| ✅ | nyuɛ̰ | bon, beau | 190 |
+| ✅ | kɛ | quel | 180 |
 | ✅ | ɖokoe | soi, soi-même | 178 |
 | ✅ | ɖɛ | là, au loin | 175 |
-| ✅ | fifìa | maintenant, à présent | 171 |
-| ✅ | ɖewo | quelques | 159 |
+| ✅ | fifìa | maintenant, à présent | 175 |
+| ✅ | èwò | toi, forme appuyée | 161 |
+| ✅ | ɖewo | quelques | 160 |
 | ✅ | mìabe | votre | 156 |
-| ✅ | èwò | toi, forme appuyée | 156 |
-| ✅ | ya | quant à, quant à lui | 144 |
+| ✅ | ya | quant à, quant à lui | 147 |
 | ✅ | nènea | ainsi | 136 |
 | ✅ | àlekè | comment, la manière dont | 132 |
+|  | bùbùtɔ | honorable | 116 |
 | ✅ | àpe | mon, ma ; maison | 114 |
+| ✅ | egbè | aujourd'hui | 114 |
 | ✅ | kɔ̀kɔ̀ɛ | saint, pur ; lumière, clarté | 113 |
-| ✅ | eŋua̰ | alors, donc, à ce moment-là | 110 |
+| ✅ | eŋua̰ | alors, donc, à ce moment-là | 112 |
+| ✅ | yèa | qu'il, qu'elle (celui ou celle qui parle ou qui veut) | 105 |
 | ✅ | gbɔ̀xue | avant, avant que, d'abord | 105 |
-| ✅ | egbè | aujourd'hui | 105 |
 | ✅ | vuɛ̰ | mauvais, mal, péché | 104 |
-| ✅ | yèa | qu'il, qu'elle (celui ou celle qui parle ou qui veut) | 103 |
-| ✅ | kpɔɖa | voici | 97 |
-| ✅ | ètɔ̰ | trois | 97 |
-| ✅ | miabe | notre | 94 |
+| ✅ | kpɔɖa | voici | 101 |
+| ✅ | miabe | notre | 100 |
+| ✅ | ètɔ̰ | trois | 98 |
 | ✅ | kuku / kúkú | mort ; chapeau | 94 |
 | ✅ | fúnú | là | 92 |
-|  | bùbùtɔ | honorable | 92 |
 | ✅ | woawo | eux, forme appuyée | 90 |
-| ✅ | fikèa | ici | 88 |
-|  | blibo | entier, tout | 87 |
-| ✅ | yèwo | eux, elles (ceux qui parlent ou pensent) | 87 |
+| ✅ | yèwo | eux, elles (ceux qui parlent ou pensent) | 90 |
+| ✅ | fikèa | ici | 89 |
+|  | blibo | entier, tout | 89 |
+| ✅ | àtɔ̰ | 5, cinq ; nid | 86 |
 | ✅ | ɖekpekpe | chaque, tout, quelconque, n'importe quel | 86 |
 | ✅ | adrɛ̰ | sept, 7 | 86 |
-| ✅ | àtɔ̰ | 5, cinq ; nid | 81 |
-| ✅ | sɛ̰sɛ̰ | dur, grave, fort ; adoration, religion | 73 |
-| ✅ | nɔ̀nɔ̌ | l'un l'autre (réciproque) | 72 |
-| ✅ | yaa | quant à | 70 |
+| ✅ | yaa | quant à | 76 |
+| ✅ | sɛ̰sɛ̰ | dur, grave, fort ; adoration, religion | 75 |
+| ✅ | nɔ̀nɔ̌ | l'un l'autre (réciproque) | 73 |
+| ✅ | èwo | 10, dix | 71 |
 | ✅ | sa̰ | auparavant ; attacher, nouer ; parcourir, fouiller | 68 |
-| ✅ | èwo | 10, dix | 67 |
-| ✅ | djɔ̀djɔ̌ɛ́ | droit, juste | 63 |
-| ✅ | tǎkpó | 20, + 20 | 60 |
-| ✅ | mìawo | vous, forme appuyée | 58 |
-| ✅ | gbèɖe | jamais | 58 |
-| ✅ | mà- | sans, ne pas | 56 |
-| ✅ | tɔ̀a | celui | 56 |
-| ✅ | tsútsúgbá̰ | premier, en premier, d'abord | 55 |
+| ✅ | djɔ̀djɔ̌ɛ́ | droit, juste | 65 |
+| ✅ | tǎkpó | 20, + 20 | 62 |
+| ✅ | mìawo | vous, forme appuyée | 59 |
+| ✅ | gbèɖe | jamais | 59 |
+| ✅ | tɔ̀a | celui | 58 |
+| ✅ | mà- | sans, ne pas | 57 |
+| ✅ | tsútsúgbá̰ | premier, en premier, d'abord | 57 |
+| ✅ | ŋuawo | ces…-là | 56 |
 | ✅ | èvègɔ̰́á | deuxième, deuxièmement | 55 |
-| ✅ | ŋuawo | ces…-là | 55 |
+|  | ga̰kea | cependant | 54 |
 | ✅ | ŋùkumè | visage, face, devant, surface, sorte, espèce | 54 |
-|  | ga̰kea | cependant | 52 |
-| ✅ | ɖèɖe / ɖèɖě | seul ; le fait d'épouser ; seulement | 51 |
