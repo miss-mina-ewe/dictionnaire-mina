@@ -2,6 +2,8 @@
 
 Site : https://miss-mina-ewe.github.io/dictionnaire-mina/
 
+**État au 31 décembre 2026 : 4750 fiches** (2978 confirmées, 1435 attestées dans un seul contexte, 255 tirées de la grammaire, 82 d'usage à Lomé). 278 des 300 mots les plus fréquents sont rédigés.
+
 ## Auteur et licence
 - © 2026 Miss Mina Éwé. Licence CC BY-NC-SA 4.0 (voir `LICENSE`) : citer l'autrice, pas d'usage commercial, partage sous la même licence.
 - Les extraits de la Bible Gɛ̃gbe (© Bible Society of Togo, 2014) ne sont pas couverts par cette licence.
