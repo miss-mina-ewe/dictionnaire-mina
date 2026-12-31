@@ -11877,7 +11877,24 @@
   "exemple": "… kpɔ àfi kè e la djè ɖo ò",
   "trad": "… un endroit où se poser",
   "ref": "Genèse 8:9",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se poser, « tomber sur »",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 8:9",
+     "2 Samuel 21:10"
+    ],
+    "exemples": [
+     {
+      "mina": "… kpɔ àfi kè e la djè ɖo ò",
+      "trad": "… un endroit où se poser",
+      "ref": "Genèse 8:9"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè èdɔ̀",
@@ -17064,7 +17081,30 @@
   "exemple": "ènuku yàya hùenu",
   "trad": "le temps de la récolte",
   "ref": "Marc 4:29",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "récolte, moisson",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 4:29",
+     "2 Samuel 21:9"
+    ],
+    "exemples": [
+     {
+      "mina": "ènuku yàya hùenu",
+      "trad": "le temps de la récolte",
+      "ref": "Marc 4:29"
+     },
+     {
+      "mina": "Wo wù wo nukuyàya be ŋùkèkè tsutsugba̰a gbè",
+      "trad": "on les tua au premier jour de la moisson",
+      "ref": "2 Samuel 21:9"
+     }
+    ],
+    "var": "nukuyàya"
+   }
+  ]
  },
  {
   "mot": "ènulɔ̰ɛ",
@@ -28517,7 +28557,30 @@
   "exemple": "E kpɔ̀tɔ̀ viɖe ne ŋusù ɖe bèa dɔ̰ …",
   "trad": "il s'en est fallu de peu qu'un homme couche …",
   "ref": "Genèse 26:10",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "il restait peu, il s'en est fallu de peu",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 26:10",
+     "2 Samuel 20:15"
+    ],
+    "exemples": [
+     {
+      "mina": "E kpɔ̀tɔ̀ viɖe ne ŋusù ɖe bèa dɔ̰ …",
+      "trad": "il s'en est fallu de peu qu'un homme couche …",
+      "ref": "Genèse 26:10"
+     },
+     {
+      "mina": "kaka, kpɔ̀tɔ̀ vi ɖe, ne bè a tɔ èglìkpa a be ètamè",
+      "trad": "jusqu'à ce qu'il ne manque plus qu'un peu pour toucher le sommet du mur",
+      "ref": "2 Samuel 20:15"
+     }
+    ],
+    "var": "kpɔ̀tɔ̀ vi ɖe"
+   }
+  ]
  },
  {
   "mot": "kpɔ àmè be ŋùmè",
@@ -30347,7 +30410,7 @@
  {
   "mot": "màa",
   "cat": "particule interrogative",
-  "sens": "particule interrogative",
+  "sens": "particule interrogative, n'est-ce pas ?",
   "exemple": "… la va ɖè è lè àtisògaa ŋuti màa",
   "trad": "… s'il va venir le détacher de la croix",
   "ref": "Marc 15:36",
@@ -30373,6 +30436,22 @@
      "Marc 15:36",
      "Tobit 5:10"
     ]
+   },
+   {
+    "sens": "n'est-ce pas ?",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 37:32",
+     "2 Samuel 20:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Èwò ye nyi Yoab mà a?",
+      "trad": "c'est bien toi, Joab ?",
+      "ref": "2 Samuel 20:17"
+     }
+    ],
+    "var": "mà a"
    }
   ]
  },
@@ -39451,9 +39530,10 @@
   "acceptions": [
    {
     "sens": "tirer au clair (une affaire)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 21:34"
+     "Actes 21:34",
+     "2 Samuel 20:18"
     ],
     "exemples": [
      {
@@ -40067,7 +40147,30 @@
   "exemple": "wò ŋutɔ àpo ènu mè-nya mù la sɔ …",
   "trad": "je me servirai des paroles de ta propre bouche …",
   "ref": "Luc 19:22",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "parole de la bouche",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 19:22",
+     "2 Samuel 20:17"
+    ],
+    "exemples": [
+     {
+      "mina": "wò ŋutɔ àpo ènu mè-nya mù la sɔ …",
+      "trad": "je me servirai des paroles de ta propre bouche …",
+      "ref": "Luc 19:22"
+     },
+     {
+      "mina": "Ɖo èto sumɔ̰vi wò nyɔ̰nù be ènu mè-nyà",
+      "trad": "écoute la parole de la bouche de ta servante",
+      "ref": "2 Samuel 20:17"
+     }
+    ],
+    "var": "ènu mè-nyà"
+   }
+  ]
  },
  {
   "mot": "sìkánú",
@@ -43107,7 +43210,31 @@
   "exemple": "E gblɔ̰ be: Mìa tɔ̀ djɔ̀",
   "trad": "il dit : je vous en prie",
   "ref": "Genèse 19:2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'il te plaît, je t'en prie",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 19:2",
+     "Genèse 19:7",
+     "2 Samuel 20:16"
+    ],
+    "exemples": [
+     {
+      "mina": "E gblɔ̰ be: Mìa tɔ̀ djɔ̀",
+      "trad": "il dit : je vous en prie",
+      "ref": "Genèse 19:2"
+     },
+     {
+      "mina": "Mì nɔ̀tè, ne mìa sè! Mìa tɔ̀ djɔ̀!",
+      "trad": "arrêtez, pour que vous entendiez ! S'il vous plaît !",
+      "ref": "2 Samuel 20:16"
+     }
+    ],
+    "var": "mìa tɔ̀ djɔ̀"
+   }
+  ]
  },
  {
   "mot": "tɔ̰ èkpa",
@@ -45514,7 +45641,7 @@
  {
   "mot": "vɔ̀",
   "cat": "particule",
-  "sens": "déjà (action accomplie), finir",
+  "sens": "déjà (action accomplie), finir, régler (une affaire), en finir avec",
   "exemple": "zè èvègɔ̰a vɔ̀",
   "trad": "déjà pour la deuxième fois",
   "ref": "Genèse 43:10",
@@ -45551,6 +45678,21 @@
       "mina": "ne vɔ̀",
       "trad": "qu'elle finisse",
       "ref": "Marc 1:41"
+     }
+    ]
+   },
+   {
+    "sens": "régler (une affaire), en finir avec",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 21:4",
+     "2 Samuel 21:5"
+    ],
+    "exemples": [
+     {
+      "mina": "mu nyi klòsalò loo, àlo, sìka ye la vɔ̀ ɛ̀ ò",
+      "trad": "ce n'est ni l'argent ni l'or qui réglera cela",
+      "ref": "2 Samuel 21:4"
      }
     ]
    }
@@ -47792,11 +47934,44 @@
  {
   "mot": "yomètḭtḭ",
   "cat": "nom",
-  "sens": "persécution (de tḭ yo)",
+  "sens": "persécution (de tḭ yo), poursuite",
   "exemple": "ne yomètḭtḭ va ɖo ènyàa ŋutia",
   "trad": "quand la persécution vient à cause de la parole",
   "ref": "Marc 4:17",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "persécution (de tḭ yo)",
+    "statut": "attesté",
+    "preuves": [
+     "Marc 4:17"
+    ],
+    "exemples": [
+     {
+      "mina": "ne yomètḭtḭ va ɖo ènyàa ŋutia",
+      "trad": "quand la persécution vient à cause de la parole",
+      "ref": "Marc 4:17"
+     }
+    ]
+   },
+   {
+    "sens": "poursuite",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 27:4",
+     "2 Samuel 2:28",
+     "2 Samuel 20:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Yoab ku nɔ̀via ŋusù Abisai gbà yì Sebà yomè tḭtḭa dji",
+      "trad": "Joab et son frère Abichaï reprirent la poursuite de Chéba",
+      "ref": "2 Samuel 20:10"
+     }
+    ],
+    "var": "yomè tḭtḭ"
+   }
+  ]
  },
  {
   "mot": "yomètɔ̀",
@@ -49418,10 +49593,27 @@
   "mot": "àfɔ̀ví",
   "cat": "nom",
   "sens": "orteil",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "exemple": "yebe àfɔ̀ ɖe sia ɖe ɖo àfɔ̀vi àdɛ̰",
+  "trad": "chacun de ses pieds avait six orteils",
+  "ref": "2 Samuel 21:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "orteil",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 21:20"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe àfɔ̀ ɖe sia ɖe ɖo àfɔ̀vi àdɛ̰",
+      "trad": "chacun de ses pieds avait six orteils",
+      "ref": "2 Samuel 21:20"
+     }
+    ],
+    "var": "àfɔ̀vi"
+   }
+  ]
  },
  {
   "mot": "àtsùkpá̰",
@@ -61671,7 +61863,25 @@
   "exemple": "eye àyamè xèviwo va le ɖù",
   "trad": "et les oiseaux du ciel venaient les manger",
   "ref": "Genèse 40:17",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "oiseau du ciel",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 40:17",
+     "1 Samuel 17:44",
+     "2 Samuel 21:10"
+    ],
+    "exemples": [
+     {
+      "mina": "eye àyamè xèviwo va le ɖù",
+      "trad": "et les oiseaux du ciel venaient les manger",
+      "ref": "Genèse 40:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èdrɔ̰ kuku",
@@ -61841,7 +62051,30 @@
   "exemple": "eye e sɔ yebe èmìɔ̰ lɔa dà …",
   "trad": "et il posa sa main gauche …",
   "ref": "Genèse 48:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "main gauche",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 48:14",
+     "2 Samuel 20:10"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e sɔ yebe èmìɔ̰ lɔa dà …",
+      "trad": "et il posa sa main gauche …",
+      "ref": "Genèse 48:14"
+     },
+     {
+      "mina": "èwui kè Yoab sɔ èmìɔ̰-lɔ sɔa",
+      "trad": "l'épée que Joab avait prise de la main gauche",
+      "ref": "2 Samuel 20:10"
+     }
+    ],
+    "var": "èmìɔ̰-lɔ"
+   }
+  ]
  },
  {
   "mot": "sìtunya",
@@ -61855,11 +62088,41 @@
  {
   "mot": "èhlɔ̰da̰da̰",
   "cat": "nom",
-  "sens": "vengeance, acte d'hostilité",
+  "sens": "vengeance, acte d'hostilité, meurtre",
   "exemple": "Woabe ènyà pòpòsèwo nyi èhlɔ̰da̰da̰wo",
   "trad": "leurs entretiens sont des vengeances",
   "ref": "Genèse 49:5",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vengeance, acte d'hostilité",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 49:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Woabe ènyà pòpòsèwo nyi èhlɔ̰da̰da̰wo",
+      "trad": "leurs entretiens sont des vengeances",
+      "ref": "Genèse 49:5"
+     }
+    ]
+   },
+   {
+    "sens": "meurtre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 21:1"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo Saolò ku yebe èhlɔ̰da̰da̰ be xòmèa ŋuti",
+      "trad": "à cause de Saül et de sa famille de meurtriers",
+      "ref": "2 Samuel 21:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "vɛ̰ si",
@@ -62206,9 +62469,10 @@
    },
    {
     "sens": "autrefois",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 4:3"
+     "2 Samuel 4:3",
+     "2 Samuel 20:18"
     ],
     "exemples": [
      {
@@ -74464,13 +74728,14 @@
   "exemple": "èdù ga̰wo, àgbògbò-dùwo",
   "trad": "les grandes villes, les villes fortifiées",
   "ref": "1 Samuel 6:18",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "ville fortifiée",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 6:18"
+     "1 Samuel 6:18",
+     "2 Samuel 20:6"
     ],
     "exemples": [
      {
@@ -76294,13 +76559,14 @@
   "exemple": "Mu nyi èlù yàya hùenu ye mi lè fifì òa",
   "trad": "n'est-ce pas le temps de la moisson du blé ?",
   "ref": "1 Samuel 12:17",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "moisson du blé",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 12:17"
+     "1 Samuel 12:17",
+     "2 Samuel 21:9"
     ],
     "exemples": [
      {
@@ -78105,21 +78371,28 @@
   "exemple": "sɔ ye ŋutɔ be àhùawu do na David",
   "trad": "fit porter à David sa propre tenue de guerre",
   "ref": "1 Samuel 17:38",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "tenue de guerre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 17:38"
+     "1 Samuel 17:38",
+     "2 Samuel 20:8"
     ],
     "exemples": [
      {
       "mina": "sɔ ye ŋutɔ be àhùawu do na David",
       "trad": "fit porter à David sa propre tenue de guerre",
       "ref": "1 Samuel 17:38"
+     },
+     {
+      "mina": "Yoab do àhùa-wù",
+      "trad": "Joab portait une tenue de guerre",
+      "ref": "2 Samuel 20:8"
      }
-    ]
+    ],
+    "var": "àhùa-wù"
    }
   ]
  },
@@ -78155,13 +78428,14 @@
   "exemple": "lè sìgbè àvɔlɔ̰tɔ be èhṵvi nène",
   "trad": "était comme le cylindre d'un tisserand",
   "ref": "1 Samuel 17:7",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "tisserand (litt. celui qui tisse le pagne)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 17:7"
+     "1 Samuel 17:7",
+     "2 Samuel 21:19"
     ],
     "exemples": [
      {
@@ -83083,21 +83357,28 @@
   "exemple": "Eye àhùawɔ̀nuawo tsa̰ tsrɔ̰ gbidii!",
   "trad": "Et les armes aussi ont péri complètement !",
   "ref": "2 Samuel 1:27",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "complètement",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 1:27"
+     "2 Samuel 1:27",
+     "2 Samuel 21:5"
     ],
     "exemples": [
      {
       "mina": "Eye àhùawɔ̀nuawo tsa̰ tsrɔ̰ gbidii!",
       "trad": "Et les armes aussi ont péri complètement !",
       "ref": "2 Samuel 1:27"
+     },
+     {
+      "mina": "be yè tsrɔ̰ mi gbidi",
+      "trad": "de nous détruire complètement",
+      "ref": "2 Samuel 21:5"
      }
-    ]
+    ],
+    "var": "gbidi"
    }
   ]
  },
@@ -84081,13 +84362,14 @@
   "exemple": "wo sò woabe àlɔ̀wo ku àfɔ̀wo, sɔ kù ènu ŋuti",
   "trad": "on leur coupa les mains et les pieds et on les accrocha",
   "ref": "2 Samuel 4:12",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "accrocher à quelque chose, suspendre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 4:12"
+     "2 Samuel 4:12",
+     "2 Samuel 21:12"
     ],
     "exemples": [
      {
@@ -86963,13 +87245,14 @@
   "exemple": "yebe èɖàwo dànà sekɛ̀l àlɔ̀ èvè",
   "trad": "ses cheveux pesaient deux cents sicles",
   "ref": "2 Samuel 14:26",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "sicle (ancienne unité de poids)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 14:26"
+     "2 Samuel 14:26",
+     "2 Samuel 21:16"
     ],
     "exemples": [
      {
@@ -88816,6 +89099,560 @@
       "mina": "Ɖe kpò sumɔ̰vi wò teŋu kplɔ̀ èfìɔ bùbùtɔ",
       "trad": "ton serviteur peut seulement accompagner l'honorable roi",
       "ref": "2 Samuel 19:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "blèmà",
+  "cat": "nom",
+  "sens": "ancien temps, passé",
+  "exemple": "Sa̰ xoxo, lè blèmà mèa",
+  "trad": "autrefois, dans l'ancien temps",
+  "ref": "2 Samuel 20:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ancien temps, passé",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 15:18",
+     "2 Samuel 20:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Sa̰ xoxo, lè blèmà mèa",
+      "trad": "autrefois, dans l'ancien temps",
+      "ref": "2 Samuel 20:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdɔ̀kàvi",
+  "cat": "nom",
+  "sens": "intestin (litt. petite corde du ventre)",
+  "exemple": "Àmasà be àdɔ̀kàviwo ka̰ka̰ ɖo ànyigba̰",
+  "trad": "les intestins d'Amassa se répandirent par terre",
+  "ref": "2 Samuel 20:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "intestin (litt. petite corde du ventre)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 20:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmasà be àdɔ̀kàviwo ka̰ka̰ ɖo ànyigba̰",
+      "trad": "les intestins d'Amassa se répandirent par terre",
+      "ref": "2 Samuel 20:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tɔ èwui",
+  "cat": "syntagme verbal",
+  "sens": "donner un coup d'épée",
+  "exemple": "kè Yoab mu gbà hia̰ la tɔ ɛ̀ èwui ke ò",
+  "trad": "sans que Joab ait besoin de lui donner encore un coup d'épée",
+  "ref": "2 Samuel 20:10",
+  "statut": "attesté",
+  "nom": "èwui",
+  "verbe": "tɔ",
+  "acceptions": [
+   {
+    "sens": "donner un coup d'épée",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 20:10"
+    ],
+    "exemples": [
+     {
+      "mina": "kè Yoab mu gbà hia̰ la tɔ ɛ̀ èwui ke ò",
+      "trad": "sans que Joab ait besoin de lui donner encore un coup d'épée",
+      "ref": "2 Samuel 20:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dɔ̰ … djo",
+  "cat": "expression",
+  "sens": "tirer à l'écart, enlever",
+  "exemple": "e dɔ̰ Àmasà djo lè èmɔa dji",
+  "trad": "il tira Amassa hors du chemin",
+  "ref": "2 Samuel 20:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tirer à l'écart, enlever",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 20:12",
+     "2 Samuel 20:13"
+    ],
+    "exemples": [
+     {
+      "mina": "e dɔ̰ Àmasà djo lè èmɔa dji",
+      "trad": "il tira Amassa hors du chemin",
+      "ref": "2 Samuel 20:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "pò èkpo",
+  "cat": "syntagme verbal",
+  "sens": "élever un remblai",
+  "exemple": "Wo pò èkpo ɖo èdù a be ègblì-kpa ŋuti",
+  "trad": "ils élevèrent un remblai contre le mur de la ville",
+  "ref": "2 Samuel 20:15",
+  "statut": "attesté",
+  "nom": "èkpo",
+  "verbe": "pò",
+  "acceptions": [
+   {
+    "sens": "élever un remblai",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 20:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo pò èkpo ɖo èdù a be ègblì-kpa ŋuti",
+      "trad": "ils élevèrent un remblai contre le mur de la ville",
+      "ref": "2 Samuel 20:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kù … mè",
+  "cat": "expression",
+  "sens": "sonder, examiner (litt. creuser dans)",
+  "exemple": "Ne wo gbe kù ènyà mè lè Avɛ̀l be èdù mè kpòa",
+  "trad": "dès qu'on examine une affaire dans la ville d'Abel",
+  "ref": "2 Samuel 20:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sonder, examiner (litt. creuser dans)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 44:15",
+     "1 Samuel 14:41",
+     "2 Samuel 20:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne wo gbe kù ènyà mè lè Avɛ̀l be èdù mè kpòa",
+      "trad": "dès qu'on examine une affaire dans la ville d'Abel",
+      "ref": "2 Samuel 20:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ne … gbe … kpò",
+  "cat": "expression",
+  "sens": "dès que",
+  "exemple": "Ne wo gbe kù ènyà mè lè Avɛ̀l be èdù mè kpòa",
+  "trad": "dès qu'on examine une affaire dans la ville d'Abel",
+  "ref": "2 Samuel 20:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dès que",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 17:3",
+     "2 Samuel 20:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne wo gbe kù ènyà mè lè Avɛ̀l be èdù mè kpòa",
+      "trad": "dès qu'on examine une affaire dans la ville d'Abel",
+      "ref": "2 Samuel 20:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dà … to … ta",
+  "cat": "expression",
+  "sens": "lancer par-dessus",
+  "exemple": "eye wo dà yebe ètaa, to èkpaa ta",
+  "trad": "et on lança sa tête par-dessus le mur",
+  "ref": "2 Samuel 20:22",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lancer par-dessus",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 20:21",
+     "2 Samuel 20:22"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo dà yebe ètaa, to èkpaa ta",
+      "trad": "et on lança sa tête par-dessus le mur",
+      "ref": "2 Samuel 20:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àkpasɛ̰sɛ̰-dɔ",
+  "cat": "nom",
+  "sens": "travail forcé",
+  "exemple": "Àdoràm kpɔna àkpasɛ̰sɛ̰-dɔwo dji",
+  "trad": "Adoram surveillait les travaux forcés",
+  "ref": "2 Samuel 20:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "travail forcé",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 20:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Àdoràm kpɔna àkpasɛ̰sɛ̰-dɔwo dji",
+      "trad": "Adoram surveillait les travaux forcés",
+      "ref": "2 Samuel 20:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Keretìtɔ",
+  "cat": "nom",
+  "sens": "Crétois",
+  "exemple": "Keretìtɔwo be àhùakɔ̰a, Peletìtɔwo be àhùakɔ̰a",
+  "trad": "la troupe des Crétois, la troupe des Pélétiens",
+  "ref": "2 Samuel 20:7",
+  "statut": "confirmé",
+  "partie": "biblique",
+  "acceptions": [
+   {
+    "sens": "Crétois",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 8:18",
+     "2 Samuel 15:18",
+     "2 Samuel 20:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Keretìtɔwo be àhùakɔ̰a, Peletìtɔwo be àhùakɔ̰a",
+      "trad": "la troupe des Crétois, la troupe des Pélétiens",
+      "ref": "2 Samuel 20:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Peletìtɔ",
+  "cat": "nom",
+  "sens": "Pélétien",
+  "exemple": "Keretìtɔwo be àhùakɔ̰a, Peletìtɔwo be àhùakɔ̰a",
+  "trad": "la troupe des Crétois, la troupe des Pélétiens",
+  "ref": "2 Samuel 20:7",
+  "statut": "confirmé",
+  "partie": "biblique",
+  "acceptions": [
+   {
+    "sens": "Pélétien",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 8:18",
+     "2 Samuel 15:18",
+     "2 Samuel 20:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Keretìtɔwo be àhùakɔ̰a, Peletìtɔwo be àhùakɔ̰a",
+      "trad": "la troupe des Crétois, la troupe des Pélétiens",
+      "ref": "2 Samuel 20:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Gibeɔ̀ntɔ",
+  "cat": "nom",
+  "sens": "Gabaonite, habitant de Gabaon",
+  "exemple": "Èfìɔa yɔ Gibeɔ̀ntɔwo, eye be pò nupo ku wo",
+  "trad": "le roi appela les Gabaonites et leur parla",
+  "ref": "2 Samuel 21:2",
+  "statut": "confirmé",
+  "partie": "biblique",
+  "acceptions": [
+   {
+    "sens": "Gabaonite, habitant de Gabaon",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 21:1",
+     "2 Samuel 21:2",
+     "2 Samuel 21:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Èfìɔa yɔ Gibeɔ̀ntɔwo, eye be pò nupo ku wo",
+      "trad": "le roi appela les Gabaonites et leur parla",
+      "ref": "2 Samuel 21:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Àmorìtɔ",
+  "cat": "nom",
+  "sens": "Amorite",
+  "exemple": "ŋuti fàfa va Izràɛlviwo ku Àmorìtɔwo dòmè",
+  "trad": "la paix vint entre les Israélites et les Amorites",
+  "ref": "1 Samuel 7:14",
+  "statut": "confirmé",
+  "partie": "biblique",
+  "acceptions": [
+   {
+    "sens": "Amorite",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 48:22",
+     "1 Samuel 7:14",
+     "2 Samuel 21:2"
+    ],
+    "exemples": [
+     {
+      "mina": "ŋuti fàfa va Izràɛlviwo ku Àmorìtɔwo dòmè",
+      "trad": "la paix vint entre les Israélites et les Amorites",
+      "ref": "1 Samuel 7:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdɔ̀ va to",
+  "cat": "expression",
+  "sens": "une famine survient",
+  "exemple": "Lè David be hùenua, àdɔ̀ va to",
+  "trad": "au temps de David, une famine survint",
+  "ref": "2 Samuel 21:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "une famine survient",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 12:10",
+     "2 Samuel 21:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè David be hùenua, àdɔ̀ va to",
+      "trad": "au temps de David, une famine survint",
+      "ref": "2 Samuel 21:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hùa̰ŋu ɖo … ta",
+  "cat": "expression",
+  "sens": "être jaloux pour, avoir du zèle pour",
+  "exemple": "be yè le hùa̰ŋu ɖo Izràɛlviwo ku Yudàviwo taa",
+  "trad": "qu'il était jaloux pour les Israélites et les gens de Juda",
+  "ref": "2 Samuel 21:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être jaloux pour, avoir du zèle pour",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 21:2"
+    ],
+    "exemples": [
+     {
+      "mina": "be yè le hùa̰ŋu ɖo Izràɛlviwo ku Yudàviwo taa",
+      "trad": "qu'il était jaloux pour les Israélites et les gens de Juda",
+      "ref": "2 Samuel 21:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "klɛ̰ … lè … ŋuti",
+  "cat": "expression",
+  "sens": "pendre à, accrocher à",
+  "exemple": "ne mìa klɛ̰ wo, lè àti ŋuti",
+  "trad": "pour que nous les pendions à un arbre",
+  "ref": "2 Samuel 21:6",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pendre à, accrocher à",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 21:6",
+     "2 Samuel 21:13"
+    ],
+    "exemples": [
+     {
+      "mina": "ne mìa klɛ̰ wo, lè àti ŋuti",
+      "trad": "pour que nous les pendions à un arbre",
+      "ref": "2 Samuel 21:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè … to lè e mè",
+  "cat": "expression",
+  "sens": "mettre à part, mettre hors de cause",
+  "exemple": "èfìɔa ɖè Mefibosɛt … ya to lè e mè",
+  "trad": "le roi mit Mefibaal à part",
+  "ref": "2 Samuel 21:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mettre à part, mettre hors de cause",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:41",
+     "2 Samuel 21:7"
+    ],
+    "exemples": [
+     {
+      "mina": "èfìɔa ɖè Mefibosɛt … ya to lè e mè",
+      "trad": "le roi mit Mefibaal à part",
+      "ref": "2 Samuel 21:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè ŋùkèkè mè",
+  "cat": "expression",
+  "sens": "de jour, pendant la journée",
+  "exemple": "Lè ŋùkèkè mèa, mu nana èmɔ̰ àyamè xèviwo",
+  "trad": "de jour, elle ne laissait pas venir les oiseaux du ciel",
+  "ref": "2 Samuel 21:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "de jour, pendant la journée",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 12:3",
+     "Luc 21:37",
+     "2 Samuel 21:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè ŋùkèkè mèa, mu nana èmɔ̰ àyamè xèviwo",
+      "trad": "de jour, elle ne laissait pas venir les oiseaux du ciel",
+      "ref": "2 Samuel 21:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sìsi",
+  "cat": "verbe",
+  "sens": "brûler, être allumé",
+  "exemple": "Ka̰ligbɛ̰ sùgbɔ lè sìsi",
+  "trad": "beaucoup de lampes brûlaient",
+  "ref": "Actes 20:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "brûler, être allumé",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 20:8",
+     "2 Samuel 21:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Ka̰ligbɛ̰ sùgbɔ lè sìsi",
+      "trad": "beaucoup de lampes brûlaient",
+      "ref": "Actes 20:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhṵvi",
+  "cat": "nom",
+  "sens": "cylindre du métier à tisser",
+  "exemple": "yebe èhua̰ trì sìgbè àvɔlɔ̰tɔ be èhṵvi nènea",
+  "trad": "sa lance était grosse comme le cylindre d'un métier à tisser",
+  "ref": "2 Samuel 21:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cylindre du métier à tisser",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:7",
+     "2 Samuel 21:19"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe èhua̰ trì sìgbè àvɔlɔ̰tɔ be èhṵvi nènea",
+      "trad": "sa lance était grosse comme le cylindre d'un métier à tisser",
+      "ref": "2 Samuel 21:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djige",
+  "cat": "verbe",
+  "sens": "provoquer, insulter (lè … ŋuti)",
+  "exemple": "E djige lè Izràɛlviwo ŋuti",
+  "trad": "il provoqua les Israélites",
+  "ref": "2 Samuel 21:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "provoquer, insulter (lè … ŋuti)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 21:21"
+    ],
+    "exemples": [
+     {
+      "mina": "E djige lè Izràɛlviwo ŋuti",
+      "trad": "il provoqua les Israélites",
+      "ref": "2 Samuel 21:21"
      }
     ]
    }
