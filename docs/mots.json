@@ -6205,7 +6205,7 @@
  {
   "mot": "dà",
   "cat": "verbe",
-  "sens": "jeter, lancer, soigner, planter, cultiver",
+  "sens": "jeter, lancer, soigner, planter, cultiver, peser",
   "exemple": "le dà èɖɔ",
   "trad": "en train de jeter le filet",
   "ref": "Marc 1:16",
@@ -6254,6 +6254,20 @@
       "mina": "Ŋusù ɖe dà vɛ̰-gble ɖèka",
       "trad": "un homme planta une vigne",
       "ref": "Marc 12:1"
+     }
+    ]
+   },
+   {
+    "sens": "peser",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 14:26"
+    ],
+    "exemples": [
+     {
+      "mina": "wo dànà yebe èɖàwo kpɔ",
+      "trad": "on pesait ses cheveux",
+      "ref": "2 Samuel 14:26"
      }
     ]
    }
@@ -36636,7 +36650,7 @@
  {
   "mot": "èmɔ kpɔkpɔ",
   "cat": "nom",
-  "sens": "attente",
+  "sens": "attente, espoir",
   "exemple": "mì tsi djodjodjoe, lè èmɔ kpɔkpɔ mè",
   "trad": "vous êtes anxieux, dans l'attente",
   "ref": "Actes 27:33",
@@ -36655,6 +36669,21 @@
       "ref": "Actes 27:33"
      }
     ]
+   },
+   {
+    "sens": "espoir",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 14:7"
+    ],
+    "exemples": [
+     {
+      "mina": "wo la gṵ èmɔ̰kpɔkpɔ vitukui, kè kpɔ̀tɔ̀ na mù a",
+      "trad": "ils détruiront le tout petit espoir qui me reste",
+      "ref": "2 Samuel 14:7"
+     }
+    ],
+    "var": "èmɔ̰kpɔkpɔ"
    }
   ]
  },
@@ -44749,7 +44778,26 @@
   "exemple": "ŋɔ̀ŋlɔ̰djèsì vi tukui ɖèka",
   "trad": "un seul tout petit signe d'écriture",
   "ref": "Luc 16:17",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tout petit",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 16:17",
+     "Marc 9:36",
+     "2 Samuel 14:7"
+    ],
+    "exemples": [
+     {
+      "mina": "ŋɔ̀ŋlɔ̰djèsì vi tukui ɖèka",
+      "trad": "un seul tout petit signe d'écriture",
+      "ref": "Luc 16:17"
+     }
+    ],
+    "var": "vitukui"
+   }
+  ]
  },
  {
   "mot": "víɖé",
@@ -46249,14 +46297,45 @@
  {
   "mot": "wɔ̀ ɖoɖo",
   "cat": "syntagme verbal",
-  "sens": "s'organiser, se disposer",
+  "sens": "s'organiser, se disposer, prendre des dispositions (pour : na)",
   "exemple": "Wo wɔ̀ ɖoɖo sɔ wɔ̀ àhùa ku wo",
   "trad": "ils se rangèrent en ordre de bataille pour leur faire la guerre",
   "ref": "Genèse 14:8",
   "statut": "confirmé",
   "verbe": "wɔ̀",
   "nom": "ɖoɖo",
-  "litt": "faire/ordre"
+  "litt": "faire/ordre",
+  "acceptions": [
+   {
+    "sens": "s'organiser, se disposer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 14:8",
+     "Actes 9:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo wɔ̀ ɖoɖo sɔ wɔ̀ àhùa ku wo",
+      "trad": "ils se rangèrent en ordre de bataille pour leur faire la guerre",
+      "ref": "Genèse 14:8"
+     }
+    ]
+   },
+   {
+    "sens": "prendre des dispositions (pour : na)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 14:14"
+    ],
+    "exemples": [
+     {
+      "mina": "e wɔ̀ ɖoɖowo na àmè kè èfìɔ bùbùtɔ nyà ɖo ègbea",
+      "trad": "il prend des dispositions pour celui que l'honorable roi a chassé au loin",
+      "ref": "2 Samuel 14:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wɔ̀ ɖo … dji",
@@ -52217,9 +52296,26 @@
   "exemple": "wo wɔ̀ àdjrè ku do è",
   "trad": "on s'est disputé avec lui",
   "ref": "Genèse 49:23",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "wɔ̀",
-  "nom": "àdjrè"
+  "nom": "àdjrè",
+  "acceptions": [
+   {
+    "sens": "se disputer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 49:23",
+     "2 Samuel 14:6"
+    ],
+    "exemples": [
+     {
+      "mina": "wo wɔ̀ àdjrè ku do è",
+      "trad": "on s'est disputé avec lui",
+      "ref": "Genèse 49:23"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dji ènyà",
@@ -58757,10 +58853,27 @@
   "exemple": "kpɔ vɔ̰vɔ̰ kè wo le do na mia ɖa",
   "trad": "regarde comme ils nous font peur",
   "ref": "Actes 4:29",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "do",
   "nom": "vɔ̰vɔ̰",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "faire peur à",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 4:29",
+     "2 Samuel 14:15"
+    ],
+    "exemples": [
+     {
+      "mina": "kpɔ vɔ̰vɔ̰ kè wo le do na mia ɖa",
+      "trad": "regarde comme ils nous font peur",
+      "ref": "Actes 4:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èdjì ɖèɖe",
@@ -59147,7 +59260,24 @@
   "exemple": "eye e djro la ɖa wo",
   "trad": "et il voulut les séparer",
   "ref": "Actes 7:26",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "séparer, réconcilier",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 7:26",
+     "2 Samuel 14:6"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e djro la ɖa wo",
+      "trad": "et il voulut les séparer",
+      "ref": "Actes 7:26"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ègbèdoàsi",
@@ -64528,13 +64658,14 @@
   "exemple": "yì za̰na èpè sia èpè lè Yeruzàlɛm",
   "trad": "j'allais le dépenser chaque année à Jérusalem",
   "ref": "Tobit 1:7",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "chaque année",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 1:7"
+     "Tobit 1:7",
+     "2 Samuel 14:26"
     ],
     "exemples": [
      {
@@ -75903,13 +76034,14 @@
   "exemple": "Yonatàn be èɖà kui ɖèka",
   "trad": "un seul cheveu de Jonatan",
   "ref": "1 Samuel 14:45",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "un cheveu (litt. brin de cheveux)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 14:45"
+     "1 Samuel 14:45",
+     "2 Samuel 14:11"
     ],
     "exemples": [
      {
@@ -77839,7 +77971,7 @@
  {
   "mot": "dà … ɖo ànyi",
   "cat": "expression",
-  "sens": "rabaisser (litt. jeter par terre)",
+  "sens": "rabaisser (litt. jeter par terre), poser à terre",
   "exemple": "kè le dà Mawu àgbèagbèa be àhùakɔ̰ ɖo ànyi",
   "trad": "qui rabaisse l'armée du Dieu vivant",
   "ref": "1 Samuel 17:26",
@@ -77856,6 +77988,20 @@
       "mina": "kè le dà Mawu àgbèagbèa be àhùakɔ̰ ɖo ànyi",
       "trad": "qui rabaisse l'armée du Dieu vivant",
       "ref": "1 Samuel 17:26"
+     }
+    ]
+   },
+   {
+    "sens": "poser à terre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 15:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Levì be èviawo kɔ Zòɖùɖu-Ɖakà a dà ɖo ànyi",
+      "trad": "les fils de Lévi posèrent le coffre de l'alliance à terre",
+      "ref": "2 Samuel 15:24"
      }
     ]
    }
@@ -78127,13 +78273,14 @@
   "exemple": "ɖo yebe àhùakɔ̰ tɔ̀xɛa nu",
   "trad": "à la tête de sa troupe d'élite",
   "ref": "1 Samuel 18:5",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "troupe d'élite",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 18:5"
+     "1 Samuel 18:5",
+     "2 Samuel 15:18"
     ],
     "exemples": [
      {
@@ -86057,13 +86204,14 @@
   "exemple": "ne mia djo va nyi àgba̰ na wò ò",
   "trad": "et que nous en venions à être une charge pour toi",
   "ref": "2 Samuel 13:25",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "être une charge pour",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 13:25"
+     "2 Samuel 13:25",
+     "2 Samuel 15:33"
     ],
     "exemples": [
      {
@@ -86149,6 +86297,660 @@
       "mina": "ne mìa tu àgboa lè e yomè",
       "trad": "et fermez la porte derrière elle",
       "ref": "2 Samuel 13:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo àɖàŋù",
+  "cat": "syntagme verbal",
+  "sens": "être habile, avisé",
+  "exemple": "àpetɔ nyè, èfìɔ bùbùtɔ ɖo àɖàŋù sìgbè Mawu be àtikplɔtɔ nène",
+  "trad": "mon maître, l'honorable roi, est avisé comme un ange de Dieu",
+  "ref": "2 Samuel 14:20",
+  "statut": "confirmé",
+  "nom": "àɖàŋù",
+  "verbe": "ɖo",
+  "acceptions": [
+   {
+    "sens": "être habile, avisé",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 14:2",
+     "2 Samuel 14:20"
+    ],
+    "exemples": [
+     {
+      "mina": "àpetɔ nyè, èfìɔ bùbùtɔ ɖo àɖàŋù sìgbè Mawu be àtikplɔtɔ nène",
+      "trad": "mon maître, l'honorable roi, est avisé comme un ange de Dieu",
+      "ref": "2 Samuel 14:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmèwùtɔ",
+  "cat": "nom",
+  "sens": "meurtrier (litt. celui qui tue une personne)",
+  "exemple": "Ɖè èvi wò àmèwùtɔa do àsi na mi",
+  "trad": "Livre-nous ton fils, le meurtrier",
+  "ref": "2 Samuel 14:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "meurtrier (litt. celui qui tue une personne)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 14:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Ɖè èvi wò àmèwùtɔa do àsi na mi",
+      "trad": "Livre-nous ton fils, le meurtrier",
+      "ref": "2 Samuel 14:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gble ènu",
+  "cat": "syntagme verbal",
+  "sens": "faire des ravages, dévaster",
+  "exemple": "mu gbà djo gble ènu, zè èvègɔ̰a",
+  "trad": "qu'il n'aille pas causer un malheur une deuxième fois",
+  "ref": "2 Samuel 14:11",
+  "statut": "confirmé",
+  "nom": "ènu",
+  "verbe": "gble",
+  "acceptions": [
+   {
+    "sens": "faire des ravages, dévaster",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 5:6",
+     "1 Samuel 6:5",
+     "2 Samuel 14:11"
+    ],
+    "exemples": [
+     {
+      "mina": "mu gbà djo gble ènu, zè èvègɔ̰a",
+      "trad": "qu'il n'aille pas causer un malheur une deuxième fois",
+      "ref": "2 Samuel 14:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyà … ɖo ègbe",
+  "cat": "expression",
+  "sens": "chasser à l'étranger, bannir",
+  "exemple": "àmè kè èfìɔ bùbùtɔ nyà ɖo ègbea",
+  "trad": "celui que l'honorable roi a chassé au loin",
+  "ref": "2 Samuel 14:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chasser à l'étranger, bannir",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 14:13",
+     "2 Samuel 14:14"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kè èfìɔ bùbùtɔ nyà ɖo ègbea",
+      "trad": "celui que l'honorable roi a chassé au loin",
+      "ref": "2 Samuel 14:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ze lè … be ŋùmè",
+  "cat": "expression",
+  "sens": "paraître devant, se montrer à",
+  "exemple": "mu gbà va ze lè èfìɔa be ŋùmè ò",
+  "trad": "il ne parut plus devant le roi",
+  "ref": "2 Samuel 14:24",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "paraître devant, se montrer à",
+    "var": "ze lè ŋùmè na",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 14:24",
+     "2 Samuel 14:28"
+    ],
+    "exemples": [
+     {
+      "mina": "mu gbà va ze lè èfìɔa be ŋùmè ò",
+      "trad": "il ne parut plus devant le roi",
+      "ref": "2 Samuel 14:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èzṵ tèpe",
+  "cat": "nom",
+  "sens": "défaut (litt. endroit d'injure)",
+  "exemple": "èzṵ tèpe ɖekpe mu lè e ŋuti ò",
+  "trad": "il n'y avait en lui aucun défaut",
+  "ref": "2 Samuel 14:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "défaut (litt. endroit d'injure)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 14:25"
+    ],
+    "exemples": [
+     {
+      "mina": "èzṵ tèpe ɖekpe mu lè e ŋuti ò",
+      "trad": "il n'y avait en lui aucun défaut",
+      "ref": "2 Samuel 14:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ko èta",
+  "cat": "syntagme verbal",
+  "sens": "se raser la tête",
+  "exemple": "Ne e ko ètaa, wo dànà yebe èɖàwo kpɔ",
+  "trad": "Quand il s'était rasé la tête, on pesait ses cheveux",
+  "ref": "2 Samuel 14:26",
+  "statut": "attesté",
+  "nom": "èta",
+  "verbe": "ko",
+  "acceptions": [
+   {
+    "sens": "se raser la tête",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 14:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne e ko ètaa, wo dànà yebe èɖàwo kpɔ",
+      "trad": "Quand il s'était rasé la tête, on pesait ses cheveux",
+      "ref": "2 Samuel 14:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu-dànu",
+  "cat": "nom",
+  "sens": "poids, balance (litt. chose pour peser)",
+  "exemple": "ne wo za̰ èfìɔ be ènu-dànua",
+  "trad": "si l'on utilisait le poids du roi",
+  "ref": "2 Samuel 14:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "poids, balance (litt. chose pour peser)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 14:26"
+    ],
+    "exemples": [
+     {
+      "mina": "ne wo za̰ èfìɔ be ènu-dànua",
+      "trad": "si l'on utilisait le poids du roi",
+      "ref": "2 Samuel 14:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sekɛ̀l",
+  "cat": "nom",
+  "sens": "sicle (ancienne unité de poids)",
+  "exemple": "yebe èɖàwo dànà sekɛ̀l àlɔ̀ èvè",
+  "trad": "ses cheveux pesaient deux cents sicles",
+  "ref": "2 Samuel 14:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sicle (ancienne unité de poids)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 14:26"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe èɖàwo dànà sekɛ̀l àlɔ̀ èvè",
+      "trad": "ses cheveux pesaient deux cents sicles",
+      "ref": "2 Samuel 14:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hùe",
+  "cat": "nom",
+  "sens": "temps, moment",
+  "exemple": "kaka na hùe kè nu, mù la sè ègbè ɖe so mìa gbɔa",
+  "trad": "jusqu'au moment où j'entendrai un message de votre part",
+  "ref": "2 Samuel 15:28",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "temps, moment",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:14",
+     "2 Samuel 15:28"
+    ],
+    "exemples": [
+     {
+      "mina": "kaka na hùe kè nu, mù la sè ègbè ɖe so mìa gbɔa",
+      "trad": "jusqu'au moment où j'entendrai un message de votre part",
+      "ref": "2 Samuel 15:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè ŋuti fàfa mè",
+  "cat": "expression",
+  "sens": "en paix",
+  "exemple": "Yì lè ŋuti fàfa mè.",
+  "trad": "Va en paix.",
+  "ref": "2 Samuel 15:9",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "en paix",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 1:17",
+     "1 Samuel 20:42",
+     "2 Samuel 15:9",
+     "2 Samuel 15:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Yì lè ŋuti fàfa mè.",
+      "trad": "Va en paix.",
+      "ref": "2 Samuel 15:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èɖe mà-nya̰tɔ",
+  "cat": "nom",
+  "sens": "celui qui ne sait rien, innocent",
+  "exemple": "Àbsàlɔm kpe ŋusù èɖe mà-nya̰tɔ àlɔ̀ èvè",
+  "trad": "Absalom invita deux cents hommes qui ne savaient rien",
+  "ref": "2 Samuel 15:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "celui qui ne sait rien, innocent",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 15:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Àbsàlɔm kpe ŋusù èɖe mà-nya̰tɔ àlɔ̀ èvè",
+      "trad": "Absalom invita deux cents hommes qui ne savaient rien",
+      "ref": "2 Samuel 15:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àɖàŋùɖotɔ",
+  "cat": "nom",
+  "sens": "conseiller (litt. celui qui donne des conseils)",
+  "exemple": "Husai, David be àɖàŋùɖotɔ vevea",
+  "trad": "Houchaï, le conseiller important de David",
+  "ref": "2 Samuel 15:37",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "conseiller (litt. celui qui donne des conseils)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 15:12",
+     "2 Samuel 15:37"
+    ],
+    "exemples": [
+     {
+      "mina": "Husai, David be àɖàŋùɖotɔ vevea",
+      "trad": "Houchaï, le conseiller important de David",
+      "ref": "2 Samuel 15:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àɖàŋùɖoɖo",
+  "cat": "nom",
+  "sens": "conseil (litt. le fait de donner un conseil)",
+  "exemple": "Na be Ahitofɛl be àɖàŋùɖoɖowo ne titɔ àmè!",
+  "trad": "Fais que les conseils d'Ahitofel troublent les gens !",
+  "ref": "2 Samuel 15:31",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "conseil (litt. le fait de donner un conseil)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 15:31"
+    ],
+    "exemples": [
+     {
+      "mina": "Na be Ahitofɛl be àɖàŋùɖoɖowo ne titɔ àmè!",
+      "trad": "Fais que les conseils d'Ahitofel troublent les gens !",
+      "ref": "2 Samuel 15:31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àɖàŋùɖèɖe",
+  "cat": "nom",
+  "sens": "conseil",
+  "exemple": "wò la teŋu nɔ gble Ahitofɛl be àɖàŋùɖèɖewo mè na mù",
+  "trad": "tu pourras déjouer pour moi les conseils d'Ahitofel",
+  "ref": "2 Samuel 15:34",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "conseil",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 15:34"
+    ],
+    "exemples": [
+     {
+      "mina": "wò la teŋu nɔ gble Ahitofɛl be àɖàŋùɖèɖewo mè na mù",
+      "trad": "tu pourras déjouer pour moi les conseils d'Ahitofel",
+      "ref": "2 Samuel 15:34"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdjì trɔ ɖoɖa … gbɔ",
+  "cat": "expression",
+  "sens": "(X be èjì trɔ ɖoɖa Y gbɔ) X prend le parti de Y",
+  "exemple": "Izràɛltɔwo be èdjì trɔ ɖoɖa Àbsàlɔm gbɔ.",
+  "trad": "Le cœur des Israélites s'est tourné vers Absalom.",
+  "ref": "2 Samuel 15:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(X be èjì trɔ ɖoɖa Y gbɔ) X prend le parti de Y",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 15:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Izràɛltɔwo be èdjì trɔ ɖoɖa Àbsàlɔm gbɔ.",
+      "trad": "Le cœur des Israélites s'est tourné vers Absalom.",
+      "ref": "2 Samuel 15:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ne sɔ̀",
+  "cat": "expression",
+  "sens": "vite ! (litt. que ce soit rapide)",
+  "exemple": "Ne sɔ̀!",
+  "trad": "Vite !",
+  "ref": "2 Samuel 15:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vite ! (litt. que ce soit rapide)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 15:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne sɔ̀!",
+      "trad": "Vite !",
+      "ref": "2 Samuel 15:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfɔ̀ va tù",
+  "cat": "expression",
+  "sens": "(X be àfɔ̀ va tù Y) X rattrape Y (litt. le pied de X rejoint Y)",
+  "exemple": "yebe àfɔ̀ la va tù mi",
+  "trad": "il va nous rattraper",
+  "ref": "2 Samuel 15:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(X be àfɔ̀ va tù Y) X rattrape Y (litt. le pied de X rejoint Y)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 15:14"
+    ],
+    "exemples": [
+     {
+      "mina": "yebe àfɔ̀ la va tù mi",
+      "trad": "il va nous rattraper",
+      "ref": "2 Samuel 15:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "to àfɔ̀",
+  "cat": "syntagme verbal",
+  "sens": "aller à pied",
+  "exemple": "wo to àfɔ̀, djo lè èfìɔsaa mè",
+  "trad": "ils quittèrent le palais à pied",
+  "ref": "2 Samuel 15:16",
+  "statut": "confirmé",
+  "nom": "àfɔ̀",
+  "verbe": "to",
+  "acceptions": [
+   {
+    "sens": "aller à pied",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 6:33",
+     "2 Samuel 15:16"
+    ],
+    "exemples": [
+     {
+      "mina": "wo to àfɔ̀, djo lè èfìɔsaa mè",
+      "trad": "ils quittèrent le palais à pied",
+      "ref": "2 Samuel 15:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖetɔ",
+  "cat": "adjectif",
+  "sens": "autre",
+  "exemple": "ne wòa nɔ̀ ku èfìɔ ɖetɔa",
+  "trad": "et reste avec l'autre roi",
+  "ref": "2 Samuel 15:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "autre",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 26:13",
+     "Luc 11:8",
+     "Luc 14:32",
+     "2 Samuel 15:19"
+    ],
+    "exemples": [
+     {
+      "mina": "ne wòa nɔ̀ ku èfìɔ ɖetɔa",
+      "trad": "et reste avec l'autre roi",
+      "ref": "2 Samuel 15:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "si àhùa",
+  "cat": "syntagme verbal",
+  "sens": "fuir la guerre",
+  "exemple": "Wò si àhùa lè àpo èdù mè ŋutɔ tsa̰ ye",
+  "trad": "Tu as même fui la guerre dans ton propre pays",
+  "ref": "2 Samuel 15:19",
+  "statut": "attesté",
+  "nom": "àhùa",
+  "verbe": "si",
+  "acceptions": [
+   {
+    "sens": "fuir la guerre",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 15:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò si àhùa lè àpo èdù mè ŋutɔ tsa̰ ye",
+      "trad": "Tu as même fui la guerre dans ton propre pays",
+      "ref": "2 Samuel 15:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsɔ̰ àvɔ èta",
+  "cat": "syntagme verbal",
+  "sens": "se couvrir la tête d'un pagne",
+  "exemple": "E tsɔ̰ àvɔ èta",
+  "trad": "Il s'était couvert la tête d'un pagne",
+  "ref": "2 Samuel 15:30",
+  "statut": "attesté",
+  "nom": "àvɔ",
+  "verbe": "tsɔ̰",
+  "acceptions": [
+   {
+    "sens": "se couvrir la tête d'un pagne",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 15:30"
+    ],
+    "exemples": [
+     {
+      "mina": "E tsɔ̰ àvɔ èta",
+      "trad": "Il s'était couvert la tête d'un pagne",
+      "ref": "2 Samuel 15:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zɔ̰ àfɔ̀ gbalo",
+  "cat": "syntagme verbal",
+  "sens": "marcher pieds nus",
+  "exemple": "be le zɔ̰ àfɔ̀ gbalo",
+  "trad": "il marchait pieds nus",
+  "ref": "2 Samuel 15:30",
+  "statut": "attesté",
+  "nom": "àfɔ̀",
+  "verbe": "zɔ̰",
+  "acceptions": [
+   {
+    "sens": "marcher pieds nus",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 15:30"
+    ],
+    "exemples": [
+     {
+      "mina": "be le zɔ̰ àfɔ̀ gbalo",
+      "trad": "il marchait pieds nus",
+      "ref": "2 Samuel 15:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu bàɖà ɖotɔ",
+  "cat": "nom",
+  "sens": "comploteur (litt. celui qui projette une mauvaise chose)",
+  "exemple": "Ahitofɛl lè ènu bàɖà ɖotɔawo dòmè",
+  "trad": "Ahitofel est parmi les comploteurs",
+  "ref": "2 Samuel 15:31",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "comploteur (litt. celui qui projette une mauvaise chose)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 15:31"
+    ],
+    "exemples": [
+     {
+      "mina": "Ahitofɛl lè ènu bàɖà ɖotɔawo dòmè",
+      "trad": "Ahitofel est parmi les comploteurs",
+      "ref": "2 Samuel 15:31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gble … mè na",
+  "cat": "expression",
+  "sens": "faire échouer, déjouer",
+  "exemple": "gble Ahitofɛl be àɖàŋùɖèɖewo mè na mù",
+  "trad": "déjouer pour moi les conseils d'Ahitofel",
+  "ref": "2 Samuel 15:34",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faire échouer, déjouer",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 15:34"
+    ],
+    "exemples": [
+     {
+      "mina": "gble Ahitofɛl be àɖàŋùɖèɖewo mè na mù",
+      "trad": "déjouer pour moi les conseils d'Ahitofel",
+      "ref": "2 Samuel 15:34"
      }
     ]
    }
