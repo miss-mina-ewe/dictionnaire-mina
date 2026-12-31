@@ -3373,7 +3373,24 @@
   "exemple": "lè àŋùdjati dji",
   "trad": "sur un buisson d'épines",
   "ref": "Luc 6:44",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "buisson d'épines",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 6:44",
+     "2 Samuel 23:6"
+    ],
+    "exemples": [
+     {
+      "mina": "lè àŋùdjati dji",
+      "trad": "sur un buisson d'épines",
+      "ref": "Luc 6:44"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ào",
@@ -5445,7 +5462,24 @@
   "statut": "confirmé",
   "verbe": "biɔ",
   "nom": "èhlɔ̰",
-  "litt": "demander/vengeance"
+  "litt": "demander/vengeance",
+  "acceptions": [
+   {
+    "sens": "venger, demander compte",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 9:5",
+     "2 Samuel 22:48"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la biɔ yebe èhlɔ̰ èla̰ ɖekpekpe",
+      "trad": "j'en demanderai compte à tout animal",
+      "ref": "Genèse 9:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "biɔ ènu",
@@ -6603,7 +6637,7 @@
  {
   "mot": "do",
   "cat": "verbe",
-  "sens": "mettre, poser, porter, mettre sur soi (vêtement, chaussures), planter, semer, tomber, arriver (en parlant de la nuit), produire (des feuilles)",
+  "sens": "mettre, poser, porter, mettre sur soi (vêtement, chaussures), planter, semer, tomber, arriver (en parlant de la nuit), produire (des feuilles), monter (une bête)",
   "exemple": "Mì do àlɔ̀gàvi àlɔ̀ na ɛ̀",
   "trad": "mettez-lui une bague à la main",
   "ref": "Luc 15:22",
@@ -6703,6 +6737,21 @@
       "mina": "funua do àmà",
       "trad": "c'était verdoyant",
       "ref": "Genèse 13:10"
+     }
+    ]
+   },
+   {
+    "sens": "monter (une bête)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 18:9",
+     "2 Samuel 22:11"
+    ],
+    "exemples": [
+     {
+      "mina": "be gbà do Kerubì ɖe, sìgbè èsɔ nène",
+      "trad": "il monta aussi un chérubin, comme un cheval",
+      "ref": "2 Samuel 22:11"
      }
     ]
    }
@@ -12826,9 +12875,11 @@
    },
    {
     "sens": "libérer, affranchir",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 7:23"
+     "2 Samuel 7:23",
+     "2 Samuel 22:2",
+     "2 Samuel 22:20"
     ],
     "exemples": [
      {
@@ -15748,7 +15799,24 @@
   "exemple": "èpè èkà èwì (800)",
   "trad": "huit cents ans",
   "ref": "Genèse 5:4",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "40 × 20 = 800, 800",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 5:4",
+     "2 Samuel 23:8"
+    ],
+    "exemples": [
+     {
+      "mina": "èpè èkà èwì (800)",
+      "trad": "huit cents ans",
+      "ref": "Genèse 5:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èkà èwo",
@@ -17772,7 +17840,7 @@
   "acceptions": [
    {
     "sens": "inondation, déluge",
-    "var": "èsì ɖɔɖɔ",
+    "var": "èsì ɖɔɖɔ, èsì ɖɔɖɔ",
     "exemples": [
      {
       "mina": "Ɖo èsìɖɔɖɔa ŋutia",
@@ -17783,8 +17851,18 @@
       "mina": "Èsì ɖɔɖɔa ɖè èxɔ̀a",
       "trad": "l'inondation emporta la maison",
       "ref": "Luc 6:49"
+     },
+     {
+      "mina": "eye be dɔ̰ mù to lè èsì ɖɔɖɔawo mè",
+      "trad": "et il me tira des eaux débordantes",
+      "ref": "2 Samuel 22:17"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 7:7",
+     "2 Samuel 22:17"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -23760,7 +23838,7 @@
  {
   "mot": "hṵ",
   "cat": "verbe",
-  "sens": "ouvrir, s'ouvrir, lever (en parlant de la pâte)",
+  "sens": "ouvrir, s'ouvrir, lever (en parlant de la pâte), se lever (en parlant du soleil)",
   "exemple": "Hṵ̀ flésɛ̀à.",
   "trad": "Ouvre la fenêtre.",
   "ref": "",
@@ -23799,6 +23877,20 @@
       "mina": "kaka mawɛa keŋu-keŋu hṵaa nène",
       "trad": "jusqu'à ce que toute la pâte lève",
       "ref": "Luc 13:21"
+     }
+    ]
+   },
+   {
+    "sens": "se lever (en parlant du soleil)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 23:4"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè dɔ̰ŋùkusu kè hṵ ku kɛ̰klɛ̰",
+      "trad": "comme le soleil qui se lève avec sa lumière",
+      "ref": "2 Samuel 23:4"
      }
     ]
    }
@@ -41424,7 +41516,7 @@
  {
   "mot": "sù",
   "cat": "verbe",
-  "sens": "arriver, atteindre, suffire, être digne de (sù la, « suffire pour »)",
+  "sens": "arriver, atteindre, suffire, être digne de (sù la, « suffire pour »), égaler",
   "exemple": "Ètɔ nyè be ètsɔwɔ̀wɔ be gàmè le sù",
   "trad": "le moment du deuil de mon père approche",
   "ref": "Genèse 27:41",
@@ -41480,6 +41572,22 @@
       "mina": "eye nyè mu sù la ɖè àfɔ̀kpa …",
       "trad": "et je ne suis pas digne d'ôter les sandales …",
       "ref": "Actes 13:25"
+     }
+    ]
+   },
+   {
+    "sens": "égaler",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 24:15",
+     "2 Samuel 23:19",
+     "2 Samuel 23:23"
+    ],
+    "exemples": [
+     {
+      "mina": "ye ɖèka mu sù àmè ètɔ̰awo ò",
+      "trad": "à lui seul, il n'égalait pas les trois hommes",
+      "ref": "2 Samuel 23:19"
      }
     ]
    }
@@ -43951,7 +44059,7 @@
  {
   "mot": "tù",
   "cat": "verbe",
-  "sens": "construire, bâtir, dresser, moudre, piler, tomber sur, rencontrer, rejoindre, forger, fabriquer (une arme)",
+  "sens": "construire, bâtir, dresser, moudre, piler, tomber sur, rencontrer, rejoindre, forger, fabriquer (une arme), monter, sortir (en parlant de la fumée)",
   "exemple": "Pàpá nyè lè tù xɔ̀.",
   "trad": "Mon père construit une maison.",
   "ref": "",
@@ -44025,6 +44133,20 @@
       "mina": "be Izràɛlviwo ne tù èwui",
       "trad": "que les Israélites forgent des épées",
       "ref": "1 Samuel 13:19"
+     }
+    ]
+   },
+   {
+    "sens": "monter, sortir (en parlant de la fumée)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Àzìzɔ ɖe tù so yebe ŋɔ̀ti mè",
+      "trad": "une fumée monta de ses narines",
+      "ref": "2 Samuel 22:9"
      }
     ]
    }
@@ -55422,7 +55544,25 @@
   "exemple": "mu gbà trɔva ŋùgbe ò",
   "trad": "qu'il ne revienne pas en arrière",
   "ref": "Luc 17:31",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "revenir en arrière",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 17:31",
+     "2 Samuel 22:38"
+    ],
+    "exemples": [
+     {
+      "mina": "mu gbà trɔva ŋùgbe ò",
+      "trad": "qu'il ne revienne pas en arrière",
+      "ref": "Luc 17:31"
+     }
+    ],
+    "var": "trɔ va ŋùgbe"
+   }
+  ]
  },
  {
   "mot": "tsi djodjodjoe",
@@ -59303,7 +59443,30 @@
   "exemple": "trɔ tɛ̰ ŋùkuvi do wo",
   "trad": "les menacèrent encore",
   "ref": "Actes 4:21",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "menacer",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 4:21",
+     "2 Samuel 22:28"
+    ],
+    "exemples": [
+     {
+      "mina": "trɔ tɛ̰ ŋùkuvi do wo",
+      "trad": "les menacèrent encore",
+      "ref": "Actes 4:21"
+     },
+     {
+      "mina": "wò tɛ̰na ŋùkuvi ɖo àmè kèwo kɔna woa ɖokoewo yìdjia",
+      "trad": "tu fais les gros yeux à ceux qui s'élèvent eux-mêmes",
+      "ref": "2 Samuel 22:28"
+     }
+    ],
+    "var": "tɛ̰ ŋùkuvi ɖo"
+   }
+  ]
  },
  {
   "mot": "djè àgla",
@@ -62140,7 +62303,24 @@
   "exemple": "eye èsɔ kùtɔa la gɛ̰, sɔ èkpomè tù ànyi",
   "trad": "et le cavalier tombera, le dos contre terre",
   "ref": "Genèse 49:17",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dos",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 49:17",
+     "2 Samuel 22:45"
+    ],
+    "exemples": [
+     {
+      "mina": "eye èsɔ kùtɔa la gɛ̰, sɔ èkpomè tù ànyi",
+      "trad": "et le cavalier tombera, le dos contre terre",
+      "ref": "Genèse 49:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èkpòvitɔ",
@@ -63061,7 +63241,25 @@
   "exemple": "zɔ̰ ɖo ɖoɖo sa̰tɔ̀a nu",
   "trad": "selon l'usage d'avant",
   "ref": "Genèse 40:13",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "suivre, agir selon",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 40:13",
+     "1 Samuel 8:3",
+     "2 Samuel 22:22"
+    ],
+    "exemples": [
+     {
+      "mina": "zɔ̰ ɖo ɖoɖo sa̰tɔ̀a nu",
+      "trad": "selon l'usage d'avant",
+      "ref": "Genèse 40:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do èkà ève na",
@@ -67433,13 +67631,14 @@
   "exemple": "wò la wla àdɔ̀kùnu àdodoe ɖɛ",
   "trad": "tu mettras de côté une vraie richesse",
   "ref": "Tobit 4:9",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "mettre de côté, mettre en réserve",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 4:9"
+     "Tobit 4:9",
+     "2 Samuel 23:5"
     ],
     "exemples": [
      {
@@ -68404,16 +68603,22 @@
     "statut": "confirmé",
     "preuves": [
      "Tobit 5:15",
-     "Tobit 10:13"
+     "Tobit 10:13",
+     "2 Samuel 22:36"
     ],
     "exemples": [
      {
       "mina": "àpo àmè djikpɔkpɔa ku èvi nyèa tɔ̀ lè ɖèka",
       "trad": "ton entretien et celui de mon fils seront pareils",
       "ref": "Tobit 5:15"
+     },
+     {
+      "mina": "àpo lɔ̰lɔ̰ be àmè dji kpɔkpɔ le do mù ŋusɛ̰",
+      "trad": "ton amour, qui veille sur l'homme, me donne de la force",
+      "ref": "2 Samuel 22:36"
      }
     ],
-    "var": "àmèdjikpɔkpɔ"
+    "var": "àmèdjikpɔkpɔ, àmè dji kpɔkpɔ"
    }
   ]
  },
@@ -76636,13 +76841,14 @@
   "exemple": "mì sumɔ ɛ̀ lè ànùkuawɔ̀wɔ mè",
   "trad": "servez-le avec fidélité",
   "ref": "1 Samuel 12:24",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "fidélité, le fait d'agir avec fidélité",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 12:24"
+     "1 Samuel 12:24",
+     "2 Samuel 22:21"
     ],
     "exemples": [
      {
@@ -76650,7 +76856,8 @@
       "trad": "servez-le avec fidélité",
       "ref": "1 Samuel 12:24"
      }
-    ]
+    ],
+    "var": "ànùkua wɔ̀wɔ"
    }
   ]
  },
@@ -78582,7 +78789,7 @@
  {
   "mot": "babla",
   "cat": "adjectif",
-  "sens": "caillé, pris en masse (nyìnɔsi babla : fromage)",
+  "sens": "caillé, pris en masse (nyìnɔsi babla : fromage), épais",
   "exemple": "Sɔ nyìnɔsi babla èwo kèawo",
   "trad": "porte ces dix fromages",
   "ref": "1 Samuel 17:18",
@@ -78600,6 +78807,21 @@
       "mina": "Sɔ nyìnɔsi babla èwo kèawo",
       "trad": "porte ces dix fromages",
       "ref": "1 Samuel 17:18"
+     }
+    ]
+   },
+   {
+    "sens": "épais",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 2:19",
+     "2 Samuel 22:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Lili babla ɖe lè àfɔ̀ gɔ̰mè na ɛ̀",
+      "trad": "un nuage épais était sous ses pieds",
+      "ref": "2 Samuel 22:10"
      }
     ]
    }
@@ -82277,7 +82499,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 28:15",
-     "1 Samuel 28:16"
+     "1 Samuel 28:16",
+     "2 Samuel 22:41"
     ],
     "exemples": [
      {
@@ -83047,13 +83270,14 @@
   "exemple": "Ènyè ye wù Tɔhonɔ̀ be àmèsìamìnaa",
   "trad": "C'est moi qui ai tué celui que le Seigneur a oint",
   "ref": "2 Samuel 1:16",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "personne ointe, celui que Dieu a choisi",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 1:16"
+     "2 Samuel 1:16",
+     "2 Samuel 23:1"
     ],
     "exemples": [
      {
@@ -83364,7 +83588,9 @@
     "statut": "confirmé",
     "preuves": [
      "2 Samuel 1:27",
-     "2 Samuel 21:5"
+     "2 Samuel 21:5",
+     "2 Samuel 22:39",
+     "2 Samuel 22:41"
     ],
     "exemples": [
      {
@@ -83376,9 +83602,14 @@
       "mina": "be yè tsrɔ̰ mi gbidi",
       "trad": "de nous détruire complètement",
       "ref": "2 Samuel 21:5"
+     },
+     {
+      "mina": "mù tsrɔ̰ èkɛ̰tɔ nyèwo gbidi-gbidi",
+      "trad": "j'ai exterminé mes ennemis complètement",
+      "ref": "2 Samuel 22:41"
      }
     ],
-    "var": "gbidi"
+    "var": "gbidi, gbidi-gbidi"
    }
   ]
  },
@@ -84666,13 +84897,14 @@
   "exemple": "wàlɛbɛ kè be le klo ènu lè ye ɖokoe ŋuti",
   "trad": "pendant qu'il se découvrait",
   "ref": "2 Samuel 6:20",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "découvrir, mettre à nu (litt. ôter la chose du corps)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 6:20"
+     "2 Samuel 6:20",
+     "2 Samuel 22:16"
     ],
     "exemples": [
      {
@@ -88084,13 +88316,14 @@
   "exemple": "la dɔ̰ wo yì kɔ̀ ɖo ètɔ̀ wɔ̀-àda̰a mè",
   "trad": "nous les traînerons pour les jeter dans le torrent furieux",
   "ref": "2 Samuel 17:13",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "torrent furieux",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 17:13"
+     "2 Samuel 17:13",
+     "2 Samuel 22:5"
     ],
     "exemples": [
      {
@@ -88392,13 +88625,14 @@
   "exemple": "àtidji be àyi, èklùi, ku nuku mèmewo",
   "trad": "des fèves, des lentilles et des grains cuits",
   "ref": "2 Samuel 17:28",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "lentille",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 17:28"
+     "2 Samuel 17:28",
+     "2 Samuel 23:11"
     ],
     "exemples": [
      {
@@ -89653,6 +89887,831 @@
       "mina": "E djige lè Izràɛlviwo ŋuti",
       "trad": "il provoqua les Israélites",
       "ref": "2 Samuel 21:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àvlìmè",
+  "cat": "nom",
+  "sens": "abîme, séjour des morts",
+  "exemple": "wàlɛbɛ kè àvlìmè be èkàwo xasa do mù",
+  "trad": "pendant que les cordes du séjour des morts s'enroulaient autour de moi",
+  "ref": "2 Samuel 22:6",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "abîme, séjour des morts",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 8:31",
+     "2 Samuel 22:6"
+    ],
+    "exemples": [
+     {
+      "mina": "wàlɛbɛ kè àvlìmè be èkàwo xasa do mù",
+      "trad": "pendant que les cordes du séjour des morts s'enroulaient autour de moi",
+      "ref": "2 Samuel 22:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xɔ̀namètɔ",
+  "cat": "nom",
+  "sens": "sauveur (litt. celui qui secourt quelqu'un)",
+  "exemple": "xɔ̀namètɔ ɖekpe mu lè na wo ò",
+  "trad": "il n'y avait aucun sauveur pour eux",
+  "ref": "2 Samuel 22:42",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sauveur (litt. celui qui secourt quelqu'un)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:14",
+     "2 Samuel 22:3",
+     "2 Samuel 22:42"
+    ],
+    "exemples": [
+     {
+      "mina": "xɔ̀namètɔ ɖekpe mu lè na wo ò",
+      "trad": "il n'y avait aucun sauveur pour eux",
+      "ref": "2 Samuel 22:42"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èvuɛ̰djɔ̀djɔ",
+  "cat": "nom",
+  "sens": "malheur (litt. le mal qui arrive)",
+  "exemple": "èvuɛ̰djɔ̀djɔ be ètɔ̀ wɔ̀ada̰wo le blù do mùa",
+  "trad": "les torrents furieux du malheur grondaient contre moi",
+  "ref": "2 Samuel 22:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "malheur (litt. le mal qui arrive)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:5"
+    ],
+    "exemples": [
+     {
+      "mina": "èvuɛ̰djɔ̀djɔ be ètɔ̀ wɔ̀ada̰wo le blù do mùa",
+      "trad": "les torrents furieux du malheur grondaient contre moi",
+      "ref": "2 Samuel 22:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Kerubì",
+  "cat": "nom",
+  "sens": "chérubin",
+  "exemple": "Eye be gbà do Kerubì ɖe",
+  "trad": "et il monta aussi un chérubin",
+  "ref": "2 Samuel 22:11",
+  "statut": "confirmé",
+  "partie": "biblique",
+  "acceptions": [
+   {
+    "sens": "chérubin",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 4:4",
+     "2 Samuel 6:2",
+     "2 Samuel 22:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye be gbà do Kerubì ɖe",
+      "trad": "et il monta aussi un chérubin",
+      "ref": "2 Samuel 22:11"
+     }
+    ],
+    "var": "Kèrubim"
+   }
+  ]
+ },
+ {
+  "mot": "gbɔ̀djɔ̀gbɔdjɔ",
+  "cat": "nom",
+  "sens": "faiblesse",
+  "exemple": "Wo va djè dji nyè, àpe gbɔ̀djɔ̀gbɔdjɔ gbè",
+  "trad": "ils se sont jetés sur moi, au jour de ma faiblesse",
+  "ref": "2 Samuel 22:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faiblesse",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo va djè dji nyè, àpe gbɔ̀djɔ̀gbɔdjɔ gbè",
+      "trad": "ils se sont jetés sur moi, au jour de ma faiblesse",
+      "ref": "2 Samuel 22:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gba ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "s'appuyer sur",
+  "exemple": "mù gba ɖo e ŋuti",
+  "trad": "je me suis appuyé sur lui",
+  "ref": "2 Samuel 22:19",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'appuyer sur",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:19"
+    ],
+    "exemples": [
+     {
+      "mina": "mù gba ɖo e ŋuti",
+      "trad": "je me suis appuyé sur lui",
+      "ref": "2 Samuel 22:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zɛ̰ to àkpa ɖèka na",
+  "cat": "expression",
+  "sens": "s'écarter de (litt. passer d'un côté)",
+  "exemple": "nyè mu zɛ̰nà to àkpa ɖèka na yebe ɖoɖowo ò",
+  "trad": "je ne m'écarte pas de ses règles",
+  "ref": "2 Samuel 22:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'écarter de (litt. passer d'un côté)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:23"
+    ],
+    "exemples": [
+     {
+      "mina": "nyè mu zɛ̰nà to àkpa ɖèka na yebe ɖoɖowo ò",
+      "trad": "je ne m'écarte pas de ses règles",
+      "ref": "2 Samuel 22:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgɔ̀ màɖo",
+  "cat": "expression",
+  "sens": "sans faute (litt. sans avoir de faute)",
+  "exemple": "àmè kè lè àgɔ̀ màɖoa",
+  "trad": "celui qui est sans faute",
+  "ref": "2 Samuel 22:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sans faute (litt. sans avoir de faute)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:26"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kè lè àgɔ̀ màɖoa",
+      "trad": "celui qui est sans faute",
+      "ref": "2 Samuel 22:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dà àŋù",
+  "cat": "syntagme verbal",
+  "sens": "tirer à l'arc, tendre l'arc",
+  "exemple": "nana àbɔ nyèwo teŋu dànà gàdjɛ̰ be àŋù",
+  "trad": "il fait que mes bras peuvent tendre l'arc de bronze",
+  "ref": "2 Samuel 22:35",
+  "statut": "attesté",
+  "nom": "àŋù",
+  "verbe": "dà",
+  "acceptions": [
+   {
+    "sens": "tirer à l'arc, tendre l'arc",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:35"
+    ],
+    "exemples": [
+     {
+      "mina": "nana àbɔ nyèwo teŋu dànà gàdjɛ̰ be àŋù",
+      "trad": "il fait que mes bras peuvent tendre l'arc de bronze",
+      "ref": "2 Samuel 22:35"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àŋù",
+  "cat": "nom",
+  "sens": "arc",
+  "exemple": "gàdjɛ̰ be àŋù kè sɛ̰ŋu wuawo keŋu",
+  "trad": "l'arc de bronze le plus dur de tous",
+  "ref": "2 Samuel 22:35",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "arc",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:35"
+    ],
+    "exemples": [
+     {
+      "mina": "gàdjɛ̰ be àŋù kè sɛ̰ŋu wuawo keŋu",
+      "trad": "l'arc de bronze le plus dur de tous",
+      "ref": "2 Samuel 22:35"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "klɛ̰ èkpe",
+  "cat": "syntagme verbal",
+  "sens": "heurter une pierre, trébucher",
+  "exemple": "eye nyè mu klɛ̰nà èkpe ò",
+  "trad": "et je ne trébuche pas sur une pierre",
+  "ref": "2 Samuel 22:37",
+  "statut": "confirmé",
+  "nom": "èkpe",
+  "verbe": "klɛ̰",
+  "acceptions": [
+   {
+    "sens": "heurter une pierre, trébucher",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 4:11",
+     "2 Samuel 22:37"
+    ],
+    "exemples": [
+     {
+      "mina": "eye nyè mu klɛ̰nà èkpe ò",
+      "trad": "et je ne trébuche pas sur une pierre",
+      "ref": "2 Samuel 22:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ha̰nyà ha̰nyà",
+  "cat": "idéophone",
+  "sens": "en miettes",
+  "exemple": "Mù gba̰ wo ha̰nyà ha̰nyà",
+  "trad": "je les ai brisés en miettes",
+  "ref": "2 Samuel 22:43",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "en miettes",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:43"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù gba̰ wo ha̰nyà ha̰nyà",
+      "trad": "je les ai brisés en miettes",
+      "ref": "2 Samuel 22:43"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bàba",
+  "cat": "nom",
+  "sens": "boue",
+  "exemple": "sìgbè èkpa dòmè be bàba nène",
+  "trad": "comme la boue des ruelles",
+  "ref": "2 Samuel 22:43",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "boue",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:43"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè èkpa dòmè be bàba nène",
+      "trad": "comme la boue des ruelles",
+      "ref": "2 Samuel 22:43"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkpa dòmè",
+  "cat": "nom",
+  "sens": "ruelle (litt. entre les clôtures)",
+  "exemple": "sìgbè èkpa dòmè be bàba nène",
+  "trad": "comme la boue des ruelles",
+  "ref": "2 Samuel 22:43",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ruelle (litt. entre les clôtures)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:43"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè èkpa dòmè be bàba nène",
+      "trad": "comme la boue des ruelles",
+      "ref": "2 Samuel 22:43"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lìlì àsi èkpomè na",
+  "cat": "expression",
+  "sens": "flatter (litt. passer la main dans le dos à)",
+  "exemple": "Àmèdjroviwo va le lìlì àsi èkpomè na mù",
+  "trad": "des étrangers viennent me passer la main dans le dos",
+  "ref": "2 Samuel 22:45",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "flatter (litt. passer la main dans le dos à)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:45"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmèdjroviwo va le lìlì àsi èkpomè na mù",
+      "trad": "des étrangers viennent me passer la main dans le dos",
+      "ref": "2 Samuel 22:45"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ètamèsɛ̰tɔ",
+  "cat": "nom",
+  "sens": "personne à la tête dure",
+  "exemple": "Wò na, mù ɖù ètamèsɛ̰tɔwo dji",
+  "trad": "tu m'as fait vaincre les gens à la tête dure",
+  "ref": "2 Samuel 22:49",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "personne à la tête dure",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 22:49"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò na, mù ɖù ètamèsɛ̰tɔwo dji",
+      "trad": "tu m'as fait vaincre les gens à la tête dure",
+      "ref": "2 Samuel 22:49"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènyà gbɔ̰gblɔ̰",
+  "cat": "nom",
+  "sens": "parole dite, paroles",
+  "exemple": "David be ènyà gbɔ̰gblɔ̰ kpɔ̀tɛawo",
+  "trad": "les dernières paroles de David",
+  "ref": "2 Samuel 23:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "parole dite, paroles",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 19:15",
+     "2 Samuel 23:1"
+    ],
+    "exemples": [
+     {
+      "mina": "David be ènyà gbɔ̰gblɔ̰ kpɔ̀tɛawo",
+      "trad": "les dernières paroles de David",
+      "ref": "2 Samuel 23:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kɔ ɖo èdji",
+  "cat": "expression",
+  "sens": "élever",
+  "exemple": "ŋusù kè wo kɔ ɖo èdjia",
+  "trad": "l'homme qu'on a élevé",
+  "ref": "2 Samuel 23:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "élever",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 23:1"
+    ],
+    "exemples": [
+     {
+      "mina": "ŋusù kè wo kɔ ɖo èdjia",
+      "trad": "l'homme qu'on a élevé",
+      "ref": "2 Samuel 23:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɔ̀ gbalo",
+  "cat": "nom",
+  "sens": "main nue, main vide",
+  "exemple": "Àmè ɖe mu sɔna àlɔ̀ gbalo, sɔ lɔna ɛ̀ ò",
+  "trad": "personne ne les ramasse à main nue",
+  "ref": "2 Samuel 23:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "main nue, main vide",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 23:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè ɖe mu sɔna àlɔ̀ gbalo, sɔ lɔna ɛ̀ ò",
+      "trad": "personne ne les ramasse à main nue",
+      "ref": "2 Samuel 23:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gàkpo",
+  "cat": "nom",
+  "sens": "fer",
+  "exemple": "ɖo la sɔ gàkpo ku gàdjɛ̰ ɖo àsi",
+  "trad": "il doit prendre en main du fer et du bronze",
+  "ref": "2 Samuel 23:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 4:22",
+     "2 Samuel 23:7"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo la sɔ gàkpo ku gàdjɛ̰ ɖo àsi",
+      "trad": "il doit prendre en main du fer et du bronze",
+      "ref": "2 Samuel 23:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ … ɖo àsi",
+  "cat": "expression",
+  "sens": "prendre en main",
+  "exemple": "Edjiptè ŋusùa sɔ èhua̰ ɖo àsi",
+  "trad": "l'Égyptien avait en main une lance",
+  "ref": "2 Samuel 23:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prendre en main",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 23:7",
+     "2 Samuel 23:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Edjiptè ŋusùa sɔ èhua̰ ɖo àsi",
+      "trad": "l'Égyptien avait en main une lance",
+      "ref": "2 Samuel 23:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ka̰lìnu",
+  "cat": "nom",
+  "sens": "exploit (litt. chose de brave)",
+  "exemple": "Ka̰lìnu kè ŋusù àhùawɔ̀tɔ kèawo wɔ̀a ye nyì ekèa",
+  "trad": "voilà l'exploit que firent ces guerriers",
+  "ref": "2 Samuel 23:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "exploit (litt. chose de brave)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 23:17",
+     "2 Samuel 23:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Ka̰lìnu kè ŋusù àhùawɔ̀tɔ kèawo wɔ̀a ye nyì ekèa",
+      "trad": "voilà l'exploit que firent ces guerriers",
+      "ref": "2 Samuel 23:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àbɔ ku",
+  "cat": "expression",
+  "sens": "(àbɔ ku X) le bras de X est épuisé, engourdi",
+  "exemple": "kaka na gà kè mè àbɔ va ku ì vɔ̀a",
+  "trad": "jusqu'au moment où son bras fut épuisé",
+  "ref": "2 Samuel 23:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(àbɔ ku X) le bras de X est épuisé, engourdi",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 23:10"
+    ],
+    "exemples": [
+     {
+      "mina": "kaka na gà kè mè àbɔ va ku ì vɔ̀a",
+      "trad": "jusqu'au moment où son bras fut épuisé",
+      "ref": "2 Samuel 23:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xa … be ènu za̰za̰",
+  "cat": "expression",
+  "sens": "dépouiller, prendre les affaires de",
+  "exemple": "wo va xa gba̰da̰gba̰ kèwo ye tsi ànyigba̰awo be ènu za̰za̰wo",
+  "trad": "ils vinrent dépouiller les soldats tombés à terre",
+  "ref": "2 Samuel 23:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "dépouiller, prendre les affaires de",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 23:10"
+    ],
+    "exemples": [
+     {
+      "mina": "wo va xa gba̰da̰gba̰ kèwo ye tsi ànyigba̰awo be ènu za̰za̰wo",
+      "trad": "ils vinrent dépouiller les soldats tombés à terre",
+      "ref": "2 Samuel 23:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èklui-gblè",
+  "cat": "nom",
+  "sens": "champ de lentilles",
+  "exemple": "àfi kè èklui-gblè ɖe lèa",
+  "trad": "là où il y avait un champ de lentilles",
+  "ref": "2 Samuel 23:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "champ de lentilles",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 23:11"
+    ],
+    "exemples": [
+     {
+      "mina": "àfi kè èklui-gblè ɖe lèa",
+      "trad": "là où il y avait un champ de lentilles",
+      "ref": "2 Samuel 23:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè èdjro",
+  "cat": "syntagme verbal",
+  "sens": "exprimer un désir",
+  "exemple": "David ɖè èdjro kèa gblɔ̰",
+  "trad": "David exprima ce désir",
+  "ref": "2 Samuel 23:15",
+  "statut": "attesté",
+  "nom": "èdjro",
+  "verbe": "ɖè",
+  "acceptions": [
+   {
+    "sens": "exprimer un désir",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 23:15"
+    ],
+    "exemples": [
+     {
+      "mina": "David ɖè èdjro kèa gblɔ̰",
+      "trad": "David exprima ce désir",
+      "ref": "2 Samuel 23:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bu àgbè",
+  "cat": "syntagme verbal",
+  "sens": "perdre la vie",
+  "exemple": "wo mu vɔ̰ be yèwo la bu yèwo be àgbè ò",
+  "trad": "ils n'ont pas eu peur de perdre la vie",
+  "ref": "2 Samuel 23:17",
+  "statut": "confirmé",
+  "nom": "àgbè",
+  "verbe": "bu",
+  "acceptions": [
+   {
+    "sens": "perdre la vie",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 15:33",
+     "2 Samuel 18:8",
+     "2 Samuel 23:17"
+    ],
+    "exemples": [
+     {
+      "mina": "wo mu vɔ̰ be yèwo la bu yèwo be àgbè ò",
+      "trad": "ils n'ont pas eu peur de perdre la vie",
+      "ref": "2 Samuel 23:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyikɔ ɖì",
+  "cat": "expression",
+  "sens": "le nom est célèbre (litt. résonne)",
+  "exemple": "Ekèa na be yebe nyikɔ ɖì lè àmè ètɔ̰awo dòmè",
+  "trad": "cela rendit son nom célèbre parmi les trois hommes",
+  "ref": "2 Samuel 23:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le nom est célèbre (litt. résonne)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 18:30",
+     "Luc 5:15",
+     "2 Samuel 23:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekèa na be yebe nyikɔ ɖì lè àmè ètɔ̰awo dòmè",
+      "trad": "cela rendit son nom célèbre parmi les trois hommes",
+      "ref": "2 Samuel 23:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èsì-wɔ",
+  "cat": "nom",
+  "sens": "neige (litt. farine d'eau)",
+  "exemple": "lè àvìvɔ hùenu kè èsì-wɔ le djàa",
+  "trad": "à la saison froide, quand la neige tombait",
+  "ref": "2 Samuel 23:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "neige (litt. farine d'eau)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 23:20"
+    ],
+    "exemples": [
+     {
+      "mina": "lè àvìvɔ hùenu kè èsì-wɔ le djàa",
+      "trad": "à la saison froide, quand la neige tombait",
+      "ref": "2 Samuel 23:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kàkò",
+  "cat": "adjectif",
+  "sens": "géant, imposant",
+  "exemple": "Benayahu kèa ke ye wù Edjiptè ŋusù kàkò ɖe",
+  "trad": "c'est ce Benaya qui tua un Égyptien géant",
+  "ref": "2 Samuel 23:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "géant, imposant",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 23:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Benayahu kèa ke ye wù Edjiptè ŋusù kàkò ɖe",
+      "trad": "c'est ce Benaya qui tua un Égyptien géant",
+      "ref": "2 Samuel 23:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èmɔ̰-zɔ̰kpò",
+  "cat": "nom",
+  "sens": "bâton de marche",
+  "exemple": "Benayahu ya zɔ̰ ɖo ŋusùa dji ku yebe èmɔ̰-zɔ̰kpò",
+  "trad": "Benaya marcha sur l'homme avec son bâton de marche",
+  "ref": "2 Samuel 23:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "bâton de marche",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 23:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Benayahu ya zɔ̰ ɖo ŋusùa dji ku yebe èmɔ̰-zɔ̰kpò",
+      "trad": "Benaya marcha sur l'homme avec son bâton de marche",
+      "ref": "2 Samuel 23:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "Amɔ̀nvi",
+  "cat": "nom",
+  "sens": "Ammonite",
+  "exemple": "Sɛlɛk, Amɔ̀nvia",
+  "trad": "Sélec, l'Ammonite",
+  "ref": "2 Samuel 23:37",
+  "statut": "attesté",
+  "partie": "biblique",
+  "acceptions": [
+   {
+    "sens": "Ammonite",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 23:37"
+    ],
+    "exemples": [
+     {
+      "mina": "Sɛlɛk, Amɔ̀nvia",
+      "trad": "Sélec, l'Ammonite",
+      "ref": "2 Samuel 23:37"
      }
     ]
    }
