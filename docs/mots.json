@@ -12210,7 +12210,7 @@
   "acceptions": [
    {
     "sens": "plaire à, trouver grâce auprès de",
-    "var": "djè … ŋùmè",
+    "var": "djè … ŋùmè, djè ŋùku mè na",
     "exemples": [
      {
       "mina": "djè ŋùmè na Tɔhonɔ̀",
@@ -12221,8 +12221,18 @@
       "mina": "Ne mù teŋu djè mìabe ŋùmèa",
       "trad": "si je peux vous plaire",
       "ref": "Genèse 50:4"
+     },
+     {
+      "mina": "Salomɔ̀n be biɔbiɔa djè ŋùku mè na Tɔhonɔ̀",
+      "trad": "la demande de Salomon plut au Seigneur",
+      "ref": "1 Rois 3:10"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 4:4",
+     "1 Rois 3:10"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -18478,7 +18488,24 @@
   "exemple": "ku yebe ètopòɖotɔ Àhuzàt",
   "trad": "avec son conseiller Ahouzath",
   "ref": "Genèse 26:26",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "conseiller, « celui qui donne l'avis »",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 26:26",
+     "1 Rois 4:5"
+    ],
+    "exemples": [
+     {
+      "mina": "ku yebe ètopòɖotɔ Àhuzàt",
+      "trad": "avec son conseiller Ahouzath",
+      "ref": "Genèse 26:26"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ètotrìtɔ",
@@ -33858,7 +33885,8 @@
     "statut": "confirmé",
     "preuves": [
      "Genèse 41:33",
-     "1 Rois 2:9"
+     "1 Rois 2:9",
+     "1 Rois 3:12"
     ],
     "exemples": [
      {
@@ -43252,7 +43280,28 @@
   "exemple": "na be e trɔ zṵ àmè ga̰ tɔ̀xɛ ɖe",
   "trad": "ont fait de lui un homme particulièrement grand",
   "ref": "Genèse 24:35",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "particulier, spécial",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 24:35",
+     "1 Rois 3:12",
+     "1 Rois 3:28",
+     "1 Rois 4:5",
+     "Genèse 50:11"
+    ],
+    "exemples": [
+     {
+      "mina": "na be e trɔ zṵ àmè ga̰ tɔ̀xɛ ɖe",
+      "trad": "ont fait de lui un homme particulièrement grand",
+      "ref": "Genèse 24:35"
+     }
+    ],
+    "var": "tɔ̀hɛ"
+   }
+  ]
  },
  {
   "mot": "tɔ̀nà",
@@ -50963,7 +51012,25 @@
   "exemple": "Lè funua",
   "trad": "là",
   "ref": "Genèse 38:2",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "là",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 38:2",
+     "1 Rois 3:3",
+     "1 Rois 3:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè funua",
+      "trad": "là",
+      "ref": "Genèse 38:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dɔ̰ kudo",
@@ -56793,7 +56860,24 @@
   "exemple": "za̰ ènu wòwo yàkà yàkà ku àhasìwɔ̀tɔwo …",
   "trad": "a gaspillé tes biens avec des prostituées …",
   "ref": "Luc 15:30",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prostituée, adultère",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 15:30",
+     "1 Rois 3:16"
+    ],
+    "exemples": [
+     {
+      "mina": "za̰ ènu wòwo yàkà yàkà ku àhasìwɔ̀tɔwo …",
+      "trad": "a gaspillé tes biens avec des prostituées …",
+      "ref": "Luc 15:30"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àhànùmu",
@@ -70121,13 +70205,14 @@
   "exemple": "wo tɔ ènuɖùɖu ku ènunùnu",
   "trad": "ils se mirent à manger et à boire",
   "ref": "Tobit 7:14",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "le fait de boire, boisson",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 7:14"
+     "Tobit 7:14",
+     "1 Rois 4:20"
     ],
     "exemples": [
      {
@@ -85904,13 +85989,14 @@
   "exemple": "àpo nupo pòpowo nyi nyàwototo",
   "trad": "tes paroles sont vérité",
   "ref": "2 Samuel 7:28",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "vérité",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 7:28"
+     "2 Samuel 7:28",
+     "1 Rois 3:6"
     ],
     "exemples": [
      {
@@ -91335,7 +91421,8 @@
     "statut": "confirmé",
     "preuves": [
      "Marc 14:26",
-     "2 Samuel 24:25"
+     "2 Samuel 24:25",
+     "1 Rois 3:15"
     ],
     "exemples": [
      {
@@ -91827,13 +91914,14 @@
   "exemple": "Na ne woa kpɔ gomè lè àpo nuɖùkplɔ̰ ŋuti",
   "trad": "fais qu'ils aient part à ta table",
   "ref": "1 Rois 2:7",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "table à manger",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 2:7"
+     "1 Rois 2:7",
+     "1 Rois 3:15"
     ],
     "exemples": [
      {
@@ -91841,7 +91929,8 @@
       "trad": "fais qu'ils aient part à ta table",
       "ref": "1 Rois 2:7"
      }
-    ]
+    ],
+    "var": "ènuɖùkplɔ̰"
    }
   ]
  },
@@ -92179,6 +92268,474 @@
      }
     ],
     "var": "èku nyànyra̰"
+   }
+  ]
+ },
+ {
+  "mot": "ku edji vɔ",
+  "cat": "expression",
+  "sens": "et plus (après un nombre)",
+  "exemple": "Salomɔ̀n wù èla̰ àkpe ɖèka ku edjivɔwo",
+  "trad": "Salomon tua mille bêtes et plus",
+  "ref": "1 Rois 3:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "et plus (après un nombre)",
+    "var": "ku edjivɔ",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 21:20",
+     "1 Samuel 18:7",
+     "1 Rois 3:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Salomɔ̀n wù èla̰ àkpe ɖèka ku edjivɔwo",
+      "trad": "Salomon tua mille bêtes et plus",
+      "ref": "1 Rois 3:4"
+     },
+     {
+      "mina": "David ya wù àmè hotu ku hotu dji vɔwo",
+      "trad": "David, lui, a tué des milliers et des milliers d'hommes",
+      "ref": "1 Samuel 18:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo ènuɖùkplɔ̰",
+  "cat": "syntagme verbal",
+  "sens": "dresser la table, offrir un repas",
+  "exemple": "e na wo ɖo ènuɖùkplɔ̰ na yebe sumɔ̰viwo kpata",
+  "trad": "il fit dresser la table pour tous ses serviteurs",
+  "ref": "1 Rois 3:15",
+  "statut": "confirmé",
+  "nom": "ènuɖùkplɔ̰",
+  "verbe": "ɖo",
+  "acceptions": [
+   {
+    "sens": "dresser la table, offrir un repas",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 40:20",
+     "1 Rois 3:15"
+    ],
+    "exemples": [
+     {
+      "mina": "e na wo ɖo ènuɖùkplɔ̰ na yebe sumɔ̰viwo kpata",
+      "trad": "il fit dresser la table pour tous ses serviteurs",
+      "ref": "1 Rois 3:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgbènɔ̀nɔ",
+  "cat": "nom",
+  "sens": "le fait de vivre, existence",
+  "exemple": "lè àpo àgbènɔ̀nɔ hùenu",
+  "trad": "durant toute ton existence",
+  "ref": "1 Rois 3:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le fait de vivre, existence",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 12:44",
+     "1 Rois 3:13"
+    ],
+    "exemples": [
+     {
+      "mina": "lè àpo àgbènɔ̀nɔ hùenu",
+      "trad": "durant toute ton existence",
+      "ref": "1 Rois 3:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "biɔbiɔ",
+  "cat": "nom",
+  "sens": "demande",
+  "exemple": "Salomɔ̀n be biɔbiɔa djè ŋùku mè na Tɔhonɔ̀",
+  "trad": "la demande de Salomon plut au Seigneur",
+  "ref": "1 Rois 3:10",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "demande",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 2:23",
+     "1 Rois 3:10",
+     "1 Rois 3:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Salomɔ̀n be biɔbiɔa djè ŋùku mè na Tɔhonɔ̀",
+      "trad": "la demande de Salomon plut au Seigneur",
+      "ref": "1 Rois 3:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djɔ̀djɔɛsòso",
+  "cat": "nom",
+  "sens": "justice, droiture (litt. le fait de trancher droit)",
+  "exemple": "lè nyàwototo, ànùkua kudo djɔ̀djɔɛsòso mè",
+  "trad": "dans la vérité, la fidélité et la droiture",
+  "ref": "1 Rois 3:6",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "justice, droiture (litt. le fait de trancher droit)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 3:6",
+     "1 Rois 3:11"
+    ],
+    "exemples": [
+     {
+      "mina": "lè nyàwototo, ànùkua kudo djɔ̀djɔɛsòso mè",
+      "trad": "dans la vérité, la fidélité et la droiture",
+      "ref": "1 Rois 3:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènunyannya",
+  "cat": "nom",
+  "sens": "connaissance, intelligence (litt. le fait de savoir des choses)",
+  "exemple": "na àpo sumɔ̰via èdjì kè ɖo ènunyannya",
+  "trad": "donne à ton serviteur un cœur qui a la connaissance",
+  "ref": "1 Rois 3:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "connaissance, intelligence (litt. le fait de savoir des choses)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 3:9"
+    ],
+    "exemples": [
+     {
+      "mina": "na àpo sumɔ̰via èdjì kè ɖo ènunyannya",
+      "trad": "donne à ton serviteur un cœur qui a la connaissance",
+      "ref": "1 Rois 3:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vɔsa tèpe",
+  "cat": "nom",
+  "sens": "lieu de sacrifice",
+  "exemple": "funu ye nyi vɔsa tèpe kè bɔ̀nà àmè sùgbɔa",
+  "trad": "c'était là le lieu de sacrifice qui rassemblait beaucoup de gens",
+  "ref": "1 Rois 3:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "lieu de sacrifice",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 3:4"
+    ],
+    "exemples": [
+     {
+      "mina": "funu ye nyi vɔsa tèpe kè bɔ̀nà àmè sùgbɔa",
+      "trad": "c'était là le lieu de sacrifice qui rassemblait beaucoup de gens",
+      "ref": "1 Rois 3:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖè lɔ̰lɔ̰ … fiɔ",
+  "cat": "expression",
+  "sens": "montrer son amour",
+  "exemple": "sɔ ɖènà lɔ̰lɔ̰ kè e ɖo na Tɔhonɔ̀a fiɔ",
+  "trad": "montrant ainsi l'amour qu'il avait pour le Seigneur",
+  "ref": "1 Rois 3:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "montrer son amour",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 19:19",
+     "1 Rois 3:3"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ ɖènà lɔ̰lɔ̰ kè e ɖo na Tɔhonɔ̀a fiɔ",
+      "trad": "montrant ainsi l'amour qu'il avait pour le Seigneur",
+      "ref": "1 Rois 3:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgbè dìdì",
+  "cat": "nom",
+  "sens": "longue vie",
+  "exemple": "mù la na wò àgbè dìdì",
+  "trad": "je te donnerai une longue vie",
+  "ref": "1 Rois 3:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "longue vie",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 3:11",
+     "1 Rois 3:14"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la na wò àgbè dìdì",
+      "trad": "je te donnerai une longue vie",
+      "ref": "1 Rois 3:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènyà hɛ̰hɛ̰",
+  "cat": "nom",
+  "sens": "dispute",
+  "exemple": "wo àmè èvèawo tɔ ènyà hɛ̰hɛ̰ lè èfìɔ be ŋùku mè",
+  "trad": "ces deux personnes se mirent à se disputer sous les yeux du roi",
+  "ref": "1 Rois 3:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "dispute",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 3:22"
+    ],
+    "exemples": [
+     {
+      "mina": "wo àmè èvèawo tɔ ènyà hɛ̰hɛ̰ lè èfìɔ be ŋùku mè",
+      "trad": "ces deux personnes se mirent à se disputer sous les yeux du roi",
+      "ref": "1 Rois 3:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo bùbu na",
+  "cat": "expression",
+  "sens": "respecter, avoir du respect pour",
+  "exemple": "wo la ɖo bùbu na ɛ̀",
+  "trad": "ils le respecteront",
+  "ref": "Luc 20:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "respecter, avoir du respect pour",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 20:13",
+     "1 Rois 3:28"
+    ],
+    "exemples": [
+     {
+      "mina": "wo la ɖo bùbu na ɛ̀",
+      "trad": "ils le respecteront",
+      "ref": "Luc 20:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èsrɔ̰ɖèɖe be zòɖùɖu",
+  "cat": "nom",
+  "sens": "alliance par mariage",
+  "exemple": "Salomɔ̀n wɔ̀ èsrɔ̰ɖèɖe be zòɖùɖu kudo Edjiptè be èfìɔ Faraɔ̀n",
+  "trad": "Salomon fit une alliance de mariage avec Pharaon, le roi d'Égypte",
+  "ref": "1 Rois 3:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "alliance par mariage",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 3:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Salomɔ̀n wɔ̀ èsrɔ̰ɖèɖe be zòɖùɖu kudo Edjiptè be èfìɔ Faraɔ̀n",
+      "trad": "Salomon fit une alliance de mariage avec Pharaon, le roi d'Égypte",
+      "ref": "1 Rois 3:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègbèxɔ̀tɔ",
+  "cat": "nom",
+  "sens": "porte-parole (litt. celui qui reçoit la parole)",
+  "exemple": "Àhìlud be èvi Jèhozàfat ye nyi èfìɔ be ègbèxɔ̀tɔ",
+  "trad": "Yochafath, le fils d'Ahiloud, était le porte-parole du roi",
+  "ref": "1 Rois 4:3",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "porte-parole (litt. celui qui reçoit la parole)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 4:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Àhìlud be èvi Jèhozàfat ye nyi èfìɔ be ègbèxɔ̀tɔ",
+      "trad": "Yochafath, le fils d'Ahiloud, était le porte-parole du roi",
+      "ref": "1 Rois 4:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdɔ zḭɖo àmè dji",
+  "cat": "expression",
+  "sens": "travail imposé, corvée (litt. travail pressé sur les gens)",
+  "exemple": "Àdorìam nyi èdɔ zḭɖo àmè djiwo be èga",
+  "trad": "Adoniram était le chef des travaux imposés aux gens",
+  "ref": "1 Rois 4:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "travail imposé, corvée (litt. travail pressé sur les gens)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 4:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Àdorìam nyi èdɔ zḭɖo àmè djiwo be èga",
+      "trad": "Adoniram était le chef des travaux imposés aux gens",
+      "ref": "1 Rois 4:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do lipò ku",
+  "cat": "expression",
+  "sens": "toucher à la frontière de",
+  "exemple": "Ekèa yì do lipò ku Sartàn",
+  "trad": "Celle-ci touche à la frontière de Sartan",
+  "ref": "1 Rois 4:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "toucher à la frontière de",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 4:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekèa yì do lipò ku Sartàn",
+      "trad": "Celle-ci touche à la frontière de Sartan",
+      "ref": "1 Rois 4:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkpo gbàdjà",
+  "cat": "nom",
+  "sens": "plateau (litt. large colline)",
+  "exemple": "lè Batsàn be èkpo gbàdjà nyigba̰ dji",
+  "trad": "sur le plateau du Bachan",
+  "ref": "1 Rois 4:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "plateau (litt. large colline)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 4:13"
+    ],
+    "exemples": [
+     {
+      "mina": "lè Batsàn be èkpo gbàdjà nyigba̰ dji",
+      "trad": "sur le plateau du Bachan",
+      "ref": "1 Rois 4:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "klaɖùba",
+  "cat": "nom",
+  "sens": "verrou, barre de porte",
+  "exemple": "woabe àgbowo be klaɖùbawo nyi gàdjɛ̰",
+  "trad": "les verrous de leurs portes étaient en bronze",
+  "ref": "1 Rois 4:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "verrou, barre de porte",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 4:13"
+    ],
+    "exemples": [
+     {
+      "mina": "woabe àgbowo be klaɖùbawo nyi gàdjɛ̰",
+      "trad": "les verrous de leurs portes étaient en bronze",
+      "ref": "1 Rois 4:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àpùtakɔkui",
+  "cat": "nom",
+  "sens": "grain de sable du bord de mer",
+  "exemple": "sùgbɔ sìgbè àpùtakɔkuiwo nène",
+  "trad": "étaient aussi nombreux que les grains de sable du bord de la mer",
+  "ref": "1 Rois 4:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "grain de sable du bord de mer",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 4:20"
+    ],
+    "exemples": [
+     {
+      "mina": "sùgbɔ sìgbè àpùtakɔkuiwo nène",
+      "trad": "étaient aussi nombreux que les grains de sable du bord de la mer",
+      "ref": "1 Rois 4:20"
+     }
+    ]
    }
   ]
  }
