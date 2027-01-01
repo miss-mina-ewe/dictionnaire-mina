@@ -20002,11 +20002,40 @@
  {
   "mot": "fǎfáɖé",
   "cat": "adverbe",
-  "sens": "facilement",
+  "sens": "facilement, tranquillement, en paix",
   "exemple": "Àmà wɔ̀ dɔ̌á fǎfáɖé.",
   "trad": "Ama a fait le travail facilement.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "grammaire",
+  "acceptions": [
+   {
+    "sens": "facilement",
+    "statut": "grammaire",
+    "preuves": [],
+    "exemples": [
+     {
+      "mina": "Àmà wɔ̀ dɔ̌á fǎfáɖé.",
+      "trad": "Ama a fait le travail facilement.",
+      "ref": ""
+     }
+    ]
+   },
+   {
+    "sens": "tranquillement, en paix",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 1:53"
+    ],
+    "exemples": [
+     {
+      "mina": "Yì àpo àxomè fàfaɖe",
+      "trad": "va tranquillement chez toi",
+      "ref": "1 Rois 1:53"
+     }
+    ],
+    "var": "fàfaɖe"
+   }
+  ]
  },
  {
   "mot": "fa̰kue",
@@ -33818,11 +33847,29 @@
  {
   "mot": "nyánú",
   "cat": "adjectif",
-  "sens": "savant",
-  "exemple": "Núfíɔ́tɔ́á nyí àmè nyánú.",
-  "trad": "Le maître est un homme savant.",
-  "ref": "",
-  "statut": "grammaire"
+  "sens": "savant, sage, intelligent",
+  "exemple": "Àmè nyanu ye wò nyi",
+  "trad": "c'est un homme sage que tu es",
+  "ref": "1 Rois 2:9",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "savant, sage, intelligent",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:33",
+     "1 Rois 2:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè nyanu ye wò nyi",
+      "trad": "c'est un homme sage que tu es",
+      "ref": "1 Rois 2:9"
+     }
+    ],
+    "var": "nyanu"
+   }
+  ]
  },
  {
   "mot": "nyànyra̰",
@@ -35208,7 +35255,24 @@
   "exemple": "e ɖo ŋusùti èkàwo ɖo àsi",
   "trad": "il a avec lui des hommes par quarantaines",
   "ref": "Genèse 32:7",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "homme",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 32:7",
+     "1 Rois 1:5"
+    ],
+    "exemples": [
+     {
+      "mina": "e ɖo ŋusùti èkàwo ɖo àsi",
+      "trad": "il a avec lui des hommes par quarantaines",
+      "ref": "Genèse 32:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ŋúsùtɔ̀",
@@ -48729,7 +48793,7 @@
  {
   "mot": "zòzo",
   "cat": "nom",
-  "sens": "chaleur, saison chaude",
+  "sens": "chaleur, saison chaude, chaleur du corps",
   "exemple": "Zòzǒ lè wɔ̀m.",
   "trad": "J'ai chaud.",
   "ref": "",
@@ -48748,6 +48812,25 @@
       "mina": "zòzo be gàmè gogo",
       "trad": "le temps de la saison chaude approche",
       "ref": "Marc 13:28"
+     }
+    ],
+    "preuves": [
+     "Genèse 8:22",
+     "Luc 21:30"
+    ]
+   },
+   {
+    "sens": "chaleur du corps",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 1:1",
+     "1 Rois 1:2"
+    ],
+    "exemples": [
+     {
+      "mina": "mu teŋu nana ɛ̀ zòzo ò",
+      "trad": "cela ne pouvait pas lui donner de chaleur",
+      "ref": "1 Rois 1:1"
      }
     ]
    }
@@ -49199,11 +49282,28 @@
  {
   "mot": "èfìɔ́srɔ̰̀",
   "cat": "nom",
-  "sens": "reine",
-  "exemple": "",
-  "trad": "",
-  "ref": "usage de Lomé",
-  "statut": "usage"
+  "sens": "reine, épouse du roi",
+  "exemple": "eye e trɔ zṵ èfìɔ-srɔ̰",
+  "trad": "et elle devint l'épouse du roi",
+  "ref": "1 Rois 1:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "reine, épouse du roi",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 1:4"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e trɔ zṵ èfìɔ-srɔ̰",
+      "trad": "et elle devint l'épouse du roi",
+      "ref": "1 Rois 1:4"
+     }
+    ],
+    "var": "èfìɔ-srɔ̰"
+   }
+  ]
  },
  {
   "mot": "àmèsḭ̀sḭ̀",
@@ -51044,7 +51144,30 @@
   "exemple": "gble yebe àwùa ɖo àxàdamè na mù",
   "trad": "en laissant son vêtement à côté de moi",
   "ref": "Genèse 39:15",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "à côté de",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 39:15",
+     "1 Rois 1:2"
+    ],
+    "exemples": [
+     {
+      "mina": "gble yebe àwùa ɖo àxàdamè na mù",
+      "trad": "en laissant son vêtement à côté de moi",
+      "ref": "Genèse 39:15"
+     },
+     {
+      "mina": "E la nɔ mlɔ̰ àhàdamè na wò",
+      "trad": "elle se couchera à côté de toi",
+      "ref": "1 Rois 1:2"
+     }
+    ],
+    "var": "àhàdamè"
+   }
+  ]
  },
  {
   "mot": "èkluvi",
@@ -52361,7 +52484,7 @@
  {
   "mot": "kù kpla",
   "cat": "expression",
-  "sens": "enlacer",
+  "sens": "enlacer, s'agripper à",
   "exemple": "eye Bɛnyamìn tsa̰ le fa̰ àvi kù kpla fòfoa",
   "trad": "et Benjamin aussi pleurait, enlaçant son aîné",
   "ref": "Genèse 45:14",
@@ -52381,6 +52504,22 @@
      "Tobit 11:9"
     ],
     "statut": "confirmé"
+   },
+   {
+    "sens": "s'agripper à",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 2:28",
+     "1 Rois 2:29"
+    ],
+    "exemples": [
+     {
+      "mina": "E yì kùkpla vɔsakpea be àzòwo",
+      "trad": "il alla s'agripper aux cornes de l'autel",
+      "ref": "1 Rois 2:28"
+     }
+    ],
+    "var": "kùkpla"
    }
   ]
  },
@@ -59423,7 +59562,30 @@
   "exemple": "Mìa tɔ̀ ye nyi fìa̰fìa̰ kè Mawu wɔ̀",
   "trad": "c'est à vous qu'appartient la promesse que Dieu a faite",
   "ref": "Actes 3:25",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "promesse",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 3:25",
+     "1 Rois 2:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Mìa tɔ̀ ye nyi fìa̰fìa̰ kè Mawu wɔ̀",
+      "trad": "c'est à vous qu'appartient la promesse que Dieu a faite",
+      "ref": "Actes 3:25"
+     },
+     {
+      "mina": "Eye ne Tɔhonɔ̀ bèa wɔ̀ ɖo yebe fìa̰fia̰ dji",
+      "trad": "et que le Seigneur agisse selon sa promesse",
+      "ref": "1 Rois 2:4"
+     }
+    ],
+    "var": "fìa̰fia̰"
+   }
+  ]
  },
  {
   "mot": "ɖù èzò",
@@ -63664,7 +63826,30 @@
   "exemple": "vɔ̀a, e likè goŋu lè ŋùkɔ̀ na wo",
   "trad": "mais il a tenu ferme devant eux",
   "ref": "Genèse 49:24",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tenir ferme",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 49:24",
+     "1 Rois 2:12",
+     "1 Rois 2:46"
+    ],
+    "exemples": [
+     {
+      "mina": "vɔ̀a, e likè goŋu lè ŋùkɔ̀ na wo",
+      "trad": "mais il a tenu ferme devant eux",
+      "ref": "Genèse 49:24"
+     },
+     {
+      "mina": "èfìɔdua likè goŋu",
+      "trad": "la royauté tint ferme",
+      "ref": "1 Rois 2:46"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "lìɔ",
@@ -66799,15 +66984,22 @@
     "preuves": [
      "Actes 25:11",
      "Actes 25:16",
-     "Tobit 2:13"
+     "Tobit 2:13",
+     "1 Rois 2:36"
     ],
     "exemples": [
      {
       "mina": "Mi mu kpɔ èmɔ la ɖù èfḭnu ɖekpe ò",
       "trad": "nous n'avons le droit de manger aucune chose volée",
       "ref": "Tobit 2:13"
+     },
+     {
+      "mina": "wò mu kpɔ èmɔ̰ la to lè èdùa mè ò",
+      "trad": "tu n'as pas la permission de sortir de la ville",
+      "ref": "1 Rois 2:36"
      }
-    ]
+    ],
+    "var": "kpɔ èmɔ̰ la"
    }
   ]
  },
@@ -72530,7 +72722,8 @@
     "statut": "confirmé",
     "preuves": [
      "Tobit 13:18",
-     "Tobit 14:15"
+     "Tobit 14:15",
+     "1 Rois 2:33"
     ],
     "exemples": [
      {
@@ -72538,7 +72731,8 @@
       "trad": "béniront le saint nom pour les siècles des siècles",
       "ref": "Tobit 13:18"
      }
-    ]
+    ],
+    "var": "so mà-vɔ yì mà-vɔ"
    }
   ]
  },
@@ -75576,21 +75770,29 @@
   "exemple": "ɖèkadjɛ ku tùgbɛ̀djɛ kèwo nyakpɔkpɔ wua",
   "trad": "les plus beaux jeunes gens et jeunes filles",
   "ref": "1 Samuel 8:16",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "beau à voir",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 8:16"
+     "1 Samuel 8:16",
+     "Genèse 39:6",
+     "1 Rois 1:4"
     ],
     "exemples": [
      {
       "mina": "ɖèkadjɛ ku tùgbɛ̀djɛ kèwo nyakpɔkpɔ wua",
       "trad": "les plus beaux jeunes gens et jeunes filles",
       "ref": "1 Samuel 8:16"
+     },
+     {
+      "mina": "Tùgbɛ̀djɛvia nya kpɔkpɔ ŋutɔ",
+      "trad": "la jeune fille était très belle à voir",
+      "ref": "1 Rois 1:4"
      }
-    ]
+    ],
+    "var": "nya kpɔkpɔ"
    }
   ]
  },
@@ -78302,21 +78504,28 @@
   "exemple": "Kù àmì ɖɔ àpo èla̰-zoa",
   "trad": "remplis ta corne d'huile",
   "ref": "1 Samuel 16:1",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "corne d'animal",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 16:1"
+     "1 Samuel 16:1",
+     "1 Rois 1:39"
     ],
     "exemples": [
      {
       "mina": "Kù àmì ɖɔ àpo èla̰-zoa",
       "trad": "remplis ta corne d'huile",
       "ref": "1 Samuel 16:1"
+     },
+     {
+      "mina": "Hṵbonɔ Sadɔk sɔ èla̰zo kè mè àmì lèa",
+      "trad": "le prêtre Sadoc prit la corne qui contenait l'huile",
+      "ref": "1 Rois 1:39"
      }
-    ]
+    ],
+    "var": "èla̰zo"
    }
   ]
  },
@@ -79305,7 +79514,7 @@
  {
   "mot": "gli",
   "cat": "verbe",
-  "sens": "délirer, être hors de soi, bondir, exulter",
+  "sens": "délirer, être hors de soi, bondir, exulter, glisser, se déboîter",
   "exemple": "eye be gli lè yebe àxomè",
   "trad": "et il se mit à délirer dans sa maison",
   "ref": "1 Samuel 18:10",
@@ -79337,6 +79546,22 @@
       "mina": "eye àgbàlè kèawo be tùgbɛ̀djɛviwo la nɔ gli ku gogo",
       "trad": "et les jeunes filles de ces païens bondiraient de joie et de gloire",
       "ref": "2 Samuel 1:20"
+     }
+    ]
+   },
+   {
+    "sens": "glisser, se déboîter",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 32:26",
+     "1 Rois 1:9",
+     "1 Rois 1:25"
+    ],
+    "exemples": [
+     {
+      "mina": "lè fikè èkpea glina lèa",
+      "trad": "à l'endroit où la pierre glisse",
+      "ref": "1 Rois 1:9"
      }
     ]
    }
@@ -81671,13 +81896,19 @@
     "preuves": [
      "1 Samuel 25:23",
      "1 Samuel 1:19",
-     "2 Samuel 1:2"
+     "2 Samuel 1:2",
+     "1 Rois 1:47"
     ],
     "exemples": [
      {
       "mina": "eye be djèɖɛ̀ na David",
       "trad": "et elle s'inclina devant David",
       "ref": "1 Samuel 25:23"
+     },
+     {
+      "mina": "Eye èfìɔ David djèɖɛ̀ lè yebe àba a dji",
+      "trad": "et le roi David s'est incliné sur son lit",
+      "ref": "1 Rois 1:47"
      }
     ],
     "var": "djè èɖɛ̀ na"
@@ -85284,13 +85515,14 @@
   "exemple": "lè djìdjɔɛ kpɔkpɔ, àyo sòso mè",
   "trad": "dans la joie et les acclamations",
   "ref": "2 Samuel 6:15",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "acclamations, cris de joie",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 6:15"
+     "2 Samuel 6:15",
+     "1 Rois 1:40"
     ],
     "exemples": [
      {
@@ -88108,7 +88340,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 25:31",
-     "2 Samuel 16:8"
+     "2 Samuel 16:8",
+     "1 Rois 2:5"
     ],
     "exemples": [
      {
@@ -88522,13 +88755,14 @@
   "exemple": "lè ènunyatɔwo be ètɔ̀a nu, lè Ein-Rogɛl",
   "trad": "à la source des blanchisseurs, à En-Roguel",
   "ref": "2 Samuel 17:17",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "blanchisseur (litt. celui qui lave les choses)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 17:17"
+     "2 Samuel 17:17",
+     "1 Rois 1:9"
     ],
     "exemples": [
      {
@@ -88536,7 +88770,8 @@
       "trad": "à la source des blanchisseurs, à En-Roguel",
       "ref": "2 Samuel 17:17"
      }
-    ]
+    ],
+    "var": "ènunyàtɔ"
    }
   ]
  },
@@ -89271,7 +89506,10 @@
     "statut": "confirmé",
     "preuves": [
      "Genèse 45:6",
-     "2 Samuel 19:25"
+     "2 Samuel 19:25",
+     "1 Rois 1:6",
+     "1 Rois 1:10",
+     "1 Rois 1:26"
     ],
     "exemples": [
      {
@@ -91187,6 +91425,760 @@
       "ref": "2 Samuel 24:18"
      }
     ]
+   }
+  ]
+ },
+ {
+  "mot": "nya̰ àmamè na",
+  "cat": "syntagme verbal",
+  "sens": "avoir des relations (sexuelles) avec",
+  "exemple": "tso èfìɔ mu nya̰ àmamè na ɛ̀ kpɔ ò",
+  "trad": "mais le roi n'eut jamais de relations avec elle",
+  "ref": "1 Rois 1:4",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avoir des relations (sexuelles) avec",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 1:4"
+    ],
+    "exemples": [
+     {
+      "mina": "tso èfìɔ mu nya̰ àmamè na ɛ̀ kpɔ ò",
+      "trad": "mais le roi n'eut jamais de relations avec elle",
+      "ref": "1 Rois 1:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tamèsusu",
+  "cat": "nom",
+  "sens": "projet (litt. pensée de la tête)",
+  "exemple": "Àdonìa be tamèsusu",
+  "trad": "le projet d'Adonia",
+  "ref": "1 Rois 1:5 (titre)",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "projet (litt. pensée de la tête)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 1:5 (titre)"
+    ],
+    "exemples": [
+     {
+      "mina": "Àdonìa be tamèsusu",
+      "trad": "le projet d'Adonia",
+      "ref": "1 Rois 1:5 (titre)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "blase",
+  "cat": "verbe",
+  "sens": "comploter",
+  "exemple": "e yì blase kudo Seruyà be èvi àhùaga Jòab",
+  "trad": "il alla comploter avec le chef d'armée Joab",
+  "ref": "1 Rois 1:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "comploter",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 37:18",
+     "1 Rois 1:7"
+    ],
+    "exemples": [
+     {
+      "mina": "e yì blase kudo Seruyà be èvi àhùaga Jòab",
+      "trad": "il alla comploter avec le chef d'armée Joab",
+      "ref": "1 Rois 1:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènyìvi doàmì",
+  "cat": "nom",
+  "sens": "veau gras",
+  "exemple": "kudo ègbɔwo, ènyìwo kudo ènyìvi doàmìwo",
+  "trad": "avec des moutons, des bœufs et des veaux gras",
+  "ref": "1 Rois 1:9",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "veau gras",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 1:9",
+     "1 Rois 1:19",
+     "1 Rois 1:25"
+    ],
+    "exemples": [
+     {
+      "mina": "kudo ègbɔwo, ènyìwo kudo ènyìvi doàmìwo",
+      "trad": "avec des moutons, des bœufs et des veaux gras",
+      "ref": "1 Rois 1:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè … be mànya mè",
+  "cat": "expression",
+  "sens": "à l'insu de",
+  "exemple": "sɔ ye ɖokoe yì ɖo èfìɔ lè ètɔa David be mànya mèa",
+  "trad": "il s'est fait roi à l'insu de son père David",
+  "ref": "1 Rois 1:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "à l'insu de",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 19:35",
+     "1 Rois 1:11",
+     "1 Rois 2:32"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ ye ɖokoe yì ɖo èfìɔ lè ètɔa David be mànya mèa",
+      "trad": "il s'est fait roi à l'insu de son père David",
+      "ref": "1 Rois 1:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tɛgbè ɖo … dji",
+  "cat": "expression",
+  "sens": "insister sur, appuyer",
+  "exemple": "Nyè tsa̰ mù la va tɛgbè ɖo ènyà kè wò gblɔ̰a dji",
+  "trad": "moi aussi, je viendrai appuyer la parole que tu auras dite",
+  "ref": "1 Rois 1:14",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "insister sur, appuyer",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 8:20",
+     "1 Rois 1:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Nyè tsa̰ mù la va tɛgbè ɖo ènyà kè wò gblɔ̰a dji",
+      "trad": "moi aussi, je viendrai appuyer la parole que tu auras dite",
+      "ref": "1 Rois 1:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ … àsi nu",
+  "cat": "expression",
+  "sens": "attendre de (litt. regarder le bout de la main de)",
+  "exemple": "Izràɛl kpata ye le kpɔ àpe àsi nu",
+  "trad": "c'est tout Israël qui attendait de moi",
+  "ref": "1 Rois 2:15",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "attendre de (litt. regarder le bout de la main de)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 1:20",
+     "1 Rois 2:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Izràɛl kpata ye le kpɔ àpe àsi nu",
+      "trad": "c'est tout Israël qui attendait de moi",
+      "ref": "1 Rois 2:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "do tùkaɖa na",
+  "cat": "syntagme verbal",
+  "sens": "maltraiter, tourmenter",
+  "exemple": "wo la va do tùkaɖa na ènyè kudo èvi nyè Salomɔ̀n",
+  "trad": "on nous fera du mal, à moi et à mon fils Salomon",
+  "ref": "1 Rois 1:21",
+  "statut": "attesté",
+  "nom": "tùkaɖa",
+  "verbe": "do",
+  "acceptions": [
+   {
+    "sens": "maltraiter, tourmenter",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 1:21"
+    ],
+    "exemples": [
+     {
+      "mina": "wo la va do tùkaɖa na ènyè kudo èvi nyè Salomɔ̀n",
+      "trad": "on nous fera du mal, à moi et à mon fils Salomon",
+      "ref": "1 Rois 1:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èfìɔ-xue",
+  "cat": "nom",
+  "sens": "palais (litt. maison du roi)",
+  "exemple": "gblɔ̰ɖɛtɔ Natàn va ɖo èfìɔ-xuea mè",
+  "trad": "le prophète Natan arriva au palais",
+  "ref": "1 Rois 1:22",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "palais (litt. maison du roi)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 1:22"
+    ],
+    "exemples": [
+     {
+      "mina": "gblɔ̰ɖɛtɔ Natàn va ɖo èfìɔ-xuea mè",
+      "trad": "le prophète Natan arriva au palais",
+      "ref": "1 Rois 1:22"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nɔ̀ àgbè tɛ̀gbɛ̀",
+  "cat": "expression",
+  "sens": "vivre à jamais (acclamation du roi)",
+  "exemple": "Èfìɔ Salomɔ̀n ne nɔ̀ àgbè tɛ̀gbɛ̀!",
+  "trad": "que le roi Salomon vive à jamais !",
+  "ref": "1 Rois 1:34",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vivre à jamais (acclamation du roi)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 1:25",
+     "1 Rois 1:31",
+     "1 Rois 1:34",
+     "1 Rois 1:39"
+    ],
+    "exemples": [
+     {
+      "mina": "Èfìɔ Salomɔ̀n ne nɔ̀ àgbè tɛ̀gbɛ̀!",
+      "trad": "que le roi Salomon vive à jamais !",
+      "ref": "1 Rois 1:34"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nène tutu ye",
+  "cat": "expression",
+  "sens": "c'est exactement cela",
+  "exemple": "Nène tutu ye, Tɔhonɔ̀ Mawu ŋutɔ ye gblɔ̰ ekèa to dji wò",
+  "trad": "c'est exactement cela ! C'est le Seigneur Dieu lui-même qui a dit cela par toi",
+  "ref": "1 Rois 1:36",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "c'est exactement cela",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 1:36"
+    ],
+    "exemples": [
+     {
+      "mina": "Nène tutu ye, Tɔhonɔ̀ Mawu ŋutɔ ye gblɔ̰ ekèa to dji wò",
+      "trad": "c'est exactement cela ! C'est le Seigneur Dieu lui-même qui a dit cela par toi",
+      "ref": "1 Rois 1:36"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ku èkpɛ̰",
+  "cat": "syntagme verbal",
+  "sens": "jouer de la flûte",
+  "exemple": "Wo le ku èkpɛ̰ lè àyo sòso mè",
+  "trad": "ils jouaient de la flûte avec des acclamations",
+  "ref": "1 Rois 1:40",
+  "statut": "attesté",
+  "nom": "èkpɛ̰",
+  "verbe": "ku",
+  "acceptions": [
+   {
+    "sens": "jouer de la flûte",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 1:40"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo le ku èkpɛ̰ lè àyo sòso mè",
+      "trad": "ils jouaient de la flûte avec des acclamations",
+      "ref": "1 Rois 1:40"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kèkè ɖo e dji",
+  "cat": "expression",
+  "sens": "s'étendre davantage",
+  "exemple": "Ne gbà na ne yebe fìɔɖùɖua ne kèkè ɖo e dji",
+  "trad": "qu'il fasse que son règne s'étende encore plus",
+  "ref": "1 Rois 1:37",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'étendre davantage",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 1:37"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne gbà na ne yebe fìɔɖùɖua ne kèkè ɖo e dji",
+      "trad": "qu'il fasse que son règne s'étende encore plus",
+      "ref": "1 Rois 1:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgbè-zɔ̰lì",
+  "cat": "nom",
+  "sens": "marche de la vie",
+  "exemple": "Àgbè-zɔ̰lì nyè le ɖo vɔ̀vɔnu",
+  "trad": "la marche de ma vie touche à sa fin",
+  "ref": "1 Rois 2:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "marche de la vie",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 2:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Àgbè-zɔ̰lì nyè le ɖo vɔ̀vɔnu",
+      "trad": "la marche de ma vie touche à sa fin",
+      "ref": "1 Rois 2:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo vɔ̀vɔnu",
+  "cat": "syntagme verbal",
+  "sens": "toucher à sa fin",
+  "exemple": "Àgbè-zɔ̰lì nyè le ɖo vɔ̀vɔnu",
+  "trad": "la marche de ma vie touche à sa fin",
+  "ref": "1 Rois 2:2",
+  "statut": "confirmé",
+  "nom": "vɔ̀vɔnu",
+  "verbe": "ɖo",
+  "acceptions": [
+   {
+    "sens": "toucher à sa fin",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 2:1",
+     "1 Rois 2:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Àgbè-zɔ̰lì nyè le ɖo vɔ̀vɔnu",
+      "trad": "la marche de ma vie touche à sa fin",
+      "ref": "1 Rois 2:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nuɖùkplɔ̰",
+  "cat": "nom",
+  "sens": "table à manger",
+  "exemple": "Na ne woa kpɔ gomè lè àpo nuɖùkplɔ̰ ŋuti",
+  "trad": "fais qu'ils aient part à ta table",
+  "ref": "1 Rois 2:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "table à manger",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 2:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Na ne woa kpɔ gomè lè àpo nuɖùkplɔ̰ ŋuti",
+      "trad": "fais qu'ils aient part à ta table",
+      "ref": "1 Rois 2:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè àhà dji na",
+  "cat": "expression",
+  "sens": "être à côté de",
+  "exemple": "Gerà be èvi Sìmeyì lè àhà dji na wò",
+  "trad": "tu as à côté de toi Chiméi, le fils de Guéra",
+  "ref": "1 Rois 2:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être à côté de",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:6",
+     "Genèse 41:23",
+     "1 Rois 2:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Gerà be èvi Sìmeyì lè àhà dji na wò",
+      "trad": "tu as à côté de toi Chiméi, le fils de Guéra",
+      "ref": "1 Rois 2:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èto hɛ̰hɛ̰",
+  "cat": "nom",
+  "sens": "punition (litt. le fait de tenir l'oreille)",
+  "exemple": "wò mu la gbe èto hɛ̰hɛ̰ na ɛ̀ ò",
+  "trad": "tu ne refuseras pas de le punir",
+  "ref": "1 Rois 2:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "punition (litt. le fait de tenir l'oreille)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 2:9"
+    ],
+    "exemples": [
+     {
+      "mina": "wò mu la gbe èto hɛ̰hɛ̰ na ɛ̀ ò",
+      "trad": "tu ne refuseras pas de le punir",
+      "ref": "1 Rois 2:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ku èku kpàtà",
+  "cat": "syntagme verbal",
+  "sens": "mourir de mort brutale",
+  "exemple": "e ɖo la ku èku kpàtà",
+  "trad": "il doit mourir de mort brutale",
+  "ref": "1 Rois 2:9",
+  "statut": "attesté",
+  "nom": "èku",
+  "verbe": "ku",
+  "acceptions": [
+   {
+    "sens": "mourir de mort brutale",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 2:9"
+    ],
+    "exemples": [
+     {
+      "mina": "e ɖo la ku èku kpàtà",
+      "trad": "il doit mourir de mort brutale",
+      "ref": "1 Rois 2:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mɔnukpɔkpɔ",
+  "cat": "nom",
+  "sens": "occasion, chance (litt. le fait de trouver un passage)",
+  "exemple": "Vɔ̀ mɔnukpɔkpɔ ŋua trɔ ŋùgbe do mù",
+  "trad": "mais cette occasion m'a tourné le dos",
+  "ref": "1 Rois 2:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "occasion, chance (litt. le fait de trouver un passage)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 2:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Vɔ̀ mɔnukpɔkpɔ ŋua trɔ ŋùgbe do mù",
+      "trad": "mais cette occasion m'a tourné le dos",
+      "ref": "1 Rois 2:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sùsuiɖe",
+  "cat": "adverbe",
+  "sens": "largement, en abondance",
+  "exemple": "ne wò ɖo sùgbɔa, na sùsuiɖe",
+  "trad": "si tu as beaucoup, donne largement",
+  "ref": "Tobit 4:8",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "largement, en abondance",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 4:8",
+     "1 Rois 2:23"
+    ],
+    "exemples": [
+     {
+      "mina": "ne wò ɖo sùgbɔa, na sùsuiɖe",
+      "trad": "si tu as beaucoup, donne largement",
+      "ref": "Tobit 4:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè … be èto mè",
+  "cat": "expression",
+  "sens": "parvenir aux oreilles de",
+  "exemple": "Ènyàa va djè Yoab be èto mè",
+  "trad": "la nouvelle parvint aux oreilles de Joab",
+  "ref": "1 Rois 2:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "parvenir aux oreilles de",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 2:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènyàa va djè Yoab be èto mè",
+      "trad": "la nouvelle parvint aux oreilles de Joab",
+      "ref": "1 Rois 2:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dji àlɔ̀do",
+  "cat": "syntagme verbal",
+  "sens": "chercher secours",
+  "exemple": "Eye e si yì dji àlɔ̀do",
+  "trad": "et il s'enfuit chercher secours",
+  "ref": "1 Rois 2:28",
+  "statut": "attesté",
+  "nom": "àlɔ̀do",
+  "verbe": "dji",
+  "acceptions": [
+   {
+    "sens": "chercher secours",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 2:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye e si yì dji àlɔ̀do",
+      "trad": "et il s'enfuit chercher secours",
+      "ref": "1 Rois 2:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "zɔ̰ sùu",
+  "cat": "expression",
+  "sens": "s'accomplir entièrement (en parlant d'une parole)",
+  "exemple": "ènyà kè Tɔhonɔ̀ gblɔ̰ … zɔ̰ sùu",
+  "trad": "la parole que le Seigneur avait dite s'accomplit entièrement",
+  "ref": "1 Rois 2:27",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'accomplir entièrement (en parlant d'une parole)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 2:27"
+    ],
+    "exemples": [
+     {
+      "mina": "ènyà kè Tɔhonɔ̀ gblɔ̰ … zɔ̰ sùu",
+      "trad": "la parole que le Seigneur avait dite s'accomplit entièrement",
+      "ref": "1 Rois 2:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èhṵ mà-nya̰",
+  "cat": "nom",
+  "sens": "sang innocent (litt. qui ne sait pas)",
+  "exemple": "lè èhṵ mà-nya̰ ɖe kè Yoab kɔ̀ ɖo ànyi a mè",
+  "trad": "du sang innocent que Joab a versé",
+  "ref": "1 Rois 2:31",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sang innocent (litt. qui ne sait pas)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 2:31"
+    ],
+    "exemples": [
+     {
+      "mina": "lè èhṵ mà-nya̰ ɖe kè Yoab kɔ̀ ɖo ànyi a mè",
+      "trad": "du sang innocent que Joab a versé",
+      "ref": "1 Rois 2:31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmènyuɛ̰",
+  "cat": "nom",
+  "sens": "homme de bien",
+  "exemple": "Nène a ye e la tu àmènyuɛ̰ èvè kèwo be wùa be èfɛ̰",
+  "trad": "c'est ainsi qu'il paiera la dette des deux hommes de bien qu'il a tués",
+  "ref": "1 Rois 2:32",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "homme de bien",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 2:32"
+    ],
+    "exemples": [
+     {
+      "mina": "Nène a ye e la tu àmènyuɛ̰ èvè kèwo be wùa be èfɛ̰",
+      "trad": "c'est ainsi qu'il paiera la dette des deux hommes de bien qu'il a tués",
+      "ref": "1 Rois 2:32"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èpè fuu",
+  "cat": "expression",
+  "sens": "de longues années",
+  "exemple": "Sìmeyì nɔ̀ Yèruzàlɛm èpè fuu",
+  "trad": "Chiméi resta à Jérusalem de longues années",
+  "ref": "1 Rois 2:38",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "de longues années",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 2:38"
+    ],
+    "exemples": [
+     {
+      "mina": "Sìmeyì nɔ̀ Yèruzàlɛm èpè fuu",
+      "trad": "Chiméi resta à Jérusalem de longues années",
+      "ref": "1 Rois 2:38"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bla àgba̰ na",
+  "cat": "syntagme verbal",
+  "sens": "seller, charger (une bête)",
+  "exemple": "E bla àgba̰ na yebe èsɔ-àkɛtɛ",
+  "trad": "il sella son âne",
+  "ref": "1 Rois 2:40",
+  "statut": "confirmé",
+  "nom": "àgba̰",
+  "verbe": "bla",
+  "acceptions": [
+   {
+    "sens": "seller, charger (une bête)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 22:3",
+     "1 Rois 2:40"
+    ],
+    "exemples": [
+     {
+      "mina": "E bla àgba̰ na yebe èsɔ-àkɛtɛ",
+      "trad": "il sella son âne",
+      "ref": "1 Rois 2:40"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkunyànyra̰",
+  "cat": "nom",
+  "sens": "méchanceté",
+  "exemple": "Tɔhonɔ̀ la tu èkunyànyra̰ wòa be èfɛ̰ na wò",
+  "trad": "le Seigneur te fera payer ta méchanceté",
+  "ref": "1 Rois 2:44",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "méchanceté",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 7:21",
+     "1 Rois 2:44"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ la tu èkunyànyra̰ wòa be èfɛ̰ na wò",
+      "trad": "le Seigneur te fera payer ta méchanceté",
+      "ref": "1 Rois 2:44"
+     }
+    ],
+    "var": "èku nyànyra̰"
    }
   ]
  }
