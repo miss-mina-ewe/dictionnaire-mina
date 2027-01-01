@@ -112,7 +112,7 @@ Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle
 - *E la cɛ na wò* (Tobit 5) : le dit-on à Lomé pour « ça te portera bonheur » ?
 - *wlui yɛyì* (Tobit 7:10) : le dit-on à Lomé pour « prendre du bon temps » ou « prendre l'air » ?
 - *Kplà* (Tobit 8:10) : une phrase peut-elle commencer par ce mot, au sens de « puis » ?
-- *màlifi* (Tobit 3, « éternel » ?) et *sùsuiɖe* (Tobit 4, « largement » ?) : connaît-elle ces mots ?
+- *màlifi* (Tobit 3, « éternel » ?) : connaît-elle ce mot ?
 - *do* veut-il dire « sortir » quand il est seul ? Seul *do àmà* (produire des feuilles) l'appuyait : sens retiré de l'article.
 - « Reconnaître » a quatre fiches (*do … djèsi*, *do … djèsìdo*, *kpɔ … djèsi*, *kpɔ … do djèsi*) : les réunir sous *kpɔ … djèsi* ?
 - *vlàvò* : à Lomé, « peut-être » (Tobit 10:2) ou « rarement » (grammaire) ? Et connaît-elle *kùxe* (Tobit 10:6), « empêchement, problème » ?
@@ -143,7 +143,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - Tobit 1, laissés de côté car « (?) » : *màkponu* (perpétuel), *àsàfòcɛ* (garde du sceau).
 - Tobit 2, laissés de côté car « (?) » : *le e tɔ ɖo ò ?* (qu'y a-t-il ?), *sàgbàdrɛ̃* (moineau ou autre petit oiseau), *fɛlɛ* (fin, mince), *jè àgo na èkpo* (terminer une pièce de tissu).
 - Tobit 3, laissés de côté car « (?) » : *èhàmèlo* (sujet de raillerie), *màɖo kɔpe* (sans bornes), *màlifi* (éternel), *fɛlɛ* (fin, mince).
-- Tobit 4, laissés de côté car « (?) » : *sùsuiɖe* (largement). *jajra* « proclamer » (Marc 5:20) reste « (?) » ; *jajra* « orgueil » (Tobit 4:13) est un autre mot.
+- Tobit 4, laissés de côté car « (?) » : *sùsuiɖe* (largement), versé depuis : confirmé par 1 Rois 2:23. *jajra* « proclamer » (Marc 5:20) reste « (?) » ; *jajra* « orgueil » (Tobit 4:13) est un autre mot.
 - Tobit 5, laissés de côté car « (?) » : *dosia* (preuve, signe), *cɛ na* (porter bonheur à). Tobit 6 : rien, aucune ligne « (?) ».
 - Tobit 7, laissé de côté car « (?) » : *wlui yɛyì* (prendre du bon temps).
 - Tobit 8, laissés de côté car « (?) » : *Kplà* en tête de phrase (puis, or), *ɖù blibo* (parfait). Tobit 9 : rien, aucune ligne « (?) ».
