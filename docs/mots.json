@@ -6554,7 +6554,9 @@
      "Marc 2:18",
      "Genèse 44:13",
      "Genèse 43:15",
-     "Marc 3:27"
+     "Marc 3:27",
+     "1 Rois 18:40",
+     "1 Rois 20:31"
     ],
     "exemples": [
      {
@@ -6580,18 +6582,98 @@
     "preuves": [
      "Genèse 43:15",
      "Luc 10:34",
-     "Marc 15:46"
+     "Marc 15:46",
+     "1 Samuel 21:10"
     ],
     "exemples": [
      {
       "mina": "bla wo na ɛ̀",
       "trad": "et les lui banda",
       "ref": "Luc 10:34"
+     },
+     {
+      "mina": "e bla ɛ̀ ɖo kplobaa mè",
+      "trad": "il l'enveloppa dans le drap",
+      "ref": "Marc 15:46"
      }
     ]
    }
   ],
-  "article": "2026-12-26"
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Attacher sur soi ou à quelqu'un",
+    "mots": [
+     {
+      "mot": "bla àwù",
+      "sens": "nouer son vêtement"
+     },
+     {
+      "mot": "bla ègo dji",
+      "sens": "mettre sa ceinture"
+     },
+     {
+      "mot": "bla àlì dji na",
+      "sens": "attacher à la taille de"
+     },
+     {
+      "mot": "bla àlɔ̀ na",
+      "sens": "attacher les mains à"
+     },
+     {
+      "mot": "le … bla",
+      "sens": "arrêter et attacher"
+     }
+    ]
+   },
+   {
+    "titre": "S'armer, seller",
+    "mots": [
+     {
+      "mot": "bla àkpà",
+      "sens": "s'armer, seller"
+     },
+     {
+      "mot": "bla àhùakpa",
+      "sens": "se préparer au combat"
+     },
+     {
+      "mot": "bla àgba̰ na",
+      "sens": "charger, seller (une bête)"
+     }
+    ]
+   },
+   {
+    "titre": "Comploter",
+    "mots": [
+     {
+      "mot": "bla èse",
+      "sens": "comploter"
+     },
+     {
+      "mot": "bla ènyà ɖo … ŋuti",
+      "sens": "comploter contre"
+     },
+     {
+      "mot": "èse bla",
+      "sens": "complot"
+     }
+    ]
+   },
+   {
+    "titre": "Autres",
+    "mots": [
+     {
+      "mot": "bla ènu",
+      "sens": "jeûner"
+     },
+     {
+      "mot": "àlɔ̰ bla",
+      "sens": "avoir sommeil"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "Bláɖá",
@@ -7423,7 +7505,8 @@
     "statut": "confirmé",
     "preuves": [
      "Luc 1:66",
-     "2 Samuel 24:13"
+     "2 Samuel 24:13",
+     "1 Rois 20:22"
     ],
     "exemples": [
      {
@@ -8754,7 +8837,24 @@
   "statut": "confirmé",
   "verbe": "do",
   "nom": "àbì",
-  "litt": "mettre/blessure"
+  "litt": "mettre/blessure",
+  "acceptions": [
+   {
+    "sens": "blesser",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 5:5",
+     "1 Rois 20:37"
+    ],
+    "exemples": [
+     {
+      "mina": "dona àbì ye ɖokoe ŋuti",
+      "trad": "pour se blesser lui-même",
+      "ref": "Marc 5:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do àdɔ̀mèze",
@@ -9125,11 +9225,43 @@
  {
   "mot": "do ègbè àsi na",
   "cat": "expression",
-  "sens": "ordonner, donner un ordre (aussi sɔ ègbè do àsi na)",
+  "sens": "ordonner, donner un ordre (aussi sɔ ègbè do àsi na), (do ègbè … àsi na) charger d'un message",
   "exemple": "E do ègbè àsi na wo gblɔ̰ be",
   "trad": "il leur donna cet ordre",
   "ref": "Genèse 32:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ordonner, donner un ordre (aussi sɔ ègbè do àsi na)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 32:5",
+     "1 Rois 1:33",
+     "1 Rois 2:1"
+    ],
+    "exemples": [
+     {
+      "mina": "E do ègbè àsi na wo gblɔ̰ be",
+      "trad": "il leur donna cet ordre",
+      "ref": "Genèse 32:5"
+     }
+    ]
+   },
+   {
+    "sens": "(do ègbè … àsi na) charger d'un message",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:9"
+    ],
+    "exemples": [
+     {
+      "mina": "do ègbè kèa àsi na Bɛn Hadàd be àmèdɔ̰dɔ̰awo",
+      "trad": "donna ce message aux messagers de Ben-Hadad",
+      "ref": "1 Rois 20:9"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do ègbè na",
@@ -10616,7 +10748,9 @@
     "sens": "lâcher, laisser partir",
     "statut": "confirmé",
     "preuves": [
-     "Genèse 32:27"
+     "Genèse 32:27",
+     "1 Rois 20:32",
+     "1 Rois 20:42"
     ],
     "exemples": [
      {
@@ -10625,7 +10759,8 @@
       "ref": "Genèse 32:27"
      }
     ],
-    "repris": true
+    "repris": true,
+    "var": "ɖèasi lè … ŋuti"
    },
    {
     "sens": "abandonner",
@@ -21964,11 +22099,125 @@
  {
   "mot": "fàfa",
   "cat": "nom",
-  "sens": "fraîcheur, paix, ombre",
+  "sens": "paix, fraîcheur, ombre, doux (en parlant du vent)",
   "exemple": "fàfa ku zòzo",
   "trad": "le froid et la chaleur",
   "ref": "Genèse 8:22",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "paix",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 10:5",
+     "Actes 10:36",
+     "Marc 5:34",
+     "Luc 12:51",
+     "1 Rois 20:34"
+    ],
+    "exemples": [
+     {
+      "mina": "Fàfa ne nɔ̀ àxue kèa dji",
+      "trad": "que la paix soit sur cette maison",
+      "ref": "Luc 10:5"
+     }
+    ]
+   },
+   {
+    "sens": "fraîcheur",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 8:22",
+     "Marc 4:32"
+    ],
+    "exemples": [
+     {
+      "mina": "fàfa ku zòzo",
+      "trad": "le froid et la chaleur",
+      "ref": "Genèse 8:22"
+     }
+    ]
+   },
+   {
+    "sens": "ombre",
+    "statut": "attesté",
+    "preuves": [
+     "Marc 4:32"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo yebe fàfa mè",
+      "trad": "à son ombre",
+      "ref": "Marc 4:32"
+     }
+    ]
+   },
+   {
+    "sens": "doux (en parlant du vent)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 27:13",
+     "1 Rois 19:12"
+    ],
+    "exemples": [
+     {
+      "mina": "àya fàfa ɖe pò",
+      "trad": "un vent doux souffla",
+      "ref": "1 Rois 19:12"
+     },
+     {
+      "mina": "Ekè àpùgo-ya fàfa le pòa",
+      "trad": "comme un vent du sud doux soufflait",
+      "ref": "Actes 27:13"
+     }
+    ]
+   }
+  ],
+  "locutions": [
+   {
+    "titre": "Paix",
+    "mots": [
+     {
+      "mot": "ŋuti fàfa",
+      "sens": "paix, bien-être"
+     },
+     {
+      "mot": "lè ŋuti fàfa mè",
+      "sens": "en paix"
+     },
+     {
+      "mot": "fàfa hùenu",
+      "sens": "temps de paix"
+     },
+     {
+      "mot": "wɔ̀ ŋuti fàfa djèsi ku",
+      "sens": "faire la paix avec"
+     },
+     {
+      "mot": "ŋuti fàfa vɔ̀sa",
+      "sens": "sacrifice de communion"
+     },
+     {
+      "mot": "fàfame",
+      "sens": "homme de paix"
+     },
+     {
+      "mot": "ètomè fàfa",
+      "sens": "tranquillité"
+     }
+    ]
+   },
+   {
+    "titre": "Vent",
+    "mots": [
+     {
+      "mot": "àya fàfa",
+      "sens": "vent doux"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02"
  },
  {
   "mot": "fǎfá",
@@ -24926,7 +25175,8 @@
      "Genèse 39:13",
      "Genèse 17:14",
      "Marc 1:18",
-     "Actes 2:27"
+     "Actes 2:27",
+     "1 Rois 19:10"
     ],
     "exemples": [
      {
@@ -24983,20 +25233,113 @@
    },
    {
     "sens": "gâter, corrompre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 14:2"
+     "Actes 14:2",
+     "Tobit 2:10",
+     "Actes 19:40"
     ],
     "exemples": [
      {
       "mina": "gble sùsu mè na àmè kèwo mu nyi Yudàvi òawo",
       "trad": "gâtèrent l'esprit de ceux qui n'étaient pas juifs",
       "ref": "Actes 14:2"
+     },
+     {
+      "mina": "le gble ènu kpɔkpɔ nyèa",
+      "trad": "abîmaient ma vue",
+      "ref": "Tobit 2:10"
      }
     ]
    }
   ],
-  "article": "2026-12-26"
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Laisser, abandonner",
+    "mots": [
+     {
+      "mot": "gble … ɖɛ",
+      "sens": "laisser, abandonner"
+     },
+     {
+      "mot": "hṵ gble … ɖɛ",
+      "sens": "laisser à l'abandon"
+     },
+     {
+      "mot": "gble dà ɖo",
+      "sens": "laisser derrière soi"
+     },
+     {
+      "mot": "gble … kpɔ̀tɔ̀",
+      "sens": "laisser de reste"
+     },
+     {
+      "mot": "gble … ɖo àgbè",
+      "sens": "laisser en vie"
+     },
+     {
+      "mot": "gble zòɖùɖu",
+      "sens": "rompre l'alliance"
+     }
+    ]
+   },
+   {
+    "titre": "Gâter, faire échouer",
+    "mots": [
+     {
+      "mot": "gble ènu",
+      "sens": "faire des ravages"
+     },
+     {
+      "mot": "gble … mè na",
+      "sens": "faire échouer, déjouer"
+     },
+     {
+      "mot": "gble do",
+      "sens": "mal tourner pour"
+     },
+     {
+      "mot": "gble èkɔ̀do na",
+      "sens": "profaner"
+     },
+     {
+      "mot": "gble gàmè",
+      "sens": "perdre son temps"
+     }
+    ]
+   },
+   {
+    "titre": "Égarer, déranger l'esprit",
+    "mots": [
+     {
+      "mot": "gble èto na",
+      "sens": "égarer, pervertir"
+     },
+     {
+      "mot": "gble sùsu mè na",
+      "sens": "corrompre l'esprit de"
+     },
+     {
+      "mot": "gble èta gbɔ na",
+      "sens": "rendre fou"
+     },
+     {
+      "mot": "hɛ̰ … gble",
+      "sens": "pervertir, fausser"
+     }
+    ]
+   },
+   {
+    "titre": "Jouer",
+    "mots": [
+     {
+      "mot": "le gble",
+      "sens": "jouer, plaisanter"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "hɛ̰ … gble",
@@ -30651,7 +30994,7 @@
  {
   "mot": "kpe",
   "cat": "verbe",
-  "sens": "ajouter, en plus, inviter, rencontrer",
+  "sens": "ajouter, en plus, inviter, rencontrer, atteindre, arriver à (en parlant d'un mal, d'un événement), se joindre à, être avec",
   "exemple": "eye sɔ kpe èsrɔ̰awoa",
   "trad": "et, en plus de ses femmes",
   "ref": "Genèse 28:9",
@@ -30664,7 +31007,9 @@
      "Marc 10:48",
      "Marc 4:25",
      "Genèse 31:50",
-     "Genèse 35:17"
+     "Genèse 35:17",
+     "Genèse 28:9",
+     "1 Samuel 18:4"
     ],
     "exemples": [
      {
@@ -30680,7 +31025,9 @@
     "preuves": [
      "Luc 11:37",
      "Luc 7:36",
-     "Luc 14:10"
+     "Luc 14:10",
+     "1 Samuel 9:24",
+     "2 Samuel 11:13"
     ],
     "exemples": [
      {
@@ -30709,9 +31056,124 @@
       "ref": "Luc 14:32"
      }
     ]
+   },
+   {
+    "sens": "atteindre, arriver à (en parlant d'un mal, d'un événement)",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 12:7",
+     "Tobit 8:14",
+     "Actes 20:22",
+     "1 Rois 20:7"
+    ],
+    "exemples": [
+     {
+      "mina": "èvuɛ̰ ɖeti mu la kpe mì ò",
+      "trad": "aucun mal ne vous atteindra",
+      "ref": "Tobit 12:7"
+     },
+     {
+      "mina": "Bɛn Hadàd le dji èvuɛ̰ ne kpe mi",
+      "trad": "Ben-Hadad cherche à ce que le mal nous atteigne",
+      "ref": "1 Rois 20:7"
+     }
+    ]
+   },
+   {
+    "sens": "se joindre à, être avec",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 1:22",
+     "1 Rois 3:18"
+    ],
+    "exemples": [
+     {
+      "mina": "woa dòmètɔ ɖèka ɖo la kpe mi …",
+      "trad": "l'un d'eux doit se joindre à nous …",
+      "ref": "Actes 1:22"
+     }
+    ]
    }
   ],
-  "article": "2026-12-26"
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Ajouter",
+    "mots": [
+     {
+      "mot": "kpe è",
+      "sens": "en plus, encore"
+     },
+     {
+      "mot": "sɔ kpe",
+      "sens": "ajouter, en plus de"
+     },
+     {
+      "mot": "sɔ … kpe è",
+      "sens": "ajouter"
+     },
+     {
+      "mot": "sɔ … kpe ɖo … ŋuti",
+      "sens": "joindre à"
+     }
+    ]
+   },
+   {
+    "titre": "Aider, être avec",
+    "mots": [
+     {
+      "mot": "kpe ɖo … ŋuti",
+      "sens": "aider, se joindre à"
+     },
+     {
+      "mot": "kpe ɖo ŋutitɔ",
+      "sens": "compagnon, aide"
+     }
+    ]
+   },
+   {
+    "titre": "Affronter",
+    "mots": [
+     {
+      "mot": "kpe àkɔ ku",
+      "sens": "se mesurer à, affronter"
+     },
+     {
+      "mot": "kpe àhùa ku",
+      "sens": "affronter à la guerre"
+     },
+     {
+      "mot": "kpe àvṵ ku",
+      "sens": "lutter contre"
+     },
+     {
+      "mot": "ɖè àhùa kpe na",
+      "sens": "attaquer"
+     },
+     {
+      "mot": "kpe … dji",
+      "sens": "l'emporter sur"
+     },
+     {
+      "mot": "kpe àya",
+      "sens": "affronter le vent"
+     },
+     {
+      "mot": "kpe èfṵ",
+      "sens": "souffrir"
+     }
+    ]
+   },
+   {
+    "titre": "Autres",
+    "mots": [
+     {
+      "mot": "kpe ŋùku ɖo … ŋuti",
+      "sens": "se consacrer à, s'appliquer à"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpḛ̀",
@@ -30761,7 +31223,7 @@
  {
   "mot": "kpe ɖo … ŋuti",
   "cat": "expression",
-  "sens": "aider",
+  "sens": "aider, se joindre à",
   "exemple": "Kpé ɖó ŋ́tí nyè.",
   "trad": "Aide-moi.",
   "ref": "",
@@ -30780,6 +31242,25 @@
       "mina": "kpe ɖo yè ŋuti",
       "trad": "qu'il l'aide",
       "ref": "Marc 1:40"
+     }
+    ],
+    "preuves": [
+     "Marc 1:40",
+     "Genèse 50:24",
+     "Actes 11:21"
+    ]
+   },
+   {
+    "sens": "se joindre à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Èfìɔ gba̰vɔ èvè tsa̰ kpe ɖo e ŋuti",
+      "trad": "trente-deux rois aussi se joignirent à lui",
+      "ref": "1 Rois 20:1"
      }
     ]
    }
@@ -37533,7 +38014,26 @@
   "exemple": "Ekèa nyɔ wu …",
   "trad": "cela est meilleur que …",
   "ref": "Marc 12:33",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être meilleur, valoir mieux que",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 12:33",
+     "1 Rois 19:4",
+     "1 Samuel 15:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekèa nyɔ wu …",
+      "trad": "cela est meilleur que …",
+      "ref": "Marc 12:33"
+     }
+    ],
+    "var": "nyɔ sɔ wu"
+   }
+  ]
  },
  {
   "mot": "nyra̰",
@@ -39209,7 +39709,24 @@
   "exemple": "Eye sumɔ̰viawo pò èto mè na ɛ̀",
   "trad": "et les serviteurs le giflèrent",
   "ref": "Marc 14:65",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "frapper à l'oreille, gifler",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:65",
+     "1 Rois 20:35"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye sumɔ̰viawo pò èto mè na ɛ̀",
+      "trad": "et les serviteurs le giflèrent",
+      "ref": "Marc 14:65"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "pò xlá",
@@ -39866,7 +40383,10 @@
      "Genèse 39:12",
      "Actes 8:1",
      "Marc 14:50",
-     "Marc 5:14"
+     "Marc 5:14",
+     "1 Rois 19:3",
+     "1 Rois 20:20",
+     "Actes 7:29"
     ],
     "exemples": [
      {
@@ -39875,15 +40395,51 @@
       "ref": ""
      },
      {
-      "mina": "si",
-      "trad": "s'enfuirent",
-      "ref": "Marc 5:14"
+      "mina": "eye e si kudo yebe sumɔ̰via",
+      "trad": "et il s'enfuit avec son serviteur",
+      "ref": "1 Rois 19:3"
      }
     ]
    }
   ],
-  "article": "2026-12-26",
-  "num": 1
+  "article": "2027-01-02",
+  "num": 1,
+  "locutions": [
+   {
+    "titre": "Fuir devant, échapper à",
+    "mots": [
+     {
+      "mot": "si lè … nu",
+      "sens": "fuir devant, échapper à"
+     },
+     {
+      "mot": "si lè … ŋùkɔ̀",
+      "sens": "fuir devant"
+     },
+     {
+      "mot": "si àhùa",
+      "sens": "fuir la guerre"
+     }
+    ]
+   },
+   {
+    "titre": "S'enfuir",
+    "mots": [
+     {
+      "mot": "si djo",
+      "sens": "s'enfuir"
+     },
+     {
+      "mot": "si yì tsi … gbɔ",
+      "sens": "s'enfuir et se réfugier chez"
+     },
+     {
+      "mot": "si gbɔ̀",
+      "sens": "revenir en fuyant"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "si",
@@ -43884,12 +44440,30 @@
   "exemple": "… wò le si lè fòfo wò Esaò be ŋùkɔ̀a",
   "trad": "… quand tu fuyais devant ton frère Ésaü",
   "ref": "Genèse 35:1",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fuir devant",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 35:1",
+     "1 Rois 2:7",
+     "1 Rois 20:20"
+    ],
+    "exemples": [
+     {
+      "mina": "… wò le si lè fòfo wò Esaò be ŋùkɔ̀a",
+      "trad": "… quand tu fuyais devant ton frère Ésaü",
+      "ref": "Genèse 35:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "si lè … nu",
   "cat": "expression",
-  "sens": "fuir devant",
+  "sens": "fuir devant, échapper à",
   "exemple": "mìa si lè Mawu be kòdjoɖoɖo be àza̰ … nu",
   "trad": "fuir devant le jour du jugement de Dieu …",
   "ref": "Luc 3:7",
@@ -43907,6 +44481,20 @@
       "mina": "mìa si lè Mawu be kòdjoɖoɖo be àza̰ … nu",
       "trad": "fuir devant le jour du jugement de Dieu …",
       "ref": "Luc 3:7"
+     }
+    ]
+   },
+   {
+    "sens": "échapper à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 19:17"
+    ],
+    "exemples": [
+     {
+      "mina": "àmè kèwo la si lè Yehù nua",
+      "trad": "ceux qui échapperont à Jéhu",
+      "ref": "1 Rois 19:17"
      }
     ]
    }
@@ -44885,7 +45473,25 @@
   "exemple": "Tɔhonɔ̀ ne sɔ ŋusùvi bu kpe è na …",
   "trad": "que le Seigneur m'ajoute un autre fils …",
   "ref": "Genèse 30:24",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ajouter",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 30:24",
+     "Luc 12:31",
+     "1 Rois 20:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ ne sɔ ŋusùvi bu kpe è na …",
+      "trad": "que le Seigneur m'ajoute un autre fils …",
+      "ref": "Genèse 30:24"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sɔ … mlɔ̰",
@@ -45790,7 +46396,24 @@
   "exemple": "Mì tàsi … ɖɛ",
   "trad": "vous laissez de côté",
   "ref": "Marc 7:8",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "laisser, abandonner, laisser là, quitter",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 7:8",
+     "1 Rois 19:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì tàsi … ɖɛ",
+      "trad": "vous laissez de côté",
+      "ref": "Marc 7:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tàsi … ɖo … dji",
@@ -48499,7 +49122,8 @@
      "Marc 4:38",
      "1 Samuel 4:8",
      "Tobit 10:4",
-     "1 Rois 16:19"
+     "1 Rois 16:19",
+     "1 Rois 20:42"
     ],
     "exemples": [
      {
@@ -48525,7 +49149,9 @@
      "Luc 20:16",
      "2 Samuel 20:19",
      "1 Rois 15:29",
-     "1 Rois 16:11"
+     "1 Rois 16:11",
+     "1 Rois 19:17",
+     "1 Rois 20:10"
     ],
     "exemples": [
      {
@@ -51707,7 +52333,12 @@
       "trad": "petits et grands",
       "ref": "Genèse 6:7"
      }
-    ]
+    ],
+    "preuves": [
+     "Marc 8:7",
+     "1 Rois 20:16"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -56383,7 +57014,7 @@
  {
   "mot": "sa̰ to",
   "cat": "expression",
-  "sens": "parcourir",
+  "sens": "parcourir, (sa̰ to … dji) passer en revue (une armée)",
   "exemple": "yì sa̰ to Edjiptè-nyigba̰ kpata dji",
   "trad": "et parcourut tout le pays d'Égypte",
   "ref": "Genèse 41:46",
@@ -56403,6 +57034,20 @@
      "1 Samuel 7:16"
     ],
     "statut": "confirmé"
+   },
+   {
+    "sens": "(sa̰ to … dji) passer en revue (une armée)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:15"
+    ],
+    "exemples": [
+     {
+      "mina": "E sa̰ to Izràɛl be àhùakɔ̰ … dji",
+      "trad": "il passa en revue l'armée d'Israël …",
+      "ref": "1 Rois 20:15"
+     }
+    ]
    }
   ]
  },
@@ -57253,7 +57898,7 @@
  {
   "mot": "àgblèkèke",
   "cat": "nom",
-  "sens": "chariot",
+  "sens": "chariot, charrue",
   "exemple": "ɖo àgblèkèke kèwo Faraɔ̀n na",
   "trad": "dans les chariots que le Pharaon avait donnés",
   "ref": "Genèse 46:5",
@@ -57275,6 +57920,20 @@
      }
     ],
     "var": "àgblèkèkevi"
+   },
+   {
+    "sens": "charrue",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 19:21"
+    ],
+    "exemples": [
+     {
+      "mina": "E sɔ àgblèkèkea be àtiwo sɔ ɖà èla̰a",
+      "trad": "avec le bois de la charrue, il fit cuire la viande",
+      "ref": "1 Rois 19:21"
+     }
+    ]
    }
   ]
  },
@@ -58240,11 +58899,42 @@
  {
   "mot": "èfṵ lòvɔ",
   "cat": "expression",
-  "sens": "deuil",
+  "sens": "deuil, vêtement de deuil (litt. pagne de peine)",
   "exemple": "Yosɛ̀f nɔ̀ èfṵ lòvɔ mè na ètɔa",
   "trad": "Joseph resta en deuil de son père",
   "ref": "Genèse 50:10",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "deuil",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 50:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Yosɛ̀f nɔ̀ èfṵ lòvɔ mè na ètɔa",
+      "trad": "Joseph resta en deuil de son père",
+      "ref": "Genèse 50:10"
+     }
+    ]
+   },
+   {
+    "sens": "vêtement de deuil (litt. pagne de peine)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:31"
+    ],
+    "exemples": [
+     {
+      "mina": "Na mia do èfṵlòvɔ",
+      "trad": "laisse-nous mettre des vêtements de deuil",
+      "ref": "1 Rois 20:31"
+     }
+    ],
+    "var": "èfṵlòvɔ"
+   }
+  ]
  },
  {
   "mot": "djè èklò na",
@@ -58853,7 +59543,24 @@
   "ref": "Luc 19:13",
   "statut": "confirmé",
   "verbe": "do",
-  "nom": "àdjɔ"
+  "nom": "àdjɔ",
+  "acceptions": [
+   {
+    "sens": "faire du commerce",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 19:13",
+     "1 Rois 20:34"
+    ],
+    "exemples": [
+     {
+      "mina": "Mìa sɔ ɛ̀ do àdjɔ …",
+      "trad": "faites du commerce avec cela …",
+      "ref": "Luc 19:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do àŋɛ̀ na",
@@ -58997,7 +59704,24 @@
   "ref": "Luc 17:7",
   "statut": "confirmé",
   "verbe": "dè",
-  "nom": "àgblè"
+  "nom": "àgblè",
+  "acceptions": [
+   {
+    "sens": "labourer",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 17:7",
+     "1 Rois 19:19"
+    ],
+    "exemples": [
+     {
+      "mina": "kè dènà àgblè na ɛ̀",
+      "trad": "qui laboure pour lui",
+      "ref": "Luc 17:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dɔ̰ … ɖo ènuvuɛ̰ mè",
@@ -67588,7 +68312,24 @@
   "exemple": "ègbemèla̰ wɔ̀ada̰ ɖe vṵvṵ ì",
   "trad": "une bête sauvage féroce l'a dévoré",
   "ref": "Genèse 37:20",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "déchiqueter, dévorer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 37:20",
+     "1 Rois 20:36"
+    ],
+    "exemples": [
+     {
+      "mina": "ègbemèla̰ wɔ̀ada̰ ɖe vṵvṵ ì",
+      "trad": "une bête sauvage féroce l'a dévoré",
+      "ref": "Genèse 37:20"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ègbɔsu",
@@ -70299,7 +71040,8 @@
     "statut": "confirmé",
     "preuves": [
      "Marc 5:4",
-     "2 Samuel 16:21"
+     "2 Samuel 16:21",
+     "1 Rois 20:25"
     ],
     "exemples": [
      {
@@ -70786,7 +71528,8 @@
     "preuves": [
      "Genèse 31:35",
      "Genèse 41:45",
-     "Marc 3:5"
+     "Marc 3:5",
+     "1 Rois 20:6"
     ],
     "exemples": [
      {
@@ -70798,6 +71541,11 @@
       "mina": "Yosɛ̀f yì sa̰ lè Edjiptè-nyigba̰ a kpata dji",
       "trad": "Joseph parcourut tout le pays d'Égypte",
       "ref": "Genèse 41:45"
+     },
+     {
+      "mina": "Wo la va sa̰ èfìɔsaa …",
+      "trad": "Ils viendront fouiller le palais …",
+      "ref": "1 Rois 20:6"
      }
     ]
    }
@@ -70945,7 +71693,25 @@
   "exemple": "Namàn, Sirìatɔa ɖèka kpò …",
   "trad": "seulement Naaman le Syrien …",
   "ref": "Luc 4:27",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "Syrien",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 4:27",
+     "1 Rois 20:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Namàn, Sirìatɔa ɖèka kpò …",
+      "trad": "seulement Naaman le Syrien …",
+      "ref": "Luc 4:27"
+     }
+    ],
+    "var": "Sirìavi"
+   }
+  ]
  },
  {
   "mot": "Ninivètɔ",
@@ -74283,7 +75049,9 @@
     "statut": "confirmé",
     "preuves": [
      "Actes 27:24",
-     "Tobit 5:12"
+     "Tobit 5:12",
+     "1 Rois 20:23",
+     "1 Rois 20:25"
     ],
     "exemples": [
      {
@@ -74292,7 +75060,7 @@
       "ref": "Tobit 5:12"
      }
     ],
-    "var": "godo"
+    "var": "godo, godo, godo godo"
    }
   ]
  },
@@ -80781,23 +81549,29 @@
  {
   "mot": "fɛ̰",
   "cat": "verbe",
-  "sens": "fendre (du bois)",
+  "sens": "fendre (du bois, une montagne)",
   "exemple": "Àgblèa mètɔwo fɛ̰ àti",
   "trad": "les gens du champ fendirent le bois",
   "ref": "1 Samuel 6:14",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "fendre (du bois)",
-    "statut": "attesté",
+    "sens": "fendre (du bois, une montagne)",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 6:14"
+     "1 Samuel 6:14",
+     "1 Rois 19:11"
     ],
     "exemples": [
      {
       "mina": "Àgblèa mètɔwo fɛ̰ àti",
       "trad": "les gens du champ fendirent le bois",
       "ref": "1 Samuel 6:14"
+     },
+     {
+      "mina": "eye e fɛ̰ ètowo, gba̰ èkɔ̰wo",
+      "trad": "et il fendit les montagnes et brisa les blocs de rocher",
+      "ref": "1 Rois 19:11"
      }
     ]
    }
@@ -80946,7 +81720,8 @@
     "preuves": [
      "1 Samuel 7:4",
      "2 Samuel 5:21",
-     "1 Rois 15:13"
+     "1 Rois 15:13",
+     "1 Rois 19:18"
     ],
     "exemples": [
      {
@@ -81044,13 +81819,14 @@
   "exemple": "eye wo nyà Filistìtɔwo ɖo èdù nu",
   "trad": "et ils poursuivirent les Philistins",
   "ref": "1 Samuel 7:11",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "poursuivre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 7:11"
+     "1 Samuel 7:11",
+     "1 Rois 20:20"
     ],
     "exemples": [
      {
@@ -81058,7 +81834,8 @@
       "trad": "et ils poursuivirent les Philistins",
       "ref": "1 Samuel 7:11"
      }
-    ]
+    ],
+    "var": "nyà … ɖonu"
    }
   ]
  },
@@ -82077,7 +82854,7 @@
  {
   "mot": "bùbùtɔ",
   "cat": "adjectif",
-  "sens": "honorable",
+  "sens": "honorable, majesté (en parlant à un roi)",
   "exemple": "Èfìɔ bùbùtɔa ne nɔ̀ àgbè",
   "trad": "vive le roi honorable",
   "ref": "1 Samuel 10:24",
@@ -82088,17 +82865,60 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 10:24",
-     "Actes 26:13"
+     "Actes 26:13",
+     "1 Rois 3:17",
+     "Actes 26:25",
+     "2 Samuel 15:2"
     ],
     "exemples": [
      {
       "mina": "Èfìɔ bùbùtɔa ne nɔ̀ àgbè",
       "trad": "vive le roi honorable",
       "ref": "1 Samuel 10:24"
+     },
+     {
+      "mina": "Bùbùtɔ Fɛstò, nyè mu lè djè àɖàhùa ò",
+      "trad": "honorable Festus, je ne suis pas en train de devenir fou",
+      "ref": "Actes 26:25"
+     }
+    ]
+   },
+   {
+    "sens": "majesté (en parlant à un roi)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 1:2",
+     "1 Rois 1:13",
+     "1 Rois 1:20",
+     "1 Rois 20:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Bùbùtɔ, mi ɖo la dji tùgbɛ̀djɛvi ɖèka …",
+      "trad": "Majesté, nous devons chercher une jeune fille …",
+      "ref": "1 Rois 1:2"
+     },
+     {
+      "mina": "Èfìɔ bùbùtɔ, mù la wɔ̀ ɖo ènyà …",
+      "trad": "Majesté le roi, je ferai selon la parole …",
+      "ref": "1 Rois 20:4"
+     }
+    ],
+    "var": "èfìɔ bùbùtɔ"
+   }
+  ],
+  "locutions": [
+   {
+    "titre": "Titre",
+    "mots": [
+     {
+      "mot": "bùbùtɔ ga̰",
+      "sens": "Excellence"
      }
     ]
    }
-  ]
+  ],
+  "article": "2027-01-02"
  },
  {
   "mot": "fɔ̰ àhùa",
@@ -84676,7 +85496,9 @@
     "preuves": [
      "1 Samuel 17:23",
      "1 Samuel 17:32",
-     "1 Samuel 17:55"
+     "1 Samuel 17:55",
+     "1 Rois 20:14",
+     "1 Rois 20:23"
     ],
     "exemples": [
      {
@@ -84684,7 +85506,8 @@
       "trad": "j'irai me mesurer à lui",
       "ref": "1 Samuel 17:32"
      }
-    ]
+    ],
+    "var": "kpe àkɔ kudo"
    }
   ]
  },
@@ -91283,7 +92106,8 @@
     "preuves": [
      "Genèse 40:16",
      "Genèse 49:20",
-     "2 Samuel 6:19"
+     "2 Samuel 6:19",
+     "1 Rois 19:6"
     ],
     "exemples": [
      {
@@ -93573,7 +94397,10 @@
      "1 Samuel 1:17",
      "1 Samuel 20:42",
      "2 Samuel 15:9",
-     "2 Samuel 15:27"
+     "2 Samuel 15:27",
+     "Luc 2:29",
+     "2 Samuel 3:21",
+     "1 Rois 20:34"
     ],
     "exemples": [
      {
@@ -93581,7 +94408,8 @@
       "trad": "Va en paix.",
       "ref": "2 Samuel 15:9"
      }
-    ]
+    ],
+    "var": "lè fàfa mè"
    }
   ]
  },
@@ -93825,15 +94653,16 @@
   "exemple": "Wò si àhùa lè àpo èdù mè ŋutɔ tsa̰ ye",
   "trad": "Tu as même fui la guerre dans ton propre pays",
   "ref": "2 Samuel 15:19",
-  "statut": "attesté",
+  "statut": "confirmé",
   "nom": "àhùa",
   "verbe": "si",
   "acceptions": [
    {
     "sens": "fuir la guerre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 15:19"
+     "2 Samuel 15:19",
+     "Genèse 14:13"
     ],
     "exemples": [
      {
@@ -100542,14 +101371,15 @@
   "exemple": "Kaɛ̰ bidjì veku-veku",
   "trad": "Caïn se fâcha très fort",
   "ref": "Genèse 4:5",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "intensément, ardemment",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
      "Genèse 4:5",
-     "1 Rois 8:17"
+     "1 Rois 8:17",
+     "1 Rois 20:10"
     ],
     "exemples": [
      {
@@ -100851,15 +101681,16 @@
   "exemple": "Ɖo e gble zòɖùɖu nyèa",
   "trad": "car il a rompu mon alliance",
   "ref": "Genèse 17:14",
-  "statut": "attesté",
+  "statut": "confirmé",
   "nom": "zòɖùɖu",
   "verbe": "gble",
   "acceptions": [
    {
     "sens": "rompre l'alliance",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Genèse 17:14"
+     "Genèse 17:14",
+     "1 Rois 19:10"
     ],
     "exemples": [
      {
@@ -101923,7 +102754,8 @@
     "preuves": [
      "2 Samuel 22:35",
      "2 Samuel 23:9",
-     "1 Rois 11:15"
+     "1 Rois 11:15",
+     "1 Rois 20:18"
     ],
     "exemples": [
      {
@@ -101931,7 +102763,8 @@
       "trad": "les Israélites morts dans la guerre",
       "ref": "1 Rois 11:15"
      }
-    ]
+    ],
+    "var": "àhùawɔ̀wɔ"
    }
   ]
  },
@@ -103309,13 +104142,14 @@
   "exemple": "Robòam kpɔ̀tɔ̀ sɔ àhùa ɖo Yèrobòam ŋuti",
   "trad": "Roboam continua de faire la guerre à Jéroboam",
   "ref": "1 Rois 15:6",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "faire la guerre à (litt. porter la guerre contre)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 15:6"
+     "1 Rois 15:6",
+     "1 Rois 20:1"
     ],
     "exemples": [
      {
@@ -104389,6 +105223,647 @@
       "mina": "Lè wètrɔ gbɔa, vòdu le pò wo",
       "trad": "Vers l'après-midi, le vodou les saisissait",
       "ref": "1 Rois 18:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkpedji-kekè",
+  "cat": "nom",
+  "sens": "gâteau cuit sur la pierre",
+  "exemple": "e kpɔ èkpedji-kekè kudo èsì lè kɔpò mè",
+  "trad": "il vit un gâteau cuit sur la pierre, et de l'eau dans un verre",
+  "ref": "1 Rois 19:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "gâteau cuit sur la pierre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 19:6"
+    ],
+    "exemples": [
+     {
+      "mina": "e kpɔ èkpedji-kekè kudo èsì lè kɔpò mè",
+      "trad": "il vit un gâteau cuit sur la pierre, et de l'eau dans un verre",
+      "ref": "1 Rois 19:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àtivi",
+  "cat": "nom",
+  "sens": "petit arbre, baguette, petite branche",
+  "exemple": "E va yì nɔ̀ ànyi ɖo àtivi ɖe gɔ̰mè",
+  "trad": "il alla s'asseoir sous un petit arbre",
+  "ref": "1 Rois 19:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "petit arbre",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 19:4",
+     "1 Rois 19:5"
+    ],
+    "exemples": [
+     {
+      "mina": "E va yì nɔ̀ ànyi ɖo àtivi ɖe gɔ̰mè",
+      "trad": "il alla s'asseoir sous un petit arbre",
+      "ref": "1 Rois 19:4"
+     }
+    ]
+   },
+   {
+    "sens": "baguette, petite branche",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 30:37",
+     "Genèse 30:38",
+     "Genèse 30:39"
+    ],
+    "exemples": [
+     {
+      "mina": "eye àtiviawo wɔ̀ wùa̰ta̰-wùa̰ta̰",
+      "trad": "et les baguettes devinrent rayées",
+      "ref": "Genèse 30:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "za̰ ɖokoe na",
+  "cat": "syntagme verbal",
+  "sens": "se dépenser pour, se consacrer à (litt. s'utiliser pour)",
+  "exemple": "Mù za̰ ɖokoe nyè na Tɔhonɔ̀",
+  "trad": "je me suis dépensé pour le Seigneur",
+  "ref": "1 Rois 19:10",
+  "statut": "attesté",
+  "nom": "ɖokoe",
+  "verbe": "za̰",
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "se dépenser pour, se consacrer à (litt. s'utiliser pour)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 19:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù za̰ ɖokoe nyè na Tɔhonɔ̀",
+      "trad": "je me suis dépensé pour le Seigneur",
+      "ref": "1 Rois 19:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ànyigba̰ hṵhṵ",
+  "cat": "expression",
+  "sens": "tremblement de terre, (dans une phrase) la terre tremble",
+  "exemple": "Tɔhonɔ̀ mu nɔ̀ ànyigba̰ hṵhṵa mè ò",
+  "trad": "le Seigneur n'était pas dans le tremblement de terre",
+  "ref": "1 Rois 19:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tremblement de terre",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 19:11",
+     "1 Rois 19:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ mu nɔ̀ ànyigba̰ hṵhṵa mè ò",
+      "trad": "le Seigneur n'était pas dans le tremblement de terre",
+      "ref": "1 Rois 19:11"
+     }
+    ]
+   },
+   {
+    "sens": "(dans une phrase) la terre tremble",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 13:8",
+     "Actes 16:26",
+     "1 Rois 19:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Ànyigba̰ la hṵhṵ lè àfi vòvòwo",
+      "trad": "la terre tremblera en divers endroits",
+      "ref": "Marc 13:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àya sɛ̰sɛ̰",
+  "cat": "expression",
+  "sens": "vent violent, vent fort",
+  "exemple": "àya sɛ̰sɛ̰ɖe sɔ eye e fɛ̰ ètowo",
+  "trad": "un vent violent se leva et il fendit les montagnes",
+  "ref": "1 Rois 19:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vent violent, vent fort",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 2:2",
+     "Actes 27:14",
+     "1 Rois 19:11"
+    ],
+    "exemples": [
+     {
+      "mina": "àya sɛ̰sɛ̰ɖe sɔ eye e fɛ̰ ètowo",
+      "trad": "un vent violent se leva et il fendit les montagnes",
+      "ref": "1 Rois 19:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àya fàfa",
+  "cat": "expression",
+  "sens": "vent doux, vent frais",
+  "exemple": "Lè èzòa yomè a, àya fàfa ɖe pò",
+  "trad": "après le feu, un vent doux souffla",
+  "ref": "1 Rois 19:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vent doux, vent frais",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 19:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè èzòa yomè a, àya fàfa ɖe pò",
+      "trad": "après le feu, un vent doux souffla",
+      "ref": "1 Rois 19:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xɔ̀ àgbè",
+  "cat": "syntagme verbal",
+  "sens": "prendre la vie",
+  "exemple": "Xɔ̀ àpe àgbèa",
+  "trad": "prends ma vie",
+  "ref": "1 Rois 19:4",
+  "statut": "confirmé",
+  "nom": "àgbè",
+  "verbe": "xɔ̀",
+  "acceptions": [
+   {
+    "sens": "prendre la vie",
+    "statut": "confirmé",
+    "preuves": [
+     "Tobit 3:10",
+     "Luc 12:20",
+     "1 Rois 19:4",
+     "1 Rois 20:39"
+    ],
+    "exemples": [
+     {
+      "mina": "Xɔ̀ àpe àgbèa",
+      "trad": "prends ma vie",
+      "ref": "1 Rois 19:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè hùe kèa nu",
+  "cat": "expression",
+  "sens": "à cette heure-ci, à cette époque-ci",
+  "exemple": "Ne èsɔ̀, lè hùe kèa nu …",
+  "trad": "si demain, à cette heure-ci …",
+  "ref": "1 Rois 19:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "à cette heure-ci, à cette époque-ci",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:14",
+     "1 Rois 19:2",
+     "1 Rois 20:22"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne èsɔ̀, lè hùe kèa nu …",
+      "trad": "si demain, à cette heure-ci …",
+      "ref": "1 Rois 19:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkɔ̰",
+  "cat": "nom",
+  "sens": "tas, bloc (de pierre)",
+  "exemple": "eye e fɛ̰ ètowo, gba̰ èkɔ̰wo",
+  "trad": "et il fendit les montagnes et brisa les blocs de rocher",
+  "ref": "1 Rois 19:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tas, bloc (de pierre)",
+    "var": "èkɔ",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 18:17",
+     "1 Rois 19:11"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e fɛ̰ ètowo, gba̰ èkɔ̰wo",
+      "trad": "et il fendit les montagnes et brisa les blocs de rocher",
+      "ref": "1 Rois 19:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sò àsàɖa",
+  "cat": "syntagme verbal",
+  "sens": "dresser un camp",
+  "exemple": "E yì sò àsàɖa ɖo Sàmarìa be ŋùkɔ̀",
+  "trad": "il alla dresser son camp devant Samarie",
+  "ref": "1 Rois 20:1",
+  "statut": "confirmé",
+  "nom": "àsàɖa",
+  "verbe": "sò",
+  "acceptions": [
+   {
+    "sens": "dresser un camp",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 20:1",
+     "1 Rois 20:27"
+    ],
+    "exemples": [
+     {
+      "mina": "E yì sò àsàɖa ɖo Sàmarìa be ŋùkɔ̀",
+      "trad": "il alla dresser son camp devant Samarie",
+      "ref": "1 Rois 20:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bla àhùakpa",
+  "cat": "syntagme verbal",
+  "sens": "se préparer au combat",
+  "exemple": "Eye àhùagawo le bla àhùakpa",
+  "trad": "et les chefs d'armée se préparaient au combat",
+  "ref": "1 Rois 20:12",
+  "statut": "confirmé",
+  "nom": "àhùakpa",
+  "verbe": "bla",
+  "acceptions": [
+   {
+    "sens": "se préparer au combat",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 20:12",
+     "1 Rois 20:16",
+     "1 Rois 20:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye àhùagawo le bla àhùakpa",
+      "trad": "et les chefs d'armée se préparaient au combat",
+      "ref": "1 Rois 20:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kɔpedjikpɔtɔ",
+  "cat": "nom",
+  "sens": "chef de village (litt. celui qui veille sur le village)",
+  "exemple": "Àlɔ̀doa la so kɔpedjikpɔtɔwo be sumɔ̰viwo gbɔ",
+  "trad": "l'aide viendra des serviteurs des chefs de village",
+  "ref": "1 Rois 20:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chef de village (litt. celui qui veille sur le village)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:14",
+     "1 Rois 20:15",
+     "1 Rois 20:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Àlɔ̀doa la so kɔpedjikpɔtɔwo be sumɔ̰viwo gbɔ",
+      "trad": "l'aide viendra des serviteurs des chefs de village",
+      "ref": "1 Rois 20:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vlevle",
+  "cat": "adverbe",
+  "sens": "complètement (avec mu, être ivre)",
+  "exemple": "Funu ye e nù àhà lè kaka mu vlevle",
+  "trad": "c'est là qu'il but de l'alcool, jusqu'à être complètement ivre",
+  "ref": "1 Rois 16:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "complètement (avec mu, être ivre)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 16:9",
+     "1 Rois 20:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Funu ye e nù àhà lè kaka mu vlevle",
+      "trad": "c'est là qu'il but de l'alcool, jusqu'à être complètement ivre",
+      "ref": "1 Rois 16:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ gaglasu ɖo … dji",
+  "cat": "expression",
+  "sens": "avoir le dessus sur, être plus fort que",
+  "exemple": "ekèa ŋuti ye wo kpɔ gaglasu ɖo mia dji",
+  "trad": "c'est pourquoi ils ont eu le dessus sur nous",
+  "ref": "1 Rois 20:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avoir le dessus sur, être plus fort que",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:23"
+    ],
+    "exemples": [
+     {
+      "mina": "ekèa ŋuti ye wo kpɔ gaglasu ɖo mia dji",
+      "trad": "c'est pourquoi ils ont eu le dessus sur nous",
+      "ref": "1 Rois 20:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfɔ̀tɔ",
+  "cat": "nom",
+  "sens": "fantassin (litt. celui qui va à pied)",
+  "exemple": "wo wù gba̰da̰gba̰ hotu èkà tsiwo … lè àfɔ̀tɔwo mè",
+  "trad": "ils tuèrent cent mille soldats … parmi les fantassins",
+  "ref": "1 Rois 20:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fantassin (litt. celui qui va à pied)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:29"
+    ],
+    "exemples": [
+     {
+      "mina": "wo wù gba̰da̰gba̰ hotu èkà tsiwo … lè àfɔ̀tɔwo mè",
+      "trad": "ils tuèrent cent mille soldats … parmi les fantassins",
+      "ref": "1 Rois 20:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èpè kè kplɔ̀ … do",
+  "cat": "expression",
+  "sens": "l'année suivante (litt. l'année qui le suit)",
+  "exemple": "Lè èpè kè kplɔ̀ ɛ̀ do tutua mè …",
+  "trad": "l'année suivante …",
+  "ref": "1 Rois 20:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "l'année suivante (litt. l'année qui le suit)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè èpè kè kplɔ̀ ɛ̀ do tutua mè …",
+      "trad": "l'année suivante …",
+      "ref": "1 Rois 20:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "mù tsɔ̰ … dji",
+  "cat": "expression",
+  "sens": "s'écrouler sur, tomber en recouvrant",
+  "exemple": "èdùa be èglìwo yì mù tsɔ̰ woa dji",
+  "trad": "les murs de la ville tombèrent et les recouvrirent",
+  "ref": "1 Rois 20:30",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "s'écrouler sur, tomber en recouvrant",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:30"
+    ],
+    "exemples": [
+     {
+      "mina": "èdùa be èglìwo yì mù tsɔ̰ woa dji",
+      "trad": "les murs de la ville tombèrent et les recouvrirent",
+      "ref": "1 Rois 20:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èfṵlòlo be àwù",
+  "cat": "expression",
+  "sens": "vêtement de deuil",
+  "exemple": "Eye wo sɔ èfṵlòlo be àwùwo do …",
+  "trad": "et ils mirent des vêtements de deuil …",
+  "ref": "1 Rois 20:32",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vêtement de deuil",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 14:2",
+     "1 Rois 20:32"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye wo sɔ èfṵlòlo be àwùwo do …",
+      "trad": "et ils mirent des vêtements de deuil …",
+      "ref": "1 Rois 20:32"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè àvṵ klìka̰ mè",
+  "cat": "expression",
+  "sens": "en pleine bataille, au fort du combat",
+  "exemple": "Àpo sumɔ̰via lè àvṵ klìka̰ mè",
+  "trad": "ton serviteur était en pleine bataille",
+  "ref": "1 Rois 20:39",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "en pleine bataille, au fort du combat",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:39"
+    ],
+    "exemples": [
+     {
+      "mina": "Àpo sumɔ̰via lè àvṵ klìka̰ mè",
+      "trad": "ton serviteur était en pleine bataille",
+      "ref": "1 Rois 20:39"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gblɔ̰ɖɛtɔ be èvi",
+  "cat": "expression",
+  "sens": "membre d'un groupe de prophètes (litt. fils de prophète)",
+  "exemple": "gblɔ̰ɖɛtɔ be èvi ɖèka gblɔ̰ na nɔ̀via be …",
+  "trad": "un fils de prophète dit à son frère …",
+  "ref": "1 Rois 20:35",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "membre d'un groupe de prophètes (litt. fils de prophète)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:35",
+     "1 Rois 20:38"
+    ],
+    "exemples": [
+     {
+      "mina": "gblɔ̰ɖɛtɔ be èvi ɖèka gblɔ̰ na nɔ̀via be …",
+      "trad": "un fils de prophète dit à son frère …",
+      "ref": "1 Rois 20:35"
+     }
+    ],
+    "var": "gblɔ̰ɖɛtɔ vi"
+   }
+  ]
+ },
+ {
+  "mot": "ɖo àsìxɔ̀xɔ na",
+  "cat": "syntagme verbal",
+  "sens": "avoir de la valeur pour",
+  "exemple": "ènu kèwo keŋu ɖo àsìxɔ̀xɔ na wòa",
+  "trad": "tout ce qui a de la valeur pour toi",
+  "ref": "1 Rois 20:6",
+  "statut": "attesté",
+  "nom": "àsìxɔ̀xɔ",
+  "verbe": "ɖo",
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "avoir de la valeur pour",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:6"
+    ],
+    "exemples": [
+     {
+      "mina": "ènu kèwo keŋu ɖo àsìxɔ̀xɔ na wòa",
+      "trad": "tout ce qui a de la valeur pour toi",
+      "ref": "1 Rois 20:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyi wɔ̀wɔ",
+  "cat": "expression",
+  "sens": "être faisable, être possible (litt. être chose à faire)",
+  "exemple": "ya mu la teŋu nyi wɔ̀wɔ ò",
+  "trad": "cela, ce n'est pas faisable",
+  "ref": "1 Rois 20:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être faisable, être possible (litt. être chose à faire)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:9"
+    ],
+    "exemples": [
+     {
+      "mina": "ya mu la teŋu nyi wɔ̀wɔ ò",
+      "trad": "cela, ce n'est pas faisable",
+      "ref": "1 Rois 20:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsɔ̰ ŋùkumè",
+  "cat": "syntagme verbal",
+  "sens": "se couvrir le visage",
+  "exemple": "Gblɔ̰ɖɛtɔ vi kèa sɔ ènu tsɔ̰ ŋùkumè",
+  "trad": "ce fils de prophète se couvrit le visage avec quelque chose",
+  "ref": "1 Rois 20:38",
+  "statut": "attesté",
+  "nom": "ŋùkumè",
+  "verbe": "tsɔ̰",
+  "acceptions": [
+   {
+    "sens": "se couvrir le visage",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 20:38"
+    ],
+    "exemples": [
+     {
+      "mina": "Gblɔ̰ɖɛtɔ vi kèa sɔ ènu tsɔ̰ ŋùkumè",
+      "trad": "ce fils de prophète se couvrit le visage avec quelque chose",
+      "ref": "1 Rois 20:38"
      }
     ]
    }
