@@ -4564,11 +4564,44 @@
  {
   "mot": "àpùgo",
   "cat": "nom",
-  "sens": "sud, « côté de la mer »",
+  "sens": "sud, « côté de la mer », côté de la mer",
   "exemple": "Ne wò sɔ èvègo a, mù la yì àpùgo",
   "trad": "si tu prends le nord, j'irai au sud",
   "ref": "Genèse 13:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sud, « côté de la mer »",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 13:9",
+     "1 Rois 5:5",
+     "1 Rois 8:65"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne wò sɔ èvègo a, mù la yì àpùgo",
+      "trad": "si tu prends le nord, j'irai au sud",
+      "ref": "Genèse 13:9"
+     }
+    ]
+   },
+   {
+    "sens": "côté de la mer",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 18:43",
+     "1 Rois 18:44"
+    ],
+    "exemples": [
+     {
+      "mina": "Lilikpo viɖe so àpùgo gba̰nà",
+      "trad": "Un petit nuage arrive du côté de la mer",
+      "ref": "1 Rois 18:44"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àpùmèkùsa",
@@ -7581,7 +7614,26 @@
   "exemple": "èdɔ̀nɔ̀ ɖewo kèwo dji be dà àsi ɖo",
   "trad": "quelques malades sur qui il posa les mains",
   "ref": "Marc 6:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "poser la main sur, bénir, faire réussir, approuver",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 6:5",
+     "1 Rois 1:8",
+     "1 Rois 18:24"
+    ],
+    "exemples": [
+     {
+      "mina": "èdɔ̀nɔ̀ ɖewo kèwo dji be dà àsi ɖo",
+      "trad": "quelques malades sur qui il posa les mains",
+      "ref": "Marc 6:5"
+     }
+    ],
+    "var": "dàsi ɖo … dji"
+   }
+  ]
  },
  {
   "mot": "dà àlɔ̀ ɖo … dji",
@@ -10497,7 +10549,12 @@
       "trad": "depuis son enfance même",
       "ref": "Marc 9:21"
      }
-    ]
+    ],
+    "preuves": [
+     "Marc 9:21",
+     "1 Rois 18:12"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -13144,7 +13201,25 @@
   "exemple": "èdjia tɔtè djàdja",
   "trad": "la pluie cessa de tomber",
   "ref": "Genèse 8:2",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "le fait de tomber, de pleuvoir",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 8:2",
+     "1 Rois 17:7",
+     "1 Rois 18:41"
+    ],
+    "exemples": [
+     {
+      "mina": "èdjia tɔtè djàdja",
+      "trad": "la pluie cessa de tomber",
+      "ref": "Genèse 8:2"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djàkpàtà",
@@ -14838,7 +14913,8 @@
     "statut": "confirmé",
     "preuves": [
      "Marc 1:2",
-     "Actes 7:48"
+     "Actes 7:48",
+     "1 Rois 18:30"
     ]
    },
    {
@@ -16686,11 +16762,33 @@
  {
   "mot": "ègbè ɖèɖe",
   "cat": "expression",
-  "sens": "action de donner de la voix",
+  "sens": "action de donner de la voix, bruit",
   "exemple": "èdji be ègbè ɖèɖe",
   "trad": "le tonnerre (litt. « le ciel qui donne de la voix »)",
   "ref": "Marc 3:17",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "action de donner de la voix, bruit",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 3:17",
+     "1 Rois 18:41"
+    ],
+    "exemples": [
+     {
+      "mina": "èdji be ègbè ɖèɖe",
+      "trad": "le tonnerre (litt. « le ciel qui donne de la voix »)",
+      "ref": "Marc 3:17"
+     },
+     {
+      "mina": "mù le sè èdji djàdja be ègbè ɖèɖe",
+      "trad": "j'entends le bruit de la pluie qui tombe",
+      "ref": "1 Rois 18:41"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "egbè egbè",
@@ -17465,13 +17563,14 @@
   "exemple": "sìgbè èpè èkà woeɖèka tsi èwo nène",
   "trad": "environ quatre cent cinquante ans",
   "ref": "Actes 13:20",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "quatre cent cinquante (40 × 11 + 10)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 13:20"
+     "Actes 13:20",
+     "1 Rois 18:19"
     ],
     "exemples": [
      {
@@ -19584,7 +19683,7 @@
  {
   "mot": "èsì",
   "cat": "nom",
-  "sens": "eau",
+  "sens": "eau, pluie",
   "exemple": "Èsì múlè fíè ò.",
   "trad": "Il n'y a pas d'eau ici.",
   "ref": "",
@@ -19609,6 +19708,21 @@
       "mina": "èsìɖɔɖɔ èdùgbàdjà",
       "trad": "le grand déluge",
       "ref": "Genèse 7:6"
+     }
+    ]
+   },
+   {
+    "sens": "pluie",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 17:1",
+     "1 Rois 18:1"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la na èsì la djà",
+      "trad": "je ferai tomber la pluie",
+      "ref": "1 Rois 18:1"
      }
     ]
    }
@@ -27573,13 +27687,16 @@
   "exemple": "Kaka na gà kɛ mè wò la va tɔtè …",
   "trad": "jusqu'à quand … ? (quand cesseras-tu … ?)",
   "ref": "Actes 13:10",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "jusqu'à quand",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 13:10"
+     "Actes 13:10",
+     "Luc 9:41",
+     "1 Samuel 1:14",
+     "1 Rois 18:21"
     ],
     "exemples": [
      {
@@ -27587,7 +27704,8 @@
       "trad": "jusqu'à quand … ? (quand cesseras-tu … ?)",
       "ref": "Actes 13:10"
      }
-    ]
+    ],
+    "var": "kaka va na gà kɛ mè"
    }
   ]
  },
@@ -29952,10 +30070,92 @@
   "mot": "kuefa̰",
   "cat": "nom",
   "sens": "prière",
-  "exemple": "kuefa̰-pe na dùkɔ̰wo kpata",
-  "trad": "maison de prière pour toutes les nations",
-  "ref": "Marc 11:17",
-  "statut": "confirmé"
+  "exemple": "Mawu ɖo èto àpo kuefa̰",
+  "trad": "Dieu a écouté ta prière",
+  "ref": "Luc 1:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prière",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 9:29",
+     "Marc 11:24",
+     "Luc 1:13",
+     "1 Samuel 1:19",
+     "2 Samuel 21:14",
+     "1 Rois 17:22",
+     "1 Rois 18:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu ɖo èto àpo kuefa̰",
+      "trad": "Dieu a écouté ta prière",
+      "ref": "Luc 1:13"
+     },
+     {
+      "mina": "Tɔhonɔ̀ fiɔ mi kuefa̰",
+      "trad": "Seigneur, enseigne-nous la prière",
+      "ref": "Luc 11:1"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Prier",
+    "mots": [
+     {
+      "mot": "fa̰kue",
+      "sens": "prier"
+     },
+     {
+      "mot": "fa̰kue ɖo … ta",
+      "sens": "prier pour"
+     },
+     {
+      "mot": "kuefa̰fa̰",
+      "sens": "le fait de prier"
+     }
+    ]
+   },
+   {
+    "titre": "Écouter, répondre",
+    "mots": [
+     {
+      "mot": "ɖo èto",
+      "sens": "prêter l'oreille, écouter"
+     },
+     {
+      "mot": "ɖo kuefa̰ ŋuti",
+      "sens": "répondre à une prière"
+     }
+    ]
+   },
+   {
+    "titre": "Lieux de prière",
+    "mots": [
+     {
+      "mot": "kuefa̰-pe",
+      "sens": "lieu de prière"
+     },
+     {
+      "mot": "kuefa̰-xue",
+      "sens": "maison de prière"
+     }
+    ]
+   },
+   {
+    "titre": "Autre",
+    "mots": [
+     {
+      "mot": "àyè-kuefa̰",
+      "sens": "prière hypocrite"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kuefa̰-pe",
@@ -30830,7 +31030,24 @@
   "exemple": "Àmì kplikpa̰ èkà èvè takpo",
   "trad": "cent tonneaux d'huile",
   "ref": "Luc 16:6",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tonneau, récipient",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 16:6",
+     "1 Rois 18:34"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmì kplikpa̰ èkà èvè takpo",
+      "trad": "cent tonneaux d'huile",
+      "ref": "Luc 16:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kplɔ̀ … do",
@@ -38788,7 +39005,7 @@
  {
   "mot": "pò",
   "cat": "verbe",
-  "sens": "frapper, battre, jouer (d'un instrument), souffler, sonner (en parlant de l'heure), parler (avec nupo), éclore, s'ouvrir",
+  "sens": "frapper, battre, jouer (d'un instrument), souffler, sonner (en parlant de l'heure), parler (avec nupo), éclore, s'ouvrir, mouiller, tremper",
   "exemple": "Mgbàpò ɖèvíá ò !",
   "trad": "Ne frappe pas l'enfant !",
   "ref": "",
@@ -38892,6 +39109,21 @@
       "mina": "e pò èse",
       "trad": "il fleurit",
       "ref": "Genèse 40:10"
+     }
+    ]
+   },
+   {
+    "sens": "mouiller, tremper",
+    "statut": "confirmé",
+    "preuves": [
+     "Cantique 5:2",
+     "1 Rois 18:35"
+    ],
+    "exemples": [
+     {
+      "mina": "Èsìa pò vɔsala̰a",
+      "trad": "L'eau trempa la viande du sacrifice",
+      "ref": "1 Rois 18:35"
      }
     ]
    }
@@ -39098,7 +39330,8 @@
      "Marc 11:21",
      "Genèse 37:24",
      "Marc 4:6",
-     "Genèse 8:13"
+     "Genèse 8:13",
+     "1 Rois 17:7"
     ],
     "exemples": [
      {
@@ -44751,7 +44984,25 @@
   "exemple": "E ye srànà",
   "trad": "c'est elle qui coule",
   "ref": "Genèse 2:14",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "couler",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 2:14",
+     "Cantique 5:5",
+     "1 Rois 18:35"
+    ],
+    "exemples": [
+     {
+      "mina": "E ye srànà",
+      "trad": "c'est elle qui coule",
+      "ref": "Genèse 2:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sṵ",
@@ -48748,7 +48999,7 @@
  {
   "mot": "veveɖe",
   "cat": "adverbe",
-  "sens": "vivement, fortement, avec insistance",
+  "sens": "vivement, fortement, avec insistance, important, urgent",
   "exemple": "hɛ̰ ènyà ku Labàn veveɖe",
   "trad": "se disputa vivement avec Laban",
   "ref": "Genèse 31:36",
@@ -48767,6 +49018,25 @@
       "mina": "wo ɖè kuku na ɛ̀ veve ɖe",
       "trad": "ils le supplièrent instamment",
       "ref": "Luc 7:4"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:36",
+     "Luc 7:4"
+    ]
+   },
+   {
+    "sens": "important, urgent",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 18:27"
+    ],
+    "exemples": [
+     {
+      "mina": "E le wɔ̀ ènu veveɖe",
+      "trad": "Il est en train de faire quelque chose d'important",
+      "ref": "1 Rois 18:27"
      }
     ]
    }
@@ -48947,7 +49217,7 @@
  {
   "mot": "víɖé",
   "cat": "adverbe",
-  "sens": "un peu",
+  "sens": "un peu, (viɖewo) quelques",
   "exemple": "Wo ne kù èsì viɖe va na mì",
   "trad": "qu'on vous apporte un peu d'eau",
   "ref": "Genèse 18:4",
@@ -48966,6 +49236,26 @@
       "mina": "àza̰ vi ɖe kpò",
       "trad": "quelques jours seulement",
       "ref": "Marc 4:17"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 18:4",
+     "Genèse 24:14",
+     "1 Rois 17:10"
+    ]
+   },
+   {
+    "sens": "(viɖewo) quelques",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 18:5"
+    ],
+    "exemples": [
+     {
+      "mina": "mi la kpɔ ègbe viɖewo",
+      "trad": "nous trouverons quelques herbes",
+      "ref": "1 Rois 18:5"
      }
     ]
    }
@@ -49718,11 +50008,88 @@
  {
   "mot": "vɔsakpe",
   "cat": "nom",
-  "sens": "autel",
-  "exemple": "Abràham ɖo vɔsakpe",
-  "trad": "Abraham construisit un autel",
-  "ref": "Genèse 22:9",
-  "statut": "confirmé"
+  "sens": "autel (litt. pierre de sacrifice)",
+  "exemple": "E li vɔsakpe ɖèka ɖo funua",
+  "trad": "il dressa là un autel",
+  "ref": "Genèse 33:20",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "autel (litt. pierre de sacrifice)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 8:20",
+     "Genèse 22:9",
+     "Genèse 33:20",
+     "Actes 17:23",
+     "1 Rois 1:50",
+     "1 Rois 18:30"
+    ],
+    "exemples": [
+     {
+      "mina": "E li vɔsakpe ɖèka ɖo funua",
+      "trad": "il dressa là un autel",
+      "ref": "Genèse 33:20"
+     },
+     {
+      "mina": "Abràham ɖo vɔsakpe",
+      "trad": "Abraham construisit un autel",
+      "ref": "Genèse 22:9"
+     },
+     {
+      "mina": "Vɔsakpea gba̰",
+      "trad": "L'autel se brisa",
+      "ref": "1 Rois 13:5"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Dresser, bâtir",
+    "mots": [
+     {
+      "mot": "li vɔsakpe",
+      "sens": "dresser un autel"
+     },
+     {
+      "mot": "tù vɔsakpe",
+      "sens": "construire un autel"
+     }
+    ]
+   },
+   {
+    "titre": "Le sacrifice",
+    "mots": [
+     {
+      "mot": "vɔsa",
+      "sens": "sacrifice, offrande"
+     },
+     {
+      "mot": "wɔ̀ vɔsa",
+      "sens": "offrir un sacrifice"
+     },
+     {
+      "mot": "vɔsala̰",
+      "sens": "viande du sacrifice"
+     },
+     {
+      "mot": "vɔsa tèpe",
+      "sens": "lieu de sacrifice"
+     }
+    ]
+   },
+   {
+    "titre": "La personne",
+    "mots": [
+     {
+      "mot": "hṵbonɔ",
+      "sens": "prêtre"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "vɔ̰vɔ̰",
@@ -49964,11 +50331,124 @@
  {
   "mot": "wla",
   "cat": "verbe",
-  "sens": "cacher",
-  "exemple": "wo wlaa",
-  "trad": "on cache",
-  "ref": "Marc 4:22",
-  "statut": "confirmé"
+  "sens": "cacher, se cacher, garder, mettre à l'abri",
+  "exemple": "Nukɛ ŋuti wò wla àpo sìsi",
+  "trad": "pourquoi as-tu caché ta fuite",
+  "ref": "Genèse 31:27",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cacher",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 4:22",
+     "Genèse 31:27",
+     "Genèse 37:26",
+     "Marc 9:10",
+     "1 Samuel 3:17",
+     "1 Rois 18:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Nukɛ ŋuti wò wla àpo sìsi",
+      "trad": "pourquoi as-tu caché ta fuite",
+      "ref": "Genèse 31:27"
+     },
+     {
+      "mina": "yì wla ɖo àkpa̰dowo mè",
+      "trad": "alla les cacher dans des grottes",
+      "ref": "1 Rois 18:4"
+     }
+    ]
+   },
+   {
+    "sens": "se cacher",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 3:10",
+     "1 Samuel 10:22",
+     "1 Samuel 19:2",
+     "2 Samuel 22:3"
+    ],
+    "exemples": [
+     {
+      "mina": "eye mù wla",
+      "trad": "et je me suis caché",
+      "ref": "Genèse 3:10"
+     },
+     {
+      "mina": "E wla ɖo funua!",
+      "trad": "Il est caché là !",
+      "ref": "1 Samuel 10:22"
+     }
+    ]
+   },
+   {
+    "sens": "garder, mettre à l'abri",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 9:19"
+    ],
+    "exemples": [
+     {
+      "mina": "e wlana yebe ènu za̰za̰wo ɖoa",
+      "trad": "il gardait ses provisions et son matériel",
+      "ref": "1 Rois 9:19"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "À quelqu'un, de quelqu'un",
+    "mots": [
+     {
+      "mot": "wla … do",
+      "sens": "cacher à, se cacher de"
+     },
+     {
+      "mot": "wla … ɖokoe",
+      "sens": "se cacher"
+     }
+    ]
+   },
+   {
+    "titre": "Mettre de côté",
+    "mots": [
+     {
+      "mot": "wla … ɖɛ",
+      "sens": "mettre de côté, mettre en réserve"
+     }
+    ]
+   },
+   {
+    "titre": "Ce qui est caché",
+    "mots": [
+     {
+      "mot": "lè wawla",
+      "sens": "être caché"
+     },
+     {
+      "mot": "lè wawla mè",
+      "sens": "en cachette"
+     },
+     {
+      "mot": "wawlape",
+      "sens": "cachette"
+     }
+    ]
+   },
+   {
+    "titre": "Mot proche",
+    "mots": [
+     {
+      "mot": "bè",
+      "sens": "se cacher"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wla … do",
@@ -50009,7 +50489,25 @@
   "exemple": "wo wla woa ɖokoe do Tɔhonɔ̀ Mawu",
   "trad": "se cachèrent du Seigneur Dieu",
   "ref": "Genèse 3:8",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se cacher",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 3:8",
+     "Luc 1:24",
+     "1 Rois 17:3"
+    ],
+    "exemples": [
+     {
+      "mina": "wo wla woa ɖokoe do Tɔhonɔ̀ Mawu",
+      "trad": "se cachèrent du Seigneur Dieu",
+      "ref": "Genèse 3:8"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wlídódó",
@@ -51838,7 +52336,25 @@
   "exemple": "… sìgbè ŋusù ɖe kè yì èmɔ djia nène",
   "trad": "… comme un homme parti en voyage",
   "ref": "Marc 13:34",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "partir en voyage",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 13:34",
+     "1 Rois 18:27"
+    ],
+    "exemples": [
+     {
+      "mina": "… sìgbè ŋusù ɖe kè yì èmɔ djia nène",
+      "trad": "… comme un homme parti en voyage",
+      "ref": "Marc 13:34"
+     }
+    ],
+    "var": "yì mɔdji"
+   }
+  ]
  },
  {
   "mot": "yì e dji",
@@ -52277,11 +52793,96 @@
  {
   "mot": "ze",
   "cat": "verbe",
-  "sens": "apparaître",
+  "sens": "apparaître, se montrer, se voir, être visible",
   "exemple": "ètowo be àɖɔ̀mèwo ze",
   "trad": "les sommets des montagnes apparurent",
   "ref": "Genèse 8:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "apparaître, se montrer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 8:5",
+     "Genèse 1:9",
+     "Luc 9:31",
+     "Actes 2:19",
+     "2 Samuel 22:16",
+     "1 Rois 18:29"
+    ],
+    "exemples": [
+     {
+      "mina": "ètowo be àɖɔ̀mèwo ze",
+      "trad": "les sommets des montagnes apparurent",
+      "ref": "Genèse 8:5"
+     },
+     {
+      "mina": "djèsì ɖekpe mu ze ò",
+      "trad": "pas un signe n'apparut",
+      "ref": "1 Rois 18:29"
+     }
+    ]
+   },
+   {
+    "sens": "se voir, être visible",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 11:44",
+     "1 Samuel 16:18",
+     "1 Samuel 20:18",
+     "2 Samuel 17:13"
+    ],
+    "exemples": [
+     {
+      "mina": "èyɔ̀do kèwo mu zena ò",
+      "trad": "des tombeaux qu'on ne voit pas",
+      "ref": "Luc 11:44"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Apparaître à quelqu'un",
+    "mots": [
+     {
+      "mot": "ze ɖo … dji",
+      "sens": "apparaître à"
+     },
+     {
+      "mot": "ze na",
+      "sens": "apparaître à"
+     },
+     {
+      "mot": "ze do",
+      "sens": "apparaître à"
+     }
+    ]
+   },
+   {
+    "titre": "Se montrer",
+    "mots": [
+     {
+      "mot": "ze lè … be ŋùmè",
+      "sens": "paraître devant, se montrer à"
+     },
+     {
+      "mot": "ze èta",
+      "sens": "se montrer (en parlant d'une personne)"
+     }
+    ]
+   },
+   {
+    "titre": "Dire ce qui est clair",
+    "mots": [
+     {
+      "mot": "ze be",
+      "sens": "il apparaît que"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "zè adrɛ̰",
@@ -54338,7 +54939,7 @@
  {
   "mot": "ŋlɔ̀",
   "cat": "verbe",
-  "sens": "plier",
+  "sens": "plier, rouler (une natte)",
   "exemple": "",
   "trad": "",
   "ref": "usage de Lomé",
@@ -54349,6 +54950,22 @@
     "statut": "usage",
     "preuves": [],
     "exemples": []
+   },
+   {
+    "sens": "rouler (une natte)",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 2:9",
+     "Luc 5:24"
+    ],
+    "exemples": [
+     {
+      "mina": "sitè, ŋlɔ̀ àba wòa",
+      "trad": "lève-toi, roule ta natte",
+      "ref": "Marc 2:9"
+     }
+    ],
+    "var": "ŋlɔ̰"
    }
   ],
   "article": "2026-12-26",
@@ -57417,7 +58034,25 @@
   "exemple": "Wo dji ènyà lè e ŋuti",
   "trad": "on lui a cherché querelle",
   "ref": "Genèse 49:23",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chercher querelle",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 49:23",
+     "Luc 6:7",
+     "1 Rois 18:27"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo dji ènyà lè e ŋuti",
+      "trad": "on lui a cherché querelle",
+      "ref": "Genèse 49:23"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àŋùtidàtɔ",
@@ -58770,13 +59405,45 @@
  {
   "mot": "ka̰ àseŋu",
   "cat": "syntagme verbal",
-  "sens": "causer, bavarder",
+  "sens": "causer, bavarder, (ka̰ … be àseŋu na) raconter à",
   "exemple": "Ekè, àmè ɖewo le ka̰ àseŋu so",
   "trad": "comme certains parlaient de",
   "ref": "Luc 21:5",
   "statut": "confirmé",
   "verbe": "ka̰",
-  "nom": "àseŋu"
+  "nom": "àseŋu",
+  "acceptions": [
+   {
+    "sens": "causer, bavarder",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 21:5",
+     "Actes 10:27",
+     "Luc 24:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè, àmè ɖewo le ka̰ àseŋu so",
+      "trad": "comme certains parlaient de",
+      "ref": "Luc 21:5"
+     }
+    ]
+   },
+   {
+    "sens": "(ka̰ … be àseŋu na) raconter à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 18:13"
+    ],
+    "exemples": [
+     {
+      "mina": "ka̰ ènu kè mù wɔ̀a be àseŋu na wò",
+      "trad": "raconté ce que j'ai fait",
+      "ref": "1 Rois 18:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ka̰ma na",
@@ -60603,7 +61270,24 @@
   "exemple": "xixea mè tsa̰ le tsɔ̰",
   "trad": "le monde s'assombrit aussi",
   "ref": "Luc 24:29",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "il commence à faire nuit",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 24:29",
+     "1 Rois 18:45"
+    ],
+    "exemples": [
+     {
+      "mina": "xixea mè tsa̰ le tsɔ̰",
+      "trad": "le monde s'assombrit aussi",
+      "ref": "Luc 24:29"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "xɔ̀ àza̰ dìdì",
@@ -67588,7 +68272,26 @@
   "statut": "confirmé",
   "verbe": "sè",
   "nom": "ègbè",
-  "suite": "na"
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "obéir à",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 4:19",
+     "1 Rois 12:20",
+     "1 Rois 18:36"
+    ],
+    "exemples": [
+     {
+      "mina": "Mia sè ègbè na mì, àlo na Mawu a?",
+      "trad": "vous obéir à vous, ou à Dieu ?",
+      "ref": "Actes 4:19"
+     }
+    ],
+    "var": "sègbè na"
+   }
+  ]
  },
  {
   "mot": "lè àvì mè",
@@ -70408,13 +71111,15 @@
   "exemple": "ne bèa nyi vɔsawɔ̀wɔ tèpe",
   "trad": "pour qu'elle soit le lieu des sacrifices",
   "ref": "Tobit 1:4",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "le fait d'offrir un sacrifice",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 1:4"
+     "Tobit 1:4",
+     "1 Rois 18:26",
+     "1 Rois 18:36"
     ],
     "exemples": [
      {
@@ -70422,7 +71127,8 @@
       "trad": "pour qu'elle soit le lieu des sacrifices",
       "ref": "Tobit 1:4"
      }
-    ]
+    ],
+    "var": "vɔsa wɔ̀wɔ"
    }
   ]
  },
@@ -75249,7 +75955,8 @@
     "statut": "confirmé",
     "preuves": [
      "Tobit 9:4",
-     "Tobit 10:13"
+     "Tobit 10:13",
+     "1 Rois 17:20"
     ],
     "exemples": [
      {
@@ -75257,7 +75964,8 @@
       "trad": "je lui ferai beaucoup de peine",
       "ref": "Tobit 9:4"
      }
-    ]
+    ],
+    "var": "do … ŋuzḭzḭme"
    }
   ]
  },
@@ -79541,15 +80249,16 @@
   "exemple": "e do gòzo",
   "trad": "elle s'accroupit",
   "ref": "1 Samuel 4:19",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "do",
   "nom": "gòzo",
   "acceptions": [
    {
     "sens": "s'accroupir",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 4:19"
+     "1 Samuel 4:19",
+     "1 Rois 18:42"
     ],
     "exemples": [
      {
@@ -81557,13 +82266,15 @@
   "exemple": "Saolò le ènyì èvè, flì wo",
   "trad": "Saül prit deux bœufs et les découpa",
   "ref": "1 Samuel 11:7",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "découper, couper en morceaux",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 11:7"
+     "1 Samuel 11:7",
+     "Genèse 37:33",
+     "1 Rois 18:23"
     ],
     "exemples": [
      {
@@ -88532,7 +89243,8 @@
      "1 Rois 5:18",
      "1 Rois 8:37",
      "1 Rois 9:9",
-     "1 Rois 14:10"
+     "1 Rois 14:10",
+     "1 Rois 18:17"
     ],
     "exemples": [
      {
@@ -100400,13 +101112,14 @@
   "exemple": "E ɖè èzò do e mè",
   "trad": "Il y avait mis le feu",
   "ref": "1 Rois 9:16",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "mettre le feu à, incendier",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 9:16"
+     "1 Rois 9:16",
+     "1 Rois 18:23"
     ],
     "exemples": [
      {
@@ -103146,6 +103859,536 @@
       "mina": "èpè gba̰vɔ ènyigɔ̰a mèa",
       "trad": "dans la trente-huitième année",
       "ref": "1 Rois 16:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ta̰ku",
+  "cat": "nom",
+  "sens": "torrent, cours d'eau",
+  "exemple": "Wò la nù ta̰kua be èsì",
+  "trad": "Tu boiras l'eau du torrent",
+  "ref": "1 Rois 17:4",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "torrent, cours d'eau",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 17:4",
+     "1 Rois 18:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Wò la nù ta̰kua be èsì",
+      "trad": "Tu boiras l'eau du torrent",
+      "ref": "1 Rois 17:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èwɔze",
+  "cat": "nom",
+  "sens": "pot à farine",
+  "exemple": "èwɔ mu la vɔ̀ lè èwɔzea mè ò",
+  "trad": "la farine ne finira pas dans la jarre à farine",
+  "ref": "1 Rois 17:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pot à farine",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 17:14"
+    ],
+    "exemples": [
+     {
+      "mina": "èwɔ mu la vɔ̀ lè èwɔzea mè ò",
+      "trad": "la farine ne finira pas dans la jarre à farine",
+      "ref": "1 Rois 17:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmìgànu",
+  "cat": "nom",
+  "sens": "pot à huile",
+  "exemple": "àmì mu la vɔ̀ lè àmìgànua mè",
+  "trad": "l'huile ne finira pas dans le pot d'huile",
+  "ref": "1 Rois 17:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pot à huile",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 17:14"
+    ],
+    "exemples": [
+     {
+      "mina": "àmì mu la vɔ̀ lè àmìgànua mè",
+      "trad": "l'huile ne finira pas dans le pot d'huile",
+      "ref": "1 Rois 17:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ yɔ",
+  "cat": "expression",
+  "sens": "rappeler (quelqu'un)",
+  "exemple": "vɔ̀ Èli trɔ yɔ ɛ̀",
+  "trad": "mais Élie la rappela",
+  "ref": "1 Rois 17:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "rappeler (quelqu'un)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 17:11"
+    ],
+    "exemples": [
+     {
+      "mina": "vɔ̀ Èli trɔ yɔ ɛ̀",
+      "trad": "mais Élie la rappela",
+      "ref": "1 Rois 17:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpɔ ènu ɖù",
+  "cat": "expression",
+  "sens": "avoir, trouver de quoi manger",
+  "exemple": "Eye wo kpɔ ènu ɖù na ŋùkèkè fuu",
+  "trad": "Et ils eurent de quoi manger pendant bien des jours",
+  "ref": "1 Rois 17:15",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "avoir, trouver de quoi manger",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 17:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye wo kpɔ ènu ɖù na ŋùkèkè fuu",
+      "trad": "Et ils eurent de quoi manger pendant bien des jours",
+      "ref": "1 Rois 17:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tsa̰ ànakè",
+  "cat": "syntagme verbal",
+  "sens": "ramasser du bois à brûler",
+  "exemple": "Mù va le tsa̰ ànakè",
+  "trad": "Je suis venue ramasser du bois à brûler",
+  "ref": "1 Rois 17:12",
+  "statut": "confirmé",
+  "nom": "ànakè",
+  "verbe": "tsa̰",
+  "acceptions": [
+   {
+    "sens": "ramasser du bois à brûler",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 17:10",
+     "1 Rois 17:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù va le tsa̰ ànakè",
+      "trad": "Je suis venue ramasser du bois à brûler",
+      "ref": "1 Rois 17:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kɔ … ɖo àlɔ̀wo mè",
+  "cat": "expression",
+  "sens": "porter, prendre dans ses bras",
+  "exemple": "Nyɔ̰nùa kɔ èvia ɖo àlɔ̀wo mè",
+  "trad": "La femme portait son fils dans les bras",
+  "ref": "1 Rois 17:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "porter, prendre dans ses bras",
+    "var": "kɔ … ɖo àsi",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 9:36",
+     "1 Rois 17:19"
+    ],
+    "exemples": [
+     {
+      "mina": "Nyɔ̰nùa kɔ èvia ɖo àlɔ̀wo mè",
+      "trad": "La femme portait son fils dans les bras",
+      "ref": "1 Rois 17:19"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgbà",
+  "cat": "nom",
+  "sens": "autel",
+  "exemple": "Èli sɔ ànakèawo dà ɖo àgbàa dji",
+  "trad": "Élie posa le bois à brûler sur l'autel",
+  "ref": "1 Rois 18:33",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "autel",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 18:26",
+     "1 Rois 18:32",
+     "1 Rois 18:33",
+     "1 Rois 18:36"
+    ],
+    "exemples": [
+     {
+      "mina": "Èli sɔ ànakèawo dà ɖo àgbàa dji",
+      "trad": "Élie posa le bois à brûler sur l'autel",
+      "ref": "1 Rois 18:33"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vɔsala̰",
+  "cat": "nom",
+  "sens": "viande du sacrifice",
+  "exemple": "va fiɔ̰ vɔsala̰a, ànakèa, èkpeawo",
+  "trad": "vint brûler la viande du sacrifice, le bois, les pierres",
+  "ref": "1 Rois 18:38",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "viande du sacrifice",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 18:34",
+     "1 Rois 18:38"
+    ],
+    "exemples": [
+     {
+      "mina": "va fiɔ̰ vɔsala̰a, ànakèa, èkpeawo",
+      "trad": "vint brûler la viande du sacrifice, le bois, les pierres",
+      "ref": "1 Rois 18:38"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èla̰ sòso",
+  "cat": "nom",
+  "sens": "viande découpée, morceau de viande",
+  "exemple": "e fɔ̀ èla̰ sòsoawo",
+  "trad": "il ramassa les morceaux de viande",
+  "ref": "1 Rois 18:33",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "viande découpée, morceau de viande",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 18:33"
+    ],
+    "exemples": [
+     {
+      "mina": "e fɔ̀ èla̰ sòsoawo",
+      "trad": "il ramassa les morceaux de viande",
+      "ref": "1 Rois 18:33"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èkɔ̰ ŋɔŋlɔ̰",
+  "cat": "nom",
+  "sens": "poing fermé",
+  "exemple": "E lòlò sìgbè èkɔ̰ ŋɔŋlɔ̰ ɖèka nène",
+  "trad": "Il est grand comme un poing fermé",
+  "ref": "1 Rois 18:44",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "poing fermé",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 18:44"
+    ],
+    "exemples": [
+     {
+      "mina": "E lòlò sìgbè èkɔ̰ ŋɔŋlɔ̰ ɖèka nène",
+      "trad": "Il est grand comme un poing fermé",
+      "ref": "1 Rois 18:44"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo kuefa̰ ŋuti",
+  "cat": "expression",
+  "sens": "répondre à une prière",
+  "exemple": "Àmè kè la ɖo kuefa̰ ŋuti",
+  "trad": "Celui qui répondra à la prière",
+  "ref": "1 Rois 18:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "répondre à une prière",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 18:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè kè la ɖo kuefa̰ ŋuti",
+      "trad": "Celui qui répondra à la prière",
+      "ref": "1 Rois 18:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vòdu pò",
+  "cat": "expression",
+  "sens": "(vòdu pò X) X est en transe (litt. le vodou frappe X)",
+  "exemple": "vòdu le pò wo",
+  "trad": "le vodou les saisissait",
+  "ref": "1 Rois 18:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(vòdu pò X) X est en transe (litt. le vodou frappe X)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 18:29"
+    ],
+    "exemples": [
+     {
+      "mina": "vòdu le pò wo",
+      "trad": "le vodou les saisissait",
+      "ref": "1 Rois 18:29"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vòdu gblɔ̰ɖɛtɔ",
+  "cat": "nom",
+  "sens": "prophète d'un vodou",
+  "exemple": "vòdu gblɔ̰ɖɛtɔwo la sɔ ɖèka",
+  "trad": "Les prophètes du vodou en prendront un",
+  "ref": "1 Rois 18:23",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prophète d'un vodou",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 18:20",
+     "1 Rois 18:23"
+    ],
+    "exemples": [
+     {
+      "mina": "vòdu gblɔ̰ɖɛtɔwo la sɔ ɖèka",
+      "trad": "Les prophètes du vodou en prendront un",
+      "ref": "1 Rois 18:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bla àwù",
+  "cat": "syntagme verbal",
+  "sens": "nouer, attacher son vêtement",
+  "exemple": "E bla yebe àwùwo le djè èmɔ",
+  "trad": "Il noua ses vêtements et se mit en route",
+  "ref": "1 Rois 18:46",
+  "statut": "attesté",
+  "nom": "àwù",
+  "verbe": "bla",
+  "acceptions": [
+   {
+    "sens": "nouer, attacher son vêtement",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 18:46"
+    ],
+    "exemples": [
+     {
+      "mina": "E bla yebe àwùwo le djè èmɔ",
+      "trad": "Il noua ses vêtements et se mit en route",
+      "ref": "1 Rois 18:46"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ne nyi nènea",
+  "cat": "expression",
+  "sens": "qu'il en soit ainsi, d'accord",
+  "exemple": "Ne nyi nènea!",
+  "trad": "Qu'il en soit ainsi !",
+  "ref": "1 Rois 18:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "qu'il en soit ainsi, d'accord",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 18:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne nyi nènea!",
+      "trad": "Qu'il en soit ainsi !",
+      "ref": "1 Rois 18:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "le … bla",
+  "cat": "expression",
+  "sens": "arrêter et attacher (quelqu'un)",
+  "exemple": "Mì le vòdu be gblɔ̰ɖɛtɔawo bla",
+  "trad": "Attrapez les prophètes du vodou et attachez-les",
+  "ref": "1 Rois 18:40",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "arrêter et attacher (quelqu'un)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 42:24",
+     "1 Rois 18:40"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì le vòdu be gblɔ̰ɖɛtɔawo bla",
+      "trad": "Attrapez les prophètes du vodou et attachez-les",
+      "ref": "1 Rois 18:40"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpò be nyi",
+  "cat": "expression",
+  "sens": "(X kpò be nyi) ce n'est que X",
+  "exemple": "vòdu kpò be nyi",
+  "trad": "ce n'est qu'un vodou",
+  "ref": "1 Rois 18:27",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "(X kpò be nyi) ce n'est que X",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 6:9",
+     "1 Rois 18:27"
+    ],
+    "exemples": [
+     {
+      "mina": "vòdu kpò be nyi",
+      "trad": "ce n'est qu'un vodou",
+      "ref": "1 Rois 18:27"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ kpɔ",
+  "cat": "expression",
+  "sens": "se retourner pour regarder, regarder de nouveau",
+  "exemple": "Saolò trɔ kpɔ ŋùgbe",
+  "trad": "Saül regarda derrière lui",
+  "ref": "1 Samuel 24:9",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se retourner pour regarder",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 24:9",
+     "Luc 22:61"
+    ],
+    "exemples": [
+     {
+      "mina": "Saolò trɔ kpɔ ŋùgbe",
+      "trad": "Saül regarda derrière lui",
+      "ref": "1 Samuel 24:9"
+     }
+    ]
+   },
+   {
+    "sens": "regarder de nouveau",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 18:43"
+    ],
+    "exemples": [
+     {
+      "mina": "Trɔ kpɔ!",
+      "trad": "Regarde encore !",
+      "ref": "1 Rois 18:43"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "lè wètrɔ gbɔ",
+  "cat": "expression",
+  "sens": "vers l'après-midi",
+  "exemple": "Lè wètrɔ gbɔa, vòdu le pò wo",
+  "trad": "Vers l'après-midi, le vodou les saisissait",
+  "ref": "1 Rois 18:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vers l'après-midi",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 18:29"
+    ],
+    "exemples": [
+     {
+      "mina": "Lè wètrɔ gbɔa, vòdu le pò wo",
+      "trad": "Vers l'après-midi, le vodou les saisissait",
+      "ref": "1 Rois 18:29"
      }
     ]
    }
