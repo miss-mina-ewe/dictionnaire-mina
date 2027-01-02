@@ -1044,10 +1044,112 @@
   "mot": "àgɔ̀",
   "cat": "nom",
   "sens": "faute",
-  "exemple": "be àgɔ̀djèdje",
-  "trad": "leurs fautes",
-  "ref": "Marc 3:28",
-  "statut": "confirmé"
+  "exemple": "Àgɔ̀ kɛ ye be djè ò?",
+  "trad": "quelle faute a-t-il commise ?",
+  "ref": "Luc 23:22",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "faute",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 15:26",
+     "1 Samuel 12:17",
+     "2 Samuel 14:9",
+     "1 Rois 8:34",
+     "1 Rois 8:36",
+     "Marc 3:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Àgɔ̀ kɛ ye be djè ò?",
+      "trad": "quelle faute a-t-il commise ?",
+      "ref": "Luc 23:22"
+     },
+     {
+      "mina": "ne wòa sɔ Izràɛl dùkɔ̰ wòa be àgɔ̀wo kè",
+      "trad": "pardonne les fautes de ton peuple Israël",
+      "ref": "1 Rois 8:34"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Commettre une faute",
+    "mots": [
+     {
+      "mot": "djè àgɔ̀",
+      "sens": "commettre une faute"
+     },
+     {
+      "mot": "djè àgɔ̀ do",
+      "sens": "fauter contre"
+     },
+     {
+      "mot": "djè àgɔ̀ lè … dji",
+      "sens": "commettre une faute envers"
+     }
+    ]
+   },
+   {
+    "titre": "Reprocher, pardonner",
+    "mots": [
+     {
+      "mot": "sɔ àgɔ̀djèdje na",
+      "sens": "reprocher une faute à"
+     },
+     {
+      "mot": "sɔ àgɔ̀ kè",
+      "sens": "pardonner une faute à"
+     }
+    ]
+   },
+   {
+    "titre": "Sans faute",
+    "mots": [
+     {
+      "mot": "àgɔ̀ màdje",
+      "sens": "sans avoir commis de faute"
+     },
+     {
+      "mot": "àgɔ̀ màɖo",
+      "sens": "sans faute"
+     }
+    ]
+   },
+   {
+    "titre": "Noms",
+    "mots": [
+     {
+      "mot": "àgɔ̀djèdje",
+      "sens": "faute, crime"
+     },
+     {
+      "mot": "àgɔ̀djètɔ",
+      "sens": "coupable"
+     },
+     {
+      "mot": "àgɔ̀djènu",
+      "sens": "chose coupable"
+     }
+    ]
+   },
+   {
+    "titre": "Fiançailles",
+    "mots": [
+     {
+      "mot": "sɔ àgɔ̀ na",
+      "sens": "fiancer à"
+     },
+     {
+      "mot": "àgɔ̀sɔ",
+      "sens": "fiancée, fiancé"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àgɔ̀djèdje",
@@ -2496,11 +2598,44 @@
  {
   "mot": "àlɔ̀tinu",
   "cat": "nom",
-  "sens": "main",
+  "sens": "main, poignée",
   "exemple": "ne wòa le yebe àlɔ̀tinu",
   "trad": "et tiens-le par la main",
   "ref": "Genèse 21:18",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "main",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 21:18",
+     "Genèse 19:16",
+     "Actes 9:8"
+    ],
+    "exemples": [
+     {
+      "mina": "ne wòa le yebe àlɔ̀tinu",
+      "trad": "et tiens-le par la main",
+      "ref": "Genèse 21:18"
+     }
+    ]
+   },
+   {
+    "sens": "poignée",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:35",
+     "1 Rois 7:36"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo ègà gbɛdjɛ kudo àlɔ̀tinu …",
+      "trad": "sur les plaques et les poignées …",
+      "ref": "1 Rois 7:36"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àlɔ̀vi",
@@ -2840,9 +2975,10 @@
    },
    {
     "sens": "ancien (responsable d'une communauté)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 5:21"
+     "Actes 5:21",
+     "1 Rois 8:3"
     ],
     "exemples": [
      {
@@ -3501,7 +3637,24 @@
   "exemple": "Tɔhonɔ̀ Mawu sɔ ànyikɔ",
   "trad": "le Seigneur Dieu prit de la poussière",
   "ref": "Genèse 2:19",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "terre, poussière",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 2:19",
+     "1 Rois 7:46"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ Mawu sɔ ànyikɔ",
+      "trad": "le Seigneur Dieu prit de la poussière",
+      "ref": "Genèse 2:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ànyi nɔ̀nɔ",
@@ -4207,7 +4360,24 @@
   "exemple": "lè èhṵa be àsike lɔ̀ge",
   "trad": "à l'arrière de la barque",
   "ref": "Marc 4:38",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "queue",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 4:38",
+     "1 Rois 7:25"
+    ],
+    "exemples": [
+     {
+      "mina": "lè èhṵa be àsike lɔ̀ge",
+      "trad": "à l'arrière de la barque",
+      "ref": "Marc 4:38"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àsú",
@@ -5993,7 +6163,12 @@
       "trad": "et il se courba sept fois jusqu'à terre",
       "ref": "Genèse 33:3"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 33:3",
+     "Genèse 32:26"
+    ],
+    "statut": "confirmé"
    },
    {
     "sens": "supplier, prier",
@@ -6003,7 +6178,13 @@
       "trad": "je te supplie",
       "ref": "Marc 5:23"
      }
-    ]
+    ],
+    "preuves": [
+     "Marc 5:23",
+     "1 Rois 8:28",
+     "1 Rois 8:33"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -6942,11 +7123,41 @@
  {
   "mot": "dìdìpé",
   "cat": "nom",
-  "sens": "lointain",
+  "sens": "lointain, endroit éloigné",
   "exemple": "Kofí nɔ̀ dìdìpé.",
   "trad": "Kofi habite loin.",
   "ref": "",
-  "statut": "grammaire"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "lointain",
+    "statut": "grammaire",
+    "preuves": [],
+    "exemples": [
+     {
+      "mina": "Kofí nɔ̀ dìdìpé.",
+      "trad": "Kofi habite loin.",
+      "ref": ""
+     }
+    ]
+   },
+   {
+    "sens": "endroit éloigné",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 22:4",
+     "1 Samuel 20:21",
+     "1 Rois 8:46"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e kplɔ̀ wo àhùale yì dìdìpe ku kpòepea",
+      "trad": "et s'il les emmène prisonniers, loin ou près",
+      "ref": "1 Rois 8:46"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do",
@@ -7444,7 +7655,8 @@
     ],
     "preuves": [
      "Luc 6:48",
-     "1 Rois 5:31"
+     "1 Rois 5:31",
+     "1 Rois 7:9"
     ],
     "statut": "confirmé"
    }
@@ -12185,7 +12397,24 @@
   "exemple": "eye be djè àgɔ̀ do nyɔ̰nù tsutsugba̰a",
   "trad": "et il commet une faute envers la première femme",
   "ref": "Marc 10:11",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fauter contre",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:11",
+     "1 Samuel 2:25"
+    ],
+    "exemples": [
+     {
+      "mina": "eye be djè àgɔ̀ do nyɔ̰nù tsutsugba̰a",
+      "trad": "et il commet une faute envers la première femme",
+      "ref": "Marc 10:11"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè àgɔ̀ lè … dji",
@@ -12194,7 +12423,24 @@
   "exemple": "mu gbà djè àgɔ̀ lè àmè ɖe dji ò",
   "trad": "ne commettez de faute envers personne",
   "ref": "Luc 3:14",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "commettre une faute envers",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 3:14",
+     "1 Rois 8:31"
+    ],
+    "exemples": [
+     {
+      "mina": "mu gbà djè àgɔ̀ lè àmè ɖe dji ò",
+      "trad": "ne commettez de faute envers personne",
+      "ref": "Luc 3:14"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djè àgbàgba",
@@ -12455,7 +12701,7 @@
  {
   "mot": "djè ŋùkɔ̀",
   "cat": "expression",
-  "sens": "passer devant, devancer, faire d'avance, être en face de, faire face",
+  "sens": "passer devant, devancer, faire d'avance, être en face de, faire face, (djè ŋùkɔ̀a) d'abord",
   "exemple": "E djèŋùkɔ̀ sì àmì na ŋutila̰ nyè",
   "trad": "elle a d'avance parfumé mon corps",
   "ref": "Marc 14:8",
@@ -12470,6 +12716,11 @@
       "trad": "elle a d'avance parfumé mon corps",
       "ref": "Marc 14:8"
      }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:8",
+     "1 Samuel 9:27"
     ]
    },
    {
@@ -12479,6 +12730,25 @@
       "mina": "djè ŋùkɔ̀ Mamrè",
       "trad": "en face de Mamré",
       "ref": "Genèse 23:17-18"
+     }
+    ],
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 14:5",
+     "1 Rois 7:25"
+    ]
+   },
+   {
+    "sens": "(djè ŋùkɔ̀a) d'abord",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Djè ŋùkɔ̀a, wo tù èxɔ̀ …",
+      "trad": "D'abord, on bâtit une maison …",
+      "ref": "1 Rois 7:2"
      }
     ]
    }
@@ -12882,7 +13152,8 @@
      "Marc 7:26",
      "Luc 7:9",
      "Actes 22:28",
-     "2 Samuel 16:11"
+     "2 Samuel 16:11",
+     "1 Rois 8:19"
     ],
     "exemples": [
      {
@@ -14632,7 +14903,8 @@
      "Actes 18:11",
      "1 Rois 6:6",
      "1 Rois 6:10",
-     "Grammaire Ako & de Barros (1969)"
+     "Grammaire Ako & de Barros (1969)",
+     "1 Rois 7:31"
     ],
     "exemples": [
      {
@@ -17843,11 +18115,102 @@
  {
   "mot": "ènyì",
   "cat": "nom",
-  "sens": "bœuf, bovin",
-  "exemple": "ènyìwo ku gòxɔwo tsa̰",
-  "trad": "et aussi des bœufs et des tentes",
-  "ref": "Genèse 13:5",
-  "statut": "confirmé"
+  "sens": "bœuf, bovin, vache",
+  "exemple": "Mù plè ènyì èwo",
+  "trad": "j'ai acheté dix bœufs",
+  "ref": "Luc 14:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "bœuf, bovin",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 13:5",
+     "Luc 14:19",
+     "1 Samuel 11:7",
+     "2 Samuel 6:6",
+     "1 Rois 7:25",
+     "1 Rois 8:63"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù plè ènyì èwo",
+      "trad": "j'ai acheté dix bœufs",
+      "ref": "Luc 14:19"
+     },
+     {
+      "mina": "Ènyì ètɔ̰ djè ŋùkɔ̀ èwèzɛ̰pe …",
+      "trad": "Trois taureaux regardaient vers l'est …",
+      "ref": "1 Rois 7:25"
+     }
+    ]
+   },
+   {
+    "sens": "vache",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:4",
+     "Genèse 41:20"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènyì ɖìkù, nyànyra̰wo …",
+      "trad": "les vaches maigres et laides …",
+      "ref": "Genèse 41:20"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Mâle, femelle, petit",
+    "mots": [
+     {
+      "mot": "ènyìsú",
+      "sens": "taureau"
+     },
+     {
+      "mot": "ènyìnɔ",
+      "sens": "vache"
+     },
+     {
+      "mot": "ènyì nɔvi",
+      "sens": "génisse"
+     },
+     {
+      "mot": "ènyìvi",
+      "sens": "veau"
+     },
+     {
+      "mot": "ènyìvi doàmì",
+      "sens": "veau gras"
+     }
+    ]
+   },
+   {
+    "titre": "Viande, lait",
+    "mots": [
+     {
+      "mot": "ènyì-la̰",
+      "sens": "viande de bœuf"
+     },
+     {
+      "mot": "ènyìnɔ́sí",
+      "sens": "lait"
+     }
+    ]
+   },
+   {
+    "titre": "Lieu",
+    "mots": [
+     {
+      "mot": "ènyìkpa",
+      "sens": "étable, enclos à bœufs"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ènyigɔ̰",
@@ -20453,7 +20816,8 @@
      "Marc 14:32",
      "Luc 11:2",
      "Marc 5:18",
-     "Marc 11:25"
+     "Marc 11:25",
+     "1 Rois 8:23"
     ],
     "exemples": [
      {
@@ -20461,7 +20825,8 @@
       "trad": "le pria",
       "ref": "Marc 5:18"
      }
-    ]
+    ],
+    "var": "fa̰ kue"
    }
   ],
   "article": "2026-12-26"
@@ -24286,11 +24651,82 @@
  {
   "mot": "hotu",
   "cat": "numéral",
-  "sens": "deux mille",
-  "exemple": "èha̰ hotu èvè",
-  "trad": "quatre mille porcs",
-  "ref": "Marc 5:13",
-  "statut": "confirmé"
+  "sens": "deux mille, (hotu ku hotu) des milliers et des milliers",
+  "exemple": "Hotu ɖèka (2000) nɔ̀ ku ye ŋutɔ",
+  "trad": "Deux mille restèrent avec lui-même",
+  "ref": "1 Samuel 13:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "deux mille",
+    "statut": "confirmé",
+    "preuves": [
+     "Cantique des cantiques 5:10",
+     "Marc 6:44",
+     "Luc 14:31",
+     "1 Samuel 13:2",
+     "1 Rois 7:26",
+     "1 Rois 8:63",
+     "Marc 5:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Hotu ɖèka (2000) nɔ̀ ku ye ŋutɔ",
+      "trad": "Deux mille restèrent avec lui-même",
+      "ref": "1 Samuel 13:2"
+     },
+     {
+      "mina": "Àyawa la teŋu xɔ̀ èsì lità hotu èkà",
+      "trad": "La cuve pouvait contenir quatre-vingt mille litres d'eau",
+      "ref": "1 Rois 7:26"
+     }
+    ]
+   },
+   {
+    "sens": "(hotu ku hotu) des milliers et des milliers",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 24:60",
+     "1 Samuel 18:7"
+    ],
+    "exemples": [
+     {
+      "mina": "David ya wù àmè hotu ku hotu dji vɔwo!",
+      "trad": "David, lui, a tué des milliers et des milliers d'hommes !",
+      "ref": "1 Samuel 18:7"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Multiples de deux mille",
+    "mots": [
+     {
+      "mot": "hotu àtɔ̰",
+      "sens": "dix mille (5 × 2 000)"
+     },
+     {
+      "mot": "hotu èwo",
+      "sens": "vingt mille (10 × 2 000)"
+     }
+    ]
+   },
+   {
+    "titre": "Mille",
+    "mots": [
+     {
+      "mot": "àkpé",
+      "sens": "mille"
+     },
+     {
+      "mot": "èkà èwì vɔ àtɔ̰",
+      "sens": "mille (25 × 40)"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "hotu àtɔ̰",
@@ -24995,7 +25431,7 @@
  {
   "mot": "xɔ̀",
   "cat": "verbe",
-  "sens": "recevoir, accueillir, prendre, saisir, envahir, durer, valoir",
+  "sens": "recevoir, accueillir, prendre, saisir, envahir, durer, valoir, contenir",
   "exemple": "Mùxɔ̀ fḛ̀tú nyè.",
   "trad": "J'ai reçu mon salaire.",
   "ref": "",
@@ -25051,7 +25487,9 @@
     "preuves": [
      "Genèse 37:34",
      "Genèse 50:10",
-     "Genèse 47:9"
+     "Genèse 47:9",
+     "1 Rois 7:1",
+     "1 Rois 8:65"
     ],
     "exemples": [
      {
@@ -25073,6 +25511,22 @@
       "mina": "xɔ̀ àsì ɖe",
       "trad": "qui coûtait cher",
       "ref": "Marc 14:3"
+     }
+    ]
+   },
+   {
+    "sens": "contenir",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:24",
+     "1 Rois 7:26",
+     "1 Rois 7:38"
+    ],
+    "exemples": [
+     {
+      "mina": "Àyawa la teŋu xɔ̀ èsì lità hotu èkà",
+      "trad": "La cuve pouvait contenir quatre-vingt mille litres d'eau",
+      "ref": "1 Rois 7:26"
      }
     ]
    }
@@ -25861,7 +26315,24 @@
   "exemple": "wo dànà ɛ̀ ɖo ka̰ligbɛ̰ti dji",
   "trad": "on la pose sur le porte-lampe",
   "ref": "Luc 8:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "porte-lampe",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 8:16",
+     "1 Rois 7:49"
+    ],
+    "exemples": [
+     {
+      "mina": "wo dànà ɛ̀ ɖo ka̰ligbɛ̰ti dji",
+      "trad": "on la pose sur le porte-lampe",
+      "ref": "Luc 8:16"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ka̰ma",
@@ -27219,7 +27690,24 @@
   "exemple": "Àmè kè la na mì èsì kɔpò ɖèka",
   "trad": "celui qui vous donnera un verre d'eau",
   "ref": "Marc 9:41",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "verre, gobelet",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 9:41",
+     "1 Rois 7:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Àmè kè la na mì èsì kɔpò ɖèka",
+      "trad": "celui qui vous donnera un verre d'eau",
+      "ref": "Marc 9:41"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "Kɔ̀síɖá",
@@ -27427,11 +27915,45 @@
  {
   "mot": "kɔ̀ … ŋuti",
   "cat": "expression",
-  "sens": "purifier",
+  "sens": "purifier, consacrer",
   "exemple": "Mì kɔ̀ mìa ɖokoewo ŋuti",
   "trad": "purifiez-vous",
   "ref": "Genèse 35:2",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "purifier",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 35:2",
+     "Tobit 12:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì kɔ̀ mìa ɖokoewo ŋuti",
+      "trad": "purifiez-vous",
+      "ref": "Genèse 35:2"
+     }
+    ]
+   },
+   {
+    "sens": "consacrer",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 7:1",
+     "1 Rois 8:20",
+     "1 Rois 8:63",
+     "1 Rois 8:64"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekèa ye wo sɔ kɔ̀ Tɔhonɔ̀ be mawuxɔa ŋuti",
+      "trad": "C'est par là qu'on consacra le temple du Seigneur",
+      "ref": "1 Rois 8:63"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kɔ … yì dji",
@@ -31682,7 +32204,7 @@
  {
   "mot": "mè",
   "cat": "verbe",
-  "sens": "cuire, griller, façonner (comme un potier)",
+  "sens": "cuire, griller, façonner (comme un potier), couler (un métal)",
   "exemple": "na wo mè kpɔ̰nɔ àkpiti",
   "trad": "fit cuire pour eux des galettes",
   "ref": "Genèse 19:3",
@@ -31726,6 +32248,20 @@
       "mina": "àmè kè be mèa",
       "trad": "l'homme qu'il avait façonné",
       "ref": "Genèse 2:15"
+     }
+    ]
+   },
+   {
+    "sens": "couler (un métal)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:46"
+    ],
+    "exemples": [
+     {
+      "mina": "Hiràm mè ènuza̰za̰ kèawo keŋu lè ànyikɔ mè",
+      "trad": "Hiram coula tous ces objets dans l'argile",
+      "ref": "1 Rois 7:46"
      }
     ]
    }
@@ -33124,7 +33660,12 @@
       "trad": "il en sera de même pour les oiseaux du ciel",
       "ref": "Genèse 7:3"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 9:5",
+     "1 Rois 7:8"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -36965,7 +37506,8 @@
     ],
     "preuves": [
      "Luc 2:51",
-     "1 Samuel 12:15"
+     "1 Samuel 12:15",
+     "1 Rois 8:23"
     ],
     "statut": "confirmé",
     "var": "sètonu na"
@@ -37927,13 +38469,14 @@
   "exemple": "ne kù ɖo gboŋugblo, àlo èhṵa be fɛ̰fɛ̰wo ŋuti",
   "trad": "qu'ils s'accrochent à une planche ou à des morceaux du bateau",
   "ref": "Actes 27:44",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "planche",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Actes 27:44"
+     "Actes 27:44",
+     "1 Rois 7:3"
     ],
     "exemples": [
      {
@@ -37941,7 +38484,8 @@
       "trad": "qu'ils s'accrochent à une planche ou à des morceaux du bateau",
       "ref": "Actes 27:44"
      }
-    ]
+    ],
+    "var": "àgboŋugblo"
    }
   ]
  },
@@ -41303,7 +41847,9 @@
     "statut": "confirmé",
     "preuves": [
      "2 Samuel 18:19",
-     "2 Samuel 18:31"
+     "2 Samuel 18:31",
+     "1 Rois 8:49",
+     "1 Rois 8:59"
     ],
     "exemples": [
      {
@@ -45588,7 +46134,24 @@
   "exemple": "E va e mè be, Yesù yì …",
   "trad": "il arriva que Jésus alla …",
   "ref": "Luc 14:1",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "il arriva que",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 14:1",
+     "1 Rois 8:35"
+    ],
+    "exemples": [
+     {
+      "mina": "E va e mè be, Yesù yì …",
+      "trad": "il arriva que Jésus alla …",
+      "ref": "Luc 14:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "va kpɔ",
@@ -47743,7 +48306,7 @@
  {
   "mot": "wɔ̀ ɖo … dji",
   "cat": "expression",
-  "sens": "agir selon",
+  "sens": "agir selon, accomplir, tenir (une parole)",
   "exemple": "… wɔ̀ ɖo àdjɔ̀gbè kè mù fìa̰ … a dji",
   "trad": "… j'agirai selon la promesse que j'ai faite …",
   "ref": "Genèse 26:3",
@@ -47770,6 +48333,22 @@
     ],
     "var": "wɔ̀ do … dji",
     "statut": "confirmé"
+   },
+   {
+    "sens": "accomplir, tenir (une parole)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 7:25",
+     "1 Rois 8:20",
+     "1 Rois 8:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ wɔ̀ ɖo ènyà kè be gblɔ̰a dji",
+      "trad": "Le Seigneur a accompli la parole qu'il avait dite",
+      "ref": "1 Rois 8:20"
+     }
+    ]
    }
   ]
  },
@@ -47925,9 +48504,12 @@
     ],
     "preuves": [
      "Genèse 6:18",
-     "1 Samuel 11:1"
+     "1 Samuel 11:1",
+     "1 Rois 8:9",
+     "1 Rois 8:21"
     ],
-    "statut": "confirmé"
+    "statut": "confirmé",
+    "var": "wɔ̀ zòɖùɖu kudo"
    }
   ]
  },
@@ -49395,9 +49977,10 @@
   "acceptions": [
    {
     "sens": "être lisse, être plat",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Luc 3:5"
+     "Luc 3:5",
+     "1 Rois 7:45"
     ],
     "exemples": [
      {
@@ -49482,10 +50065,72 @@
   "mot": "zòɖùɖu",
   "cat": "nom",
   "sens": "alliance, pacte",
-  "exemple": "zòɖùɖu be èhṵ",
-  "trad": "le sang de l'alliance",
-  "ref": "Marc 14:24",
-  "statut": "confirmé"
+  "exemple": "eye zòɖùɖu kèa la nɔ̀ ànyi tɛ̀gbɛ̀ …",
+  "trad": "et cette alliance demeurera pour toujours …",
+  "ref": "Genèse 17:19",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "alliance, pacte",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:24",
+     "Genèse 17:13",
+     "Genèse 17:19",
+     "Luc 22:20",
+     "1 Rois 8:9"
+    ],
+    "exemples": [
+     {
+      "mina": "eye zòɖùɖu kèa la nɔ̀ ànyi tɛ̀gbɛ̀ …",
+      "trad": "et cette alliance demeurera pour toujours …",
+      "ref": "Genèse 17:19"
+     },
+     {
+      "mina": "Èkpe kèawo ɖo èkpe zòɖùɖua dji",
+      "trad": "Ces pierres scellèrent l'alliance",
+      "ref": "1 Rois 8:9"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Faire, rompre une alliance",
+    "mots": [
+     {
+      "mot": "wɔ̀ zòɖùɖu ku",
+      "sens": "faire alliance avec"
+     },
+     {
+      "mot": "ɖùzò",
+      "sens": "faire alliance"
+     },
+     {
+      "mot": "ɖo èkpe",
+      "sens": "sceller, confirmer"
+     },
+     {
+      "mot": "gble zòɖùɖu",
+      "sens": "rompre l'alliance"
+     }
+    ]
+   },
+   {
+    "titre": "Noms",
+    "mots": [
+     {
+      "mot": "zòɖùɖu ɖakà",
+      "sens": "coffre de l'alliance, arche"
+     },
+     {
+      "mot": "èsrɔ̰ɖèɖe be zòɖùɖu",
+      "sens": "alliance par mariage"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "zògbè",
@@ -50422,7 +51067,7 @@
  {
   "mot": "gàtí",
   "cat": "nom",
-  "sens": "cuillère",
+  "sens": "cuillère, louche",
   "exemple": "Sɔ̌ gàtí vá nâm.",
   "trad": "Apporte-moi une cuillère.",
   "ref": "",
@@ -50436,6 +51081,21 @@
       "mina": "Sɔ̌ gàtí vá nâm.",
       "trad": "Apporte-moi une cuillère.",
       "ref": ""
+     }
+    ]
+   },
+   {
+    "sens": "louche",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:40",
+     "1 Rois 7:45"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔfìwo àlo gàtiwo",
+      "trad": "des pelles ou louches",
+      "ref": "1 Rois 7:45"
      }
     ]
    }
@@ -52146,11 +52806,93 @@
  {
   "mot": "hṵbonɔ",
   "cat": "nom",
-  "sens": "prêtre, devin",
-  "exemple": "Faraɔ̀n na wo yɔ hṵbonɔwo ku ènunyatɔwo kpata",
-  "trad": "le Pharaon fit appeler tous les prêtres-devins et les sages",
-  "ref": "Genèse 41:8",
-  "statut": "confirmé"
+  "sens": "prêtre, devin (en Égypte)",
+  "exemple": "hṵbonɔwo kɔkɔ zòɖùɖu ɖakà a va",
+  "trad": "les prêtres portèrent le coffre de l'alliance et vinrent",
+  "ref": "1 Rois 8:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prêtre",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 14:18",
+     "1 Samuel 1:3",
+     "2 Samuel 8:17",
+     "1 Rois 4:4",
+     "1 Rois 8:3"
+    ],
+    "exemples": [
+     {
+      "mina": "hṵbonɔwo kɔkɔ zòɖùɖu ɖakà a va",
+      "trad": "les prêtres portèrent le coffre de l'alliance et vinrent",
+      "ref": "1 Rois 8:3"
+     },
+     {
+      "mina": "eye David be ŋusùviwo nyi hṵbonɔwo",
+      "trad": "et les fils de David étaient prêtres",
+      "ref": "2 Samuel 8:18"
+     }
+    ]
+   },
+   {
+    "sens": "devin (en Égypte)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:8",
+     "Genèse 41:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù gblɔ̰ ɛ̀ na hṵbonɔwo",
+      "trad": "je l'ai raconté aux devins",
+      "ref": "Genèse 41:24"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Noms",
+    "mots": [
+     {
+      "mot": "hṵbonɔ ga̰",
+      "sens": "grand prêtre"
+     }
+    ]
+   },
+   {
+    "titre": "Ce que fait le prêtre",
+    "mots": [
+     {
+      "mot": "wɔ̀ vɔsa",
+      "sens": "offrir un sacrifice"
+     },
+     {
+      "mot": "tu sì na",
+      "sens": "bénir"
+     }
+    ]
+   },
+   {
+    "titre": "Son vêtement, son lieu de travail",
+    "mots": [
+     {
+      "mot": "dàbla",
+      "sens": "vêtement du prêtre"
+     },
+     {
+      "mot": "kɔ̀kɔ̀ɛpe",
+      "sens": "sanctuaire, lieu saint"
+     },
+     {
+      "mot": "vɔsakpe",
+      "sens": "autel"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ègàkpadjikpɔtɔ",
@@ -53293,7 +54035,26 @@
   "exemple": "ɖo àgblèkèke kèwo Faraɔ̀n na",
   "trad": "dans les chariots que le Pharaon avait donnés",
   "ref": "Genèse 46:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chariot",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 46:5",
+     "1 Rois 7:27",
+     "1 Rois 7:43"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo àgblèkèke kèwo Faraɔ̀n na",
+      "trad": "dans les chariots que le Pharaon avait donnés",
+      "ref": "Genèse 46:5"
+     }
+    ],
+    "var": "àgblèkèkevi"
+   }
+  ]
  },
  {
   "mot": "xɔ̀asì",
@@ -53697,7 +54458,8 @@
     "statut": "confirmé",
     "preuves": [
      "Genèse 49:9",
-     "1 Samuel 17:34"
+     "1 Samuel 17:34",
+     "1 Rois 7:29"
     ],
     "exemples": [
      {
@@ -54075,7 +54837,8 @@
      "1 Samuel 4:2",
      "Actes 9:40",
      "1 Samuel 17:2",
-     "2 Samuel 10:9"
+     "2 Samuel 10:9",
+     "1 Rois 7:4"
     ],
     "statut": "confirmé",
     "var": "kpa̰ ŋùkɔ̀"
@@ -55094,11 +55857,43 @@
  {
   "mot": "gbe be",
   "cat": "expression",
-  "sens": "interdire que",
+  "sens": "interdire que, refuser que",
   "exemple": "E gbe be wo mu gbà tu … ètatsi ò",
   "trad": "il défend de payer encore l'impôt",
   "ref": "Luc 23:2",
-  "statut": "attesté"
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "interdire que",
+    "statut": "attesté",
+    "preuves": [
+     "Luc 23:2"
+    ],
+    "exemples": [
+     {
+      "mina": "E gbe be wo mu gbà tu … ètatsi ò",
+      "trad": "il défend de payer encore l'impôt",
+      "ref": "Luc 23:2"
+     }
+    ]
+   },
+   {
+    "sens": "refuser que",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 1:8",
+     "1 Samuel 16:1",
+     "1 Rois 8:35"
+    ],
+    "exemples": [
+     {
+      "mina": "wò gbe be èdji mu gbà djà òa",
+      "trad": "tu refuses que la pluie tombe encore",
+      "ref": "1 Rois 8:35"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gbegble",
@@ -61290,7 +62085,24 @@
   "exemple": "Ne wò xɔ̀sè ku àpo èdjì bliboa",
   "trad": "si tu crois de tout ton cœur",
   "ref": "Actes 8:37",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "de tout son cœur",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 8:37",
+     "1 Rois 8:48"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne wò xɔ̀sè ku àpo èdjì bliboa",
+      "trad": "si tu crois de tout ton cœur",
+      "ref": "Actes 8:37"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "do ŋùklɛ̰ na",
@@ -61740,7 +62552,8 @@
     ],
     "preuves": [
      "Actes 10:35",
-     "Tobit 4:21"
+     "Tobit 4:21",
+     "1 Rois 8:43"
     ],
     "statut": "confirmé"
    }
@@ -62465,7 +63278,8 @@
     "preuves": [
      "Genèse 13:17",
      "1 Rois 6:6",
-     "1 Rois 6:20"
+     "1 Rois 6:20",
+     "1 Rois 7:2"
     ],
     "exemples": [
      {
@@ -62725,7 +63539,24 @@
   "exemple": "e sɔ èzòdonua ku kàkla ɖo àsi",
   "trad": "il prit en main le feu et le couteau",
   "ref": "Genèse 22:6",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ce qui sert à faire du feu, braise",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 22:6",
+     "1 Rois 7:50"
+    ],
+    "exemples": [
+     {
+      "mina": "e sɔ èzòdonua ku kàkla ɖo àsi",
+      "trad": "il prit en main le feu et le couteau",
+      "ref": "Genèse 22:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "vɔsa mème",
@@ -63250,7 +64081,25 @@
   "exemple": "E gɛ̰ ɖo yebe èxɔ̀ dɔ̰me mè",
   "trad": "il entra dans sa chambre à coucher",
   "ref": "Genèse 43:30",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chambre à coucher",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 43:30",
+     "1 Rois 7:8"
+    ],
+    "exemples": [
+     {
+      "mina": "E gɛ̰ ɖo yebe èxɔ̀ dɔ̰me mè",
+      "trad": "il entra dans sa chambre à coucher",
+      "ref": "Genèse 43:30"
+     }
+    ],
+    "var": "èxɔ̀dɔ̰me"
+   }
+  ]
  },
  {
   "mot": "èxɔ̀vi",
@@ -63357,7 +64206,24 @@
   "exemple": "eye woa fòfoawo be ètsrɔ̰ nyigba̰ mè ye",
   "trad": "et c'est dans la terre d'héritage de leurs aînés",
   "ref": "Genèse 48:6",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "terre d'héritage",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 48:6",
+     "1 Rois 8:36"
+    ],
+    "exemples": [
+     {
+      "mina": "eye woa fòfoawo be ètsrɔ̰ nyigba̰ mè ye",
+      "trad": "et c'est dans la terre d'héritage de leurs aînés",
+      "ref": "Genèse 48:6"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "èmìɔ̰ lɔ",
@@ -63605,7 +64471,24 @@
   "exemple": "eye Ismàɛl xɔ̀ èpè woètɔ̰",
   "trad": "et Ismaël avait treize ans",
   "ref": "Genèse 17:25",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "treize",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 17:25",
+     "1 Rois 7:1"
+    ],
+    "exemples": [
+     {
+      "mina": "eye Ismàɛl xɔ̀ èpè woètɔ̰",
+      "trad": "et Ismaël avait treize ans",
+      "ref": "Genèse 17:25"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpɔ gomè lè … mè",
@@ -67791,13 +68674,14 @@
   "exemple": "Distrɔ̀s be ŋùkèkè adrɛ̰gɔ̰a gbèa",
   "trad": "le septième jour de Dystros",
   "ref": "Tobit 2:12",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "septième",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Tobit 2:12"
+     "Tobit 2:12",
+     "1 Rois 8:2"
     ],
     "exemples": [
      {
@@ -74606,7 +75490,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 2:8",
-     "1 Samuel 2:31"
+     "1 Samuel 2:31",
+     "1 Rois 7:15"
     ],
     "exemples": [
      {
@@ -75124,7 +76009,9 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 3:3",
-     "1 Samuel 4:3"
+     "1 Samuel 4:3",
+     "1 Rois 8:1",
+     "1 Rois 8:9"
     ],
     "exemples": [
      {
@@ -75561,13 +76448,14 @@
   "exemple": "sòga ɖo kɔ̀kɔ̀ɛpea be àgboa nu",
   "trad": "en travers de la porte du sanctuaire",
   "ref": "1 Samuel 4:18",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "être en travers",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 4:18"
+     "1 Samuel 4:18",
+     "1 Rois 7:28"
     ],
     "exemples": [
      {
@@ -75687,7 +76575,7 @@
  {
   "mot": "kpoku",
   "cat": "nom",
-  "sens": "seuil",
+  "sens": "seuil, parvis, cour d'entrée",
   "exemple": "mu ɖona àfɔ̀ Dagɔ̀n be èxɔ̀a be kpoku dji ò",
   "trad": "ne posent pas le pied sur le seuil de la maison de Dagon",
   "ref": "1 Samuel 5:5",
@@ -75704,6 +76592,20 @@
       "mina": "mu ɖona àfɔ̀ Dagɔ̀n be èxɔ̀a be kpoku dji ò",
       "trad": "ne posent pas le pied sur le seuil de la maison de Dagon",
       "ref": "1 Samuel 5:5"
+     }
+    ]
+   },
+   {
+    "sens": "parvis, cour d'entrée",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ be àxue be kpoku àdɔ̀mètɔ̀a",
+      "trad": "le parvis intérieur de la maison du Seigneur",
+      "ref": "1 Rois 7:12"
      }
     ]
    }
@@ -79708,7 +80610,8 @@
     "preuves": [
      "1 Samuel 17:5",
      "1 Samuel 17:38",
-     "Genèse 4:22"
+     "Genèse 4:22",
+     "1 Rois 7:15"
     ],
     "exemples": [
      {
@@ -80381,7 +81284,7 @@
  {
   "mot": "ŋùgo",
   "cat": "nom",
-  "sens": "front",
+  "sens": "front, façade (d'une maison)",
   "exemple": "Èkpea ŋɔ ŋùgoa",
   "trad": "la pierre perça le front",
   "ref": "1 Samuel 17:49",
@@ -80399,6 +81302,20 @@
       "mina": "Èkpea ŋɔ ŋùgoa",
       "trad": "la pierre perça le front",
       "ref": "1 Samuel 17:49"
+     }
+    ]
+   },
+   {
+    "sens": "façade (d'une maison)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:6"
+    ],
+    "exemples": [
+     {
+      "mina": "E ɖo èxɔ̀ ŋùgonu be àzàbavi",
+      "trad": "Elle avait un petit auvent sur le devant",
+      "ref": "1 Rois 7:6"
      }
     ]
    }
@@ -81266,13 +82183,14 @@
   "exemple": "Eye wo kɔ̀nà ŋutime nyèwo be ŋutinuwo ŋuti",
   "trad": "Et on consacre les affaires de mes compagnons",
   "ref": "1 Samuel 21:6",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "affaires, équipement (litt. chose du corps)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 21:6"
+     "1 Samuel 21:6",
+     "1 Rois 7:33"
     ],
     "exemples": [
      {
@@ -81944,7 +82862,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 15:27",
-     "1 Samuel 24:5"
+     "1 Samuel 24:5",
+     "1 Rois 7:26"
     ],
     "exemples": [
      {
@@ -84423,7 +85342,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 31:8",
-     "2 Samuel 19:33"
+     "2 Samuel 19:33",
+     "1 Rois 7:45"
     ],
     "exemples": [
      {
@@ -84540,9 +85460,10 @@
    },
    {
     "sens": "gbledo (nom) : malheur",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 5:18"
+     "1 Rois 5:18",
+     "1 Rois 8:37"
     ],
     "exemples": [
      {
@@ -86779,13 +87700,14 @@
   "exemple": "èfìɔ David yì Tɔhonɔ̀ be ŋùmè, lè Ègòdodo be gòxɔa mè",
   "trad": "le roi David alla devant le Seigneur, dans la tente de la rencontre",
   "ref": "2 Samuel 7:18",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "tente de la rencontre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "2 Samuel 7:18"
+     "2 Samuel 7:18",
+     "1 Rois 8:4"
     ],
     "exemples": [
      {
@@ -86793,7 +87715,8 @@
       "trad": "le roi David alla devant le Seigneur, dans la tente de la rencontre",
       "ref": "2 Samuel 7:18"
      }
-    ]
+    ],
+    "var": "gòdo-gòxɔ"
    }
   ]
  },
@@ -86862,7 +87785,8 @@
     "statut": "confirmé",
     "preuves": [
      "Actes 13:23",
-     "2 Samuel 7:25"
+     "2 Samuel 7:25",
+     "1 Rois 8:15"
     ],
     "exemples": [
      {
@@ -92318,7 +93242,8 @@
     "preuves": [
      "Marc 14:26",
      "2 Samuel 24:25",
-     "1 Rois 3:15"
+     "1 Rois 3:15",
+     "1 Rois 8:63"
     ],
     "exemples": [
      {
@@ -93019,13 +93944,14 @@
   "exemple": "ènyà kè Tɔhonɔ̀ gblɔ̰ … zɔ̰ sùu",
   "trad": "la parole que le Seigneur avait dite s'accomplit entièrement",
   "ref": "1 Rois 2:27",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "s'accomplir entièrement (en parlant d'une parole)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 2:27"
+     "1 Rois 2:27",
+     "1 Rois 8:43"
     ],
     "exemples": [
      {
@@ -93774,13 +94700,15 @@
   "exemple": "àmì lità wu hotu ènè …",
   "trad": "plus de huit mille litres d'huile …",
   "ref": "1 Rois 5:25",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "litre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 5:25"
+     "1 Rois 5:25",
+     "1 Rois 7:26",
+     "1 Rois 7:38"
     ],
     "exemples": [
      {
@@ -94293,7 +95221,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Rois 6:18",
-     "1 Rois 6:32"
+     "1 Rois 6:32",
+     "1 Rois 7:19"
     ],
     "exemples": [
      {
@@ -94427,7 +95356,8 @@
     "preuves": [
      "1 Rois 6:18",
      "1 Rois 6:29",
-     "1 Rois 6:32"
+     "1 Rois 6:32",
+     "1 Rois 7:29"
     ],
     "exemples": [
      {
@@ -94446,13 +95376,14 @@
   "exemple": "Wo ta ènu àtɔ̰ ɖo hɔ̰trutiawo ŋuti",
   "trad": "On sculpta cinq choses sur le bois des portes",
   "ref": "1 Rois 6:31",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "bois de porte",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 6:31"
+     "1 Rois 6:31",
+     "1 Rois 7:50"
     ],
     "exemples": [
      {
@@ -94546,13 +95477,15 @@
   "exemple": "Èkpe àgbàkà ètɔ̰ sɔ̰ŋu ye wo sɔ …",
   "trad": "On mit en tout trois rangées de pierres …",
   "ref": "1 Rois 6:36",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "rangée",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 6:36"
+     "1 Rois 6:36",
+     "1 Rois 7:12",
+     "1 Rois 7:18"
     ],
     "exemples": [
      {
@@ -94611,6 +95544,1531 @@
       "mina": "ye wo do gòxɔa be èkpewo gṵ lè",
       "trad": "qu'on posa les pierres de fondation de la tente",
       "ref": "1 Rois 6:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "metà",
+  "cat": "nom",
+  "sens": "mètre",
+  "exemple": "e kèkè metà èwo",
+  "trad": "dix mètres de large",
+  "ref": "1 Rois 6:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mètre",
+    "var": "mɛtà",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 17:4",
+     "1 Rois 6:2",
+     "1 Rois 7:2"
+    ],
+    "exemples": [
+     {
+      "mina": "e kèkè metà èwo",
+      "trad": "dix mètres de large",
+      "ref": "1 Rois 6:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àgbànu",
+  "cat": "nom",
+  "sens": "rangée",
+  "exemple": "sɔti àgbànu ènè",
+  "trad": "quatre rangées de colonnes",
+  "ref": "1 Rois 7:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rangée",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:2",
+     "1 Rois 7:4"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔti àgbànu ènè",
+      "trad": "quatre rangées de colonnes",
+      "ref": "1 Rois 7:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wìvɔàtɔ̰",
+  "cat": "numéral",
+  "sens": "vingt-cinq (20 et 5)",
+  "exemple": "kèkemè metà wìvɔàtɔ̰",
+  "trad": "vingt-cinq mètres de large",
+  "ref": "1 Rois 7:2",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vingt-cinq (20 et 5)",
+    "var": "èwìvɔàtɔ̰",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:2",
+     "1 Rois 7:6"
+    ],
+    "exemples": [
+     {
+      "mina": "kèkemè metà wìvɔàtɔ̰",
+      "trad": "vingt-cinq mètres de large",
+      "ref": "1 Rois 7:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èxɔ̀ti",
+  "cat": "nom",
+  "sens": "charpente (litt. bois de maison)",
+  "exemple": "wo li èxɔ̀ti kudo èdjibèmè be àtikpo …",
+  "trad": "on avait dressé la charpente et les poutres du plafond …",
+  "ref": "1 Rois 7:2",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "charpente (litt. bois de maison)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:2"
+    ],
+    "exemples": [
+     {
+      "mina": "wo li èxɔ̀ti kudo èdjibèmè be àtikpo …",
+      "trad": "on avait dressé la charpente et les poutres du plafond …",
+      "ref": "1 Rois 7:2"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àzàbavi",
+  "cat": "nom",
+  "sens": "auvent (litt. petit abri)",
+  "exemple": "E ɖo èxɔ̀ ŋùgonu be àzàbavi",
+  "trad": "Elle avait un petit auvent sur le devant",
+  "ref": "1 Rois 7:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "auvent (litt. petit abri)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:6"
+    ],
+    "exemples": [
+     {
+      "mina": "E ɖo èxɔ̀ ŋùgonu be àzàbavi",
+      "trad": "Elle avait un petit auvent sur le devant",
+      "ref": "1 Rois 7:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àzàba",
+  "cat": "nom",
+  "sens": "abri",
+  "exemple": "Ekèa wɔ̀ àzàba ɖe kè tsɔ̰ zòɖùɖu ɖakà a …",
+  "trad": "Cela faisait un abri qui couvrait le coffre de l'alliance …",
+  "ref": "1 Rois 8:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "abri",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekèa wɔ̀ àzàba ɖe kè tsɔ̰ zòɖùɖu ɖakà a …",
+      "trad": "Cela faisait un abri qui couvrait le coffre de l'alliance …",
+      "ref": "1 Rois 8:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èxɔ̀nu",
+  "cat": "nom",
+  "sens": "salle, bâtiment",
+  "exemple": "Eye wo gbà tù èxɔ̀nu ɖèka na èfìɔzìkpea",
+  "trad": "On bâtit encore une salle pour le trône",
+  "ref": "1 Rois 7:7",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "salle, bâtiment",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:7",
+     "1 Rois 7:8"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye wo gbà tù èxɔ̀nu ɖèka na èfìɔzìkpea",
+      "trad": "On bâtit encore une salle pour le trône",
+      "ref": "1 Rois 7:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fabawu",
+  "cat": "nom",
+  "sens": "mur d'enceinte",
+  "exemple": "xixenu ga̰a be fabawu",
+  "trad": "le mur de la grande cour",
+  "ref": "1 Rois 7:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mur d'enceinte",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:9",
+     "1 Rois 7:12"
+    ],
+    "exemples": [
+     {
+      "mina": "xixenu ga̰a be fabawu",
+      "trad": "le mur de la grande cour",
+      "ref": "1 Rois 7:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àwùga̰ ɖèpe",
+  "cat": "nom",
+  "sens": "vestibule (litt. lieu où l'on ôte le manteau)",
+  "exemple": "mawuxɔa be àwùga̰ ɖèpea be mɔnu",
+  "trad": "l'entrée du vestibule du temple",
+  "ref": "1 Rois 7:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vestibule (litt. lieu où l'on ôte le manteau)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:21"
+    ],
+    "exemples": [
+     {
+      "mina": "mawuxɔa be àwùga̰ ɖèpea be mɔnu",
+      "trad": "l'entrée du vestibule du temple",
+      "ref": "1 Rois 7:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdɔ̀mètɔ̀",
+  "cat": "adjectif",
+  "sens": "intérieur, celui de l'intérieur",
+  "exemple": "Tɔhonɔ̀ be àxue be kpoku àdɔ̀mètɔ̀a",
+  "trad": "le parvis intérieur de la maison du Seigneur",
+  "ref": "1 Rois 7:12",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "intérieur, celui de l'intérieur",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ be àxue be kpoku àdɔ̀mètɔ̀a",
+      "trad": "le parvis intérieur de la maison du Seigneur",
+      "ref": "1 Rois 7:12"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gàdjɛ̰ dɔwɔ̀tɔ",
+  "cat": "nom",
+  "sens": "celui qui travaille le bronze",
+  "exemple": "Hiràm nyi gàdjɛ̰ dɔwɔ̀tɔ",
+  "trad": "Hiram travaillait le bronze",
+  "ref": "1 Rois 7:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "celui qui travaille le bronze",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Hiràm nyi gàdjɛ̰ dɔwɔ̀tɔ",
+      "trad": "Hiram travaillait le bronze",
+      "ref": "1 Rois 7:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bi",
+  "cat": "verbe",
+  "sens": "être habile",
+  "exemple": "E bi ŋutɔ",
+  "trad": "Il était très habile",
+  "ref": "1 Rois 7:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "être habile",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:14"
+    ],
+    "exemples": [
+     {
+      "mina": "E bi ŋutɔ",
+      "trad": "Il était très habile",
+      "ref": "1 Rois 7:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "srè",
+  "cat": "verbe",
+  "sens": "fondre, couler (un métal)",
+  "exemple": "E srè gàdjɛ̰ sɔ wɔ̀ sɔti èvè",
+  "trad": "Il fondit du bronze pour en faire deux colonnes",
+  "ref": "1 Rois 7:15",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fondre, couler (un métal)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:15",
+     "1 Rois 7:16",
+     "1 Rois 7:23"
+    ],
+    "exemples": [
+     {
+      "mina": "E srè gàdjɛ̰ sɔ wɔ̀ sɔti èvè",
+      "trad": "Il fondit du bronze pour en faire deux colonnes",
+      "ref": "1 Rois 7:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sìhɛ̰",
+  "cat": "nom",
+  "sens": "chapiteau (haut décoré d'une colonne)",
+  "exemple": "sìhɛ̰ gòɖò èvè ɖo sɔtiawo dji",
+  "trad": "deux chapiteaux ronds sur les colonnes",
+  "ref": "1 Rois 7:41",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "chapiteau (haut décoré d'une colonne)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:16",
+     "1 Rois 7:18",
+     "1 Rois 7:19",
+     "1 Rois 7:41"
+    ],
+    "exemples": [
+     {
+      "mina": "sìhɛ̰ gòɖò èvè ɖo sɔtiawo dji",
+      "trad": "deux chapiteaux ronds sur les colonnes",
+      "ref": "1 Rois 7:41"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àtsɔɖonu",
+  "cat": "nom",
+  "sens": "ornement",
+  "exemple": "Hiràm wɔ̀ àtsɔɖonu buwo kudo gàdjɛ̰",
+  "trad": "Hiram fit d'autres ornements en bronze",
+  "ref": "1 Rois 7:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "ornement",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:17",
+     "1 Rois 7:18",
+     "1 Rois 7:31"
+    ],
+    "exemples": [
+     {
+      "mina": "Hiràm wɔ̀ àtsɔɖonu buwo kudo gàdjɛ̰",
+      "trad": "Hiram fit d'autres ornements en bronze",
+      "ref": "1 Rois 7:17"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ànyiglì",
+  "cat": "nom",
+  "sens": "grenade (fruit)",
+  "exemple": "ànyiglì èkà èwo …",
+  "trad": "quatre cents grenades …",
+  "ref": "1 Rois 7:42",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "grenade (fruit)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:42"
+    ],
+    "exemples": [
+     {
+      "mina": "ànyiglì èkà èwo …",
+      "trad": "quatre cents grenades …",
+      "ref": "1 Rois 7:42"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àyawa",
+  "cat": "nom",
+  "sens": "cuve, bassin",
+  "exemple": "àyawa ga̰a gòɖò ɖèka",
+  "trad": "une grande cuve ronde",
+  "ref": "1 Rois 7:44",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cuve, bassin",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:23",
+     "1 Rois 7:26",
+     "1 Rois 7:44"
+    ],
+    "exemples": [
+     {
+      "mina": "àyawa ga̰a gòɖò ɖèka",
+      "trad": "une grande cuve ronde",
+      "ref": "1 Rois 7:44"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àyawavi",
+  "cat": "nom",
+  "sens": "petit bassin",
+  "exemple": "Ekèa dji ye àyawavia nɔ̀ ànyi ɖo",
+  "trad": "C'est là-dessus que reposait le petit bassin",
+  "ref": "1 Rois 7:31",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "petit bassin",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:30",
+     "1 Rois 7:31",
+     "1 Rois 7:38"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekèa dji ye àyawavia nɔ̀ ànyi ɖo",
+      "trad": "C'est là-dessus que reposait le petit bassin",
+      "ref": "1 Rois 7:31"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djidjemè",
+  "cat": "nom",
+  "sens": "mesure, dimension",
+  "exemple": "Wo ɖo djidjemè ɖèka …",
+  "trad": "Ils avaient la même mesure …",
+  "ref": "1 Rois 7:37",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "mesure, dimension",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:23",
+     "1 Rois 7:37"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo ɖo djidjemè ɖèka …",
+      "trad": "Ils avaient la même mesure …",
+      "ref": "1 Rois 7:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àtsa̰ŋù",
+  "cat": "nom",
+  "sens": "coloquinte",
+  "exemple": "Wo ta àtsa̰ŋù be kusɛ̰sɛ̰ …",
+  "trad": "On dessina des coloquintes …",
+  "ref": "1 Rois 7:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "coloquinte",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo ta àtsa̰ŋù be kusɛ̰sɛ̰ …",
+      "trad": "On dessina des coloquintes …",
+      "ref": "1 Rois 7:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àsikegbɔ",
+  "cat": "nom",
+  "sens": "arrière-train (litt. côté de la queue)",
+  "exemple": "Woabe àsikegbɔ tsi àyawa ga̰a gɔ̰mè",
+  "trad": "Leurs arrière-trains étaient sous la grande cuve",
+  "ref": "1 Rois 7:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "arrière-train (litt. côté de la queue)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:25"
+    ],
+    "exemples": [
+     {
+      "mina": "Woabe àsikegbɔ tsi àyawa ga̰a gɔ̰mè",
+      "trad": "Leurs arrière-trains étaient sous la grande cuve",
+      "ref": "1 Rois 7:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gbɛdjɛ",
+  "cat": "adjectif",
+  "sens": "plat, aplati",
+  "exemple": "gàdjɛ̰ be ègà gbɛdjɛwo",
+  "trad": "des plaques de bronze",
+  "ref": "1 Rois 7:35",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "plat, aplati",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 6:25",
+     "Marc 6:28",
+     "1 Rois 7:35"
+    ],
+    "exemples": [
+     {
+      "mina": "gàdjɛ̰ be ègà gbɛdjɛwo",
+      "trad": "des plaques de bronze",
+      "ref": "1 Rois 7:35"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègà gbɛdjɛ",
+  "cat": "nom",
+  "sens": "plaque de métal",
+  "exemple": "ɖo ègà gbɛdjɛ kudo àlɔ̀tinu …",
+  "trad": "sur les plaques et les poignées …",
+  "ref": "1 Rois 7:36",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "plaque de métal",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:35",
+     "1 Rois 7:36"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo ègà gbɛdjɛ kudo àlɔ̀tinu …",
+      "trad": "sur les plaques et les poignées …",
+      "ref": "1 Rois 7:36"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhàdji",
+  "cat": "nom",
+  "sens": "côté",
+  "exemple": "sɔ wɔ̀ e mè kudo àhàdjiawo",
+  "trad": "pour en faire l'intérieur et les côtés",
+  "ref": "1 Rois 7:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "côté",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:28"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ wɔ̀ e mè kudo àhàdjiawo",
+      "trad": "pour en faire l'intérieur et les côtés",
+      "ref": "1 Rois 7:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èwlɔvi",
+  "cat": "nom",
+  "sens": "guirlande",
+  "exemple": "e sɔ èwlɔvi trɔdo wo",
+  "trad": "il les entoura de guirlandes",
+  "ref": "1 Rois 7:36",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "guirlande",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:29",
+     "1 Rois 7:36"
+    ],
+    "exemples": [
+     {
+      "mina": "e sɔ èwlɔvi trɔdo wo",
+      "trad": "il les entoura de guirlandes",
+      "ref": "1 Rois 7:36"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfɔ̀ku",
+  "cat": "nom",
+  "sens": "roue",
+  "exemple": "Wo bla àfɔ̀ku ènè …",
+  "trad": "On fixa les quatre roues …",
+  "ref": "1 Rois 7:32",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "roue",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:32",
+     "1 Rois 7:33"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo bla àfɔ̀ku ènè …",
+      "trad": "On fixa les quatre roues …",
+      "ref": "1 Rois 7:32"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfɔ̀ku be àti",
+  "cat": "nom",
+  "sens": "axe (litt. bois de la roue)",
+  "exemple": "ɖo àfɔ̀ku be àtiwo mè",
+  "trad": "à leurs axes",
+  "ref": "1 Rois 7:32",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "axe (litt. bois de la roue)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:32"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo àfɔ̀ku be àtiwo mè",
+      "trad": "à leurs axes",
+      "ref": "1 Rois 7:32"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àfɔ̀ti",
+  "cat": "nom",
+  "sens": "pied, montant (litt. bois du pied)",
+  "exemple": "Wo wɔ̀ àfɔ̀ti ènèawo …",
+  "trad": "On fit les quatre pieds …",
+  "ref": "1 Rois 7:34",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pied, montant (litt. bois du pied)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:33",
+     "1 Rois 7:34"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo wɔ̀ àfɔ̀ti ènèawo …",
+      "trad": "On fit les quatre pieds …",
+      "ref": "1 Rois 7:34"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kɔ̰nà",
+  "cat": "nom",
+  "sens": "coin, angle",
+  "exemple": "lè kɔ̰nà kè lè èwèzɛ̰pe àpùgoa gbɔ lɔ̀ge",
+  "trad": "au coin qui est du côté du sud-est",
+  "ref": "1 Rois 7:39",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "coin, angle",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 1:50",
+     "1 Rois 7:30",
+     "1 Rois 7:34",
+     "1 Rois 7:39"
+    ],
+    "exemples": [
+     {
+      "mina": "lè kɔ̰nà kè lè èwèzɛ̰pe àpùgoa gbɔ lɔ̀ge",
+      "trad": "au coin qui est du côté du sud-est",
+      "ref": "1 Rois 7:39"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kavi",
+  "cat": "numéral",
+  "sens": "quart (d'un mètre)",
+  "exemple": "Àfɔ̀kuawo ɖo kèkemè metà kavi ètɔ̰",
+  "trad": "Les roues avaient trois quarts de mètre de large",
+  "ref": "1 Rois 7:32",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "quart (d'un mètre)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:32"
+    ],
+    "exemples": [
+     {
+      "mina": "Àfɔ̀kuawo ɖo kèkemè metà kavi ètɔ̰",
+      "trad": "Les roues avaient trois quarts de mètre de large",
+      "ref": "1 Rois 7:32"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dekpa",
+  "cat": "nom",
+  "sens": "palme (feuille de palmier)",
+  "exemple": "Hiràm ta Kèrubimwo, dja̰ŋùtawo kudo dekpawo",
+  "trad": "Hiram sculpta des chérubins, des lions et des palmes",
+  "ref": "1 Rois 7:36",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "palme (feuille de palmier)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:36"
+    ],
+    "exemples": [
+     {
+      "mina": "Hiràm ta Kèrubimwo, dja̰ŋùtawo kudo dekpawo",
+      "trad": "Hiram sculpta des chérubins, des lions et des palmes",
+      "ref": "1 Rois 7:36"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo àlɔ̀ ɖèka dji",
+  "cat": "expression",
+  "sens": "de la même façon (litt. sur une seule main)",
+  "exemple": "Hiràm wɔ̀ àgblèkèke èwoawo ɖo àlɔ̀ ɖèka dji",
+  "trad": "Hiram fit les dix chariots de la même façon",
+  "ref": "1 Rois 7:37",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "de la même façon (litt. sur une seule main)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:37"
+    ],
+    "exemples": [
+     {
+      "mina": "Hiràm wɔ̀ àgblèkèke èwoawo ɖo àlɔ̀ ɖèka dji",
+      "trad": "Hiram fit les dix chariots de la même façon",
+      "ref": "1 Rois 7:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔfì",
+  "cat": "nom",
+  "sens": "pelle",
+  "exemple": "sɔfìwo àlo gàtiwo",
+  "trad": "des pelles ou louches",
+  "ref": "1 Rois 7:45",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "pelle",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 13:21",
+     "1 Rois 7:40",
+     "1 Rois 7:45"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔfìwo àlo gàtiwo",
+      "trad": "des pelles ou louches",
+      "ref": "1 Rois 7:45"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tu èsì",
+  "cat": "syntagme verbal",
+  "sens": "répandre de l'eau, asperger",
+  "exemple": "kɔpò kèwo wo za̰na sɔ tuna èsìa",
+  "trad": "des bols dont on se sert pour répandre l'eau",
+  "ref": "1 Rois 7:45",
+  "statut": "confirmé",
+  "nom": "èsì",
+  "verbe": "tu",
+  "acceptions": [
+   {
+    "sens": "répandre de l'eau, asperger",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:40",
+     "1 Rois 7:45",
+     "1 Rois 7:50"
+    ],
+    "exemples": [
+     {
+      "mina": "kɔpò kèwo wo za̰na sɔ tuna èsìa",
+      "trad": "des bols dont on se sert pour répandre l'eau",
+      "ref": "1 Rois 7:45"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gòɖò",
+  "cat": "adjectif",
+  "sens": "rond",
+  "exemple": "àyawa ga̰a gòɖò ɖèka",
+  "trad": "une grande cuve ronde",
+  "ref": "1 Rois 7:44",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rond",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 7:41",
+     "1 Rois 7:44"
+    ],
+    "exemples": [
+     {
+      "mina": "àyawa ga̰a gòɖò ɖèka",
+      "trad": "une grande cuve ronde",
+      "ref": "1 Rois 7:44"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "anùwɛtrɛ̀",
+  "cat": "nom",
+  "sens": "parfum",
+  "exemple": "vɔsakpe kè dji wo kɔ̀nà anùwɛtrɛ̀ ɖoa",
+  "trad": "l'autel sur lequel on versait le parfum",
+  "ref": "1 Rois 7:48",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "parfum",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:48"
+    ],
+    "exemples": [
+     {
+      "mina": "vɔsakpe kè dji wo kɔ̀nà anùwɛtrɛ̀ ɖoa",
+      "trad": "l'autel sur lequel on versait le parfum",
+      "ref": "1 Rois 7:48"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènulegàti",
+  "cat": "nom",
+  "sens": "pince (litt. cuillère pour saisir)",
+  "exemple": "ènulegàtiwo tsa̰ nyi sìka",
+  "trad": "les pinces étaient aussi en or",
+  "ref": "1 Rois 7:49",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "pince (litt. cuillère pour saisir)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:49"
+    ],
+    "exemples": [
+     {
+      "mina": "ènulegàtiwo tsa̰ nyi sìka",
+      "trad": "les pinces étaient aussi en or",
+      "ref": "1 Rois 7:49"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kɔpòvi",
+  "cat": "nom",
+  "sens": "petite coupe",
+  "exemple": "kɔpòviwo kudo èzòdonuwo",
+  "trad": "des coupes et ce qui sert à faire du feu",
+  "ref": "1 Rois 7:50",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "petite coupe",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:50"
+    ],
+    "exemples": [
+     {
+      "mina": "kɔpòviwo kudo èzòdonuwo",
+      "trad": "des coupes et ce qui sert à faire du feu",
+      "ref": "1 Rois 7:50"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdɔ̀kùnu be èxɔ̀",
+  "cat": "nom",
+  "sens": "salle du trésor",
+  "exemple": "mawuxɔa be àdɔ̀kùnuwo be èxɔ̀a mè",
+  "trad": "dans la salle des trésors du temple",
+  "ref": "1 Rois 7:51",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "salle du trésor",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 7:51"
+    ],
+    "exemples": [
+     {
+      "mina": "mawuxɔa be àdɔ̀kùnuwo be èxɔ̀a mè",
+      "trad": "dans la salle des trésors du temple",
+      "ref": "1 Rois 7:51"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xòmèga",
+  "cat": "nom",
+  "sens": "chef de famille",
+  "exemple": "kɔ̀tawo kpata be ègawo kudo xòmègawo",
+  "trad": "les chefs de toutes les tribus et les chefs de famille",
+  "ref": "1 Rois 8:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chef de famille",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:1"
+    ],
+    "exemples": [
+     {
+      "mina": "kɔ̀tawo kpata be ègawo kudo xòmègawo",
+      "trad": "les chefs de toutes les tribus et les chefs de famille",
+      "ref": "1 Rois 8:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gòxɔwo be àza̰",
+  "cat": "nom",
+  "sens": "fête des Tentes",
+  "exemple": "Salomɔ̀n ɖù gòxɔwo be àza̰ kudo Izràɛlviwo",
+  "trad": "Salomon célébra la fête des Tentes avec les Israélites",
+  "ref": "1 Rois 8:65",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fête des Tentes",
+    "var": "gòxɔ be àza̰",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 8:2",
+     "1 Rois 8:65"
+    ],
+    "exemples": [
+     {
+      "mina": "Salomɔ̀n ɖù gòxɔwo be àza̰ kudo Izràɛlviwo",
+      "trad": "Salomon célébra la fête des Tentes avec les Israélites",
+      "ref": "1 Rois 8:65"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖùsimètɔ̀",
+  "cat": "adjectif",
+  "sens": "droit, celui de droite",
+  "exemple": "Kèrubim ɖèka be àwàda ɖùsimètɔ̀a",
+  "trad": "l'aile droite d'un chérubin",
+  "ref": "1 Rois 8:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "droit, celui de droite",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:7"
+    ],
+    "exemples": [
+     {
+      "mina": "Kèrubim ɖèka be àwàda ɖùsimètɔ̀a",
+      "trad": "l'aile droite d'un chérubin",
+      "ref": "1 Rois 8:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èmìɔ̰mètɔ̀",
+  "cat": "adjectif",
+  "sens": "gauche, celui de gauche",
+  "exemple": "nɔ̀via be àwàda èmìɔ̰mètɔ̀a",
+  "trad": "l'aile gauche de l'autre",
+  "ref": "1 Rois 8:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "gauche, celui de gauche",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:7"
+    ],
+    "exemples": [
+     {
+      "mina": "nɔ̀via be àwàda èmìɔ̰mètɔ̀a",
+      "trad": "l'aile gauche de l'autre",
+      "ref": "1 Rois 8:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dòdòmètɔ̀",
+  "cat": "adjectif",
+  "sens": "du milieu, celui du milieu",
+  "exemple": "xixenu ga̰ dòdòmètɔ̀ …",
+  "trad": "la grande cour du milieu …",
+  "ref": "1 Rois 8:64",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "du milieu, celui du milieu",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:64"
+    ],
+    "exemples": [
+     {
+      "mina": "xixenu ga̰ dòdòmètɔ̀ …",
+      "trad": "la grande cour du milieu …",
+      "ref": "1 Rois 8:64"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "blìbɔ̀-blìbɔ̀",
+  "cat": "nom",
+  "sens": "supplication",
+  "exemple": "sè blìbɔ̀-blìbɔ̀ be ègbè nyèa egbè",
+  "trad": "entends aujourd'hui la voix de ma supplication",
+  "ref": "1 Rois 8:28",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "supplication",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 8:28",
+     "1 Rois 8:30",
+     "1 Rois 8:54"
+    ],
+    "exemples": [
+     {
+      "mina": "sè blìbɔ̀-blìbɔ̀ be ègbè nyèa egbè",
+      "trad": "entends aujourd'hui la voix de ma supplication",
+      "ref": "1 Rois 8:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "veku-veku",
+  "cat": "adverbe",
+  "sens": "intensément, ardemment",
+  "exemple": "Kaɛ̰ bidjì veku-veku",
+  "trad": "Caïn se fâcha très fort",
+  "ref": "Genèse 4:5",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "intensément, ardemment",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 4:5",
+     "1 Rois 8:17"
+    ],
+    "exemples": [
+     {
+      "mina": "Kaɛ̰ bidjì veku-veku",
+      "trad": "Caïn se fâcha très fort",
+      "ref": "Genèse 4:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kaɖi kaɖi",
+  "cat": "adjectif",
+  "sens": "violent, terrible",
+  "exemple": "lè àyàɖùɖu kaɖi kaɖi ŋua mè",
+  "trad": "de cette terrible souffrance",
+  "ref": "1 Rois 8:51",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "violent, terrible",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 49:7",
+     "1 Rois 8:51"
+    ],
+    "exemples": [
+     {
+      "mina": "lè àyàɖùɖu kaɖi kaɖi ŋua mè",
+      "trad": "de cette terrible souffrance",
+      "ref": "1 Rois 8:51"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hùesuvi",
+  "cat": "nom",
+  "sens": "sauterelle",
+  "exemple": "E ɖùnà hùesuviwo",
+  "trad": "il mangeait des sauterelles",
+  "ref": "Marc 1:6",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sauterelle",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 1:6",
+     "1 Rois 8:37"
+    ],
+    "exemples": [
+     {
+      "mina": "E ɖùnà hùesuviwo",
+      "trad": "il mangeait des sauterelles",
+      "ref": "Marc 1:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tìkpotìkpo",
+  "cat": "nom",
+  "sens": "criquet (litt. celui qui saute)",
+  "exemple": "hùesuviwo be àhùakɔ̰ teŋu xa èdùa kudo tìkpotìkpowo",
+  "trad": "une armée de sauterelles et de criquets peut envahir le pays",
+  "ref": "1 Rois 8:37",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "criquet (litt. celui qui saute)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:37"
+    ],
+    "exemples": [
+     {
+      "mina": "hùesuviwo be àhùakɔ̰ teŋu xa èdùa kudo tìkpotìkpowo",
+      "trad": "une armée de sauterelles et de criquets peut envahir le pays",
+      "ref": "1 Rois 8:37"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ta èmɔ̰ na",
+  "cat": "syntagme verbal",
+  "sens": "tracer le chemin à",
+  "exemple": "sìgbè lekè wò ta èmɔ̰a na wo ɖoa",
+  "trad": "par le chemin que tu lui auras tracé",
+  "ref": "1 Rois 8:44",
+  "statut": "attesté",
+  "nom": "èmɔ̰",
+  "verbe": "ta",
+  "suite": "na",
+  "acceptions": [
+   {
+    "sens": "tracer le chemin à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:44"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè lekè wò ta èmɔ̰a na wo ɖoa",
+      "trad": "par le chemin que tu lui auras tracé",
+      "ref": "1 Rois 8:44"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kpòepe",
+  "cat": "nom",
+  "sens": "endroit proche",
+  "exemple": "eye e kplɔ̀ wo àhùale yì dìdìpe ku kpòepea",
+  "trad": "et s'il les emmène prisonniers, loin ou près",
+  "ref": "1 Rois 8:46",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "endroit proche",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:46"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e kplɔ̀ wo àhùale yì dìdìpe ku kpòepea",
+      "trad": "et s'il les emmène prisonniers, loin ou près",
+      "ref": "1 Rois 8:46"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àdjɔ̀gbèfìa̰fia̰",
+  "cat": "nom",
+  "sens": "promesse, le fait de promettre",
+  "exemple": "sɔ zɔ̰ ɖo yebe àdjɔ̀gbèfìa̰fia̰ dji",
+  "trad": "selon sa promesse",
+  "ref": "1 Rois 8:56",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "promesse, le fait de promettre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:56"
+    ],
+    "exemples": [
+     {
+      "mina": "sɔ zɔ̰ ɖo yebe àdjɔ̀gbèfìa̰fia̰ dji",
+      "trad": "selon sa promesse",
+      "ref": "1 Rois 8:56"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àkpedodo nunana",
+  "cat": "nom",
+  "sens": "offrande de remerciement",
+  "exemple": "kudo àkpedodo nunanawo",
+  "trad": "et les offrandes de remerciement",
+  "ref": "1 Rois 8:64",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "offrande de remerciement",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:64"
+    ],
+    "exemples": [
+     {
+      "mina": "kudo àkpedodo nunanawo",
+      "trad": "et les offrandes de remerciement",
+      "ref": "1 Rois 8:64"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àmì vɔsa",
+  "cat": "nom",
+  "sens": "sacrifice de la graisse",
+  "exemple": "èla̰wo be àmì vɔsa",
+  "trad": "le sacrifice de la graisse des bêtes",
+  "ref": "1 Rois 8:64",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "sacrifice de la graisse",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:64"
+    ],
+    "exemples": [
+     {
+      "mina": "èla̰wo be àmì vɔsa",
+      "trad": "le sacrifice de la graisse des bêtes",
+      "ref": "1 Rois 8:64"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "so kaka",
+  "cat": "expression",
+  "sens": "depuis",
+  "exemple": "so kaka djiŋùkusi lè àpo nɔ̀pea",
+  "trad": "depuis le ciel, ta demeure",
+  "ref": "1 Rois 8:39",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "depuis",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 8:16",
+     "1 Rois 8:32",
+     "1 Rois 8:39"
+    ],
+    "exemples": [
+     {
+      "mina": "so kaka djiŋùkusi lè àpo nɔ̀pea",
+      "trad": "depuis le ciel, ta demeure",
+      "ref": "1 Rois 8:39"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "so kaka … èdjì mè",
+  "cat": "expression",
+  "sens": "du fond du cœur",
+  "exemple": "so kaka woabe èdjì mèa",
+  "trad": "du fond du cœur",
+  "ref": "1 Rois 8:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "du fond du cœur",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:23"
+    ],
+    "exemples": [
+     {
+      "mina": "so kaka woabe èdjì mèa",
+      "trad": "du fond du cœur",
+      "ref": "1 Rois 8:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ yì … ɖokoe mè",
+  "cat": "expression",
+  "sens": "réfléchir, rentrer en soi-même",
+  "exemple": "ne wo trɔ yì woa ɖokoewo mè",
+  "trad": "s'ils réfléchissent",
+  "ref": "1 Rois 8:47",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "réfléchir, rentrer en soi-même",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 8:47"
+    ],
+    "exemples": [
+     {
+      "mina": "ne wo trɔ yì woa ɖokoewo mè",
+      "trad": "s'ils réfléchissent",
+      "ref": "1 Rois 8:47"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gble zòɖùɖu",
+  "cat": "syntagme verbal",
+  "sens": "rompre l'alliance",
+  "exemple": "Ɖo e gble zòɖùɖu nyèa",
+  "trad": "car il a rompu mon alliance",
+  "ref": "Genèse 17:14",
+  "statut": "attesté",
+  "nom": "zòɖùɖu",
+  "verbe": "gble",
+  "acceptions": [
+   {
+    "sens": "rompre l'alliance",
+    "statut": "attesté",
+    "preuves": [
+     "Genèse 17:14"
+    ],
+    "exemples": [
+     {
+      "mina": "Ɖo e gble zòɖùɖu nyèa",
+      "trad": "car il a rompu mon alliance",
+      "ref": "Genèse 17:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hṵbonɔ ga̰",
+  "cat": "nom",
+  "sens": "grand prêtre",
+  "exemple": "hṵbonɔ ga̰ Èlìa",
+  "trad": "le grand prêtre Héli",
+  "ref": "1 Rois 2:27",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "grand prêtre",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 2:27"
+    ],
+    "exemples": [
+     {
+      "mina": "hṵbonɔ ga̰ Èlìa",
+      "trad": "le grand prêtre Héli",
+      "ref": "1 Rois 2:27"
      }
     ]
    }

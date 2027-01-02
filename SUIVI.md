@@ -7,11 +7,11 @@
 
 Depuis le 26 décembre 2026, à la demande de l'autrice, le travail des deux conversations est réuni : **une seule conversation travaille sur ce dépôt**, avec une seule méthode, celle de ce fichier. Au début : `git pull` des deux dépôts, puis lire ce fichier. Si une autre conversation a envoyé quelque chose entre-temps, repartir de sa version ; ne jamais l'écraser, ne jamais utiliser `push --force`.
 
-## Où on en est (1er janvier 2027)
-- **4835 fiches**, dont 368 fiches rédigées en articles (champ `article`). Mots les plus fréquents : 281 faits sur 300 (`LISTE-300.md`).
+## Où on en est (2 janvier 2027)
+- **4894 fiches**, dont 373 fiches rédigées en articles (champ `article`). Mots les plus fréquents : 284 faits sur 300 (`LISTE-300.md`).
 - **Chapitres** : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14 et 1 Samuel 1-20 relus ligne par ligne ; Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés passés au relevé (`restes.py`, `statuts.py`), puis triés à la main. Les sens de Marc et Luc 1-19 signalés par le relevé sont triés aussi.
-- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel terminé** (chapitres 1 à 31, versés le 29 décembre 2026). **2 Samuel terminé** (chapitres 1 à 24, versés le 31 décembre 2026). **1 Rois en cours** : chapitres 1 à 6 versés. Prochain : 1 Rois 7 (textes déjà dans `Projetmina`, dans les zips `1 Èfìɔwo.zip` et `1 Rois.zip`).
-- **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`. Faits avec 1 Rois 5-6 : *àŋɛ̀*, *àmì*, *àgbó*, *vɔsa*.
+- **Actes terminé** (chapitres 1 à 28). **Tobit terminé** (chapitres 1 à 14, versés le 29 décembre 2026). **1 Samuel terminé** (chapitres 1 à 31, versés le 29 décembre 2026). **2 Samuel terminé** (chapitres 1 à 24, versés le 31 décembre 2026). **1 Rois en cours** : chapitres 1 à 8 versés. Prochain : 1 Rois 9 (textes déjà dans `Projetmina`, dans les zips `1 Èfìɔwo.zip` et `1 Rois.zip`).
+- **En attendant : perfectionner les articles un à un**, verbes d'abord (expressions classées par thème dans `locutions`, comme *do* et *kpɔ* ; exemples plus parlants), dans l'ordre de `LISTE-300.md`. Faits avec 1 Rois 5-6 : *àŋɛ̀*, *àmì*, *àgbó*, *vɔsa*. Faits avec 1 Rois 7-8 : *ènyì*, *hotu*, *zòɖùɖu*, *hṵbonɔ*, *àgɔ̀*.
 
 ## La note « À lire avant d'utiliser ce dictionnaire » (29 décembre 2026)
 - **Demande de l'autrice :** n'y garder que ce dont le lecteur a réellement besoin. Ne pas y remettre la méthode d'alignement, l'ordre alphabétique, l'origine des tons ni les détails sur l'autrice.
@@ -91,7 +91,7 @@ Cloner `Projetmina` à côté de ce dépôt (ou définir la variable `PROJETMINA
 `edition.py` contient les fonctions pour corriger `mots.json` par script (exemple en tête du fichier).
 
 ### Fausses alertes connues
-- `exemples.py` : 19 signalements (1 Rois 7:31 ×3, Genèse 10:19, Jérémie 49:10, Job 33:23, Luc 10:1, Marc 1:12, 1:22, 1:35, 3:19, 4:33, 4:41 ×2, 6:56 ×3, Psaumes 142:7 ×2). Au-delà de 19, il y a une vraie erreur à chercher.
+- `exemples.py` : 16 signalements (Genèse 10:19, Jérémie 49:10, Job 33:23, Luc 10:1, Marc 1:12, 1:22, 1:35, 3:19, 4:33, 4:41 ×2, 6:56 ×3, Psaumes 142:7 ×2). Au-delà de 16, il y a une vraie erreur à chercher. Les 3 signaux de 1 Rois 7:31 ont disparu quand le chapitre 7 a été aligné.
 - `traductions.py` : 11 signalements (*àgla djèdje* 1 Samuel 13, titre ; *ŋùgbenya* Tobit 14, *èvèdotɔ* Tobit 5, *èhɔ̰pòpo* Tobit 7, *èsrɔ̰ɖètɔ* Tobit 8, titres ; *èdjì mè trɔtrɔ* Actes 22:6, titre ; *ɖo* Genèse 1:1 ; *bubu* Luc 15:1, titre ; *màdjè* Luc 14:15, titre ; *we ènu na* Luc 6:35 ; *hṵ … mè* Luc 9:18, titre).
 
 ## Paires : voyelle du début (trié le 25 décembre 2026)
@@ -102,8 +102,8 @@ Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle
 *fa / fà / fǎ*, *kɔ̀* (homographes), *màma / mama̰*, *fɔ / fɔ̰*, *vɔ / vɔ̀*, *ye tɔ̀ / yè tɔ̀*, *ɖo tèpe / ɖo … tèpe*, *doŋùkpɛ̰ / do ŋùkpɛ̰*, *ènɔ̀ / ènɔ*, *àwà / àwàda* (aile), *màdje / màdjè* (grâce / indigne).
 
 ## Questions pour l'autrice
-- *yìbɔ* « noir » (Cantique 5:11, *Àmèyìbɔ* Actes 13:1) : la Bible ne note pas le ton bas de *bɔ*, la grammaire écrit *yìbɔ̀*. Quel ton garder ?
-- *nyɔna* « bienfait » (Genèse 33:11, Actes 13:34) et *nyɔ̃na* « chance » (Genèse 30:11, « (?) ») : est-ce le même mot ?
+- *yìbɔ* « noir » (Cantique 5:11, *Àmèyìbɔ* Actes 13:1, 1 Rois 8:12) : la Bible ne note pas le ton bas de *bɔ*, la grammaire écrit *yìbɔ̀*. Quel ton garder ?
+- *nyɔna* « bienfait » (Genèse 33:11, Actes 13:34, 1 Rois 8:66) et *nyɔ̃na* « chance » (Genèse 30:11, « (?) ») : est-ce le même mot ?
 - Dit-on *ŋlɔ̀ àba* pour « rouler la natte » (Marc 2:9, Luc 5:24, marqué « (?) ») ?
 - *kpo* existe-t-il pour « regarder » (Marc 8:33), ou est-ce *kpɔ* ?
 
@@ -117,6 +117,9 @@ Règle : même mot et même nature = une seule fiche, sous la forme avec voyelle
 - « Reconnaître » a quatre fiches (*do … djèsi*, *do … djèsìdo*, *kpɔ … djèsi*, *kpɔ … do djèsi*) : les réunir sous *kpɔ … djèsi* ?
 - *vlàvò* : à Lomé, « peut-être » (Tobit 10:2) ou « rarement » (grammaire) ? Et connaît-elle *kùxe* (Tobit 10:6), « empêchement, problème » ?
 - *kpatima* (1 Rois 5:13) : est-ce bien l'hysope, et quelle plante est-ce à Lomé ? *àvṵgbɛ* (1 Rois 5:3, Genèse 49:21) : gazelle ou antilope ? La fiche reste « attesté ».
+- *ànyiglì* (1 Rois 7:18), *àcãŋù* (1 Rois 7:24) : la BFC dit « grenade » et « coloquinte » ; quels fruits sont-ce à Lomé ? Les fiches restent « attesté ».
+- *anùwɛtrɛ̀* (1 Rois 7:48), « parfum », à côté de *àmì hɔ̰hɔ̰ɛ* : le dit-on à Lomé ? *gàti* (1 Rois 7:40) est mis comme « louche » dans la fiche *gàtí* (cuillère) : est-ce juste ?
+- *klua* (Luc 13:11, 1 Rois 8:37 et 39) : veut-il dire « tout à fait » ?
 - *flawà* (1 Rois 6:18), « fleur », à côté de *èse* et *sepòpo* : le dit-on à Lomé ?
 - *do²* et *kpɔ²* (employés après un verbe) : catégorie « particule ? » à confirmer.
 
@@ -157,7 +160,7 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - 1 Samuel 1 : rien, aucune ligne « (?) ». 1 Samuel 2, laissés de côté car « (?) » : *gli* (bondir de joie ?), *àlɛ̃ŋudà be àkɔta-dàbla* (pagne de prêtre, en laine ou en lin ?). *gli* (bondir, exulter) versé depuis : confirmé par 2 Samuel 1:20. *àlɛ̃ŋudà* (lin) aussi : confirmé par 2 Samuel 6:14.
 - 1 Samuel 3, laissés de côté car « (?) » : *kpàtà-kpàtà* au sens de « facilement, souvent » (*ku ènu na*, stupéfier, versé depuis : confirmé par *nùkunu*, 1 Samuel 12:16). 1 Samuel 4 : rien, aucune ligne « (?) ».
 - 1 Samuel 5, *wunu* (trop) versé depuis : confirmé par 1 Samuel 30:10. 1 Samuel 6 à 8 et 10 : rien, aucune ligne « (?) ». 1 Samuel 9, laissé de côté : *X si àlɔ̀mè lè* (avoir des moyens), versé depuis : confirmé par 2 Samuel 19:33. 1 Samuel 11 : rien. 1 Samuel 12, laissés de côté : *àɖùflui tɔ̀* (sans salaire ?), *sɛ̃ èta mè ɖo … ŋuti* (être dur envers ?), *jro* au sens de « seulement ». *sɛ̃ èta mè* (être dur) versé depuis : confirmé par 1 Samuel 25:3.
-- 1 Samuel 13, laissés de côté car « (?) » : *àvũlele vɔsa* (sacrifice de communion ?), *sɔfì* (pelle ?), *àtifɛ̃-gà* (aiguillon, pic ?).
+- 1 Samuel 13, laissés de côté car « (?) » : *àvũlele vɔsa* (sacrifice de communion ?), *sɔfì* (pelle ?, versé depuis : confirmé par 1 Rois 7:40), *àtifɛ̃-gà* (aiguillon, pic ?).
 - 1 Samuel 14, laissés de côté car « (?) » : *yòvobòɖa-ti* (grenadier ?), *sò àmè bla* (saisir même ?), *ènugbã-hùakɔ̃* (troupe de choc ?), *ètɔ bu, ènɔ̀ bu* (sauve-qui-peut ?). Aussi *dàbla* (vêtement de prêtre) : la BFC ne le confirme pas. *dàbla* seul est versé depuis 1 Samuel 23 (vêtement du prêtre, qui sert à consulter Dieu).
 - 1 Samuel 15, laissé de côté car « (?) » : *àze* (sorcellerie ? ; la BFC dit « idolâtrie »). 1 Samuel 16 : rien, aucune ligne « (?) ».
 - 1 Samuel 17, laissés de côté car « (?) » : *èhũvi* (cylindre ou navette du tisserand ?), *le jɔ̀* (prendre position ?). *èhũvi* (cylindre du métier à tisser) versé depuis : confirmé par 2 Samuel 21:19. 1 Samuel 18 : *ji vɔ* versé depuis avec *ku edji vɔ*, confirmé par 1 Rois 3:4.
@@ -166,8 +169,9 @@ Neuf sens avaient été retirés à tort, parce que le script cherchait le mot s
 - 1 Samuel 23 et 24 : rien, aucune ligne « (?) ».
 - 1 Samuel 25, laissé de côté car « (?) » : *butu … ɖo … dòmè* (couvrir, mettre à l'abri ?, 25:29). 1 Samuel 26 : rien, aucune ligne « (?) ».
 - 1 Samuel 27 à 31 et 2 Samuel 1 à 6 : rien, aucune ligne « (?) ».
-- 2 Samuel 7, laissé de côté car « (?) » : *èba* (7:14, bâton ou fouet ?). 2 Samuel 8 à 14 : rien, aucune ligne « (?) ». 2 Samuel 15, laissé de côté car « (?) » : *ɖo ɖe* (15:10, quelque part ?). *gàjà* (15:28) n'a pas de fiche : une coquille pour *gbàjà* (2 Samuel 17:16 écrit *gbàjà*). 2 Samuel 16 : rien, aucune ligne « (?) ». 2 Samuel 17, laissé de côté car « (?) » : *èkpɔ̃* (17:10, panthère ?). 2 Samuel 18, laissés de côté car « (?) » : *fɛ̃ àti* (18:6, éclater, dit de la guerre ?), *vũ … ɖo ànyi* (18:9, laisser pendre ?). 2 Samuel 19, laissé de côté car « (?) » : *pò kpàkpàkpà* (19:1, trembler ?). *woètɔ̃* « treize » (19:18) est sans doute une coquille pour *woeàtɔ̃* « quinze » (2 Samuel 9:10). 2 Samuel 20 et 21 : rien, aucune ligne « (?) ». 2 Samuel 22, laissés de côté car « (?) » : *hlɛ̰ … to* (22:20, tirer de ?), *wɔ̀ ènu dakà* (22:27, agir de travers ?), *gɔ̰mè bi* (22:34, être agile ?), *dja* (22:39, tailler en pièces ?). 2 Samuel 23 et 24 : rien, aucune ligne « (?) ». 1 Rois 1 et 2, laissés de côté car « (?) » : *kɔ̰nà* (1:50, coin ?), *tù sì àgla̰ na* (2:5, faire du tort à ?), *fṵwà* (2:6, avoir les cheveux blancs ?), *yɔ !* (2:22, ah bon ?), *mà ɛ̀ kpɔ* (2:42, l'essayer ?). 1 Rois 3 et 4, laissés de côté car « (?) » : *èkɔ* au sens de « cité, quartier » (3:1), *fɛ̀ɖɛ̀* (4:20, tranquillité ?). 1 Rois 5 et 6, laissés de côté car « (?) » : *djɛ̰ gìgli* (5:2, moulu gros ?), *toklɛ* (6:20, carré ?).
+- 2 Samuel 7, laissé de côté car « (?) » : *èba* (7:14, bâton ou fouet ?). 2 Samuel 8 à 14 : rien, aucune ligne « (?) ». 2 Samuel 15, laissé de côté car « (?) » : *ɖo ɖe* (15:10, quelque part ?). *gàjà* (15:28) n'a pas de fiche : une coquille pour *gbàjà* (2 Samuel 17:16 écrit *gbàjà*). 2 Samuel 16 : rien, aucune ligne « (?) ». 2 Samuel 17, laissé de côté car « (?) » : *èkpɔ̃* (17:10, panthère ?). 2 Samuel 18, laissés de côté car « (?) » : *fɛ̃ àti* (18:6, éclater, dit de la guerre ?), *vũ … ɖo ànyi* (18:9, laisser pendre ?). 2 Samuel 19, laissé de côté car « (?) » : *pò kpàkpàkpà* (19:1, trembler ?). *woètɔ̃* « treize » (19:18) est sans doute une coquille pour *woeàtɔ̃* « quinze » (2 Samuel 9:10). 2 Samuel 20 et 21 : rien, aucune ligne « (?) ». 2 Samuel 22, laissés de côté car « (?) » : *hlɛ̰ … to* (22:20, tirer de ?), *wɔ̀ ènu dakà* (22:27, agir de travers ?), *gɔ̰mè bi* (22:34, être agile ?), *dja* (22:39, tailler en pièces ?). 2 Samuel 23 et 24 : rien, aucune ligne « (?) ». 1 Rois 1 et 2, laissés de côté car « (?) » : *kɔ̰nà* (1:50, coin ?, versé depuis : confirmé par 1 Rois 7:30), *tù sì àgla̰ na* (2:5, faire du tort à ?), *fṵwà* (2:6, avoir les cheveux blancs ?), *yɔ !* (2:22, ah bon ?), *mà ɛ̀ kpɔ* (2:42, l'essayer ?). 1 Rois 3 et 4, laissés de côté car « (?) » : *èkɔ* au sens de « cité, quartier » (3:1), *fɛ̀ɖɛ̀* (4:20, tranquillité ?). 1 Rois 5 et 6, laissés de côté car « (?) » : *djɛ̰ gìgli* (5:2, moulu gros ?), *toklɛ* (6:20, carré ?). 1 Rois 7 et 8, laissés de côté car « (?) » : *lòtò* (7:20, arrondi ?), *àja* (7:30 et 32, cadre du chariot ?), *jègbà* (7:35, couronne ?), *kòɖòa* (8:12, profondément ?), *klua* (8:37 et 39, tout à fait ?), *xɔ̀lebiɔbiɔ* (8:45, appel à l'aide ?). Aussi *bèbemènu* (8:39, secret) : le sens est clair, mais le mot est dans une ligne « (?) » ; et *fìã ènu na … ku kpɛ̰sɛ̰* (8:31, faire jurer sous peine de malédiction), à revoir avec un second passage.
 - Anciens « (?) » de la Genèse versés depuis 1 Rois 5 et 6 : *gba̰ ɖo* (se répandre sur, Genèse 2:6) : confirmé par 1 Rois 5:1 ; *ènyàti* (mot, Genèse 11:1) : par 1 Rois 5:14 ; *nyi … ɖèɖe* (n'être que, Genèse 14:10) : par 1 Rois 6:15 ; *zɔ̰zɔ̰ sui* (bonne marche, Genèse 24:42 et 41:45) : par 1 Rois 5:30 ; *àgbɔ̰djèpò* (sécurité, bien-être, Genèse 40:14) : par 1 Rois 5:5, noté comme second sens de *àgbɔ̰ … djèpo*, pour ne pas créer de doublon. De même *gbledo* (malheur, 1 Rois 5:18) est un sens de *gble do*.
+- Anciens « (?) » versés depuis 1 Rois 7 et 8 : *hùesuvi* (sauterelle, Marc 1:6) : confirmé par 1 Rois 8:37 ; *veku-veku* (intensément, Genèse 4:5) : par 1 Rois 8:17 ; *kaɖi kaɖi* (violent, terrible, Genèse 49:7) : par 1 Rois 8:51 ; *gbɛjɛ* (plat, Marc 6:25) : par 1 Rois 7:35.
 - 2 Samuel : un fichier par chapitre (`2-samuel-01.md`) ; les passages isolés 6:20 et 22:16 restent dans `2-samuel.md`, et les contrôles cherchent d'abord le chapitre, puis ce fichier.
 - *djiɖùɖu* « victoire » (1 Samuel 14:45) est noté en variante de *èdjiɖùɖu*, pour ne pas créer de doublon avec *djiɖùɖu* « règne ».
 - À trancher par l'autrice : *kpà àbòbo* garde « s'inquiéter » (Actes 20:10) à côté de « pousser de grands cris » (1 Samuel 4:5) ; le premier sens est peut-être à retirer.
