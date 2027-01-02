@@ -1775,7 +1775,8 @@
     "preuves": [
      "Genèse 34:31",
      "Genèse 38:15",
-     "1 Rois 14:24"
+     "1 Rois 14:24",
+     "1 Rois 15:12"
     ],
     "exemples": [
      {
@@ -2470,7 +2471,9 @@
      "Genèse 2:10",
      "Genèse 47:11",
      "Actes 7:5",
-     "Marc 2:4"
+     "Marc 2:4",
+     "1 Rois 6:17",
+     "1 Rois 16:9"
     ],
     "exemples": [
      {
@@ -2487,7 +2490,9 @@
      "Genèse 6:16",
      "Genèse 30:40",
      "Luc 17:24",
-     "Genèse 25:11"
+     "Genèse 25:11",
+     "1 Samuel 23:26",
+     "1 Rois 7:4"
     ],
     "exemples": [
      {
@@ -2510,13 +2515,20 @@
      "Luc 10:42",
      "Marc 12:2",
      "Luc 20:10",
-     "Genèse 47:24"
+     "Genèse 47:24",
+     "1 Rois 3:25",
+     "1 Rois 11:31"
     ],
     "exemples": [
      {
       "mina": "Maria tsa̰ àkpa nyuɛ̰",
       "trad": "Marie a choisi la bonne part",
       "ref": "Luc 10:42"
+     },
+     {
+      "mina": "mù la sɔ àkpa èwo sɔ na wò",
+      "trad": "je te donnerai dix parts",
+      "ref": "1 Rois 11:31"
      }
     ]
    },
@@ -2526,7 +2538,8 @@
     "preuves": [
      "Genèse 32:8",
      "Genèse 32:9",
-     "Actes 14:4"
+     "Actes 14:4",
+     "1 Rois 16:21"
     ],
     "exemples": [
      {
@@ -2538,6 +2551,11 @@
       "mina": "àkpa ɖèka lè Yudàviwo dji",
       "trad": "un camp était pour les Juifs",
       "ref": "Actes 14:4"
+     },
+     {
+      "mina": "àkpa èvègɔ̰a le tsa̰ Ɔmrì",
+      "trad": "le deuxième camp choisissait Omri",
+      "ref": "1 Rois 16:21"
      }
     ]
    },
@@ -2556,7 +2574,31 @@
     ]
    }
   ],
-  "article": "2026-12-26"
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Partager",
+    "mots": [
+     {
+      "mot": "ma ɖo",
+      "sens": "se partager en, se diviser en"
+     },
+     {
+      "mot": "mama̰",
+      "sens": "part, partage"
+     }
+    ]
+   },
+   {
+    "titre": "De côté",
+    "mots": [
+     {
+      "mot": "zɛ̰ to àkpa ɖèka na",
+      "sens": "s'écarter de"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àkpa̰",
@@ -8254,7 +8296,8 @@
     "preuves": [
      "Luc 6:48",
      "1 Rois 5:31",
-     "1 Rois 7:9"
+     "1 Rois 7:9",
+     "1 Rois 16:34"
     ],
     "statut": "confirmé"
    }
@@ -13393,7 +13436,25 @@
   "ref": "Luc 7:2",
   "statut": "confirmé",
   "verbe": "djè",
-  "nom": "èdɔ̀"
+  "nom": "èdɔ̀",
+  "acceptions": [
+   {
+    "sens": "tomber malade",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 7:2",
+     "1 Rois 15:23"
+    ],
+    "exemples": [
+     {
+      "mina": "Yebe sumɔ̰vi … djè èdɔ̀",
+      "trad": "son serviteur … tomba malade",
+      "ref": "Luc 7:2"
+     }
+    ],
+    "var": "djèdɔ̀"
+   }
+  ]
  },
  {
   "mot": "do èdɔ̀",
@@ -20421,7 +20482,7 @@
  {
   "mot": "ètɔ́",
   "cat": "nom",
-  "sens": "père, ancêtre",
+  "sens": "père, ancêtre, propriétaire (d'une terre)",
   "exemple": "ɖèvia be ètɔ ku ènɔa",
   "trad": "le père et la mère de l'enfant",
   "ref": "Marc 5:40",
@@ -20460,6 +20521,20 @@
       "mina": "Ètɔ nyè Abràham be Mawu",
       "trad": "Dieu de mon ancêtre Abraham",
       "ref": "Genèse 32:10"
+     }
+    ]
+   },
+   {
+    "sens": "propriétaire (d'une terre)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 16:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Semàr kè nyi ànyigba̰ ŋua be ètɔ sa̰",
+      "trad": "Sémer, qui était autrefois le propriétaire de cette terre",
+      "ref": "1 Rois 16:24"
      }
     ]
    }
@@ -22509,7 +22584,7 @@
  {
   "mot": "fɔ̰̌",
   "cat": "verbe",
-  "sens": "se lever, se réveiller, s'éveiller, réveiller, relever",
+  "sens": "se lever, se réveiller, s'éveiller, réveiller, relever, (en parlant de la colère) réveiller, se réveiller",
   "exemple": "Mùfɔ̰́ kábá égbè.",
   "trad": "Je me suis levée tôt aujourd'hui.",
   "ref": "",
@@ -22523,7 +22598,9 @@
      "Luc 11:7",
      "Actes 9:40",
      "Genèse 43:27",
-     "Luc 7:14"
+     "Luc 7:14",
+     "1 Samuel 3:15",
+     "1 Rois 3:20"
     ],
     "exemples": [
      {
@@ -22545,7 +22622,9 @@
      "Actes 9:40",
      "Luc 9:32",
      "Luc 7:14",
-     "Marc 4:27"
+     "Marc 4:27",
+     "1 Samuel 26:12",
+     "1 Rois 3:15"
     ],
     "exemples": [
      {
@@ -22557,6 +22636,11 @@
       "mina": "Kofí fɔ̰̌.",
       "trad": "Kofi s'est réveillé.",
       "ref": ""
+     },
+     {
+      "mina": "Kè Salomɔ̀n fɔ̰a, e sè e mè be …",
+      "trad": "Quand Salomon se réveilla, il comprit que …",
+      "ref": "1 Rois 3:15"
      }
     ]
    },
@@ -22567,7 +22651,9 @@
      "Actes 5:30",
      "Luc 7:22",
      "Marc 4:38",
-     "Genèse 49:9"
+     "Genèse 49:9",
+     "Actes 26:8",
+     "Luc 8:24"
     ],
     "exemples": [
      {
@@ -22581,9 +22667,89 @@
       "ref": "Luc 7:22"
      }
     ]
+   },
+   {
+    "sens": "(en parlant de la colère) réveiller, se réveiller",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 14:9",
+     "1 Rois 14:22",
+     "1 Rois 16:7",
+     "1 Rois 16:33"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekèa fɔ̰ yebe djìbida̰a",
+      "trad": "Cela réveilla sa colère",
+      "ref": "1 Rois 16:7"
+     }
+    ]
    }
   ],
-  "article": "2026-12-26"
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Revenir à la vie",
+    "mots": [
+     {
+      "mot": "fɔ̰ so èku",
+      "sens": "se relever de la mort, ressusciter"
+     }
+    ]
+   },
+   {
+    "titre": "Relever",
+    "mots": [
+     {
+      "mot": "fɔ̰ … ɖotè",
+      "sens": "remettre debout, relever"
+     },
+     {
+      "mot": "trɔ fɔ̰",
+      "sens": "se relever"
+     },
+     {
+      "mot": "fɔ̰ ŋùmè yì dji",
+      "sens": "relever le visage, avoir la tête haute"
+     }
+    ]
+   },
+   {
+    "titre": "La santé",
+    "mots": [
+     {
+      "mot": "fɔ̰ nyuɛ̰ ɖe",
+      "sens": "aller bien"
+     },
+     {
+      "mot": "mù fɔ̰́",
+      "sens": "je vais bien"
+     }
+    ]
+   },
+   {
+    "titre": "Le matin",
+    "mots": [
+     {
+      "mot": "fɔ̰ èza̰",
+      "sens": "se lever tôt"
+     }
+    ]
+   },
+   {
+    "titre": "La guerre, la colère",
+    "mots": [
+     {
+      "mot": "fɔ̰ àhùa",
+      "sens": "partir en guerre"
+     },
+     {
+      "mot": "djìbibida̰",
+      "sens": "colère"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fòfo",
@@ -24503,11 +24669,43 @@
  {
   "mot": "gbe … kpò",
   "cat": "expression",
-  "sens": "seulement, pourvu que",
+  "sens": "seulement, pourvu que, (ne gbe … kpò) sauf, si ce n'est",
   "exemple": "gbe teŋu kpɔ ɖo e mè na mù kpòa",
   "trad": "si seulement il peut avoir de la bienveillance pour moi",
   "ref": "Genèse 33:15",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "seulement, pourvu que",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 33:15",
+     "1 Samuel 1:18",
+     "Luc 8:50"
+    ],
+    "exemples": [
+     {
+      "mina": "gbe teŋu kpɔ ɖo e mè na mù kpòa",
+      "trad": "si seulement il peut avoir de la bienveillance pour moi",
+      "ref": "Genèse 33:15"
+     }
+    ]
+   },
+   {
+    "sens": "(ne gbe … kpò) sauf, si ce n'est",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 15:5"
+    ],
+    "exemples": [
+     {
+      "mina": "ne gbe, Urìa, Hitìtɔa be ènyà kpò",
+      "trad": "sauf dans l'affaire d'Urie, le Hittite",
+      "ref": "1 Rois 15:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gbe … lɔ̰",
@@ -26981,14 +27179,47 @@
  {
   "mot": "xɔ̀ èpè",
   "cat": "syntagme verbal",
-  "sens": "avoir … ans",
+  "sens": "avoir … ans, durer … ans",
   "exemple": "Ekè Enɔ̀k xɔ̀ èpè …",
   "trad": "quand Énos eut atteint l'âge de …",
   "ref": "Genèse 5:9",
   "statut": "confirmé",
   "verbe": "xɔ̀",
   "nom": "èpè",
-  "litt": "recevoir/année"
+  "litt": "recevoir/année",
+  "acceptions": [
+   {
+    "sens": "avoir … ans",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 5:9",
+     "Genèse 17:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè Enɔ̀k xɔ̀ èpè …",
+      "trad": "quand Énos eut atteint l'âge de …",
+      "ref": "Genèse 5:9"
+     }
+    ]
+   },
+   {
+    "sens": "durer … ans",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 15:2",
+     "1 Rois 15:10",
+     "1 Rois 15:33"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖùfìɔ xɔ̀ èpè wìvɔ ènè",
+      "trad": "régna vingt-quatre ans",
+      "ref": "1 Rois 15:33"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "xɔ̀ nyikɔ",
@@ -29692,7 +29923,30 @@
   "exemple": "kùɖo yebe vuɛ̰wo ŋutia",
   "trad": "à cause de ses fautes",
   "ref": "Genèse 6:3",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "à cause de",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 6:3",
+     "1 Rois 15:4"
+    ],
+    "exemples": [
+     {
+      "mina": "kùɖo yebe vuɛ̰wo ŋutia",
+      "trad": "à cause de ses fautes",
+      "ref": "Genèse 6:3"
+     },
+     {
+      "mina": "Co, kù ɖo David ŋutia …",
+      "trad": "Pourtant, à cause de David …",
+      "ref": "1 Rois 15:4"
+     }
+    ],
+    "var": "kù ɖo … ŋuti"
+   }
+  ]
  },
  {
   "mot": "kuefa̰",
@@ -35558,7 +35812,7 @@
  {
   "mot": "nɔ̀tè",
   "cat": "verbe",
-  "sens": "se tenir debout, s'arrêter, attendre",
+  "sens": "se tenir debout, s'arrêter, attendre, tenir, se maintenir, subsister, cesser de, arrêter (un travail, une action)",
   "exemple": "va nɔ̀tè",
   "trad": "viens te tenir debout",
   "ref": "Marc 3:3",
@@ -35571,13 +35825,20 @@
      "Marc 10:49",
      "Actes 4:14",
      "Marc 3:3",
-     "Marc 3:24"
+     "Marc 3:24",
+     "1 Rois 1:28",
+     "1 Rois 8:22"
     ],
     "exemples": [
      {
       "mina": "va nɔ̀tè",
       "trad": "viens te tenir debout",
       "ref": "Marc 3:3"
+     },
+     {
+      "mina": "Salomɔ̀n nɔ̀tè lè Tɔhonɔ̀ be vɔsakpea be ŋùkɔ̀",
+      "trad": "Salomon se tint debout devant l'autel du Seigneur",
+      "ref": "1 Rois 8:22"
      }
     ]
    },
@@ -35588,7 +35849,9 @@
      "Marc 10:49",
      "Actes 8:38",
      "Actes 9:7",
-     "Luc 17:12"
+     "Luc 17:12",
+     "1 Samuel 6:14",
+     "2 Samuel 20:16"
     ],
     "exemples": [
      {
@@ -35600,9 +35863,12 @@
    },
    {
     "sens": "attendre",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "Genèse 8:10"
+     "Genèse 8:10",
+     "Genèse 8:12",
+     "1 Samuel 2:16",
+     "1 Samuel 25:9"
     ],
     "exemples": [
      {
@@ -35616,9 +35882,75 @@
       "ref": "Genèse 8:10"
      }
     ]
+   },
+   {
+    "sens": "tenir, se maintenir, subsister",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 3:25",
+     "Marc 3:26",
+     "1 Rois 15:4"
+    ],
+    "exemples": [
+     {
+      "mina": "èfìɔ be àxuedo a la nɔ̀tè",
+      "trad": "la famille du roi resterait debout",
+      "ref": "1 Rois 15:4"
+     }
+    ]
+   },
+   {
+    "sens": "cesser de, arrêter (un travail, une action)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 2:24",
+     "1 Samuel 6:3",
+     "Tobit 5:23",
+     "1 Rois 15:21"
+    ],
+    "exemples": [
+     {
+      "mina": "mì nɔ̀tè ènu kèa wɔ̀wɔ",
+      "trad": "cessez de faire cela",
+      "ref": "1 Samuel 2:24"
+     },
+     {
+      "mina": "e nɔ̀tè àgbògbò kè e na wo le tù",
+      "trad": "il arrêta le rempart qu'il faisait bâtir",
+      "ref": "1 Rois 15:21"
+     }
+    ]
    }
   ],
-  "article": "2026-12-26"
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Attendre",
+    "mots": [
+     {
+      "mot": "nɔ̀tè kpɔ",
+      "sens": "attendre"
+     }
+    ]
+   },
+   {
+    "titre": "Mots proches",
+    "mots": [
+     {
+      "mot": "sitè",
+      "sens": "se lever, se dresser"
+     },
+     {
+      "mot": "tɔtè",
+      "sens": "s'arrêter, cesser, attendre"
+     },
+     {
+      "mot": "fɔ̰ … ɖotè",
+      "sens": "remettre debout, relever"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "nɔ̀ ètè",
@@ -41929,7 +42261,8 @@
     "statut": "confirmé",
     "preuves": [
      "Actes 23:22",
-     "1 Samuel 22:15"
+     "1 Samuel 22:15",
+     "1 Rois 16:20"
     ],
     "exemples": [
      {
@@ -43629,14 +43962,46 @@
  {
   "mot": "sò kɔpe",
   "cat": "syntagme verbal",
-  "sens": "fonder un village",
+  "sens": "fonder un village, s'établir, s'installer, camper (en parlant d'une armée)",
   "exemple": "yì sò kɔpe ɖo Geràr be bàlìmè",
   "trad": "et alla établir un campement dans la vallée de Guérar",
   "ref": "Genèse 26:17",
-  "statut": "attesté",
+  "statut": "confirmé",
   "verbe": "sò",
   "nom": "kɔpe",
-  "litt": "fonder/village"
+  "litt": "fonder/village",
+  "acceptions": [
+   {
+    "sens": "fonder un village",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 26:17",
+     "Genèse 25:16"
+    ],
+    "exemples": [
+     {
+      "mina": "yì sò kɔpe ɖo Geràr be bàlìmè",
+      "trad": "et alla établir un campement dans la vallée de Guérar",
+      "ref": "Genèse 26:17"
+     }
+    ]
+   },
+   {
+    "sens": "s'établir, s'installer, camper (en parlant d'une armée)",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 15:21",
+     "1 Rois 16:15"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e trɔ yì sò kɔpe ɖo Tirsà",
+      "trad": "et il retourna s'installer à Tirsa",
+      "ref": "1 Rois 15:21"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sò … dòmè",
@@ -46019,7 +46384,9 @@
      "Genèse 4:17",
      "Genèse 4:19",
      "Genèse 4:22",
-     "Genèse 2:13"
+     "Genèse 2:13",
+     "Actes 4:36",
+     "1 Rois 15:10"
     ],
     "exemples": [
      {
@@ -47865,26 +48232,34 @@
  {
   "mot": "tsrɔ̰",
   "cat": "verbe",
-  "sens": "périr, détruire, nuire à",
+  "sens": "périr, être perdu, détruire, nuire à",
   "exemple": "be mi le tsrɔ̰",
   "trad": "que nous périssons",
   "ref": "Marc 4:38",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "périr",
+    "sens": "périr, être perdu",
     "statut": "confirmé",
     "preuves": [
      "Luc 11:17",
      "Luc 9:25",
      "Luc 13:3",
-     "Marc 4:38"
+     "Marc 4:38",
+     "1 Samuel 4:8",
+     "Tobit 10:4",
+     "1 Rois 16:19"
     ],
     "exemples": [
      {
       "mina": "be mi le tsrɔ̰",
       "trad": "que nous périssons",
       "ref": "Marc 4:38"
+     },
+     {
+      "mina": "Èvi nyèa tsrɔ̰, mu gbà lè àgbèagbewo dòmè ò",
+      "trad": "Mon enfant a péri, il n'est plus parmi les vivants",
+      "ref": "Tobit 10:4"
      }
     ]
    },
@@ -47895,18 +48270,59 @@
      "Genèse 18:23",
      "Luc 4:34",
      "Luc 17:27",
-     "Genèse 31:7"
+     "Genèse 31:7",
+     "Luc 20:16",
+     "2 Samuel 20:19",
+     "1 Rois 15:29",
+     "1 Rois 16:11"
     ],
     "exemples": [
      {
       "mina": "E la va tsrɔ̰ àgblèdàtɔ ŋuawo",
       "trad": "il viendra faire périr ces cultivateurs",
       "ref": "Luc 20:16"
+     },
+     {
+      "mina": "e tsrɔ̰ Yèrobòam be àxuedo a kpata",
+      "trad": "il détruisit toute la famille de Jéroboam",
+      "ref": "1 Rois 15:29"
      }
     ]
    }
   ],
-  "article": "2026-12-26"
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Le nom",
+    "mots": [
+     {
+      "mot": "tsɔ̰tsrɔ̰",
+      "sens": "destruction, perte"
+     }
+    ]
+   },
+   {
+    "titre": "Mots proches",
+    "mots": [
+     {
+      "mot": "wù",
+      "sens": "tuer"
+     },
+     {
+      "mot": "gba̰",
+      "sens": "casser, briser, détruire"
+     },
+     {
+      "mot": "bu",
+      "sens": "perdre, se perdre, disparaître"
+     },
+     {
+      "mot": "gbidii",
+      "sens": "complètement"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tsútsúgbá̰",
@@ -48856,7 +49272,9 @@
     ],
     "preuves": [
      "Actes 17:23",
-     "1 Samuel 5:3"
+     "1 Samuel 5:3",
+     "1 Rois 15:14",
+     "1 Rois 16:32"
     ],
     "statut": "confirmé",
     "var": "vòdu-xɔ"
@@ -49340,7 +49758,24 @@
   "exemple": "lè yebe àgblè be vɔ̀vɔnua",
   "trad": "au bout de son champ",
   "ref": "Genèse 23:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "fin, bout, limite",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 23:9",
+     "1 Rois 15:23"
+    ],
+    "exemples": [
+     {
+      "mina": "lè yebe àgblè be vɔ̀vɔnua",
+      "trad": "au bout de son champ",
+      "ref": "Genèse 23:9"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "vɔ èvè",
@@ -57890,7 +58325,8 @@
     ],
     "preuves": [
      "Luc 15:29",
-     "Tobit 9:4"
+     "Tobit 9:4",
+     "1 Rois 15:5"
     ],
     "statut": "confirmé",
     "var": "dà … dji"
@@ -58115,7 +58551,8 @@
     "preuves": [
      "1 Samuel 6:8",
      "1 Samuel 6:11",
-     "1 Samuel 6:15"
+     "1 Samuel 6:15",
+     "1 Rois 15:18"
     ],
     "exemples": [
      {
@@ -60722,7 +61159,24 @@
   "exemple": "Àfi kè ènu kuku lèa, ye àklàsuwo bɔ̀nà ɖo",
   "trad": "là où il y a une chose morte, c'est là que les vautours se rassemblent",
   "ref": "Luc 17:37",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "vautour",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 17:37",
+     "1 Rois 16:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Àfi kè ènu kuku lèa, ye àklàsuwo bɔ̀nà ɖo",
+      "trad": "là où il y a une chose morte, c'est là que les vautours se rassemblent",
+      "ref": "Luc 17:37"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àkpe àkpe",
@@ -64508,7 +64962,24 @@
   "exemple": "mù sè ŋusù kèa be ŋutinya",
   "trad": "j'ai entendu l'histoire de cet homme",
   "ref": "Actes 9:13",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "histoire (parole au sujet de quelqu'un)",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 9:13",
+     "1 Rois 15:7"
+    ],
+    "exemples": [
+     {
+      "mina": "mù sè ŋusù kèa be ŋutinya",
+      "trad": "j'ai entendu l'histoire de cet homme",
+      "ref": "Actes 9:13"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "le èmɔ",
@@ -66217,7 +66688,7 @@
   "acceptions": [
    {
     "sens": "lien, alliance (litt. le fait d'attacher la corde)",
-    "var": "èkà dodo",
+    "var": "èkà dodo, èkàdodo",
     "exemples": [
      {
       "mina": "Èsrɔ̰ ɖèɖe be kàdodo ne nɔ̀ mia dòmè",
@@ -66232,7 +66703,8 @@
     ],
     "preuves": [
      "Genèse 34:9",
-     "1 Rois 12:16"
+     "1 Rois 12:16",
+     "1 Rois 15:19"
     ],
     "statut": "confirmé"
    }
@@ -68374,7 +68846,25 @@
   "exemple": "àgblè kè ye Abràham plè lè Efrɔ̀n Hitìtɔ si",
   "trad": "le champ qu'Abraham acheta à Éfron le Hittite",
   "ref": "Genèse 49:30",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "acheter à",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 49:30",
+     "2 Samuel 24:21",
+     "1 Rois 16:24"
+    ],
+    "exemples": [
+     {
+      "mina": "àgblè kè ye Abràham plè lè Efrɔ̀n Hitìtɔ si",
+      "trad": "le champ qu'Abraham acheta à Éfron le Hittite",
+      "ref": "Genèse 49:30"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "fɔ̀ … àyè",
@@ -79746,7 +80236,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 7:4",
-     "2 Samuel 5:21"
+     "2 Samuel 5:21",
+     "1 Rois 15:13"
     ],
     "exemples": [
      {
@@ -79869,13 +80360,14 @@
   "exemple": "mu zɔ̰ ɖo woa tɔ be kpɔwɔɛ nu ò",
   "trad": "ne suivirent pas l'exemple de leur père",
   "ref": "1 Samuel 8:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "exemple (litt. regarder et faire)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 8:3"
+     "1 Samuel 8:3",
+     "1 Rois 15:34"
     ],
     "exemples": [
      {
@@ -84245,7 +84737,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 20:3",
-     "2 Samuel 3:25"
+     "2 Samuel 3:25",
+     "1 Rois 16:26"
     ],
     "exemples": [
      {
@@ -86390,7 +86883,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 14:6",
-     "1 Samuel 25:26"
+     "1 Samuel 25:26",
+     "1 Rois 15:17"
     ],
     "exemples": [
      {
@@ -94356,7 +94850,9 @@
     "statut": "confirmé",
     "preuves": [
      "2 Samuel 17:3",
-     "2 Samuel 20:18"
+     "2 Samuel 20:18",
+     "1 Samuel 10:9",
+     "1 Rois 16:11"
     ],
     "exemples": [
      {
@@ -94364,7 +94860,8 @@
       "trad": "dès qu'on examine une affaire dans la ville d'Abel",
       "ref": "2 Samuel 20:18"
      }
-    ]
+    ],
+    "var": "kè … gbe … kpòa"
    }
   ]
  },
@@ -95763,7 +96260,8 @@
     "statut": "confirmé",
     "preuves": [
      "2 Samuel 24:18",
-     "2 Samuel 24:25"
+     "2 Samuel 24:25",
+     "1 Rois 16:32"
     ],
     "exemples": [
      {
@@ -96004,7 +96502,8 @@
     "statut": "confirmé",
     "preuves": [
      "Genèse 37:18",
-     "1 Rois 1:7"
+     "1 Rois 1:7",
+     "1 Rois 15:27"
     ],
     "exemples": [
      {
@@ -99802,11 +100301,12 @@
   "acceptions": [
    {
     "sens": "se prosterner devant",
-    "var": "donugṵ na, do ènugṵ na",
+    "var": "donugṵ na, do ènugṵ na, do ènu gṵ",
     "statut": "confirmé",
     "preuves": [
      "1 Rois 9:6",
-     "1 Rois 11:33"
+     "1 Rois 11:33",
+     "1 Rois 16:31"
     ],
     "exemples": [
      {
@@ -99818,6 +100318,11 @@
       "mina": "Ɖo wo yì le do ènugṵ na Àstartè",
       "trad": "Car ils sont allés se prosterner devant Astarté",
       "ref": "1 Rois 11:33"
+     },
+     {
+      "mina": "gbà do ènu gṵ lè funu",
+      "trad": "et il s'y prosterna même",
+      "ref": "1 Rois 16:31"
      }
     ]
    }
@@ -100907,13 +101412,14 @@
   "exemple": "xoma kè wo yɔ be “Salomɔ̀n be èxotùnyawo”",
   "trad": "le livre qu'on appelle « Histoires de Salomon »",
   "ref": "1 Rois 11:41",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "récit, histoire (d'un roi, d'un peuple)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 11:41"
+     "1 Rois 11:41",
+     "1 Rois 15:7"
     ],
     "exemples": [
      {
@@ -101239,13 +101745,15 @@
   "exemple": "Yèrobòam na wo tù àgbògbò trɔ do Sikɛ̀m",
   "trad": "Jéroboam fit bâtir un rempart autour de Sichem",
   "ref": "1 Rois 12:25",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "fortifier, bâtir un rempart autour de",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 12:25"
+     "1 Rois 12:25",
+     "1 Rois 15:17",
+     "1 Rois 15:21"
     ],
     "exemples": [
      {
@@ -101253,7 +101761,8 @@
       "trad": "Jéroboam fit bâtir un rempart autour de Sichem",
       "ref": "1 Rois 12:25"
      }
-    ]
+    ],
+    "var": "tù àgbògbò trɔdo"
    }
   ]
  },
@@ -101797,15 +102306,29 @@
     "statut": "confirmé",
     "preuves": [
      "1 Rois 14:9",
-     "1 Rois 14:22"
+     "1 Rois 14:22",
+     "1 Rois 15:30",
+     "1 Rois 16:2",
+     "1 Rois 16:7"
     ],
     "exemples": [
      {
       "mina": "Wò fɔ̰ djìbibida̰ nyè …",
       "trad": "Tu as réveillé ma colère …",
       "ref": "1 Rois 14:9"
+     },
+     {
+      "mina": "ekèa ye fɔ̰ Tɔhonɔ̀ be djìbibi be àda̰ ɖotè",
+      "trad": "c'est cela qui réveilla la fureur de la colère du Seigneur",
+      "ref": "1 Rois 15:30"
+     },
+     {
+      "mina": "Ekèa fɔ̰ yebe djìbida̰a",
+      "trad": "Cela réveilla sa colère",
+      "ref": "1 Rois 16:7"
      }
-    ]
+    ],
+    "var": "djìbibi, djìbida̰"
    }
   ]
  },
@@ -101867,13 +102390,14 @@
   "exemple": "Yèrobòam ɖùfìɔ èpè wìvɔ èvè sɔ̰ŋu",
   "trad": "Jéroboam régna vingt-deux ans en tout",
   "ref": "1 Rois 14:20",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "vingt-deux (20 et 2)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 14:20"
+     "1 Rois 14:20",
+     "1 Rois 16:29"
     ],
     "exemples": [
      {
@@ -101892,13 +102416,14 @@
   "exemple": "lè yebe èpè èkà tsi ɖèka mè",
   "trad": "dans sa quarante et unième année",
   "ref": "1 Rois 14:21",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "quarante et un (40 + 1)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 14:21"
+     "1 Rois 14:21",
+     "1 Rois 15:10"
     ],
     "exemples": [
      {
@@ -101942,13 +102467,14 @@
   "exemple": "Wo li èkpe kudo vòdutiwo ɖo ètokɔ̰ɛwo dji",
   "trad": "Ils dressèrent des pierres et des poteaux de vodou sur les collines",
   "ref": "1 Rois 14:23",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "poteau sacré (litt. bois de vodou)",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 14:23"
+     "1 Rois 14:23",
+     "1 Rois 15:14"
     ],
     "exemples": [
      {
@@ -102058,6 +102584,568 @@
       "mina": "Robòam nɔ̀ àhùa mè kudo Yèrobòam",
       "trad": "Roboam fut en guerre contre Jéroboam",
       "ref": "1 Rois 14:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ àhùa ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "faire la guerre à (litt. porter la guerre contre)",
+  "exemple": "Robòam kpɔ̀tɔ̀ sɔ àhùa ɖo Yèrobòam ŋuti",
+  "trad": "Roboam continua de faire la guerre à Jéroboam",
+  "ref": "1 Rois 15:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "faire la guerre à (litt. porter la guerre contre)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 15:6"
+    ],
+    "exemples": [
+     {
+      "mina": "Robòam kpɔ̀tɔ̀ sɔ àhùa ɖo Yèrobòam ŋuti",
+      "trad": "Roboam continua de faire la guerre à Jéroboam",
+      "ref": "1 Rois 15:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nyɔ̰nù ga̰",
+  "cat": "nom",
+  "sens": "grande dame (titre de la mère du roi)",
+  "exemple": "E xɔ̀ “nyɔ̰nù ga̰” be ŋusɛ̰a lè mama̰a Maakà",
+  "trad": "Il retira à sa grand-mère Maaka le pouvoir de « grande dame »",
+  "ref": "1 Rois 15:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "grande dame (titre de la mère du roi)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 15:13"
+    ],
+    "exemples": [
+     {
+      "mina": "E xɔ̀ “nyɔ̰nù ga̰” be ŋusɛ̰a lè mama̰a Maakà",
+      "trad": "Il retira à sa grand-mère Maaka le pouvoir de « grande dame »",
+      "ref": "1 Rois 15:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu bàɖàwɔ̀wɔ",
+  "cat": "nom",
+  "sens": "mauvaise action (litt. le fait de faire de mauvaises choses)",
+  "exemple": "E kplɔ̀ ètɔa be ènu bàɖàwɔ̀wɔwo do",
+  "trad": "Il suivit les mauvaises actions de son père",
+  "ref": "1 Rois 15:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "mauvaise action (litt. le fait de faire de mauvaises choses)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 15:26"
+    ],
+    "exemples": [
+     {
+      "mina": "E kplɔ̀ ètɔa be ènu bàɖàwɔ̀wɔwo do",
+      "trad": "Il suivit les mauvaises actions de son père",
+      "ref": "1 Rois 15:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nɔ̀ fìɔzìkpe dji",
+  "cat": "expression",
+  "sens": "être sur le trône, régner",
+  "exemple": "Eye e nɔ̀ fìɔzìkpea dji èpè èvè",
+  "trad": "Et il resta sur le trône deux ans",
+  "ref": "1 Rois 15:25",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "être sur le trône, régner",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 15:25",
+     "1 Rois 16:23",
+     "1 Rois 16:29"
+    ],
+    "exemples": [
+     {
+      "mina": "Eye e nɔ̀ fìɔzìkpea dji èpè èvè",
+      "trad": "Et il resta sur le trône deux ans",
+      "ref": "1 Rois 15:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdjì tɛ ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "(X be èdjì) le cœur de X s'attache à",
+  "exemple": "Yebe èdjìa mu tɛ ɖo Tɔhonɔ̀ … ŋuti",
+  "trad": "Son cœur ne s'attacha pas au Seigneur",
+  "ref": "1 Rois 15:3",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "(X be èdjì) le cœur de X s'attache à",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 12:27",
+     "1 Rois 15:3"
+    ],
+    "exemples": [
+     {
+      "mina": "Yebe èdjìa mu tɛ ɖo Tɔhonɔ̀ … ŋuti",
+      "trad": "Son cœur ne s'attacha pas au Seigneur",
+      "ref": "1 Rois 15:3"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sìgbè … ke nène",
+  "cat": "expression",
+  "sens": "tout comme",
+  "exemple": "sìgbè tɔgbea David ke nène",
+  "trad": "tout comme son ancêtre David",
+  "ref": "1 Rois 15:11",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tout comme",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 15:11",
+     "1 Rois 16:2",
+     "1 Rois 16:7"
+    ],
+    "exemples": [
+     {
+      "mina": "sìgbè tɔgbea David ke nène",
+      "trad": "tout comme son ancêtre David",
+      "ref": "1 Rois 15:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ègbè ɖì na",
+  "cat": "expression",
+  "sens": "la parole (de Dieu) vient à, est adressée à",
+  "exemple": "Tɔhonɔ̀ be ègbè ɖì na gblɔ̰ɖɛtɔ Yehù",
+  "trad": "La parole du Seigneur vint au prophète Yéhou",
+  "ref": "1 Rois 16:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "la parole (de Dieu) vient à, est adressée à",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 12:22",
+     "1 Rois 16:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Tɔhonɔ̀ be ègbè ɖì na gblɔ̰ɖɛtɔ Yehù",
+      "trad": "La parole du Seigneur vint au prophète Yéhou",
+      "ref": "1 Rois 16:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "bla ènyà ɖo … ŋuti",
+  "cat": "expression",
+  "sens": "comploter contre (litt. attacher une parole contre)",
+  "exemple": "Zimrì bla ènyà ɖo e ŋuti",
+  "trad": "Zimri forma un complot contre lui",
+  "ref": "1 Rois 16:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "comploter contre (litt. attacher une parole contre)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 16:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Zimrì bla ènyà ɖo e ŋuti",
+      "trad": "Zimri forma un complot contre lui",
+      "ref": "1 Rois 16:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nɔ̀ èsebla mè",
+  "cat": "expression",
+  "sens": "participer à un complot",
+  "exemple": "lekè e nɔ̀ èsebla mè ɖo Elà ŋuti ɖoa",
+  "trad": "comment il participa à un complot contre Éla",
+  "ref": "1 Rois 16:20",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "participer à un complot",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 16:20"
+    ],
+    "exemples": [
+     {
+      "mina": "lekè e nɔ̀ èsebla mè ɖo Elà ŋuti ɖoa",
+      "trad": "comment il participa à un complot contre Éla",
+      "ref": "1 Rois 16:20"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "nɔ̀ àdjòxa mè na",
+  "cat": "expression",
+  "sens": "tendre un piège à, attaquer par surprise",
+  "exemple": "Zimrì nɔ̀ àdjòxa mè na Elà",
+  "trad": "Zimri avait tendu un piège à Éla",
+  "ref": "1 Rois 16:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "tendre un piège à, attaquer par surprise",
+    "var": "nɔ̀ àdjòha mè na",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 16:16"
+    ],
+    "exemples": [
+     {
+      "mina": "Zimrì nɔ̀ àdjòxa mè na Elà",
+      "trad": "Zimri avait tendu un piège à Éla",
+      "ref": "1 Rois 16:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhùafìɔga̰",
+  "cat": "nom",
+  "sens": "général, chef de toute l'armée (litt. grand roi de la guerre)",
+  "exemple": "àhùafìɔga̰ Ɔmrì ne trɔ zṵ Izràɛl be èfìɔ",
+  "trad": "que le général Omri devienne le roi d'Israël",
+  "ref": "1 Rois 16:16",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "général, chef de toute l'armée (litt. grand roi de la guerre)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 16:16"
+    ],
+    "exemples": [
+     {
+      "mina": "àhùafìɔga̰ Ɔmrì ne trɔ zṵ Izràɛl be èfìɔ",
+      "trad": "que le général Omri devienne le roi d'Israël",
+      "ref": "1 Rois 16:16"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gɛ̰ ɖo … dji",
+  "cat": "expression",
+  "sens": "se jeter sur, surprendre (quelqu'un)",
+  "exemple": "Zimrì gɛ̰ ɖo e dji lè funu",
+  "trad": "Zimri entra là et se jeta sur lui",
+  "ref": "1 Rois 16:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se jeter sur, surprendre (quelqu'un)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 16:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Zimrì gɛ̰ ɖo e dji lè funu",
+      "trad": "Zimri entra là et se jeta sur lui",
+      "ref": "1 Rois 16:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ma ɖo",
+  "cat": "expression",
+  "sens": "se partager en, se diviser en",
+  "exemple": "Izràɛl be dùkɔ̰a ma ɖo àkpa èvè",
+  "trad": "le peuple d'Israël se partagea en deux camps",
+  "ref": "1 Rois 16:21",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se partager en, se diviser en",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 14:4",
+     "Actes 23:7",
+     "1 Rois 16:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Izràɛl be dùkɔ̰a ma ɖo àkpa èvè",
+      "trad": "le peuple d'Israël se partagea en deux camps",
+      "ref": "1 Rois 16:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "djè … be àfɔ̀ɖèɖewo dji",
+  "cat": "expression",
+  "sens": "marcher sur les pas de, imiter (litt. tomber sur les pas de)",
+  "exemple": "E djè Yèrobòam, Nebàt be èvi be àfɔ̀ɖèɖewo dji",
+  "trad": "Il marcha sur les pas de Jéroboam, le fils de Nebath",
+  "ref": "1 Rois 16:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "marcher sur les pas de, imiter (litt. tomber sur les pas de)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 16:26"
+    ],
+    "exemples": [
+     {
+      "mina": "E djè Yèrobòam, Nebàt be èvi be àfɔ̀ɖèɖewo dji",
+      "trad": "Il marcha sur les pas de Jéroboam, le fils de Nebath",
+      "ref": "1 Rois 16:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ɖo dòdoe",
+  "cat": "syntagme verbal",
+  "sens": "poser les fondations",
+  "exemple": "Wàlɛbɛ kè e le ɖo dodoeawoa",
+  "trad": "Au moment où il posait les fondations",
+  "ref": "1 Rois 16:34",
+  "statut": "confirmé",
+  "nom": "dòdoe",
+  "verbe": "ɖo",
+  "acceptions": [
+   {
+    "sens": "poser les fondations",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 6:48",
+     "1 Rois 16:34"
+    ],
+    "exemples": [
+     {
+      "mina": "Wàlɛbɛ kè e le ɖo dodoeawoa",
+      "trad": "Au moment où il posait les fondations",
+      "ref": "1 Rois 16:34"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "woènyigɔ̰",
+  "cat": "numéral",
+  "sens": "dix-huitième",
+  "exemple": "èpè woènyigɔ̰a mè",
+  "trad": "dans la dix-huitième année",
+  "ref": "1 Rois 15:1",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "dix-huitième",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 15:1"
+    ],
+    "exemples": [
+     {
+      "mina": "èpè woènyigɔ̰a mè",
+      "trad": "dans la dix-huitième année",
+      "ref": "1 Rois 15:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èwìgɔ̰",
+  "cat": "numéral",
+  "sens": "vingtième",
+  "exemple": "èpè èwìgɔ̰a mèa",
+  "trad": "dans la vingtième année",
+  "ref": "1 Rois 15:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vingtième",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 15:9"
+    ],
+    "exemples": [
+     {
+      "mina": "èpè èwìgɔ̰a mèa",
+      "trad": "dans la vingtième année",
+      "ref": "1 Rois 15:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wìvɔ ènè",
+  "cat": "numéral",
+  "sens": "vingt-quatre (20 et 4)",
+  "exemple": "ɖùfìɔ xɔ̀ èpè wìvɔ ènè",
+  "trad": "régna vingt-quatre ans",
+  "ref": "1 Rois 15:33",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vingt-quatre (20 et 4)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 15:33"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖùfìɔ xɔ̀ èpè wìvɔ ènè",
+      "trad": "régna vingt-quatre ans",
+      "ref": "1 Rois 15:33"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wìvɔ àdɛ̰gɔ̰",
+  "cat": "numéral",
+  "sens": "vingt-sixième",
+  "exemple": "èpè wìvɔ àdɛ̰gɔ̰a mèa",
+  "trad": "dans la vingt-sixième année",
+  "ref": "1 Rois 16:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vingt-sixième",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 16:8"
+    ],
+    "exemples": [
+     {
+      "mina": "èpè wìvɔ àdɛ̰gɔ̰a mèa",
+      "trad": "dans la vingt-sixième année",
+      "ref": "1 Rois 16:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "wìvɔ adrɛ̰gɔ̰",
+  "cat": "numéral",
+  "sens": "vingt-septième",
+  "exemple": "èpè wìvɔ adrɛ̰gɔ̰ a mè",
+  "trad": "dans la vingt-septième année",
+  "ref": "1 Rois 16:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "vingt-septième",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 16:10"
+    ],
+    "exemples": [
+     {
+      "mina": "èpè wìvɔ adrɛ̰gɔ̰ a mè",
+      "trad": "dans la vingt-septième année",
+      "ref": "1 Rois 16:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gba̰vɔ ɖèkagɔ̰",
+  "cat": "numéral",
+  "sens": "trente et unième",
+  "exemple": "èpè gba̰vɔ ɖèkagɔ̰a mèa",
+  "trad": "dans la trente et unième année",
+  "ref": "1 Rois 16:23",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "trente et unième",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 16:23"
+    ],
+    "exemples": [
+     {
+      "mina": "èpè gba̰vɔ ɖèkagɔ̰a mèa",
+      "trad": "dans la trente et unième année",
+      "ref": "1 Rois 16:23"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gba̰vɔ ènyigɔ̰",
+  "cat": "numéral",
+  "sens": "trente-huitième",
+  "exemple": "èpè gba̰vɔ ènyigɔ̰a mèa",
+  "trad": "dans la trente-huitième année",
+  "ref": "1 Rois 16:29",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "trente-huitième",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 16:29"
+    ],
+    "exemples": [
+     {
+      "mina": "èpè gba̰vɔ ènyigɔ̰a mèa",
+      "trad": "dans la trente-huitième année",
+      "ref": "1 Rois 16:29"
      }
     ]
    }
