@@ -1343,7 +1343,12 @@
       "trad": "tous les jours de la vie d'Adam",
       "ref": "Genèse 5:5"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 35:28",
+     "1 Rois 11:12"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -1820,11 +1825,169 @@
  {
   "mot": "àhùa",
   "cat": "nom",
-  "sens": "armée, guerre",
-  "exemple": "ku yebe àhùagawo",
-  "trad": "et ses chefs d'armée",
-  "ref": "Marc 6:21",
-  "statut": "confirmé"
+  "sens": "guerre, combat, armée",
+  "exemple": "Àhùa bu gbà djɔ̀ lè Gat",
+  "trad": "Il y eut encore une autre guerre, à Gath",
+  "ref": "2 Samuel 21:20",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "guerre, combat",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 13:7",
+     "Genèse 14:17",
+     "1 Samuel 4:2",
+     "2 Samuel 21:20",
+     "Luc 21:9",
+     "1 Rois 11:15",
+     "1 Rois 12:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Àhùa bu gbà djɔ̀ lè Gat",
+      "trad": "Il y eut encore une autre guerre, à Gath",
+      "ref": "2 Samuel 21:20"
+     },
+     {
+      "mina": "Mì mu gbà yì wɔ̀ àhùa …",
+      "trad": "N'allez pas faire la guerre …",
+      "ref": "1 Rois 12:24"
+     }
+    ]
+   },
+   {
+    "sens": "armée",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 12:15",
+     "Marc 6:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Faraɔ̀n be àhùa ŋùkɔ̀nɔ̀tɔwo",
+      "trad": "les chefs de l'armée du Pharaon",
+      "ref": "Genèse 12:15"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Faire la guerre",
+    "mots": [
+     {
+      "mot": "wɔ̀ àhùa",
+      "sens": "faire la guerre"
+     },
+     {
+      "mot": "wɔ̀ àhùa ku",
+      "sens": "faire la guerre à"
+     },
+     {
+      "mot": "kpe àhùa ku",
+      "sens": "affronter à la guerre"
+     },
+     {
+      "mot": "ɖè àhùa kpe na",
+      "sens": "attaquer"
+     },
+     {
+      "mot": "àhùa wɔ̀wɔ",
+      "sens": "guerre, combat"
+     }
+    ]
+   },
+   {
+    "titre": "Partir, conduire, fuir",
+    "mots": [
+     {
+      "mot": "yì àhùa",
+      "sens": "aller à la guerre"
+     },
+     {
+      "mot": "fɔ̰ àhùa",
+      "sens": "partir en guerre"
+     },
+     {
+      "mot": "kplɔ̀ àhùa",
+      "sens": "conduire la guerre"
+     },
+     {
+      "mot": "si àhùa",
+      "sens": "fuir la guerre"
+     }
+    ]
+   },
+   {
+    "titre": "Au combat",
+    "mots": [
+     {
+      "mot": "àhùagbe",
+      "sens": "champ de bataille"
+     },
+     {
+      "mot": "tsi àhùa",
+      "sens": "mourir au combat"
+     }
+    ]
+   },
+   {
+    "titre": "Ceux qui font la guerre",
+    "mots": [
+     {
+      "mot": "àhùakɔ̰",
+      "sens": "armée"
+     },
+     {
+      "mot": "àhùaga",
+      "sens": "chef d'armée, officier"
+     },
+     {
+      "mot": "àhùaŋùkɔ̀nɔ̀tɔ",
+      "sens": "chef de guerre, officier"
+     },
+     {
+      "mot": "àhùakplɔ̀tɔ",
+      "sens": "officier"
+     },
+     {
+      "mot": "àhùawɔ̀tɔ",
+      "sens": "combattant"
+     },
+     {
+      "mot": "àhùamèsuka",
+      "sens": "guerrier, soldat"
+     },
+     {
+      "mot": "àhùale",
+      "sens": "prisonnier de guerre, prisonnier"
+     }
+    ]
+   },
+   {
+    "titre": "Le matériel",
+    "mots": [
+     {
+      "mot": "àhùawɔ̀nu",
+      "sens": "arme"
+     },
+     {
+      "mot": "àhùawu",
+      "sens": "tenue de guerre"
+     },
+     {
+      "mot": "àhùakèke",
+      "sens": "char de guerre"
+     },
+     {
+      "mot": "àhùakèkevi",
+      "sens": "char (de guerre)"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àhùaga",
@@ -1837,21 +2000,93 @@
   "acceptions": [
    {
     "sens": "chef d'armée",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 26:26",
+     "2 Samuel 24:2",
+     "1 Rois 2:35",
+     "1 Rois 4:4",
+     "1 Rois 11:15",
+     "1 Rois 11:21"
+    ],
     "exemples": [
      {
       "mina": "gbàkudo Pikɔ̀l yebe àhùaga",
       "trad": "et Pikol, son chef d'armée",
       "ref": "Genèse 26:26"
+     },
+     {
+      "mina": "Yehoyada be èvi Bɛnayàhu nyi àhùaga",
+      "trad": "Benaya, le fils de Yoyada, était chef de l'armée",
+      "ref": "1 Rois 4:4"
      }
     ]
    },
    {
     "sens": "officier",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 7:2",
+     "Actes 22:25",
+     "Actes 27:43",
+     "1 Samuel 29:4"
+    ],
     "exemples": [
      {
       "mina": "àhùaga kè nɔ̀tè ɖo e gbɔa",
       "trad": "l'officier qui se tenait près de lui",
       "ref": "Actes 22:25"
+     },
+     {
+      "mina": "Àhùaga ɖe nɔ̀ èdùa mè",
+      "trad": "un officier vivait dans la ville",
+      "ref": "Luc 7:2"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Plus haut que lui",
+    "mots": [
+     {
+      "mot": "àhùaga ga̰",
+      "sens": "commandant"
+     }
+    ]
+   },
+   {
+    "titre": "Autres chefs",
+    "mots": [
+     {
+      "mot": "àhùaŋùkɔ̀nɔ̀tɔ",
+      "sens": "chef de guerre, officier"
+     },
+     {
+      "mot": "àhùakplɔ̀tɔ",
+      "sens": "officier"
+     },
+     {
+      "mot": "èga",
+      "sens": "chef, maître"
+     }
+    ]
+   },
+   {
+    "titre": "Ceux qu'il commande",
+    "mots": [
+     {
+      "mot": "àhùakɔ̰",
+      "sens": "armée"
+     },
+     {
+      "mot": "gba̰da̰gba̰",
+      "sens": "garde, soldat"
+     },
+     {
+      "mot": "gba̰da̰gba̰ha",
+      "sens": "groupe de soldats, troupe"
      }
     ]
    }
@@ -1860,11 +2095,116 @@
  {
   "mot": "àhùakɔ̰",
   "cat": "nom",
-  "sens": "armée",
-  "exemple": "djiŋùkusi be àhùakɔ̰ fuu",
-  "trad": "une grande armée du ciel",
-  "ref": "Luc 2:13",
-  "statut": "confirmé"
+  "sens": "armée, troupe (partie d'une armée)",
+  "exemple": "Wo ɖù miabe àhùakɔ̰a dji veve ɖe ŋutɔ",
+  "trad": "Ils ont vaincu très lourdement notre armée",
+  "ref": "1 Samuel 4:17",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "armée",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 2:13",
+     "Luc 21:20",
+     "1 Samuel 4:17",
+     "2 Samuel 10:15",
+     "1 Rois 11:24",
+     "1 Rois 12:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo ɖù miabe àhùakɔ̰a dji veve ɖe ŋutɔ",
+      "trad": "Ils ont vaincu très lourdement notre armée",
+      "ref": "1 Samuel 4:17"
+     },
+     {
+      "mina": "djiŋùkusi be àhùakɔ̰ fuu",
+      "trad": "une grande armée du ciel",
+      "ref": "Luc 2:13"
+     }
+    ]
+   },
+   {
+    "sens": "troupe (partie d'une armée)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 20:7",
+     "Actes 27:1",
+     "1 Samuel 8:12"
+    ],
+    "exemples": [
+     {
+      "mina": "Àhùakɔ̰ kèawo keŋu djè ègbe ku Abisai",
+      "trad": "Toutes ces troupes partirent en campagne avec Abichaï",
+      "ref": "2 Samuel 20:7"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Groupes de soldats",
+    "mots": [
+     {
+      "mot": "àhùakɔ̰ tɔ̀xɛ",
+      "sens": "troupe d'élite"
+     },
+     {
+      "mot": "gba̰da̰gba̰ha",
+      "sens": "groupe de soldats, troupe"
+     }
+    ]
+   },
+   {
+    "titre": "Ceux qui la composent",
+    "mots": [
+     {
+      "mot": "gba̰da̰gba̰",
+      "sens": "garde, soldat"
+     },
+     {
+      "mot": "àhùamèsuka",
+      "sens": "guerrier, soldat"
+     },
+     {
+      "mot": "àhùawɔ̀tɔ",
+      "sens": "combattant"
+     }
+    ]
+   },
+   {
+    "titre": "Ceux qui la conduisent",
+    "mots": [
+     {
+      "mot": "àhùaga",
+      "sens": "chef d'armée, officier"
+     },
+     {
+      "mot": "àhùaŋùkɔ̀nɔ̀tɔ",
+      "sens": "chef de guerre, officier"
+     }
+    ]
+   },
+   {
+    "titre": "La guerre, le camp",
+    "mots": [
+     {
+      "mot": "àhùa",
+      "sens": "guerre, armée"
+     },
+     {
+      "mot": "àhùagbe",
+      "sens": "champ de bataille"
+     },
+     {
+      "mot": "àsàɖa",
+      "sens": "camp"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "àhùale",
@@ -3008,11 +3348,43 @@
  {
   "mot": "àmèga̰xo",
   "cat": "nom",
-  "sens": "l'aîné, le plus grand",
+  "sens": "l'aîné, le plus grand, ancien (homme âgé que l'on consulte)",
   "exemple": "Sɛm, Djafɛ̀t be fòfo àmèga̰xoa",
   "trad": "Sem, le frère aîné de Japhet",
   "ref": "Genèse 10:21",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "l'aîné, le plus grand",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 10:21",
+     "1 Samuel 8:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Sɛm, Djafɛ̀t be fòfo àmèga̰xoa",
+      "trad": "Sem, le frère aîné de Japhet",
+      "ref": "Genèse 10:21"
+     }
+    ]
+   },
+   {
+    "sens": "ancien (homme âgé que l'on consulte)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Èfìɔa mu sɔɖe lè àmèga̰xɔawo be ètopòɖoa mè ò",
+      "trad": "Le roi ne tint aucun compte du conseil des anciens",
+      "ref": "1 Rois 12:13"
+     }
+    ],
+    "var": "àmèga̰xɔ"
+   }
+  ]
  },
  {
   "mot": "àmèga̰xotɔ",
@@ -7786,11 +8158,44 @@
  {
   "mot": "dodjì",
   "cat": "verbe",
-  "sens": "prendre courage, endurer, oser",
+  "sens": "prendre courage, endurer, oser, être courageux (habituel : donadjì)",
   "exemple": "Kè wò dodjì wɔ̀ ènu kèa",
   "trad": "puisque tu as eu le courage de faire cela",
   "ref": "Genèse 22:16",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "prendre courage, endurer, oser",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 22:16",
+     "1 Samuel 4:9",
+     "2 Samuel 12:4",
+     "1 Rois 12:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Kè wò dodjì wɔ̀ ènu kèa",
+      "trad": "puisque tu as eu le courage de faire cela",
+      "ref": "Genèse 22:16"
+     }
+    ]
+   },
+   {
+    "sens": "être courageux (habituel : donadjì)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 11:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Yèrobòam nyi ɖèkadjɛ sɛ̰ŋu gbà donadjì",
+      "trad": "Jéroboam était un jeune homme fort et courageux",
+      "ref": "1 Rois 11:28"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dodjì ɖo … ŋuti",
@@ -7821,11 +8226,109 @@
  {
   "mot": "dogò",
   "cat": "verbe",
-  "sens": "rencontrer",
-  "exemple": "ne bèa yì dogò Abràm",
-  "trad": "pour aller à la rencontre d'Abram",
-  "ref": "Genèse 14:17",
-  "statut": "confirmé"
+  "sens": "rencontrer, tomber sur, (yì dogò, va dogò) aller, venir à la rencontre de, se rencontrer",
+  "exemple": "mì la dogò ŋusù ɖe",
+  "trad": "vous rencontrerez un homme",
+  "ref": "Marc 14:13",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rencontrer, tomber sur",
+    "var": "dogo",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:13",
+     "Luc 22:10",
+     "1 Samuel 10:2",
+     "2 Samuel 18:9",
+     "1 Rois 11:29"
+    ],
+    "exemples": [
+     {
+      "mina": "mì la dogò ŋusù ɖe",
+      "trad": "vous rencontrerez un homme",
+      "ref": "Marc 14:13"
+     },
+     {
+      "mina": "e dogo gblɔ̰ɖɛtɔ Àhidjà so Silò",
+      "trad": "il rencontra le prophète Ahia, de Silo",
+      "ref": "1 Rois 11:29"
+     }
+    ]
+   },
+   {
+    "sens": "(yì dogò, va dogò) aller, venir à la rencontre de",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 14:17",
+     "Genèse 33:4",
+     "Luc 9:37",
+     "1 Samuel 13:10",
+     "2 Samuel 6:20",
+     "1 Rois 2:19"
+    ],
+    "exemples": [
+     {
+      "mina": "ne bèa yì dogò Abràm",
+      "trad": "pour aller à la rencontre d'Abram",
+      "ref": "Genèse 14:17"
+     },
+     {
+      "mina": "Esaò pu dù yì dogò è",
+      "trad": "Ésaü courut à sa rencontre",
+      "ref": "Genèse 33:4"
+     }
+    ]
+   },
+   {
+    "sens": "se rencontrer",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 20:14",
+     "2 Samuel 2:13"
+    ],
+    "exemples": [
+     {
+      "mina": "Ekè mi va dogò lè Asɔ̀s-a",
+      "trad": "quand nous nous rencontrâmes à Assos",
+      "ref": "Actes 20:14"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "La rencontre",
+    "mots": [
+     {
+      "mot": "gòdodo",
+      "sens": "rencontre, réunion, rendez-vous"
+     },
+     {
+      "mot": "gòdo",
+      "sens": "rencontre, assemblée"
+     },
+     {
+      "mot": "Ègòdodo be gòxɔ",
+      "sens": "tente de la rencontre"
+     }
+    ]
+   },
+   {
+    "titre": "Autres verbes",
+    "mots": [
+     {
+      "mot": "kpe",
+      "sens": "inviter, rencontrer"
+     },
+     {
+      "mot": "kpe àkɔ ku",
+      "sens": "se mesurer à, affronter"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "dohùɛ do",
@@ -9488,11 +9991,89 @@
  {
   "mot": "ɖèkadjɛ",
   "cat": "nom",
-  "sens": "jeune homme",
-  "exemple": "sɔ wu ɖèkadjɛ nyèwo be ènuɖùɖu",
-  "trad": "sauf la nourriture de mes jeunes gens",
-  "ref": "Genèse 14:24",
-  "statut": "confirmé"
+  "sens": "jeune homme, jeunesse (d'un homme)",
+  "exemple": "Hebrù be ɖèkadjɛ ɖe nɔ̀ ku mi",
+  "trad": "un jeune Hébreu était avec nous",
+  "ref": "Genèse 41:12",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jeune homme",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 41:12",
+     "Marc 10:17",
+     "Actes 23:17",
+     "1 Samuel 17:55",
+     "1 Rois 5:32",
+     "1 Rois 11:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Hebrù be ɖèkadjɛ ɖe nɔ̀ ku mi",
+      "trad": "un jeune Hébreu était avec nous",
+      "ref": "Genèse 41:12"
+     },
+     {
+      "mina": "Yèrobòam nyi ɖèkadjɛ sɛ̰ŋu gbà donadjì",
+      "trad": "Jéroboam était un jeune homme fort et courageux",
+      "ref": "1 Rois 11:28"
+     }
+    ]
+   },
+   {
+    "sens": "jeunesse (d'un homme)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 8:21",
+     "Genèse 49:3",
+     "1 Samuel 12:2",
+     "Actes 26:4",
+     "Tobit 1:4"
+    ],
+    "exemples": [
+     {
+      "mina": "so kaka yebe ɖèkadjɛ mè",
+      "trad": "depuis sa jeunesse",
+      "ref": "Genèse 8:21"
+     }
+    ]
+   }
+  ],
+  "article": "2027-01-02",
+  "locutions": [
+   {
+    "titre": "Plus jeune",
+    "mots": [
+     {
+      "mot": "ɖèkadjɛvi",
+      "sens": "jeune garçon"
+     }
+    ]
+   },
+   {
+    "titre": "Beau garçon",
+    "mots": [
+     {
+      "mot": "djè ɖèkadjɛ",
+      "sens": "être un beau jeune homme"
+     }
+    ]
+   },
+   {
+    "titre": "La jeune fille",
+    "mots": [
+     {
+      "mot": "tùgbɛ̀djɛ",
+      "sens": "belle jeune fille"
+     },
+     {
+      "mot": "tùgbɛ̀djɛvi",
+      "sens": "jeune fille"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "ɖèkadjɛvi",
@@ -12811,7 +13392,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Samuel 14:5",
-     "1 Rois 7:25"
+     "1 Rois 7:25",
+     "1 Rois 11:7"
     ]
    },
    {
@@ -13389,7 +13971,26 @@
   "exemple": "vɔ̰vɔ̰ djiŋɔ",
   "trad": "une peur terrible",
   "ref": "Genèse 35:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "terrible, redoutable",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 35:5",
+     "Marc 6:2",
+     "1 Rois 11:5",
+     "1 Rois 11:7"
+    ],
+    "exemples": [
+     {
+      "mina": "vɔ̰vɔ̰ djiŋɔ",
+      "trad": "une peur terrible",
+      "ref": "Genèse 35:5"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "djiŋùkusi",
@@ -17869,7 +18470,7 @@
  {
   "mot": "ènuku",
   "cat": "nom",
-  "sens": "graine, grain, fruit",
+  "sens": "graine, grain, fruit, descendance (de quelqu'un)",
   "exemple": "ènuku buwo",
   "trad": "d'autres graines",
   "ref": "Marc 4:8",
@@ -17888,6 +18489,25 @@
       "mina": "nukua djì ɖo e dji tèpe kàvè takpo sɔ̰ŋu",
       "trad": "la récolte se multiplia cent fois",
       "ref": "Genèse 26:12"
+     }
+    ],
+    "preuves": [
+     "Marc 4:8",
+     "Tobit 1:6"
+    ],
+    "statut": "confirmé"
+   },
+   {
+    "sens": "descendance (de quelqu'un)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:16"
+    ],
+    "exemples": [
+     {
+      "mina": "David be nukua tsa̰ ne lebè na yebe fìɔdua",
+      "trad": "que la descendance de David s'occupe aussi de son royaume",
+      "ref": "1 Rois 12:16"
      }
     ]
    }
@@ -22652,7 +23272,24 @@
   "exemple": "na be ma wɔ̀ gòdo nyuɛ̰ egbè",
   "trad": "fais que je fasse une bonne rencontre aujourd'hui",
   "ref": "Genèse 24:12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "rencontre (cf. dogò : rencontrer)",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 24:12",
+     "1 Rois 12:2"
+    ],
+    "exemples": [
+     {
+      "mina": "na be ma wɔ̀ gòdo nyuɛ̰ egbè",
+      "trad": "fais que je fasse une bonne rencontre aujourd'hui",
+      "ref": "Genèse 24:12"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "gòglò",
@@ -24210,7 +24847,7 @@
  {
   "mot": "gbɔ̀xue",
   "cat": "adverbe",
-  "sens": "avant, avant que, d'abord",
+  "sens": "avant, avant que, d'abord, (en fin de phrase) auparavant",
   "exemple": "gbɔ̀xue la kpɔ",
   "trad": "avant d'avoir vu",
   "ref": "Marc 9:1",
@@ -24247,6 +24884,20 @@
       "mina": "Ma ɖù, ma nù gbɔ̀xue",
       "trad": "que je mange et boive d'abord",
       "ref": "Luc 17:8"
+     }
+    ]
+   },
+   {
+    "sens": "(en fin de phrase) auparavant",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 11:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu ɖè ye ɖokoe fiɔ ɛ̀ … gbɔ̀xue",
+      "trad": "Dieu s'était montré à lui … auparavant",
+      "ref": "1 Rois 11:9"
      }
     ]
    }
@@ -24409,7 +25060,8 @@
     "statut": "confirmé",
     "preuves": [
      "Marc 2:12",
-     "1 Samuel 28:17"
+     "1 Samuel 28:17",
+     "1 Rois 12:8"
     ],
     "exemples": [
      {
@@ -24542,7 +25194,8 @@
     "statut": "confirmé",
     "preuves": [
      "Actes 20:34",
-     "Actes 22:3"
+     "Actes 22:3",
+     "1 Rois 11:20"
     ],
     "exemples": [
      {
@@ -25266,7 +25919,25 @@
   "exemple": "Ènu ɖèka kpò ye hùe do wò",
   "trad": "une seule chose te manque",
   "ref": "Marc 10:21",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "manquer à",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:21",
+     "1 Rois 11:22",
+     "Luc 22:32"
+    ],
+    "exemples": [
+     {
+      "mina": "Ènu ɖèka kpò ye hùe do wò",
+      "trad": "une seule chose te manque",
+      "ref": "Marc 10:21"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "hùè wú",
@@ -25703,7 +26374,8 @@
      "Marc 10:16",
      "Genèse 18:25",
      "Actes 9:28",
-     "Genèse 43:3"
+     "Genèse 43:3",
+     "1 Rois 12:17"
     ],
     "exemples": [
      {
@@ -25939,7 +26611,7 @@
  {
   "mot": "xɔ̀ ègbè",
   "cat": "syntagme verbal",
-  "sens": "prendre la parole, répondre",
+  "sens": "prendre la parole, répondre, (xɔ̀ ègbè na) écouter, accepter la parole de",
   "exemple": "Labàn xɔ̀ ègbèa",
   "trad": "Laban prit la parole",
   "ref": "Genèse 24:50",
@@ -25962,6 +26634,20 @@
      "Tobit 5:10"
     ],
     "statut": "confirmé"
+   },
+   {
+    "sens": "(xɔ̀ ègbè na) écouter, accepter la parole de",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:16"
+    ],
+    "exemples": [
+     {
+      "mina": "èfìɔa mu le xɔ̀ ègbè na yèwo òa",
+      "trad": "le roi ne les écoutait pas",
+      "ref": "1 Rois 12:16"
+     }
+    ]
    }
   ]
  },
@@ -26088,7 +26774,25 @@
   "exemple": "Mawu xɔ̀ mìa tɔ be àlɛ̰ha lè e si …",
   "trad": "Dieu a pris le troupeau de votre père de ses mains",
   "ref": "Genèse 31:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "enlever à",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 31:9",
+     "1 Rois 11:31",
+     "1 Rois 11:34"
+    ],
+    "exemples": [
+     {
+      "mina": "Mawu xɔ̀ mìa tɔ be àlɛ̰ha lè e si …",
+      "trad": "Dieu a pris le troupeau de votre père de ses mains",
+      "ref": "Genèse 31:9"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "xɔ̀ … sè",
@@ -26427,7 +27131,25 @@
   "exemple": "Kaka kè e kpɔ be yè fɔfu kpòa",
   "trad": "dès qu'elle a vu qu'elle était enceinte",
   "ref": "Genèse 16:5",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "dès que, depuis que, tant que",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 16:5",
+     "1 Rois 12:21"
+    ],
+    "exemples": [
+     {
+      "mina": "Kaka kè e kpɔ be yè fɔfu kpòa",
+      "trad": "dès qu'elle a vu qu'elle était enceinte",
+      "ref": "Genèse 16:5"
+     }
+    ],
+    "var": "kaka kè … kpòa"
+   }
+  ]
  },
  {
   "mot": "kaka va ɖo … dji",
@@ -27681,11 +28403,60 @@
  {
   "mot": "kòkòkò",
   "cat": "adverbe",
-  "sens": "très fort, intensément, absolument",
+  "sens": "très fort, intensément, absolument, à coup sûr, toujours, sans manquer",
   "exemple": "ɖo e dji kòkòkò la kplɔ̀ Yakɔb be nyɔ̰nùvia",
   "trad": "car il voulait très fort emmener la fille de Jacob",
   "ref": "Genèse 34:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "très fort, intensément, absolument",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 34:19",
+     "Genèse 42:36"
+    ],
+    "exemples": [
+     {
+      "mina": "ɖo e dji kòkòkò la kplɔ̀ Yakɔb be nyɔ̰nùvia",
+      "trad": "car il voulait très fort emmener la fille de Jacob",
+      "ref": "Genèse 34:19"
+     }
+    ]
+   },
+   {
+    "sens": "à coup sûr",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 2:30",
+     "Actes 28:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Kòkòkòa, àmè kèa èhlɔ̰da̰tɔ ye be nyi",
+      "trad": "à coup sûr, cet homme est un assassin",
+      "ref": "Actes 28:4"
+     }
+    ]
+   },
+   {
+    "sens": "toujours, sans manquer",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 18:10",
+     "1 Samuel 20:25",
+     "1 Rois 11:36"
+    ],
+    "exemples": [
+     {
+      "mina": "Sìgbè lekè be wɔ̀nà kòkòkòa nènea",
+      "trad": "Comme il le faisait toujours",
+      "ref": "1 Samuel 20:25"
+     }
+    ],
+    "var": "kòkò"
+   }
+  ]
  },
  {
   "mot": "kònu",
@@ -28880,7 +29651,8 @@
     ],
     "preuves": [
      "Genèse 24:1",
-     "1 Samuel 4:18"
+     "1 Samuel 4:18",
+     "1 Rois 11:4"
     ],
     "statut": "confirmé"
    }
@@ -29225,7 +29997,25 @@
   "exemple": "e gbà le do àpa kpe è",
   "trad": "il criait encore plus fort",
   "ref": "Marc 10:48",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "en plus, encore, beaucoup, plus fort",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:48",
+     "Actes 16:5",
+     "1 Rois 12:11"
+    ],
+    "exemples": [
+     {
+      "mina": "e gbà le do àpa kpe è",
+      "trad": "il criait encore plus fort",
+      "ref": "Marc 10:48"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "kpe èfṵ",
@@ -30723,7 +31513,8 @@
     ],
     "preuves": [
      "Genèse 12:16",
-     "1 Samuel 2:32"
+     "1 Samuel 2:32",
+     "1 Rois 12:16"
     ],
     "statut": "confirmé"
    }
@@ -33938,7 +34729,26 @@
   "exemple": "vɔ̀ ne mu nyi nène òa, wò teŋu …",
   "trad": "mais sinon, tu peux …",
   "ref": "Luc 13:9",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "sinon",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 13:9",
+     "1 Rois 3:9",
+     "1 Rois 11:2"
+    ],
+    "exemples": [
+     {
+      "mina": "vɔ̀ ne mu nyi nène òa, wò teŋu …",
+      "trad": "mais sinon, tu peux …",
+      "ref": "Luc 13:9"
+     }
+    ],
+    "var": "mu nyi nène òa"
+   }
+  ]
  },
  {
   "mot": "négbé ɖékpòě",
@@ -37923,7 +38733,8 @@
     "preuves": [
      "Luc 2:51",
      "1 Samuel 12:15",
-     "1 Rois 8:23"
+     "1 Rois 8:23",
+     "1 Rois 11:6"
     ],
     "statut": "confirmé",
     "var": "sètonu na"
@@ -38424,7 +39235,7 @@
  {
   "mot": "ɖo àza̰",
   "cat": "syntagme verbal",
-  "sens": "fixer un jour",
+  "sens": "fixer un jour, (aussi ɖo àza̰ ànyi) fixer une fête",
   "exemple": "E ɖo àza̰, ku wo",
   "trad": "il fixa un jour avec eux",
   "ref": "Actes 28:23",
@@ -38442,6 +39253,20 @@
       "mina": "E ɖo àza̰, ku wo",
       "trad": "il fixa un jour avec eux",
       "ref": "Actes 28:23"
+     }
+    ]
+   },
+   {
+    "sens": "(aussi ɖo àza̰ ànyi) fixer une fête",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:32"
+    ],
+    "exemples": [
+     {
+      "mina": "Yèrobòam ɖo àza̰ ànyi ɖo wètri ènyigɔ̰a …",
+      "trad": "Jéroboam fixa une fête au huitième mois …",
+      "ref": "1 Rois 12:32"
      }
     ]
    }
@@ -41994,7 +42819,26 @@
   "exemple": "wo sitè ɖo e ŋuti",
   "trad": "ils se soulevèrent contre lui",
   "ref": "Genèse 14:4",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "se lever contre, se dresser contre",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 14:4",
+     "1 Samuel 22:13",
+     "1 Rois 11:14",
+     "1 Rois 12:19"
+    ],
+    "exemples": [
+     {
+      "mina": "wo sitè ɖo e ŋuti",
+      "trad": "ils se soulevèrent contre lui",
+      "ref": "Genèse 14:4"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sìtu",
@@ -44172,7 +45016,24 @@
   "exemple": "la tɛ ɖo èsrɔ̰a ŋuti",
   "trad": "pour s'attacher à sa femme",
   "ref": "Marc 10:7",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'attacher à",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 10:7",
+     "1 Rois 12:27"
+    ],
+    "exemples": [
+     {
+      "mina": "la tɛ ɖo èsrɔ̰a ŋuti",
+      "trad": "pour s'attacher à sa femme",
+      "ref": "Marc 10:7"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "tɛ èkplɔ̰",
@@ -45751,7 +46612,24 @@
   "exemple": "trɔ ètɔwo be èdjì va èviwo gbɔ",
   "trad": "tourner le cœur des pères vers les enfants",
   "ref": "Luc 1:17",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tourner le cœur",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 1:17",
+     "1 Rois 11:9"
+    ],
+    "exemples": [
+     {
+      "mina": "trɔ ètɔwo be èdjì va èviwo gbɔ",
+      "trad": "tourner le cœur des pères vers les enfants",
+      "ref": "Luc 1:17"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "trɔ … to e mè",
@@ -48350,7 +49228,24 @@
   "exemple": "èpè woeàtɔ̰gɔ̰a mèa",
   "trad": "dans la quinzième année",
   "ref": "Luc 3:1",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "quinzième",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 3:1",
+     "1 Rois 12:32"
+    ],
+    "exemples": [
+     {
+      "mina": "èpè woeàtɔ̰gɔ̰a mèa",
+      "trad": "dans la quinzième année",
+      "ref": "Luc 3:1"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "wɔ̰́á",
@@ -52526,7 +53421,7 @@
  {
   "mot": "fò",
   "cat": "adjectif ?",
-  "sens": "léger",
+  "sens": "léger, (verbe) alléger, rendre moins lourd",
   "exemple": "Àɖǎkèà fò.",
   "trad": "La caisse est légère.",
   "ref": "",
@@ -52540,6 +53435,20 @@
       "mina": "Àɖǎkèà fò.",
       "trad": "La caisse est légère.",
       "ref": ""
+     }
+    ]
+   },
+   {
+    "sens": "(verbe) alléger, rendre moins lourd",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:4"
+    ],
+    "exemples": [
+     {
+      "mina": "Ne wò djro la fò wo na mi fifìa",
+      "trad": "Si tu veux maintenant les alléger pour nous",
+      "ref": "1 Rois 12:4"
      }
     ]
    }
@@ -56163,7 +57072,25 @@
   "exemple": "Mì do veve ènu",
   "trad": "tenez bon",
   "ref": "Luc 21:19",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "tenir bon, persévérer",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 21:19",
+     "Actes 2:42",
+     "1 Rois 11:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì do veve ènu",
+      "trad": "tenez bon",
+      "ref": "Luc 21:19"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "veve do ènu",
@@ -56874,7 +57801,8 @@
     "statut": "confirmé",
     "preuves": [
      "Actes 12:17",
-     "Marc 14:6"
+     "Marc 14:6",
+     "1 Rois 12:24"
     ],
     "exemples": [
      {
@@ -60545,7 +61473,26 @@
   "exemple": "ne woa ɖo è èfìɔ lè funu …",
   "trad": "pour qu'on l'y établisse roi …",
   "ref": "Luc 19:12",
-  "statut": "confirmé"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "établir roi",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 19:12",
+     "2 Samuel 19:11",
+     "1 Rois 12:20"
+    ],
+    "exemples": [
+     {
+      "mina": "ne woa ɖo è èfìɔ lè funu …",
+      "trad": "pour qu'on l'y établisse roi …",
+      "ref": "Luc 19:12"
+     }
+    ],
+    "var": "sɔ … ɖofìɔ"
+   }
+  ]
  },
  {
   "mot": "ɖo hɔ̰hlɔ̰ ɖo … dji",
@@ -61465,7 +62412,8 @@
     "preuves": [
      "Luc 18:4",
      "Actes 18:17",
-     "1 Samuel 4:20"
+     "1 Samuel 4:20",
+     "1 Rois 12:13"
     ],
     "exemples": [
      {
@@ -61473,7 +62421,8 @@
       "trad": "le juge n'en tenait aucun compte",
       "ref": "Luc 18:4"
      }
-    ]
+    ],
+    "var": "mu sɔɖe lè … mè ò"
    }
   ]
  },
@@ -62369,7 +63318,26 @@
   "ref": "Actes 7:59",
   "statut": "confirmé",
   "verbe": "pò",
-  "nom": "èkpe"
+  "nom": "èkpe",
+  "acceptions": [
+   {
+    "sens": "lapider",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 7:59",
+     "1 Samuel 30:6",
+     "1 Rois 12:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Wàlɛbɛ kè wo lè pò èkpe Stefanɔ̀a",
+      "trad": "pendant qu'on lapidait Étienne",
+      "ref": "Actes 7:59"
+     }
+    ],
+    "var": "pòkpe"
+   }
+  ]
  },
  {
   "mot": "kpla èkɔ̀ na",
@@ -63286,7 +64254,8 @@
     "statut": "confirmé",
     "preuves": [
      "Actes 10:2",
-     "Actes 13:43"
+     "Actes 13:43",
+     "1 Rois 11:4"
     ],
     "exemples": [
      {
@@ -64143,7 +65112,9 @@
     ],
     "preuves": [
      "Genèse 16:2",
-     "Tobit 1:8"
+     "Tobit 1:8",
+     "1 Rois 12:6",
+     "1 Rois 12:13"
     ],
     "statut": "confirmé"
    }
@@ -64576,7 +65547,12 @@
       "trad": "et il vit que le lien qui …",
       "ref": "Genèse 31:2"
      }
-    ]
+    ],
+    "preuves": [
+     "Genèse 34:9",
+     "1 Rois 12:16"
+    ],
+    "statut": "confirmé"
    }
   ]
  },
@@ -64998,7 +65974,25 @@
   "exemple": "Yakɔb, Izràɛl be ku za̰ le sùa",
   "trad": "le jour de la mort de Jacob-Israël approchait",
   "ref": "Genèse 47:29",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "jour de la mort",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 47:29",
+     "1 Rois 11:34"
+    ],
+    "exemples": [
+     {
+      "mina": "Yakɔb, Izràɛl be ku za̰ le sùa",
+      "trad": "le jour de la mort de Jacob-Israël approchait",
+      "ref": "Genèse 47:29"
+     }
+    ],
+    "var": "èku za̰"
+   }
+  ]
  },
  {
   "mot": "ètsrɔ̰ nyigba̰",
@@ -65659,7 +66653,24 @@
   "exemple": "Hṵ djo lè àpo èdù ku xòmè wòa mè",
   "trad": "quitte ton pays et ta famille",
   "ref": "Actes 7:3",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "quitter, partir de",
+    "statut": "confirmé",
+    "preuves": [
+     "Actes 7:3",
+     "1 Rois 12:25"
+    ],
+    "exemples": [
+     {
+      "mina": "Hṵ djo lè àpo èdù ku xòmè wòa mè",
+      "trad": "quitte ton pays et ta famille",
+      "ref": "Actes 7:3"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "sò èvo na",
@@ -66655,7 +67666,24 @@
   "exemple": "eye wo dro àtisògaa na ɛ̀",
   "trad": "et ils le chargèrent de la croix",
   "ref": "Luc 23:26",
-  "statut": "attesté"
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "charger (quelqu'un) de",
+    "statut": "confirmé",
+    "preuves": [
+     "Luc 23:26",
+     "1 Rois 12:4"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo dro àtisògaa na ɛ̀",
+      "trad": "et ils le chargèrent de la croix",
+      "ref": "Luc 23:26"
+     }
+    ]
+   }
+  ]
  },
  {
   "mot": "plè lè … si",
@@ -68573,7 +69601,8 @@
     "statut": "confirmé",
     "preuves": [
      "Tobit 1:10",
-     "Tobit 1:16"
+     "Tobit 1:16",
+     "1 Rois 12:31"
     ],
     "exemples": [
      {
@@ -68965,7 +69994,7 @@
  {
   "mot": "do xòmè ku",
   "cat": "expression",
-  "sens": "être de la même famille que",
+  "sens": "être de la même famille que, fonder une famille avec, s'allier à",
   "exemple": "e do xòmè kudo mù",
   "trad": "il est de ma famille",
   "ref": "Tobit 1:22",
@@ -68986,6 +70015,20 @@
      }
     ],
     "var": "do xòmè kudo"
+   },
+   {
+    "sens": "fonder une famille avec, s'allier à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 11:2"
+    ],
+    "exemples": [
+     {
+      "mina": "Mì mu gbà do xòmè kudo dùkɔ̰ ŋuawo ò",
+      "trad": "Ne fondez pas de famille avec ces peuples",
+      "ref": "1 Rois 11:2"
+     }
+    ]
    }
   ]
  },
@@ -70012,7 +71055,8 @@
     "statut": "confirmé",
     "preuves": [
      "Marc 10:9",
-     "Tobit 3:8"
+     "Tobit 3:8",
+     "1 Rois 11:2"
     ],
     "exemples": [
      {
@@ -78903,13 +79947,14 @@
   "exemple": "le yì Mawu sɛ̰pe le Betɛ̀l",
   "trad": "allant au lieu de culte de Dieu à Béthel",
   "ref": "1 Samuel 10:3",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "lieu de culte",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Samuel 10:3"
+     "1 Samuel 10:3",
+     "1 Rois 12:31"
     ],
     "exemples": [
      {
@@ -86934,7 +87979,8 @@
     "statut": "confirmé",
     "preuves": [
      "2 Samuel 3:7",
-     "2 Samuel 5:13"
+     "2 Samuel 5:13",
+     "1 Rois 11:3"
     ],
     "exemples": [
      {
@@ -94795,7 +95841,8 @@
     "statut": "confirmé",
     "preuves": [
      "1 Rois 2:27",
-     "1 Rois 8:43"
+     "1 Rois 8:43",
+     "1 Rois 12:15"
     ],
     "exemples": [
      {
@@ -97673,16 +98720,17 @@
   "exemple": "sìgbè lekè wò ta èmɔ̰a na wo ɖoa",
   "trad": "par le chemin que tu lui auras tracé",
   "ref": "1 Rois 8:44",
-  "statut": "attesté",
+  "statut": "confirmé",
   "nom": "èmɔ̰",
   "verbe": "ta",
   "suite": "na",
   "acceptions": [
    {
     "sens": "tracer le chemin à",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 8:44"
+     "1 Rois 8:44",
+     "1 Rois 11:33"
     ],
     "exemples": [
      {
@@ -98036,20 +99084,26 @@
   "exemple": "eye mì le do ènu ègṵ na woa",
   "trad": "et que vous vous prosternez devant eux",
   "ref": "1 Rois 9:6",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "se prosterner devant",
-    "var": "donugṵ na",
-    "statut": "attesté",
+    "var": "donugṵ na, do ènugṵ na",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 9:6"
+     "1 Rois 9:6",
+     "1 Rois 11:33"
     ],
     "exemples": [
      {
       "mina": "eye mì le do ènu ègṵ na woa",
       "trad": "et que vous vous prosternez devant eux",
       "ref": "1 Rois 9:6"
+     },
+     {
+      "mina": "Ɖo wo yì le do ènugṵ na Àstartè",
+      "trad": "Car ils sont allés se prosterner devant Astarté",
+      "ref": "1 Rois 11:33"
      }
     ]
    }
@@ -98299,13 +99353,14 @@
   "exemple": "Ɖo wo nyina àhùamèsukawo, yebe èdɔwɔ̀tɔwo …",
   "trad": "car ils étaient des guerriers, ses gens de service …",
   "ref": "1 Rois 9:22",
-  "statut": "attesté",
+  "statut": "confirmé",
   "acceptions": [
    {
     "sens": "guerrier, soldat",
-    "statut": "attesté",
+    "statut": "confirmé",
     "preuves": [
-     "1 Rois 9:22"
+     "1 Rois 9:22",
+     "1 Rois 12:21"
     ],
     "exemples": [
      {
@@ -98815,6 +99870,828 @@
       "mina": "Yebe àdjɔdotɔwo yì plènà wo lè funu na ɛ̀",
       "trad": "Ses marchands allaient les y acheter pour lui",
       "ref": "1 Rois 10:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èfìɔvi nyɔ̰nù",
+  "cat": "nom",
+  "sens": "princesse (litt. enfant de roi femme)",
+  "exemple": "Tovò na Edjiptè be èfìɔvi nyɔ̰nùa …",
+  "trad": "En dehors de la princesse d'Égypte …",
+  "ref": "1 Rois 11:1",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "princesse (litt. enfant de roi femme)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 13:18",
+     "1 Rois 11:1"
+    ],
+    "exemples": [
+     {
+      "mina": "Tovò na Edjiptè be èfìɔvi nyɔ̰nùa …",
+      "trad": "En dehors de la princesse d'Égypte …",
+      "ref": "1 Rois 11:1"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "vòdu nyɔ̰nù",
+  "cat": "nom",
+  "sens": "déesse (litt. divinité femme)",
+  "exemple": "Salomɔ̀n yì sɛ̰ Àstartè, Sidɔ̀n be vòdu nyɔ̰nù",
+  "trad": "Salomon alla adorer Astarté, la déesse de Sidon",
+  "ref": "1 Rois 11:5",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "déesse (litt. divinité femme)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 11:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Salomɔ̀n yì sɛ̰ Àstartè, Sidɔ̀n be vòdu nyɔ̰nù",
+      "trad": "Salomon alla adorer Astarté, la déesse de Sidon",
+      "ref": "1 Rois 11:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "ènu nyìnyɔ̀",
+  "cat": "nom",
+  "sens": "chose détestable (litt. chose pourrie)",
+  "exemple": "e wɔ̀ ènu nyìnyɔ̀ ŋuawo lè Tɔhonɔ̀ be ŋùkumè",
+  "trad": "il fit ces choses détestables aux yeux du Seigneur",
+  "ref": "1 Rois 11:6",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "chose détestable (litt. chose pourrie)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 11:6"
+    ],
+    "exemples": [
+     {
+      "mina": "e wɔ̀ ènu nyìnyɔ̀ ŋuawo lè Tɔhonɔ̀ be ŋùkumè",
+      "trad": "il fit ces choses détestables aux yeux du Seigneur",
+      "ref": "1 Rois 11:6"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɛ̰sɛ̰ be tèpe",
+  "cat": "nom",
+  "sens": "lieu de culte",
+  "exemple": "sɛ̰sɛ̰ be tèpe ɖe ɖo ètokɔ̰ɛ dji",
+  "trad": "un lieu de culte sur une colline",
+  "ref": "1 Rois 11:7",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "lieu de culte",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 11:7"
+    ],
+    "exemples": [
+     {
+      "mina": "sɛ̰sɛ̰ be tèpe ɖe ɖo ètokɔ̰ɛ dji",
+      "trad": "un lieu de culte sur une colline",
+      "ref": "1 Rois 11:7"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àhùa wɔ̀wɔ",
+  "cat": "nom",
+  "sens": "guerre, combat (litt. le fait de faire la guerre)",
+  "exemple": "Izràɛlvi kèwo ku lè àhùa wɔ̀wɔa mèa",
+  "trad": "les Israélites morts dans la guerre",
+  "ref": "1 Rois 11:15",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "guerre, combat (litt. le fait de faire la guerre)",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 22:35",
+     "2 Samuel 23:9",
+     "1 Rois 11:15"
+    ],
+    "exemples": [
+     {
+      "mina": "Izràɛlvi kèwo ku lè àhùa wɔ̀wɔa mèa",
+      "trad": "les Israélites morts dans la guerre",
+      "ref": "1 Rois 11:15"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "na tèpe",
+  "cat": "syntagme verbal",
+  "sens": "donner une place à, loger",
+  "exemple": "Èfìɔa na tèpe Hadàd",
+  "trad": "Le roi donna un endroit à Hadad",
+  "ref": "1 Rois 11:18",
+  "statut": "confirmé",
+  "nom": "tèpe",
+  "verbe": "na",
+  "acceptions": [
+   {
+    "sens": "donner une place à, loger",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Samuel 12:8",
+     "1 Rois 11:18"
+    ],
+    "exemples": [
+     {
+      "mina": "Èfìɔa na tèpe Hadàd",
+      "trad": "Le roi donna un endroit à Hadad",
+      "ref": "1 Rois 11:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sò tsi",
+  "cat": "expression",
+  "sens": "s'installer, se fixer à",
+  "exemple": "Wo yì sò tsi Dàmaskò",
+  "trad": "Ils allèrent s'installer à Damas",
+  "ref": "1 Rois 11:24",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'installer, se fixer à",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 16:6",
+     "1 Rois 11:24"
+    ],
+    "exemples": [
+     {
+      "mina": "Wo yì sò tsi Dàmaskò",
+      "trad": "Ils allèrent s'installer à Damas",
+      "ref": "1 Rois 11:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "xɔ̀ … do èse",
+  "cat": "expression",
+  "sens": "prendre (une ville) et la gouverner",
+  "exemple": "eye wo xɔ̀ èdùa do èse",
+  "trad": "et ils prirent la ville et la gouvernèrent",
+  "ref": "1 Rois 11:24",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "prendre (une ville) et la gouverner",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 11:24"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo xɔ̀ èdùa do èse",
+      "trad": "et ils prirent la ville et la gouvernèrent",
+      "ref": "1 Rois 11:24"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tu èdo",
+  "cat": "syntagme verbal",
+  "sens": "boucher un trou",
+  "exemple": "eye e tu èdoa",
+  "trad": "et il boucha le trou",
+  "ref": "Genèse 35:4",
+  "statut": "confirmé",
+  "nom": "èdo",
+  "verbe": "tu",
+  "acceptions": [
+   {
+    "sens": "boucher un trou",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 35:4",
+     "1 Rois 11:27"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e tu èdoa",
+      "trad": "et il boucha le trou",
+      "ref": "Genèse 35:4"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "fìɔ-xòmè",
+  "cat": "nom",
+  "sens": "famille royale",
+  "exemple": "mù la ɖiɖi David be fìɔ-xòmèa …",
+  "trad": "j'abaisserai la famille royale de David …",
+  "ref": "1 Rois 11:39",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "famille royale",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 11:39"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la ɖiɖi David be fìɔ-xòmèa …",
+      "trad": "j'abaisserai la famille royale de David …",
+      "ref": "1 Rois 11:39"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gàmè viɖe",
+  "cat": "expression",
+  "sens": "peu de temps, un peu de temps",
+  "exemple": "mù la ɖiɖi David … na gàmè viɖe kpò",
+  "trad": "j'abaisserai … David, pour peu de temps seulement",
+  "ref": "1 Rois 11:39",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "peu de temps, un peu de temps",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 11:39"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la ɖiɖi David … na gàmè viɖe kpò",
+      "trad": "j'abaisserai … David, pour peu de temps seulement",
+      "ref": "1 Rois 11:39"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "si yì tsi … gbɔ",
+  "cat": "expression",
+  "sens": "s'enfuir et se réfugier chez",
+  "exemple": "Yèrobòam si yì tsi Edjiptè be èfìɔ Citsàk gbɔ",
+  "trad": "Jéroboam s'enfuit et resta chez le roi d'Égypte, Chichac",
+  "ref": "1 Rois 11:40",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "s'enfuir et se réfugier chez",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 2:39",
+     "1 Rois 11:40"
+    ],
+    "exemples": [
+     {
+      "mina": "Yèrobòam si yì tsi Edjiptè be èfìɔ Citsàk gbɔ",
+      "trad": "Jéroboam s'enfuit et resta chez le roi d'Égypte, Chichac",
+      "ref": "1 Rois 11:40"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èxotùnya",
+  "cat": "nom",
+  "sens": "récit, histoire (d'un roi, d'un peuple)",
+  "exemple": "xoma kè wo yɔ be “Salomɔ̀n be èxotùnyawo”",
+  "trad": "le livre qu'on appelle « Histoires de Salomon »",
+  "ref": "1 Rois 11:41",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "récit, histoire (d'un roi, d'un peuple)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 11:41"
+    ],
+    "exemples": [
+     {
+      "mina": "xoma kè wo yɔ be “Salomɔ̀n be èxotùnyawo”",
+      "trad": "le livre qu'on appelle « Histoires de Salomon »",
+      "ref": "1 Rois 11:41"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "hakla̰",
+  "cat": "nom",
+  "sens": "séparation, division (d'un groupe)",
+  "exemple": "Hakla̰ ɖo èfìɔ Robòam ku èvègo-kɔ̀ta èwoawo dòmè",
+  "trad": "Séparation entre le roi Roboam et les dix tribus du Nord",
+  "ref": "1 Rois 12:1-25 (titre)",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "séparation, division (d'un groupe)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:1-25 (titre)"
+    ],
+    "exemples": [
+     {
+      "mina": "Hakla̰ ɖo èfìɔ Robòam ku èvègo-kɔ̀ta èwoawo dòmè",
+      "trad": "Séparation entre le roi Roboam et les dix tribus du Nord",
+      "ref": "1 Rois 12:1-25 (titre)"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "dè ŋùgblè",
+  "cat": "syntagme verbal",
+  "sens": "réfléchir, méditer",
+  "exemple": "Mù la dè ŋùgblè so ènyà kèa ŋuti",
+  "trad": "Je vais réfléchir à cette affaire",
+  "ref": "1 Rois 12:5",
+  "statut": "confirmé",
+  "nom": "ŋùgblè",
+  "verbe": "dè",
+  "acceptions": [
+   {
+    "sens": "réfléchir, méditer",
+    "statut": "confirmé",
+    "preuves": [
+     "Genèse 24:63",
+     "1 Rois 12:5"
+    ],
+    "exemples": [
+     {
+      "mina": "Mù la dè ŋùgblè so ènyà kèa ŋuti",
+      "trad": "Je vais réfléchir à cette affaire",
+      "ref": "1 Rois 12:5"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "biɔ ètopòɖo",
+  "cat": "syntagme verbal",
+  "sens": "demander conseil ; biɔ ètopòɖo so X si : demander conseil à X",
+  "exemple": "Yèrobòam biɔ ètopòɖo",
+  "trad": "Jéroboam demanda conseil",
+  "ref": "1 Rois 12:28",
+  "statut": "confirmé",
+  "nom": "ètopòɖo",
+  "verbe": "biɔ",
+  "acceptions": [
+   {
+    "sens": "demander conseil ; biɔ ètopòɖo so X si : demander conseil à X",
+    "statut": "confirmé",
+    "preuves": [
+     "1 Rois 12:6",
+     "1 Rois 12:28"
+    ],
+    "exemples": [
+     {
+      "mina": "Yèrobòam biɔ ètopòɖo",
+      "trad": "Jéroboam demanda conseil",
+      "ref": "1 Rois 12:28"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sɔ ènyà ɖo ŋùmè na",
+  "cat": "expression",
+  "sens": "soumettre une affaire à",
+  "exemple": "E yì sɔ ènyàa ɖo ŋùmè na ɖèkadjɛvi …",
+  "trad": "Il alla présenter l'affaire aux jeunes gens …",
+  "ref": "1 Rois 12:8",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "soumettre une affaire à",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:8"
+    ],
+    "exemples": [
+     {
+      "mina": "E yì sɔ ènyàa ɖo ŋùmè na ɖèkadjɛvi …",
+      "trad": "Il alla présenter l'affaire aux jeunes gens …",
+      "ref": "1 Rois 12:8"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "leke … kpɔ ɛ̀ ɖo ò",
+  "cat": "expression",
+  "sens": "(leke X kpɔ ɛ̀ ɖo ò ?) qu'en pense X ? (litt. comment X le voit-il ?)",
+  "exemple": "Leke mì kpɔ ɛ̀ ɖo ò?",
+  "trad": "Qu'en pensez-vous ?",
+  "ref": "1 Rois 12:9",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "(leke X kpɔ ɛ̀ ɖo ò ?) qu'en pense X ? (litt. comment X le voit-il ?)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:9"
+    ],
+    "exemples": [
+     {
+      "mina": "Leke mì kpɔ ɛ̀ ɖo ò?",
+      "trad": "Qu'en pensez-vous ?",
+      "ref": "1 Rois 12:9"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "àlɔ̀vi kɔ̀tɛ",
+  "cat": "nom",
+  "sens": "petit doigt",
+  "exemple": "Àlɔ̀vi kɔ̀tɛ nyèa lòlò sɔ wu … àbɔ",
+  "trad": "Mon petit doigt est plus gros que le bras …",
+  "ref": "1 Rois 12:10",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "petit doigt",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:10"
+    ],
+    "exemples": [
+     {
+      "mina": "Àlɔ̀vi kɔ̀tɛ nyèa lòlò sɔ wu … àbɔ",
+      "trad": "Mon petit doigt est plus gros que le bras …",
+      "ref": "1 Rois 12:10"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èba",
+  "cat": "nom",
+  "sens": "fouet (cf. èsɔba, gàkpoba)",
+  "exemple": "mù la pò è ku àgbètɔwo be èba",
+  "trad": "je le frapperai avec le fouet des hommes",
+  "ref": "2 Samuel 7:14",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fouet (cf. èsɔba, gàkpoba)",
+    "statut": "attesté",
+    "preuves": [
+     "2 Samuel 7:14"
+    ],
+    "exemples": [
+     {
+      "mina": "mù la pò è ku àgbètɔwo be èba",
+      "trad": "je le frapperai avec le fouet des hommes",
+      "ref": "2 Samuel 7:14"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èsɔba",
+  "cat": "nom",
+  "sens": "fouet à cheval",
+  "exemple": "Ètɔ nyè pò mì kudo èsɔba",
+  "trad": "Mon père vous frappait avec le fouet du cheval",
+  "ref": "1 Rois 12:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fouet à cheval",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:11"
+    ],
+    "exemples": [
+     {
+      "mina": "Ètɔ nyè pò mì kudo èsɔba",
+      "trad": "Mon père vous frappait avec le fouet du cheval",
+      "ref": "1 Rois 12:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gàkpoba",
+  "cat": "nom",
+  "sens": "fouet de fer",
+  "exemple": "nyè ya mù la pò mì kudo gàkpoba",
+  "trad": "moi, je vous frapperai avec le fouet de fer",
+  "ref": "1 Rois 12:11",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fouet de fer",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:11"
+    ],
+    "exemples": [
+     {
+      "mina": "nyè ya mù la pò mì kudo gàkpoba",
+      "trad": "moi, je vous frapperai avec le fouet de fer",
+      "ref": "1 Rois 12:11"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tamèsɛ̰sɛ̰",
+  "cat": "nom",
+  "sens": "dureté (litt. tête dure)",
+  "exemple": "E ɖo ènyàa ŋuti na dùkɔ̰a kudo tamèsɛ̰sɛ̰",
+  "trad": "Il répondit au peuple avec dureté",
+  "ref": "1 Rois 12:13",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "dureté (litt. tête dure)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:13"
+    ],
+    "exemples": [
+     {
+      "mina": "E ɖo ènyàa ŋuti na dùkɔ̰a kudo tamèsɛ̰sɛ̰",
+      "trad": "Il répondit au peuple avec dureté",
+      "ref": "1 Rois 12:13"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "èdɔ sɛ̰sɛ̰",
+  "cat": "nom",
+  "sens": "travail dur, travail forcé",
+  "exemple": "dɔ̰ Àdoràm èdɔ sɛ̰sɛ̰ djikpɔtɔa ɖoɖa …",
+  "trad": "envoyer Adoram, le surveillant des travaux durs …",
+  "ref": "1 Rois 12:18",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "travail dur, travail forcé",
+    "statut": "confirmé",
+    "preuves": [
+     "2 Samuel 12:31",
+     "1 Rois 12:18"
+    ],
+    "exemples": [
+     {
+      "mina": "dɔ̰ Àdoràm èdɔ sɛ̰sɛ̰ djikpɔtɔa ɖoɖa …",
+      "trad": "envoyer Adoram, le surveillant des travaux durs …",
+      "ref": "1 Rois 12:18"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "trɔ hɛ̰ … va",
+  "cat": "expression",
+  "sens": "ramener",
+  "exemple": "eye wo la trɔ hɛ̰ ɛ̀ va …",
+  "trad": "et ils devaient le ramener …",
+  "ref": "1 Rois 12:21",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "ramener",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:21"
+    ],
+    "exemples": [
+     {
+      "mina": "eye wo la trɔ hɛ̰ ɛ̀ va …",
+      "trad": "et ils devaient le ramener …",
+      "ref": "1 Rois 12:21"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tù àgbògbò trɔ do",
+  "cat": "expression",
+  "sens": "fortifier, bâtir un rempart autour de",
+  "exemple": "Yèrobòam na wo tù àgbògbò trɔ do Sikɛ̀m",
+  "trad": "Jéroboam fit bâtir un rempart autour de Sichem",
+  "ref": "1 Rois 12:25",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "fortifier, bâtir un rempart autour de",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:25"
+    ],
+    "exemples": [
+     {
+      "mina": "Yèrobòam na wo tù àgbògbò trɔ do Sikɛ̀m",
+      "trad": "Jéroboam fit bâtir un rempart autour de Sichem",
+      "ref": "1 Rois 12:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sò nɔ̀pe",
+  "cat": "syntagme verbal",
+  "sens": "s'établir, bâtir sa demeure",
+  "exemple": "eye e sò nɔ̀pe ɖo funu",
+  "trad": "et il y établit sa demeure",
+  "ref": "1 Rois 12:25",
+  "statut": "attesté",
+  "nom": "nɔ̀pe",
+  "verbe": "sò",
+  "acceptions": [
+   {
+    "sens": "s'établir, bâtir sa demeure",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:25"
+    ],
+    "exemples": [
+     {
+      "mina": "eye e sò nɔ̀pe ɖo funu",
+      "trad": "et il y établit sa demeure",
+      "ref": "1 Rois 12:25"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "gblɔ̰ lè susu mè",
+  "cat": "expression",
+  "sens": "se dire en soi-même, en pensée",
+  "exemple": "Yèrobòam gblɔ̰ lè susu mè be",
+  "trad": "Jéroboam se dit en lui-même",
+  "ref": "1 Rois 12:26",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "se dire en soi-même, en pensée",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:26"
+    ],
+    "exemples": [
+     {
+      "mina": "Yèrobòam gblɔ̰ lè susu mè be",
+      "trad": "Jéroboam se dit en lui-même",
+      "ref": "1 Rois 12:26"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "sìka be ènyìvi",
+  "cat": "nom",
+  "sens": "veau d'or",
+  "exemple": "e na wo wɔ̀ sìka be ènyìvi èvè",
+  "trad": "il fit faire deux veaux d'or",
+  "ref": "1 Rois 12:28",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "veau d'or",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:28"
+    ],
+    "exemples": [
+     {
+      "mina": "e na wo wɔ̀ sìka be ènyìvi èvè",
+      "trad": "il fit faire deux veaux d'or",
+      "ref": "1 Rois 12:28"
+     }
+    ],
+    "var": "sìka-nyivi"
+   }
+  ]
+ },
+ {
+  "mot": "sù nène",
+  "cat": "expression",
+  "sens": "cela suffit, c'est assez",
+  "exemple": "E sù nène !",
+  "trad": "ça suffit !",
+  "ref": "Marc 14:41",
+  "statut": "confirmé",
+  "acceptions": [
+   {
+    "sens": "cela suffit, c'est assez",
+    "statut": "confirmé",
+    "preuves": [
+     "Marc 14:41",
+     "1 Rois 12:28"
+    ],
+    "exemples": [
+     {
+      "mina": "E sù nène !",
+      "trad": "ça suffit !",
+      "ref": "Marc 14:41"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "kplɔ̀ … do … mè",
+  "cat": "expression",
+  "sens": "entraîner dans (une faute)",
+  "exemple": "E kplɔ̀ dùkɔ̰a do ènuvuɛ̰ mè",
+  "trad": "Il entraîna le peuple dans le péché",
+  "ref": "1 Rois 12:30",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "entraîner dans (une faute)",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:30"
+    ],
+    "exemples": [
+     {
+      "mina": "E kplɔ̀ dùkɔ̰a do ènuvuɛ̰ mè",
+      "trad": "Il entraîna le peuple dans le péché",
+      "ref": "1 Rois 12:30"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "mot": "tèpe yìdji",
+  "cat": "nom",
+  "sens": "lieu élevé, haut lieu",
+  "exemple": "na wo tù vòdu sɛ̰pewo ɖo tèpe yì djiwo",
+  "trad": "fit bâtir des lieux de culte des vodous sur les endroits élevés",
+  "ref": "1 Rois 12:31",
+  "statut": "attesté",
+  "acceptions": [
+   {
+    "sens": "lieu élevé, haut lieu",
+    "statut": "attesté",
+    "preuves": [
+     "1 Rois 12:31"
+    ],
+    "exemples": [
+     {
+      "mina": "na wo tù vòdu sɛ̰pewo ɖo tèpe yì djiwo",
+      "trad": "fit bâtir des lieux de culte des vodous sur les endroits élevés",
+      "ref": "1 Rois 12:31"
      }
     ]
    }
