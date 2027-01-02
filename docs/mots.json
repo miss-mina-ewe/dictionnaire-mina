@@ -51086,7 +51086,7 @@
    },
    {
     "sens": "louche",
-    "statut": "confirmé",
+    "statut": "attesté",
     "preuves": [
      "1 Rois 7:40",
      "1 Rois 7:45"
@@ -94773,14 +94773,14 @@
  {
   "mot": "ètomè fàfa",
   "cat": "expression",
-  "sens": "tranquillité, paix (litt. tempe fraîche)",
+  "sens": "tranquillité, paix",
   "exemple": "Eye e lè tomè fàfa mè …",
   "trad": "Et il vivait dans la paix …",
   "ref": "1 Rois 5:4",
   "statut": "confirmé",
   "acceptions": [
    {
-    "sens": "tranquillité, paix (litt. tempe fraîche)",
+    "sens": "tranquillité, paix",
     "var": "tomè fàfa",
     "statut": "confirmé",
     "preuves": [
@@ -96721,11 +96721,11 @@
   "exemple": "Kaɛ̰ bidjì veku-veku",
   "trad": "Caïn se fâcha très fort",
   "ref": "Genèse 4:5",
-  "statut": "confirmé",
+  "statut": "attesté",
   "acceptions": [
    {
     "sens": "intensément, ardemment",
-    "statut": "confirmé",
+    "statut": "attesté",
     "preuves": [
      "Genèse 4:5",
      "1 Rois 8:17"

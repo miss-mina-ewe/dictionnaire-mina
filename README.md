@@ -2,7 +2,7 @@
 
 Site : https://miss-mina-ewe.github.io/dictionnaire-mina/
 
-**État au 2 janvier 2027 : 4894 fiches** (3088 confirmées, 1475 attestées dans un seul contexte, 250 tirées de la grammaire, 81 d'usage à Lomé). 284 des 300 mots les plus fréquents sont rédigés.
+**État au 2 janvier 2027 : 4894 fiches** (3087 confirmées, 1476 attestées dans un seul contexte, 250 tirées de la grammaire, 81 d'usage à Lomé). 284 des 300 mots les plus fréquents sont rédigés.
 
 ## Auteur et licence
 - © 2026 Miss Mina Éwé. Licence CC BY-NC-SA 4.0 (voir `LICENSE`) : citer l'autrice, pas d'usage commercial, partage sous la même licence.
