@@ -2,7 +2,7 @@
 
 Site : https://miss-mina-ewe.github.io/dictionnaire-mina/
 
-**État au 2 janvier 2027 : 4894 fiches** (3087 confirmées, 1476 attestées dans un seul contexte, 250 tirées de la grammaire, 81 d'usage à Lomé). 284 des 300 mots les plus fréquents sont rédigés.
+**État au 2 janvier 2027 : 4928 fiches** (3105 confirmées, 1493 attestées dans un seul contexte, 249 tirées de la grammaire, 81 d'usage à Lomé). 288 des 300 mots les plus fréquents sont rédigés.
 
 ## Auteur et licence
 - © 2026 Miss Mina Éwé. Licence CC BY-NC-SA 4.0 (voir `LICENSE`) : citer l'autrice, pas d'usage commercial, partage sous la même licence.
@@ -58,6 +58,6 @@ Champ `lome` (facultatif, dans une acception) : forme entendue à Lomé, affich�
 
 La Bible Gɛ̃gbe ne met aucun accent sur les voyelles nasales : une nasale sans accent n'y dit rien du ton (bas compris).
 
-Alignements versés : Marc 1-16, Genèse 1-50, Luc 1-24, Actes 1-28, Tobit 1-14, 1 Samuel 1-31, 2 Samuel 1-24, 1 Rois 1-8 et passages isolés. Prochaine mise à jour : 1 Rois 9.
+Alignements versés : Marc 1-16, Genèse 1-50, Luc 1-24, Actes 1-28, Tobit 1-14, 1 Samuel 1-31, 2 Samuel 1-24, 1 Rois 1-10 et passages isolés. Prochaine mise à jour : 1 Rois 11.
 
-Chapitres vérifiés ligne par ligne : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14, 1 Samuel 1-20. Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés : relevé automatique de toutes les gloses, puis tri à la main (voir `SUIVI.md`). Actes, Tobit, 1 Samuel et 2 Samuel sont terminés ; 1 Rois est en cours (prochain : 1 Rois 9).
+Chapitres vérifiés ligne par ligne : Marc 1-16, Luc 1-19, Actes 11-28, Tobit 1-14, 1 Samuel 1-20. Luc 20-24, Actes 1-10, Genèse 1-50 et passages isolés : relevé automatique de toutes les gloses, puis tri à la main (voir `SUIVI.md`). Actes, Tobit, 1 Samuel et 2 Samuel sont terminés ; 1 Rois est en cours (prochain : 1 Rois 11).
